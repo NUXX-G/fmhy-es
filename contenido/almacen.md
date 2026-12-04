@@ -12,29 +12,29 @@
 
 ## Mockups de apps / webs
 
-* ⭐ **[shots.so](https://shots.so/)** - Mockup Creator / Editor
-* [Mockoops](https://mockoops.mohitya.dev/) - Animated Mockups
-* [Really Good Emails](https://reallygoodemails.com/) - Product Email Mobile Designs and Templates
-* [Screenshot Rocks](https://screenshot.rocks/) - Create Screenshot Mockups of Websites / [GitHub](https://github.com/daveearley/screenshot.rocks)
+* ⭐ **[shots.so](https://shots.so/)** - Creador de maquetas / Editor
+* [Mockoops](https://mockoops.mohitya.dev/) - Maquetas animadas
+* [Really Good Emails](https://reallygoodemails.com/) - Diseños y plantillas móviles de correo electrónico de productos
+* [Screenshot Rocks](https://screenshot.rocks/) - Crear maquetas de capturas de pantalla de sitios web / [GitHub](https://github.com/daveearley/screenshot.rocks)
 
-[PostSpark](https://postspark.app/), [Mockup World](https://www.mockupworld.co/), [DeviceShots](https://deviceshots.com/), [MockMagic](https://www.mockmagic.com/), [zippypixels](https://zippypixels.com/), [Mockuphone](https://mockuphone.com/), [TheMockupClub](https://themockup.club/), [RiseShot](https://www.riseshot.com/), [Upmock](https://www.upmock.io/), [LS Graphics](https://www.ls.graphics/), [Picasso](https://getpicasso.com/), [mrmockup](https://mrmockup.com/free-mockups/), [mockupnest](https://mockupnest.com/), [Jam Mockup](http://t.me/+Hp5DjFnpWXdhMTBi)
+[PostSpark](https://postspark.app/), [Mockup World](https://www.mockupworld.co/), [DeviceShots](https://deviceshots.com/), [MockMagic](https://www.mockmagic.com/), [zippypixels](https://zippypixels.com/), [Mockuphone](https://mockuphone.com/), [TheMockupClub](https://themockup.club/), [RiseShot](https://www.riseshot.com/), [Upmock](https://www.upmock.io/), [LS Graphics](https://www.ls.graphics/), [Picasso](https://getpicasso.com/), [maqueta](https://mrmockup.com/free-mockups/), [nido de maquetas](https://mockupnest.com/), [Jam Mockup](http://t.me/+Hp5DjFnpWXdhMTBi)
 
 ***
 
 ## Herramientas de visualización de datos
 
 * ⭐ **[RAWGraphs](https://app.rawgraphs.io/)** / [GitHub](https://github.com/rawgraphs/rawgraphs-app)
-* ⭐ **[draw.io](https://www.drawio.com/)** / [GitHub](https://github.com/jgraph/drawio)
-* ⭐ **[Kroki](https://kroki.io/#try)** - Text to Diagrams / [CLI](https://github.com/yuzutech/kroki-cli)
-* ⭐ **[DataVizCatalogue](https://datavizcatalogue.com/)** - Data Visualization Wiki
-* [Flowchart Fun](https://flowchart.fun/) - Generate Flowchart from Text / [GitHub](https://github.com/tone-row/flowchart-fun)
-* [Vinnslu](https://maltsev.github.io/vinnslu/) - Tabular Data Parser
-* [Cascii](https://cascii.app/) / [GitHub](https://github.com/casparwylie/cascii-core), [Bob Editor](https://ivanceras.github.io/bob-editor/), [ASCII Flow](https://asciiflow.com/) o [tree](https://tree.nathanfriend.com/) - Create ASCII Diagrams
-* [SVGBob Editor](https://ivanceras.github.io/svgbob-editor/) - Convert ASCII Diagrams to SVG Images / [GitHub](https://github.com/ivanceras/svgbob)
-* [UMLet](https://www.umlet.com/) o [JDL Studio](https://start.jhipster.tech/jdl-studio/) - UML Diagrams Generators / Creators
-* [PlantText](https://www.planttext.com/) - UML Editor
+* ⭐ **[dibujar.io](https://www.drawio.com/)** / [GitHub](https://github.com/jgraph/drawio)
+* ⭐ **[Kroki](https://kroki.io/#try)** - Texto a diagramas / [CLI](https://github.com/yuzutech/kroki-cli)
+* ⭐ **[DataVizCatalogue](https://datavizcatalogue.com/)** - Wiki de visualización de datos
+* [Flowchart Fun](https://flowchart.fun/) - Generar diagrama de flujo a partir de texto / [GitHub](https://github.com/tone-row/flowchart-fun)
+* [Vinnslu](https://maltsev.github.io/vinnslu/) - Analizador de datos tabulares
+* [Cascii](https://cascii.app/) / [GitHub](https://github.com/casparwylie/cascii-core), [Bob Editor](https://ivanceras.github.io/bob-editor/), [ASCII Flow](https://asciiflow.com/) o [tree](https://tree.nathanfriend.com/) - Crear diagramas ASCII
+* [SVGBob Editor](https://ivanceras.github.io/svgbob-editor/) - Convertir diagramas ASCII a imágenes SVG / [GitHub](https://github.com/ivanceras/svgbob)
+* [UMLet](https://www.umlet.com/) o [JDL Studio](https://start.jhipster.tech/jdl-studio/) - Generadores de diagramas UML / Creadores
+* [PlantText](https://www.planttext.com/) - Editor UML
 
-[DGM](https://app.dgmjs.dev/), [DrawDB](https://www.drawdb.app/) / [Discord](https://discord.gg/BrjZgNrmR6), [Flourish](https://flourish.studio/), [Datawrapper](https://www.datawrapper.de/), [Chart.xkcd](https://timqian.com/chart.xkcd/), [QuickChart](https://quickchart.io/), [ParaView](https://www.paraview.org/), [yEd Live](https://www.yworks.com/yed-live/), [Mermaid](https://mermaid.live/) / [Terminal Render](https://mermaid-ascii.art/) / [GitHub](https://github.com/mermaid-js/mermaid), [SwimLanes](https://swimlanes.io/), [Quiver](https://q.uiver.app/), [Gephi](https://gephi.org/), [Graphviz](https://graphviz.org/) / [Editor](https://edotor.net/), [Graphonline](https://graphonline.top/en/), [diagramgpt](https://www.eraser.io/diagramgpt), [text2diagram](https://text2diagram.com/), [SankeyMATIC](https://sankeymatic.com/), [flowgorithm](http://flowgorithm.org/), [Chart Builder](https://textquery.app/tools/chart-builder/), [⁠JSON Crack](https://jsoncrack.com/) / [GitHub](https://github.com/AykutSarac/jsoncrack.com), [PlantUML](https://www.plantuml.com/)
+[DGM](https://app.dgmjs.dev/), [DrawDB](https://www.drawdb.app/) / [Discord](https://discord.gg/BrjZgNrmR6), [Flourish](https://flourish.studio/), [Datawrapper](https://www.datawrapper.de/), [Chart.xkcd](https://timqian.com/chart.xkcd/), [QuickChart](https://quickchart.io/), [ParaView](https://www.paraview.org/), [yed en directo](https://www.yworks.com/yed-live/), [Mermaid](https://mermaid.live/) / [Terminal Render](https://mermaid-ascii.art/) / [GitHub](https://github.com/mermaid-js/mermaid), [SwimLanes](https://swimlanes.io/), [Quiver](https://q.uiver.app/), [Gephi](https://gephi.org/), [Graphviz](https://graphviz.org/) / [Editor](https://edotor.net/), [Graphonline](https://graphonline.top/en/), [diagrama](https://www.eraser.io/diagramgpt), [texto2diagrama](https://text2diagram.com/), [SankeyMATIC](https://sankeymatic.com/), [algoritmo de flujo](http://flowgorithm.org/), [Chart Builder](https://textquery.app/tools/chart-builder/), [⁠JSON Crack](https://jsoncrack.com/) / [GitHub](https://github.com/AykutSarac/jsoncrack.com), [PlantUML](https://www.plantuml.com/)
 
 ***
 
@@ -42,21 +42,21 @@
 
 * 🌐 **[Evernote.Design](https://www.evernote.design/)** - Recursos de diseño
 * 🌐 **[The People's Design Library](https://rentry.co/FMHYB64#design-resources)** - Recursos de diseño
-* [⁠rentryresource](https://rentryresource.neocities.org/) - Free Site Design / Neocities Resources
+* [⁠rentryresource](https://rentryresource.neocities.org/) - Diseño de sitio gratuito / Recursos de Neociudades
 
-[design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers), [Freebies.ByPeople](https://freebies.bypeople.com/), [Design Bundles](https://designbundles.net/free-design-resources), [Design Resources](https://designresourc.es/), [GraphicsFuel](https://www.graphicsfuel.com/), [Pixeden](https://www.pixeden.com/), [Interfacer](https://interfacer.xyz/), [Freebiesbug](https://freebiesbug.com/), [Creative Fabrica](https://www.creativefabrica.com/freebies/), [Toools.design](https://www.toools.design/) / [2](https://t.me/envatoss) / [3](https://t.me/elements_downloader_bot), [Evernote.Design](https://www.evernote.design/), [GFXTRA](https://www.gfxtra31.com/), [XSGames](https://xsgames.co/devassets/), [design.dev](https://design.dev/), [UI STORE DESIGN](https://www.uistore.design/), [Pixelbuddha](https://pixelbuddha.net/), [squax](https://t.me/squaxassets), [𝖌𝖗𝖕𝖍𝖈 𝖉𝖘𝖌𝖓 𝖇𝖆𝖈𝖐𝖚𝖕](https://t.me/designlabb), [all 4 designer](https://t.me/all4designer), [degreeless](https://www.degreeless.design/), [CraftWork](https://craftwork.design/catalog/freebies), [Delightful Creative Tools](https://codeberg.org/ADHDefy/delightful-creative-tools), [⁠DesignEng](https://www.designeng.tools/)
+[recursos-de-diseño-para-desarrolladores](https://github.com/bradtraversy/design-resources-for-developers), [Freebies.ByPeople](https://freebies.bypeople.com/), [Design Bundles](https://designbundles.net/free-design-resources), [Design Resources](https://designresourc.es/), [GraphicsFuel](https://www.graphicsfuel.com/), [Pixeden](https://www.pixeden.com/), [Interfacer](https://interfacer.xyz/), [Freebiesbug](https://freebiesbug.com/), [Creative Fabrica](https://www.creativefabrica.com/freebies/), [Toools.design](https://www.toools.design/) / [2](https://t.me/envatoss) / [3](https://t.me/elements_downloader_bot), [Evernote.Design](https://www.evernote.design/), [GFXTRA](https://www.gfxtra31.com/), [XSGames](https://xsgames.co/devassets/), [diseño.dev](https://design.dev/), [UI STORE DESIGN](https://www.uistore.design/), [Pixelbuddha](https://pixelbuddha.net/), [cuadrado](https://t.me/squaxassets), [𝖌𝖗𝖕𝖍𝖈 𝖉𝖘𝖌𝖓 𝖇𝖆𝖈𝖐𝖚𝖕](https://t.me/designlabb), [los 4 diseñador](https://t.me/all4designer), [sin grados](https://www.degreeless.design/), [CraftWork](https://craftwork.design/catalog/freebies), [Delightful Creative Tools](https://codeberg.org/ADHDefy/delightful-creative-tools), [⁠DesignEng](https://www.designeng.tools/)
 
 ***
 
 ## Pinceles digitales
 
-[brushes_and_patterns](https://t.me/brushes_and_patterns), [myphotoshopbrushes](https://myphotoshopbrushes.com/), [brusheezy](https://www.brusheezy.com/brushes), [tala](https://t.me/tala_photoshop_brushes), [BrushBase](https://t.me/brushbase), [⁠daBrushes](https://dabrushes.com/), [⁠Digital Brushes](https://www.tumblr.com/digitalbrushes)
+[pinceles_y_patrones](https://t.me/brushes_and_patterns), [mispincelesdephotoshop](https://myphotoshopbrushes.com/), [cepillo](https://www.brusheezy.com/brushes), [talá](https://t.me/tala_photoshop_brushes), [BrushBase](https://t.me/brushbase), [⁠daBrushes](https://dabrushes.com/), [⁠Digital Brushes](https://www.tumblr.com/digitalbrushes)
 
 ***
 
 ## EmuladorJS/NeptunJS
 
-* **Nota** - These serve as frontends for the EmulatorJS + NeptunJS emulator APIs.
+* **Nota** - Estos sirven como interfaces para las API del emulador EmulatorJS + NeptunJS.
 
 ***
 
@@ -69,18 +69,18 @@
 * [EmulatorGamesZone](https://emulatorgameszone.com/) - Consolas retro / EmulatorJS
 * [LetsPlayGB](https://www.letsplaygb.com/) - chico del juego / EmulatorJS
 * [Play NES](https://www.playnesonline.com/) - Emulador de navegador NES / EmulatorJS
-* [Let's Play Sega](https://www.letsplaysega.com/) - Sega Genesis Browser Emulator / EmulatorJS
-* [Mega Drive Emulator](https://megadrive-emulator.com/) - Sega Megadrive Browser Emulator / EmulatorJS
+* [Let's Play Sega](https://www.letsplaysega.com/) - Emulador de navegador Sega Genesis / EmulatorJS
+* [Mega Drive Emulator](https://megadrive-emulator.com/) - Emulador de navegador Sega Megadrive / EmulatorJS
 * [PlayRetroGames](https://www.playretrogames.com/) - Consolas retro / NeptunJS
 * [PlayEmulator](https://playemulator.online/) - Consolas retro / NeptunJS
 * [8bbit](https://www.8bbit.com/) - Emulador de navegador NES / NeptunJS
-* [NeoGeoFun](https://www.neogeofun.com/) - Neo Geo Browser Emulator / NeptunJS
+* [NeoGeoFun](https://www.neogeofun.com/) - Emulador de navegador Neo Geo / NeptunJS
 
 ***
 
 ## Configuraciones de VPN gratuitas
 
-* **Nota** - These servers are community sourced, do not use with sensitive data, or ideally just self-host them if you can.
+* **Nota** - Estos servidores son de origen comunitario, no se utilizan con datos confidenciales o, idealmente, simplemente los aloja usted mismo si puede.
 
 ***
 
@@ -88,53 +88,53 @@
 * [V2Nodes](https://v2nodes.com/)
 * [RaceVPN](https://www.racevpn.com/)
 * [GreenSSH](https://www.greenssh.com/)
-* [vpn.fail](https://vpn.fail/)
+* [vpn.fallo](https://vpn.fail/)
 * [VPN Jantit](https://www.vpnjantit.com/)
-* [Shadowmere](https://shadowmere.xyz) - Shadowsocks
-* [FreeSocks](https://freesocks.org/) - Shadowsocks / [GitHub](https://github.com/unredacted/freesocks-control-plane)
-* [Hi!Load VPN](https://t.me/hlvpnbot) - 30GB per month / No Torrenting / [Support](https://t.me/highloadvpn)
-* [sshOcean](https://sshocean.com/)
+* [Shadowmere](https://shadowmere.xyz) - calcetines de sombra
+* [FreeSocks](https://freesocks.org/) - calcetines de sombra / [GitHub](https://github.com/unredacted/freesocks-control-plane)
+* [Hi!Load VPN](https://t.me/hlvpnbot) - 30GB por mes / Sin torrents / [Support](https://t.me/highloadvpn)
+* [sshOcéano](https://sshocean.com/)
 * [FreeVPN](https://www.freevpn.us/)
 * [SSHKit](https://sshkit.com/)
 * [JagoanSSH](https://www.jagoanssh.com/)
-* [fastssh](https://www.fastssh.com/)
+* [rápido](https://www.fastssh.com/)
 * [OpenTunnel](https://opentunnel.net/)
 * [Howdy](https://howdy.id/)
-* [ProxyBot](https://t.me/vamproxy_bot) - Telegram Proxy Bot
-* [proxy_socks5_bot](https://t.me/BestMTProxyBot) o [ShadowSocks_bot](https://t.me/ShadowSocks_bot) - Telegram Shadowsocks Bots
+* [ProxyBot](https://t.me/vamproxy_bot) - Bot proxy de Telegram
+* [proxy_socks5_bot](https://t.me/BestMTProxyBot) o [ShadowSocks_bot](https://t.me/ShadowSocks_bot) - Bots de Telegram Shadowsocks
 
 ***
 
 ## Listas de demonios de Geometry Dash
 
 * 🌐 **[⁠GD Demon / Challenge Lists](https://docs.google.com/document/d/1tYM7XWS18B7s2g4lplzF6qU2T8LHi3-kQkybGIhXlqE)**
-* ⭐ **[Pointercrate](https://pointercrate.com/demonlist/)** - Original Demon List / [Stats Viewer](https://pointercrate.com/demonlist/statsviewer/) / [GitHub](https://github.com/stadust/pointercrate)
-* ⭐ **[AREDL](https://aredl.net/)** - All Rated Extreme Demons List / [Discord](https://discord.com/invite/aredl) / [GitHub](https://github.com/All-Rated-Extreme-Demon-List)
-* [⁠EDEL](https://docs.google.com/spreadsheets/d/1-2-n2aU__rQya_IESevHjEU0f1xbegKUZEslk7fV38Q/) - Extreme Demon Enjoyment List / [Discord](https://discord.com/invite/pdeZY2FU3U)
-* [Pemonlist](https://pemonlist.com/) / [Discord](https://discord.com/invite/fZuXFtFzVQ) / [GitHub](https://github.com/TheGElCOgecko/pemonlist) o [Platformer List](https://gdplatformerlist.com/) / [Discord](https://discord.gg/wuf9CZsd9D) - Platformer Demon Lists / Rankings
-* [Demonlist](https://demonlist.org/) o [UDL](https://udl.pages.dev/) - Unrated Demons Lists
-* [IDL](https://insanedemonlist.com/) - Insane Demon List / [Discord](https://discord.com/invite/7JbFjRqSQ4)
-* [⁠HDL](https://hdl.pages.dev/) - Hard Demon List / [Discord](https://discord.gg/fKKWjUBfk7)
-* [MDL](https://mediumdemonslist.pages.dev/) - Medium Demon List / [Discord](https://discord.gg/CwjaCCZvsX)
-* [EDL](https://easydemonlist.pages.dev/) - Easy Demon List / [Discord](https://discord.gg/XGN69bmuQh)
-* [NWL](https://docs.google.com/spreadsheets/d/1YxUE2kkvhT2E6AjnkvTf-o8iu_shSLbuFkEFcZOvieA) - Non-Listworthy Extreme Demon List / [Discord](https://discord.gg/vW88ZFtTY2)
-* [HPPL](https://docs.google.com/document/d/1RZ524Gsou0w4djb3I13vvYV6Q9pp77UjlJkS_Et8b28/) - Hardest Physically Possible Levels List / [Discord](https://discord.com/invite/CGxaTGJaGV)
-* [HTPL](https://docs.google.com/document/d/1GvNWez3Vh3Q6AQXLshYOmA3sXG-9JbV6Zf7ZzRpba0o/) - Hardest Theoretically Possible Levels List / [Discord](https://discord.com/invite/F5U8CQshJv)
-* [⁠EDI](https://edi-d6y.pages.dev/) - Hardest Completed Achievements / [Discord](https://discord.gg/TEqvKS5H5N)
-* [HRR Mobile List](https://mobilepointercrate.com/) - High Refresh Rate Mobile List
-* [LRR Demonlist](https://gdlrrlist.com/) - Low Refresh Rate Demon List / [Discord](https://discord.gg/PCQ5V3e)
+* ⭐ **[Pointercrate](https://pointercrate.com/demonlist/)** - Lista de demonios original / [Stats Viewer](https://pointercrate.com/demonlist/statsviewer/) / [GitHub](https://github.com/stadust/pointercrate)
+* ⭐ **[AREDL](https://aredl.net/)** - Lista de todos los demonios extremos clasificados / [Discord](https://discord.com/invite/aredl) / [GitHub](https://github.com/All-Rated-Extreme-Demon-List)
+* [⁠EDEL](https://docs.google.com/spreadsheets/d/1-2-n2aU__rQya_IESevHjEU0f1xbegKUZEslk7fV38Q/) - Lista de disfrute extremo del demonio / [Discord](https://discord.com/invite/pdeZY2FU3U)
+* [Pemonlist](https://pemonlist.com/) / [Discord](https://discord.com/invite/fZuXFtFzVQ) / [GitHub](https://github.com/TheGElCOgecko/pemonlist) o [Platformer List](https://gdplatformerlist.com/) / [Discord](https://discord.gg/wuf9CZsd9D) - Listas de demonios de plataformas / Rankings
+* [Demonlist](https://demonlist.org/) o [UDL](https://udl.pages.dev/) - Listas de demonios no clasificados
+* [IDL](https://insanedemonlist.com/) - Lista de demonios locos / [Discord](https://discord.com/invite/7JbFjRqSQ4)
+* [⁠HDL](https://hdl.pages.dev/) - Lista de demonios difíciles / [Discord](https://discord.gg/fKKWjUBfk7)
+* [MDL](https://mediumdemonslist.pages.dev/) - Lista de demonios medianos / [Discord](https://discord.gg/CwjaCCZvsX)
+* [EDL](https://easydemonlist.pages.dev/) - Lista fácil de demonios / [Discord](https://discord.gg/XGN69bmuQh)
+* [NWL](https://docs.google.com/spreadsheets/d/1YxUE2kkvhT2E6AjnkvTf-o8iu_shSLbuFkEFcZOvieA) - Lista de demonios extremos que no figuran en la lista / [Discord](https://discord.gg/vW88ZFtTY2)
+* [HPPL](https://docs.google.com/document/d/1RZ524Gsou0w4djb3I13vvYV6Q9pp77UjlJkS_Et8b28/) - Lista de niveles físicamente más difíciles / [Discord](https://discord.com/invite/CGxaTGJaGV)
+* [HTPL](https://docs.google.com/document/d/1GvNWez3Vh3Q6AQXLshYOmA3sXG-9JbV6Zf7ZzRpba0o/) - Lista de niveles teóricamente más difíciles / [Discord](https://discord.com/invite/F5U8CQshJv)
+* [⁠EDI](https://edi-d6y.pages.dev/) - Logros completados más difíciles / [Discord](https://discord.gg/TEqvKS5H5N)
+* [HRR Mobile List](https://mobilepointercrate.com/) - Lista móvil de alta frecuencia de actualización
+* [LRR Demonlist](https://gdlrrlist.com/) - Lista de demonios con baja frecuencia de actualización / [Discord](https://discord.gg/PCQ5V3e)
 * [Impossible Levels List](https://impossiblelevels.com/) / [Discord](https://discord.gg/MHx4Nbp)
 * [Nine Circles Demonlist](https://ninecirclesdemonlist.com/) / [Doc](https://sites.google.com/view/nine-circles-demonlist/home) / [Discord](https://discord.com/invite/aA9Q54jNXy)
-* [⁠2P List](https://2plist.github.io/2plist) - 2 Player GD List / [Discord](https://discord.com/invite/carQUB7JN2)
+* [⁠2P List](https://2plist.github.io/2plist) - Lista de GD de 2 jugadores / [Discord](https://discord.com/invite/carQUB7JN2)
 
 ***
 
 ## Herramientas de archivo de Internet
 
 * [⁠Internet Archival Bot](https://internet-archival.xyz/) - Bot de archivo de Internet de Discord / [Discord](https://discord.gg/gzdhhZSmhm) / [GitHub](https://github.com/Pendonym/Internet-Archival-Bot)
-* [Archive.org-Downloader](https://github.com/MiniGlome/Archive.org-Downloader) - Download Books in PDF Format
-* [IA Book Ripper](https://bookripper.neocities.org/) o [IA Downloader](https://github.com/elementdavv/internet_archive_downloader) - Download Borrowed Books
-* [internetarchive](https://github.com/jjjake/internetarchive) - CLI Tool
+* [Archive.org-Downloader](https://github.com/MiniGlome/Archive.org-Downloader) - Descargar Libros en Formato PDF
+* [IA Book Ripper](https://bookripper.neocities.org/) o [IA Downloader](https://github.com/elementdavv/internet_archive_downloader) - Descargar libros prestados
+* [internetarchive](https://github.com/jjjake/internetarchive) - Herramienta CLI
 
 ***
 
@@ -150,15 +150,15 @@
 
 ### Diccionarios / Traducción
 
-* [japReader](https://github.com/marisukukise/japReader) - Japanese Text Translator
-* [ichi.moe](https://ichi.moe/) - Japanese to English Phrase Translation
-* [Nippon Colors](https://nipponcolors.com/) - Traditional Japanese Color Meanings
+* [japReader](https://github.com/marisukukise/japReader) - Traductor de texto japonés
+* [ichi.moe](https://ichi.moe/) - Traducción de frases del japonés al inglés
+* [Nippon Colors](https://nipponcolors.com/) - Significados de los colores japoneses tradicionales
 
-[Jotoba](https://jotoba.de/), [Tagaini](https://www.tagaini.net/), [Takoboto](https://takoboto.jp/), [Jisho](https://jisho.org/), [Massif](https://github.com/rsimmons/massif), [Shirabe Jisho](https://apps.apple.com/us/app/shirabe-jisho/id1005203380), [Weblio](https://ejje.weblio.jp/), [JS-Dict](https://github.com/petlyh/JS-Dict), [rtk-search](https://hochanh.github.io/rtk/)
+[Jotoba](https://jotoba.de/), [Tagaini](https://www.tagaini.net/), [Takoboto](https://takoboto.jp/), [Jisho](https://jisho.org/), [Massif](https://github.com/rsimmons/massif), [Shirabe Jisho](https://apps.apple.com/us/app/shirabe-jisho/id1005203380), [Weblio](https://ejje.weblio.jp/), [JS-Dict](https://github.com/petlyh/JS-Dict), [búsqueda rtk](https://hochanh.github.io/rtk/)
 
 ### Aprendizaje de kanjis
 
-* [Poricom](https://github.com/blueaxis/Poricom) - Kanji Character Identifier
+* [Poricom](https://github.com/blueaxis/Poricom) - Identificador de caracteres kanji
 
 [KanjiDamage](https://www.kanjidamage.com/) / [KanjiDamagePlus](https://kanjidamageplus.neocities.org/), [Koohii](https://kanji.koohii.com/) / [Deck](https://ankiweb.net/shared/info/748570187), [Manji](https://github.com/Livinglist/Manji)
 
@@ -195,57 +195,57 @@
 
 ### Partituras musicales generales
 
-* ⭐ **[IMSLP](https://imslp.org/wiki/Main_Page)** - Public Domain Scores
+* ⭐ **[IMSLP](https://imslp.org/wiki/Main_Page)** - Puntuaciones de dominio público
 * ⭐ **[Musescore.com](https://musescore.com/)** / [Descargador](https://github.com/LibreScore/dl-librescore)
 * [8notes](https://www.8notes.com/)
 * [Notes Box](https://notes-box.com/)
 * [Musopen](https://musopen.org/)
 * [Free Scores](https://www.free-scores.com/)
-* [free-scores](https://www.free-scores.com/free-sheet-music.php)
+* [puntuaciones gratis](https://www.free-scores.com/free-sheet-music.php)
 * [bateristaspt](https://www.bateristaspt.com/membros/drumscores/)
 * [tchunes](https://www.daev.ca/tchunes/)
 
 ### Partituras musicales específicas
 
-* [flutetunes](https://www.flutetunes.com/) - Flute Sheet Music
-* [NinSheetMusic](https://www.ninsheetmusic.org/) - Video Game Sheet Music
-* [ChoralWiki](https://www.cpdl.org/wiki/index.php/Main_Page) - Choral Music Sheets
-* [BandMusic PDF Library](https://bandmusicpdf.org/) - Golden Age Band Music Sheets
-* [A Collection of Christmas Carols](https://acollectionofchristmascarols.com/) - Christmas Carol Sheet Music
-* [Music Manuscripts Online](https://www.themorgan.org/music) o [Silent Film Archive](https://www.sfsma.org/) - Music Manuscripts
-* [DIAMM](https://www.diamm.ac.uk/) - Medieval Manuscripts
-* [UNT Digital Library](https://digital.library.unt.edu/explore/collections/VRBR/browse/) o [Chopin Early Editions](https://chopin.lib.uchicago.edu/) - Rare Manuscripts
-* [Mozarteum](https://dme.mozarteum.at/DME/nma/nmapub_srch.php?l=2) - Digital Mozart Edition
-* [The Session](https://thesession.org/) - Traditional Irish Sheet Music
-* [Brown University](https://library.brown.edu/cds/sheetmusic/afam/about.html) - African American Sheet Music
-* [Contemporary Music Score](https://escholarship.org/uc/uclamusicscores), [UNC](https://dc.lib.unc.edu/cdm/landingpage/collection/sheetmusic) - University Collections
-* [Sheet Music Consortium](https://www.library.ucla.edu/about/programs/sheet-music-consortium/) - Search Universities
-* [Public Domain Sherpa](https://www.publicdomainsherpa.com/free-sheet-music.html) - Sheet Music Resources
+* [flutetunes](https://www.flutetunes.com/) - Partituras para flauta
+* [NinSheetMusic](https://www.ninsheetmusic.org/) - Partituras de videojuegos
+* [ChoralWiki](https://www.cpdl.org/wiki/index.php/Main_Page) - Partituras de música coral
+* [BandMusic PDF Library](https://bandmusicpdf.org/) - Partituras de Bandas del Siglo de Oro
+* [A Collection of Christmas Carols](https://acollectionofchristmascarols.com/) - Partitura de villancico
+* [Music Manuscripts Online](https://www.themorgan.org/music) o [Silent Film Archive](https://www.sfsma.org/) - Manuscritos musicales
+* [DIAMM](https://www.diamm.ac.uk/) - Manuscritos medievales
+* [UNT Digital Library](https://digital.library.unt.edu/explore/collections/VRBR/browse/) o [Chopin Early Editions](https://chopin.lib.uchicago.edu/) - Manuscritos raros
+* [Mozarteum](https://dme.mozarteum.at/DME/nma/nmapub_srch.php?l=2) - Edición digital de Mozart
+* [The Session](https://thesession.org/) - Partitura tradicional irlandesa
+* [Brown University](https://library.brown.edu/cds/sheetmusic/afam/about.html) - Partituras afroamericanas
+* [Contemporary Music Score](https://escholarship.org/uc/uclamusicscores), [UNC](https://dc.lib.unc.edu/cdm/landingpage/collection/sheetmusic) - Colecciones universitarias
+* [Sheet Music Consortium](https://www.library.ucla.edu/about/programs/sheet-music-consortium/) - Buscar Universidades
+* [Public Domain Sherpa](https://www.publicdomainsherpa.com/free-sheet-music.html) - Recursos de partituras
 
 ***
 
 ## Imágenes PNG / Imágenes Prediseñadas
 
-[CleanPNG](https://www.cleanpng.com/), [PNGWing](https://www.pngwing.com/), [Pikist](https://www.pikist.com/), [pngmart](https://www.pngmart.com/), [pngall](https://www.pngall.com/), [pngplay](https://www.pngplay.com/), [freepngimg](https://www.freepngimg.com/), [KindPNG](https://www.kindpng.com/), [FreePNGLogos](https://www.freepnglogos.com/), [PNGFind](https://www.pngfind.com), [PNGHut](https://pnghut.com/), [openclipart](https://openclipart.org), [transparentpng](https://www.transparentpng.com/), [pngfind](https://www.pngfind.com/), [⁠PNGitem](https://www.pngitem.com/)
+[CleanPNG](https://www.cleanpng.com/), [PNGWing](https://www.pngwing.com/), [Pikist](https://www.pikist.com/), [pngmart](https://www.pngmart.com/), [pngtodo](https://www.pngall.com/), [pngjugar](https://www.pngplay.com/), [librepngimg](https://www.freepngimg.com/), [KindPNG](https://www.kindpng.com/), [FreePNGLogos](https://www.freepnglogos.com/), [PNGFind](https://www.pngfind.com), [PNGHut](https://pnghut.com/), [abrirclipart](https://openclipart.org), [transparentepng](https://www.transparentpng.com/), [pngbuscar](https://www.pngfind.com/), [⁠PNGitem](https://www.pngitem.com/)
 
 ***
 
 ## Sitios de votación
 
-[⁠BetterVoting](https://bettervoting.com/) / [Info](https://www.starvoting.org/), [⁠RCV123](https://www.rcv123.org/), [minipoll](https://minipoll.co/), [StrawPoll](https://strawpoll.com/), [framadate](https://framadate.org/), [polltab](https://www.polltab.com/), [polling-app](https://xoyondo.com/polling-app), [poll.ly](https://poll.ly/)
+[⁠BetterVoting](https://bettervoting.com/) / [Info](https://www.starvoting.org/), [⁠RCV123](https://www.rcv123.org/), [miniencuesta](https://minipoll.co/), [StrawPoll](https://strawpoll.com/), [framadar](https://framadate.org/), [tabla de encuestas](https://www.polltab.com/), [app de encuestas](https://xoyondo.com/polling-app), [encuesta.ly](https://poll.ly/)
 
 ### Encuesta en directo
 
-[slido](https://www.slido.com/), [Feedbackr](https://www.feedbackr.io/), [Trypingo](https://trypingo.com/)
+[deslizarse](https://www.slido.com/), [Feedbackr](https://www.feedbackr.io/), [Trypingo](https://trypingo.com/)
 
 ***
 
 ## Herramientas de presentación
 
-* [⁠Touying](https://touying-typ.github.io/) - Typst-Based Presentation Tool
-* [Slidev](https://sli.dev/) - Markdown Presentation Slides / [GitHub](https://github.com/slidevjs/slidev)
-* [Slides](https://maaslalani.com/slides/) - Terminal-Based Presentation Tool / [GitHub](https://github.com/maaslalani/slides)
-* [⁠Z.ai](https://chat.z.ai/), [Presentation](https://presenton.ai/) / [GitHub](https://github.com/presenton/presenton) o [PPTX](https://github.com/AmNotAGoose/PPTX-Presentation-Generator) - AI Presentation Generators
+* [⁠Touying](https://touying-typ.github.io/) - Herramienta de presentación basada en Typst
+* [Slidev](https://sli.dev/) - Diapositivas de presentación de rebajas / [GitHub](https://github.com/slidevjs/slidev)
+* [Slides](https://maaslalani.com/slides/) - Herramienta de presentación basada en terminal / [GitHub](https://github.com/maaslalani/slides)
+* [⁠Z.ai](https://chat.z.ai/), [Presentation](https://presenton.ai/) / [GitHub](https://github.com/presenton/presenton) o [PPTX](https://github.com/AmNotAGoose/PPTX-Presentation-Generator) - Generadores de presentaciones de IA
 
 [Marp](https://marp.app/), [ZoomIt](https://learn.microsoft.com/en-us/sysinternals/downloads/zoomit), [Presentator](https://presentator.io/), [Pitch](https://pitch.com/), [Zoho Show](https://www.zoho.com/show/), [Webslides](https://webslides.tv/), [FreeShow](https://freeshow.app/), [OpenLearning](https://www.openelearning.org/), [Slideshare](https://www.slideshare.net/), [Excalideck](https://excalideck.com/), [⁠Bento](https://github.com/nyblnet/bento)
 
@@ -259,7 +259,7 @@
 
 * ⭐ **[PROXY List](https://github.com/TheSpeedX/PROXY-List)**
 
-[Free-Proxy-List](https://free-proxy-list.net/#list) / [Web Proxy](https://free-proxy-list.net/web-proxy.html#list), [OpenProxyList](https://openproxylist.com/), [ProxyScrape](https://www.proxyscrape.com/free-proxy-list), [hide.my proxy list](https://hide.mn/en/proxy-list/), [ProxyNations](https://www.proxynations.com/), [spys.one](https://spys.one/en/free-proxy-list/), [cyber-gateway](https://cyber-gateway.net/get-proxy/free-proxy), [geonode](https://geonode.com/free-proxy-list/), [freeproxyupdate](https://freeproxyupdate.com/), [proxydocker](https://www.proxydocker.com/en/proxylist/), [proxyhub](https://proxyhub.me/), [proxydb](https://proxydb.net/), [advanced.name](https://advanced.name/freeproxy), [monosans list](https://github.com/monosans/proxy-list), [premiumproxy](https://premiumproxy.net/), [Proxynova](https://www.proxynova.com/proxy-server-list), [⁠GetFreeProxy](https://getfreeproxy.com/) / [GitHub](https://github.com/gfpcom/free-proxy-list)
+[Free-Proxy-List](https://free-proxy-list.net/#list) / [Web Proxy](https://free-proxy-list.net/web-proxy.html#list), [OpenProxyList](https://openproxylist.com/), [ProxyScrape](https://www.proxyscrape.com/free-proxy-list), [ocultar.mi lista de proxy](https://hide.mn/en/proxy-list/), [ProxyNations](https://www.proxynations.com/), [espías.uno](https://spys.one/en/free-proxy-list/), [puerta de enlace cibernética](https://cyber-gateway.net/get-proxy/free-proxy), [geonodo](https://geonode.com/free-proxy-list/), [actualización de proxy gratuita](https://freeproxyupdate.com/), [proxydocker](https://www.proxydocker.com/en/proxylist/), [centro proxy](https://proxyhub.me/), [proxydb](https://proxydb.net/), [nombre.avanzado](https://advanced.name/freeproxy), [lista de monosanos](https://github.com/monosans/proxy-list), [proxy premium](https://premiumproxy.net/), [Proxynova](https://www.proxynova.com/proxy-server-list), [⁠GetFreeProxy](https://getfreeproxy.com/) / [GitHub](https://github.com/gfpcom/free-proxy-list)
 
 ***
 
@@ -271,69 +271,69 @@
 
 ## Buscar instancias
 
-* 🌐 **[Instance Scores](https://searx.neocities.org/instancescores)** o [searx.space](https://searx.space/) - Searx Instance Indexes
+* 🌐 **[Instance Scores](https://searx.neocities.org/instancescores)** o [searx.space](https://searx.space/) - Índices de instancias de Searchx
 * ⭐ **[OpnXNG](https://opnxng.com/)**
-* [searx.fmhy](https://searx.fmhy.net/)
+* [buscarx.fmhy](https://searx.fmhy.net/)
 * [foffgoogle](https://search.fuckoffgoogle.net/)
-* [searx.neocities](https://searx.neocities.org/)
-* [monocles](https://monocles.de/)
-* [searx.oloke](https://searx.oloke.xyz/)
-* [searxng.canine](https://searxng.canine.tools/)
-* [searloc](https://searloc.org/)
+* [buscarx.neocities](https://searx.neocities.org/)
+* [monóculos](https://monocles.de/)
+* [buscarx.oloke](https://searx.oloke.xyz/)
+* [buscarxng.canino](https://searxng.canine.tools/)
+* [buscarlo](https://searloc.org/)
 * [Gruble](https://www.gruble.de/)
 
 ***
 
 ## Sitios de verificación de SMS
 
-* ⭐ **[gettempnumber](https://gettempnumber.com/)**
-* ⭐ **[us-phone-number](https://us-phone-number.com/)** or [mianfeijiema](https://mianfeijiema.com/)
+* ⭐ **[obtener número temporal](https://gettempnumber.com/)**
+* ⭐ **[número-de-teléfono-de-nosotros](https://us-phone-number.com/)** o [mianfeijiema](https://mianfeijiema.com/)
 * ⭐ **[sms24](https://www.sms24.me/)**
-* ⭐ **[receive-sms](https://receive-sms.cc/)**
+* ⭐ **[recibir-sms](https://receive-sms.cc/)**
 * ⭐ **[⁠SMSOnline](https://www.smsonline.cloud/)**
 
-[TemporaryNumber](https://temporarynumber.com/), [TextNow](https://www.textnow.com/), [GetFreeSMSNUmber](https://getfreesmsnumber.com/), [Smser](https://smser.net/), [Receive SMS Online](https://www.receivesmsonline.net/), [temporary-phone-number](https://temporary-phone-number.com/), [storytrain](https://www.storytrain.info/), [Temp Number](https://temp-number.com/), [receive-smss](https://receive-smss.com), [receive-sms-free](https://receive-sms-free.cc/), [quackr](https://quackr.io/), [smsnator](https://smsnator.online/), [anonymsms](https://anonymsms.com/temporary-phone-number/), [receivesmsonline](https://receivesmsonline.in/), [7sim](https://7sim.net/), [yunjiema](https://yunjiema.net/), [yunduanxin](https://yunduanxin.net/), [free-sms-receive](https://www.free-sms-receive.com/), [receivefreesms](https://receivefreesms.co.uk/), [smspinverify](https://smspinverify.com/), [receivefreesms.net](https://receivefreesms.net/), [smspool](https://www.smspool.net/free-sms-verification), [receive-smss](https://receive-smss.live/), [⁠eSIM Plus](https://esimplus.me/temporary-numbers), [receivesms](https://www.receivesms.co/), [PVAPins](https://pvapins.com/free-numbers), [⁠OnlineSim](https://onlinesim.io/), [⁠ReceiveSMSFast](https://receivesmsfast.com/), [Receive-SMS](https://receive-sms.io/), [⁠Verify SMS](https://verifysmsfree.com/), [⁠TempSMSOnline](https://tempsmsonline.com/), [SMSReceiveFree](https://smsreceivefree.xyz/), [⁠Sanalonay](https://sanalonay.com/), [⁠Text Verification](https://text-verification.net/), [⁠Online Sim](https://online-sim.pro/), [⁠FreePhone](https://freephone.io/), [⁠FreeReceiveSMS](https://freereceivesms.top/), [ZUSMS](https://www.zusms.com/en), [PVAcodes](https://pvacodes.com/free-number), [Anosim](https://www.anosim.net/freenumbers), [⁠Receive SMS](https://receive-sms-number.com/), [⁠Online Sim](https://online-sim.org/), [⁠GetSMS](https://getsms.online/temporary-phone-numbers/), [⁠DogeSMS](https://www.dogesms.com/free-sms), [indiannumber](https://indiannumber.com/receive-sms/)
+[TemporaryNumber](https://temporarynumber.com/), [TextNow](https://www.textnow.com/), [GetFreeSMSNUmber](https://getfreesmsnumber.com/), [Smser](https://smser.net/), [Receive SMS Online](https://www.receivesmsonline.net/), [número de teléfono temporal](https://temporary-phone-number.com/), [tren de cuentos](https://www.storytrain.info/), [Temp Number](https://temp-number.com/), [recibir-smss](https://receive-smss.com), [recibir-sms-gratis](https://receive-sms-free.cc/), [cuacrón](https://quackr.io/), [SMSNADOR](https://smsnator.online/), [anónimos](https://anonymsms.com/temporary-phone-number/), [recibemsonline](https://receivesmsonline.in/), [7sim](https://7sim.net/), [yunjiema](https://yunjiema.net/), [yunduanxin](https://yunduanxin.net/), [recibir-sms-gratis](https://www.free-sms-receive.com/), [recibir libertades](https://receivefreesms.co.uk/), [smspinverificar](https://smspinverify.com/), [recibirfreesms.net](https://receivefreesms.net/), [smspool](https://www.smspool.net/free-sms-verification), [recibir-smss](https://receive-smss.live/), [⁠eSIM Plus](https://esimplus.me/temporary-numbers), [recibe](https://www.receivesms.co/), [PVAPins](https://pvapins.com/free-numbers), [⁠OnlineSim](https://onlinesim.io/), [⁠ReceiveSMSFast](https://receivesmsfast.com/), [Receive-SMS](https://receive-sms.io/), [⁠Verify SMS](https://verifysmsfree.com/), [⁠TempSMSOnline](https://tempsmsonline.com/), [SMSReceiveFree](https://smsreceivefree.xyz/), [⁠Sanalonay](https://sanalonay.com/), [⁠Text Verification](https://text-verification.net/), [⁠Online Sim](https://online-sim.pro/), [⁠FreePhone](https://freephone.io/), [⁠FreeReceiveSMS](https://freereceivesms.top/), [ZUSMS](https://www.zusms.com/en), [PVAcodes](https://pvacodes.com/free-number), [Anosim](https://www.anosim.net/freenumbers), [⁠Receive SMS](https://receive-sms-number.com/), [⁠Online Sim](https://online-sim.org/), [⁠GetSMS](https://getsms.online/temporary-phone-numbers/), [⁠DogeSMS](https://www.dogesms.com/free-sms), [número indio](https://indiannumber.com/receive-sms/)
 
 ***
 
 ## Iconos SVG
 
-* 🌐 **[Awesome Icons](https://github.com/notlmn/awesome-icons)** o **[Awesome Stock Resources](https://github.com/neutraltone/awesome-stock-resources#icons)** - Icon Site Indexes
-* ⭐ **[Iconify](https://iconify.design/)** - Icon Collections
-* ⭐ **[Icons8](https://icons8.com/icons)** - Icon Collections
-* ⭐ **[SVG Repo](https://www.svgrepo.com/)** - Icon Collections
-* ⭐ **[Noun Project](https://thenounproject.com/)** - Monochrome Icons
-* ⭐ **[SVGL](https://svgl.app/)**, [Dashboard Icons](https://dashboardicons.com/), [⁠theSVG](https://thesvg.org/) o [selfh.st](https://selfh.st/icons/) / [GitHub](https://github.com/selfhst/icons) - Company / Brand / Program Icons
-* [⁠3DIcons](https://3dicons.co/) - 3D SVG Icons
-* [heroicons-animated](https://www.heroicons-animated.com/) o [lucide-animated](https://lucide-animated.com/) - Animated Icons
-* [HealthIcons](https://healthicons.org/) - Medical Icons
+* 🌐 **[Awesome Icons](https://github.com/notlmn/awesome-icons)** o **[Awesome Stock Resources](https://github.com/neutraltone/awesome-stock-resources#icons)** - Índices de sitios de iconos
+* ⭐ **[Iconify](https://iconify.design/)** - Colecciones de iconos
+* ⭐ **[Icons8](https://icons8.com/icons)** - Colecciones de iconos
+* ⭐ **[SVG Repo](https://www.svgrepo.com/)** - Colecciones de iconos
+* ⭐ **[Noun Project](https://thenounproject.com/)** - Iconos monocromos
+* ⭐ **[SVGL](https://svgl.app/)**, [Dashboard Icons](https://dashboardicons.com/), [⁠theSVG](https://thesvg.org/) o [selfh.st](https://selfh.st/icons/) / [GitHub](https://github.com/selfhst/icons) - Empresa / Marca / Iconos del programa
+* [⁠3DIcons](https://3dicons.co/) - Iconos SVG 3D
+* [heroicons-animated](https://www.heroicons-animated.com/) o [lucide-animated](https://lucide-animated.com/) - Iconos animados
+* [HealthIcons](https://healthicons.org/) - Iconos médicos
 
-[Google Icons](https://fonts.google.com/icons), [iconer](https://iconer.app/), [SimpleIcons](https://simpleicons.org/), [xIcons](https://xicons.org), [Polaris](https://polaris.shopify.com/icons), [Phosphor Icons](https://phosphoricons.com/), [iCongo](https://icongo.github.io/), [Lucide](https://lucide.dev/), [Ant Design](https://ant.design/components/icon/), [Iconbuddy](https://iconbuddy.com/), [Devicon](https://devicon.dev/), [Magnific](https://www.magnific.com/icons), [Streamline](https://www.streamlinehq.com/), [Icones](https://icones.js.org/) / [GitHub](https://github.com/antfu-collective/icones), [awsicons](https://awsicons.dev/), [iconoir](https://iconoir.com/), [heroicons](https://heroicons.dev/), [composeicons](https://composables.com/icons), [iconmonstr](https://iconmonstr.com/), [Nerd Fonts](https://www.nerdfonts.com/), [websvg](https://websvg.com/), [svgsilh](https://svgsilh.com/), [pictogrammers](https://pictogrammers.com/), [svgstack](https://svgstack.com/), [iconshelf](https://iconshelf.com/), [tabler icons](https://tabler.io/icons), [FreeSVG](https://freesvg.org/), [GriddyIcons](https://griddyicons.com/), [icons-for-free](https://icons-for-free.com/), [Solar](https://github.com/480-Design/Solar-Icon-Set), [Reicon](https://reicon.dev/), [⁠Line Awesome](https://icons8.com/line-awesome) / [GitHub](https://github.com/icons8/line-awesome)
+[Google Icons](https://fonts.google.com/icons), [iconista](https://iconer.app/), [SimpleIcons](https://simpleicons.org/), [xIconos](https://xicons.org), [Polaris](https://polaris.shopify.com/icons), [Phosphor Icons](https://phosphoricons.com/), [Congo](https://icongo.github.io/), [Lucide](https://lucide.dev/), [Ant Design](https://ant.design/components/icon/), [Iconbuddy](https://iconbuddy.com/), [Devicon](https://devicon.dev/), [Magnific](https://www.magnific.com/icons), [Streamline](https://www.streamlinehq.com/), [Icones](https://icones.js.org/) / [GitHub](https://github.com/antfu-collective/icones), [iconos de ordenador](https://awsicons.dev/), [iconoir](https://iconoir.com/), [heroicones](https://heroicons.dev/), [iconos compuestos](https://composables.com/icons), [iconomonstruo](https://iconmonstr.com/), [Nerd Fonts](https://www.nerdfonts.com/), [webvg](https://websvg.com/), [svgsilh](https://svgsilh.com/), [pictogramas](https://pictogrammers.com/), [pila de svg](https://svgstack.com/), [estante de iconos](https://iconshelf.com/), [iconos de mesa](https://tabler.io/icons), [FreeSVG](https://freesvg.org/), [GriddyIcons](https://griddyicons.com/), [iconos gratis](https://icons-for-free.com/), [Solar](https://github.com/480-Design/Solar-Icon-Set), [Reicon](https://reicon.dev/), [⁠Line Awesome](https://icons8.com/line-awesome) / [GitHub](https://github.com/icons8/line-awesome)
 
 ***
 
 ## Herramientas de mecanografiado
 
-* [React TypeScript Cheatsheets](https://react-typescript-cheatsheet.netlify.app) - TypeScript Cheatsheet for React Devs
-* [Clean Code TypeScript](https://labs42io.github.io/clean-code-typescript) - Clean Code for TypeScript
-* [TypeScript Deep Dive](https://basarat.gitbook.io/typescript/getting-started) - TypeScript Guides
-* [TypeHero](https://typehero.dev/) o [Type Challenges](https://github.com/type-challenges/type-challenges) - TypeScript Exercises / Challenges
-* [tRPC](https://trpc.io/) - Build Type-Safe TypeScript APIs
+* [React TypeScript Cheatsheets](https://react-typescript-cheatsheet.netlify.app) - Hoja de referencia de TypeScript para desarrolladores de React
+* [Clean Code TypeScript](https://labs42io.github.io/clean-code-typescript) - Código limpio para TypeScript
+* [TypeScript Deep Dive](https://basarat.gitbook.io/typescript/getting-started) - Guías de mecanografiado
+* [TypeHero](https://typehero.dev/) o [Type Challenges](https://github.com/type-challenges/type-challenges) - Ejercicios mecanografiados / Desafíos
+* [tRPC](https://trpc.io/) - Cree API de TypeScript con seguridad de tipo
 
 ***
 
 ## Cupones Udemy
 
-* **Nota** - If you're in the US you should be able to access Udemy courses for free using your library and looking for "Gale Presents Udemy".
+* **Nota** - Si estás en los EE. UU., deberías poder acceder a los cursos de Udemy de forma gratuita usando tu biblioteca y buscando "Gale Presents Udemy".
 
 ***
 
 * ⭐ **[Coursevania](https://coursevania.com/)** / [Telegram](https://t.me/Coursevania)
 * ⭐ **[CouponScorpion](https://couponscorpion.com/)**
-* [Udemy FREE](https://t.me/udemyforu), [UdemyRip](https://t.me/udemyrip) o [CGPERS](https://t.me/CGPERS) - Udemy TG Channels
-* [Udemy-Course-Enroller](https://github.com/techtanic/Discounted-Udemy-Course-Enroller) - Auto Course Enrollment
-* [UdemyPy](https://github.com/dylannalex/UdemyPy) - Udemy Course Bots
-* [udemy-downloader](https://github.com/Puyodead1/udemy-downloader) - Udemy Downloader
+* [Udemy FREE](https://t.me/udemyforu), [UdemyRip](https://t.me/udemyrip) o [CGPERS](https://t.me/CGPERS) - Canales TG de Udemy
+* [Udemy-Course-Enroller](https://github.com/techtanic/Discounted-Udemy-Course-Enroller) - Inscripción automática al curso
+* [UdemyPy](https://github.com/dylannalex/UdemyPy) - Bots del curso de Udemy
+* [udemy-downloader](https://github.com/Puyodead1/udemy-downloader) - Descargador de Udemy
 * [Udemy Download Guide](https://docs.google.com/document/d/1W91OS9rj7h9DBp5UwR68lA2zMEtqNmxdGaNVmBktIaw/) / [Discord](https://discord.gg/tMzrSxQ)
 
-[discudemy](https://www.discudemy.com/), [BARONIP COUPONS](https://baronip-coupons.blogspot.com/), [freebiesglobal](https://freebiesglobal.com/), [onlinecourses](https://www.onlinecourses.ooo/), [UdemyKing](https://t.me/udemyking1), [CourseArray](https://t.me/udemycoursesfree), [Udemy 24](https://coursesbag.com/), [UdemyFreeCourses](https://udemyfreecourses.org/), [Study Bullet](https://studybullet.com/) / [Telegram](https://telegram.me/joinchat/AAAAAFdxBDqPv7ZzVoUASw), [r/udemyfreebies](https://reddit.com/r/udemyfreebies), [Online Courses Tracker](https://comidoc.com/), [Real.Discount](https://www.real.discount/), [OnlineTutorials](https://www.onlinetutorials.org/), [Scroll Coupons](https://scrollcoupons.com/) / [Telegram](https://t.me/scroll_coupons), [UdemyXpert](https://udemyxpert.com/) / [Telegram](https://t.me/UdemyXpert)
+[discusion](https://www.discudemy.com/), [BARONIP COUPONS](https://baronip-coupons.blogspot.com/), [regalos globales](https://freebiesglobal.com/), [cursos en línea](https://www.onlinecourses.ooo/), [UdemyKing](https://t.me/udemyking1), [CourseArray](https://t.me/udemycoursesfree), [Udemy 24](https://coursesbag.com/), [UdemyFreeCourses](https://udemyfreecourses.org/), [Study Bullet](https://studybullet.com/) / [Telegram](https://telegram.me/joinchat/AAAAAFdxBDqPv7ZzVoUASw), [r/udemyfreebies](https://reddit.com/r/udemyfreebies), [Online Courses Tracker](https://comidoc.com/), [Real.Discount](https://www.real.discount/), [OnlineTutorials](https://www.onlinetutorials.org/), [Scroll Coupons](https://scrollcoupons.com/) / [Telegram](https://t.me/scroll_coupons), [UdemyXpert](https://udemyxpert.com/) / [Telegram](https://t.me/UdemyXpert)

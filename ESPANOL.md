@@ -3,7 +3,7 @@
 # 🇪🇸 Contenido en español
 
 > Todas las webs con contenido en español que recoge FMHY, traducidas y ordenadas, más las que añades tú en `extras.json`.
-> Última actualización: **4 de diciembre de 2026 a las 2:34** (hora de España).
+> Última actualización: **4 de diciembre de 2026 a las 2:35** (hora de España).
 
 **Leyenda:** ⭐ recomendado por FMHY · 🇪🇸 **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos
 
@@ -73,8 +73,8 @@
 * [Cinecalidad](https://www.cinecalidad.am/) / [LaMovie](https://lamovie.org/) - Películas / Series / Animación / Latino / [Telegram](https://t.me/micinecalidad)
 * [Doramasflix](https://doramasflix.co/) - Dramas asiáticos / Subtitulado / Latino / [Telegram](https://t.me/+BnaUn49pKwZkZDMx)
 * [Latanime](https://latanime.org/) - Anime / Subtitulado / Doblado / Latino
-* [LatinLucha](https://latinlucha.es/) - WWE / Repeticiones de MMA / Latino
-* [EventosHQ](https://www.eventoshq.me/) - WWE / Repeticiones de MMA / Latino
+* [LatinLucha](https://latinlucha.es/) - wwe / Repeticiones de MMA / Latino
+* [EventosHQ](https://www.eventoshq.me/) - wwe / Repeticiones de MMA / Latino
 
 ## 🌐 Español general
 
@@ -122,7 +122,7 @@
 
 * [EliteTorrent](https://www.elitetorrent.com/) - Películas / Series
 * [Wolfmax4k](https://wolfmax4k.com/) - Películas / Series / 4K / 1080p
-* [CalidadTorrent](https://calidadtorrent.com/) - Películas / Series / Documentales / Casti
+* [CalidadTorrent](https://calidadtorrent.com/) - Películas / Series / Documentales / casti
 * [DiXvA](https://www.sinsitio.site/) - Películas / Series / Música / NSFW / [Telegram](https://t.me/+YSdB1y9VdjAzNDkx)
 * [Unionfansub](https://foro.unionfansub.com/index.php) - Anime
 * [Akiba-kei](http://akiba-team.org/) - Anime / [Discord](https://discord.com/invite/8bPmS3q)
@@ -165,15 +165,15 @@
 * [Series Peruanas](https://seriesperu.com/) - Series / Drama
 * [Asialiveaction](https://asialiveaction.com/) - Dramas asiáticos
 * [Doramasyt](https://www.doramasyt.com/) - Dramas asiáticos
-* [Vix](https://www.vix.com/tv/) - Series / LATAM Only
-* [Cine Libre Online](https://www.cinelibreonline.com/) - YouTube Movies
-* [Argentine Cinema](https://www.youtube.com/@argentinecinemawithenglish4476/) - Argentine YouTube Movies
-* [Cine.Arplay](https://play.cine.ar/) - Argentinian Movies / Series
+* [Vix](https://www.vix.com/tv/) - Series / Sólo LATAM
+* [Cine Libre Online](https://www.cinelibreonline.com/) - Películas de YouTube
+* [Argentine Cinema](https://www.youtube.com/@argentinecinemawithenglish4476/) - Películas argentinas de YouTube
+* [Cine.Arplay](https://play.cine.ar/) - Películas argentinas / Series
 * [Cinemargentino](https://www.cinemargentino.com/) - Películas / Documentales / Requiere registro
 * [⁠retinalatina](https://www.retinalatina.org/) - Películas / Documentales
 * [Platfo Filmo](https://filmo.platfo.es/pages/home) - Archivo de cine español
 * [CCLM](https://www.cclm.cl/cineteca-online) - Archivos Cinematográficos Chilenos
-* [Naranjas de Hiroshima](https://www.naranjasdehiroshima.com/) - Documentales / Archives
+* [Naranjas de Hiroshima](https://www.naranjasdehiroshima.com/) - Documentales / Archivos
 * [DocumaniaTV](https://www.documaniatv.com/) - Documentales
 * [Area Documental](https://www.area-documental.com/) - Documentales / [Remove Watermark](https://pastebin.com/e77cHmgm), [2](https://github.com/acridsoul/Clear-Mark)
 * [JKAnime](https://jkanime.net/) - Anime / Subtitulado
@@ -185,7 +185,7 @@
 * [estrenosanime](https://estrenosanime.net/) - Anime
 * [animeonline](https://ww3.animeonline.ninja/) - Anime / Subtitulado
 * [LACartoons](https://www.lacartoons.com/) - Dibujos animados
-* [Tangos78rpm](https://www.tangos78rpm.com/) - Classic Records
+* [Tangos78rpm](https://www.tangos78rpm.com/) - Registros clásicos
 
 ### ▷ Lectura
 
@@ -195,14 +195,14 @@
 * [LectuEpub](https://lectuepublibre6.com/) - Libros
 * [LectuEpubGratis](https://lectuepubgratis3.com/) - Libros
 * [Lectulandia](https://ww3.lectulandia.com/), [2](https://ww3.lectulandia.co/) - Libros
-* [Bibliotecasecreta](https://telegra.ph/Biblioteca-Secreta-09-22-2) - Telegram Book Bot
+* [Bibliotecasecreta](https://telegra.ph/Biblioteca-Secreta-09-22-2) - Bot de libro de Telegram
 * [Elejandría](https://www.elejandria.com/) - Libros
 * [El Libro Total](https://www.ellibrototal.com/ltotal/) - Libros / Audiolibros
-* [⁠Textos](https://www.textos.info/) o [⁠BNE Digital](https://bdh.bne.es/) - Public Domain Books
+* [⁠Textos](https://www.textos.info/) o [⁠BNE Digital](https://bdh.bne.es/) - Libros de dominio público
 * [FreeLibros](https://www.freelibros.net/) - Libros de texto / Libros / Audiolibros / Revistas / Cursos / Documentales
 * [Librotecarios](https://librotecarios.blogspot.com/) - Libros de texto
 * [⁠Clásicos de Historia](https://clasicoshistoria.blogspot.com/) - Libros de historia
-* [⁠Biblioteca Antológica](https://www.biblioteca-antologica.org/es/) - XIII-XX Centuries Literature Archive
+* [⁠Biblioteca Antológica](https://www.biblioteca-antologica.org/es/) - Archivo de Literatura de los Siglos XIII-XX
 * [Libros de la Nube](https://librosdelanube.blogspot.com/) - Libros de texto
 * [albalearning](https://albalearning.com/) - Audiolibros
 * [LibriVox](https://librivox.org/search?primary_key=5&search_category=language&search_page=1&search_form=get_results&search_order=alpha) - Audiolibros
@@ -234,12 +234,12 @@
 * [MegaComicsTV3](https://megacomicstv3.blogspot.com/) - Cómics
 * [novenadimension](https://foro.novenadimension.com/) - Cómics / Descargas
 * [⁠SkyNovels](https://www.skynovels.net/) - Novelas ligeras
-* [tupropiaaventura_bot](https://t.me/tupropiaaventura_bot) - Text Adventure / Telegram
+* [tupropiaaventura_bot](https://t.me/tupropiaaventura_bot) - Aventura de texto / Telegram
 * [Librosgratis](https://librosgratis.dev/) - Libros de programación / [GitHub](https://github.com/midudev/libros-programacion-gratis)
-* [booksmedicos](https://booksmedicos.org/) - Medical Textbooks
+* [booksmedicos](https://booksmedicos.org/) - Libros de texto médicos
 * [Manuales de instrucciones](https://www.manualpdf.es/) - Manuales
-* [SciELO Chile](https://scielo.conicyt.cl/) - Scientific Journals
-* [cervantesvirtual](https://www.cervantesvirtual.com/portales/literatura/multimedia_videoteca_signada/) - Signed Literature for Deaf Users
+* [SciELO Chile](https://scielo.conicyt.cl/) - Revistas científicas
+* [cervantesvirtual](https://www.cervantesvirtual.com/portales/literatura/multimedia_videoteca_signada/) - Literatura firmada para usuarios sordos
 
 ### ▷ En otras secciones de FMHY
 

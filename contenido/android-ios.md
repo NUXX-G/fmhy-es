@@ -1263,52 +1263,52 @@
 * [odysseyn1x](https://github.com/raspberryenvoie/odysseyn1x) - Distribución de instalación de Checkra1n y Odysseyra1n / [Guía](https://ios.cfw.guide/using-odysseyn1x/)
 * [BlobSaver](https://github.com/airsquared/blobsaver) - GUI para guardar blobs SHSH
 * [TSSChecker](https://github.com/tihmstar/tsschecker) - Verifique el estado de firma de TSS
-* [IPSW](https://ipsw.me/) - Clean Apple Firmware
-* [FutureRestore](https://github.com/tihmstar/futurerestore) - Restore to Unsigned Firmware / [GUI](https://github.com/CoocooFroggy/FutureRestore-GUI/)
-* [Sileo](https://getsileo.app/) o [Zebra](https://getzbra.com/) - iOS Package Managers
-* [iOS Repo Updates](https://www.ios-repo-updates.com/) - App Repository Updates
-* [Nugget](https://github.com/leminlimez/Nugget) - iOS Tweak Tool / [Discord](https://discord.gg/cowabunga)
-* [Lara](https://github.com/rooootdev/lara) - iOS Tweak Tool (Uses Darksword) / [Discord](https://discord.com/invite/gw8PcRF3Jr)
-* [Roothide Bootstrap](https://github.com/roothide/Bootstrap) - Inject Tweaks into Apps without jailbreak (14.0-17.0) / [Tweaks](https://github.com/roothide/roothide.github.io)
-* [wInd3x](https://github.com/freemyipod/wInd3x) - iPod Classic / Nano Bootrom Exploit
-* [OneJailbreak](https://onejailbreak.com/) o [iDownload](https://www.idownloadblog.com/tag/jailbreak/) - Jailbreak News
+* [IPSW](https://ipsw.me/) - Limpiar el firmware de Apple
+* [FutureRestore](https://github.com/tihmstar/futurerestore) - Restaurar a firmware sin firmar / [GUI](https://github.com/CoocooFroggy/FutureRestore-GUI/)
+* [Sileo](https://getsileo.app/) o [Zebra](https://getzbra.com/) - Administradores de paquetes de iOS
+* [iOS Repo Updates](https://www.ios-repo-updates.com/) - Actualizaciones del repositorio de apps
+* [Nugget](https://github.com/leminlimez/Nugget) - Herramienta de ajuste de iOS / [Discord](https://discord.gg/cowabunga)
+* [Lara](https://github.com/rooootdev/lara) - Herramienta de ajuste de iOS (usa Darksword) / [Discord](https://discord.com/invite/gw8PcRF3Jr)
+* [Roothide Bootstrap](https://github.com/roothide/Bootstrap) - Inyecte ajustes en apps sin jailbreak (14.0-17.0) / [Tweaks](https://github.com/roothide/roothide.github.io)
+* [wInd3x](https://github.com/freemyipod/wInd3x) - iPod clásico / Explotación Nano Bootrom
+* [OneJailbreak](https://onejailbreak.com/) o [iDownload](https://www.idownloadblog.com/tag/jailbreak/) - Noticias de fuga
 
 ***
 
 ## ▷ Descarga de iOS
 
-* **Nota** - Note that your apple account may get softbanned from sideloading with a free dev cert, always use a burner if possible.
+* **Nota** - Ten en cuenta que es posible que su cuenta de Apple no pueda realizar descargas con un certificado de desarrollo gratuito; utiliza siempre una grabadora si es posible.
 
 ***
 
-* ⭐ **[TrollStore](https://github.com/opa334/TrollStore)** - Non-Appstore Apps / Semi-Jailbreak / 14.0 - 16.6.1, 16.7 RC, 17.0 / [External Repos](https://github.com/TheResonanceTeam/TrollApps/) / [Decrypt](https://github.com/donato-fiore/TrollDecrypt) / [Guía](https://ios.cfw.guide/installing-trollstore/) / [App web](https://theresonanceteam.github.io/trollapps-web/)
-* ⭐ **[SideStore](https://sidestore.io/)** or [⁠SideInstaller](https://sideinstaller.net/) / [GitHub](https://github.com/FrizzleM/SideInstaller) (iOS 27) - WiFi Sideloading (Weekly Refresh) / iOS 14.0 & Above / Install w/ [⁠iloader](https://iloader.app/) / [Discord](https://discord.gg/sQ5Y8vbYJS) / [GitHub](https://github.com/nab138/iloader/) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/limit-bypass-note.md)
-* ⭐ **[LiveContainer](https://github.com/LiveContainer/LiveContainer)**, [2](https://github.com/LiveContainerMirror/LiveContainer/) - iOS App Container Launcher / [Discord](https://discord.gg/qNMUaC3JA6) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/livecontainer.md)
-* ⭐ **[Sideloadly](https://sideloadly.io/)** - WiFi Sideloading (Weekly Refresh) (iOS 7.0 & Above)
-* ⭐ **[Impactor](https://impactor.claration.dev/)** - WiFi Sideloading (Weekly Refresh) / iOS 9.0 & Above / [GitHub](https://github.com/claration/Impactor)
-* ⭐ **[Avieshek's Sideloading Guide](https://avieshek.wordpress.com/2024/06/11/how-to-sideload-on-ios/)**, [2](https://justpaste.it/sideload) - DNS Sideloading Guide / [Omega](https://github.com/jailbreakdotparty/Omega) (Lift Certificate Blacklisting)
-* [⁠NexSideloading](https://sideloading.net/) - iOS Sideloading Tools
-* [ios.cfw.guide](https://ios.cfw.guide/sideloading-apps/) - Sideloading Guides
-* [⁠spanani Store](https://github.com/spananide/spanani-store) - WiFi Sideloading (Weekly Refresh) / iOS I 17.0 & Above
-* [AltStore Classic](https://altstore.io/) - WiFi Sideloading (Weekly Refresh) / iOS 14.0 & Above / [Repo Viewer](https://therealfoxster.github.io/altsource-viewer/), [2](https://altsource.by.lao.sb/browse/) / [AltServer](https://github.com/NyaMisty/AltServer-Linux) / [Guía](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows)
-* [r/Sideloaded](https://reddit.com/r/sideloaded) - Sideloading Subreddit
-* [Feather](https://github.com/claration/feather) - App Signer (iOS 15.0 & Above) / Requires Apple Dev Certificate
-* [⁠Ksign](https://github.com/Nyasami/Ksign) - App Signer / Fork of Feather
-* [SignTools](https://github.com/SignTools/SignTools) - Self-Hosted App Signer
-* [Cyan](https://github.com/asdfzxcvbn/pyzule-rw) - Modify IPAs / Inject Tweaks
+* ⭐ **[TrollStore](https://github.com/opa334/TrollStore)** - Apps que no son de la tienda de apps / Semi-jailbreak / 14.0 - 16.6.1, 16.7 CR, 17.0 / [External Repos](https://github.com/TheResonanceTeam/TrollApps/) / [Decrypt](https://github.com/donato-fiore/TrollDecrypt) / [Guía](https://ios.cfw.guide/installing-trollstore/) / [App web](https://theresonanceteam.github.io/trollapps-web/)
+* ⭐ **[SideStore](https://sidestore.io/)** o [⁠SideInstaller](https://sideinstaller.net/)/[GitHub](https://github.com/FrizzleM/SideInstaller) (iOS 27): carga lateral de WiFi (actualización semanal)/iOS 14.0 y superiores/instalación con [⁠iloader](https://iloader.app/)/[Discord](https://discord.gg/sQ5Y8vbYJS)/[GitHub](https://github.com/nab138/iloader/)/[Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/limit-bypass-note.md)
+* ⭐ **[LiveContainer](https://github.com/LiveContainer/LiveContainer)**, [2](https://github.com/LiveContainerMirror/LiveContainer/) - Lanzador de contenedores de apps iOS / [Discord](https://discord.gg/qNMUaC3JA6) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/livecontainer.md)
+* ⭐ **[Sideloadly](https://sideloadly.io/)** - Descarga lateral de WiFi (actualización semanal) (iOS 7.0 y superior)
+* ⭐ **[Impactor](https://impactor.claration.dev/)** - Descarga lateral de WiFi (actualización semanal) / iOS 9.0 y superiores / [GitHub](https://github.com/claration/Impactor)
+* ⭐ **[Avieshek's Sideloading Guide](https://avieshek.wordpress.com/2024/06/11/how-to-sideload-on-ios/)**, [2](https://justpaste.it/sideload) - Guía de descarga de DNS / [Omega](https://github.com/jailbreakdotparty/Omega) (eliminar lista negra de certificados)
+* [⁠NexSideloading](https://sideloading.net/) - Herramientas de descarga de iOS
+* [ios.cfw.guide](https://ios.cfw.guide/sideloading-apps/) - Guías de carga lateral
+* [⁠spanani Store](https://github.com/spananide/spanani-store) - Descarga lateral de WiFi (actualización semanal) / iOS I 17.0 y superior
+* [AltStore Classic](https://altstore.io/) - Descarga lateral de WiFi (actualización semanal) / iOS 14.0 y superior / [Repo Viewer](https://therealfoxster.github.io/altsource-viewer/), [2](https://altsource.by.lao.sb/browse/) / [AltServer](https://github.com/NyaMisty/AltServer-Linux) / [Guía](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows)
+* [r/Sideloaded](https://reddit.com/r/sideloaded) - Subreddit de descarga lateral
+* [Feather](https://github.com/claration/feather) - Firmante de apps (iOS 15.0 y superiores) / Requiere certificado de desarrollo de Apple
+* [⁠Ksign](https://github.com/Nyasami/Ksign) - Firmante de la app / Tenedor de pluma
+* [SignTools](https://github.com/SignTools/SignTools) - Firmante de apps autohospedado
+* [Cyan](https://github.com/asdfzxcvbn/pyzule-rw) - Modificar IPA / Inyectar ajustes
 
 ***
 
 ## ▷ Bloqueo de anuncios de iOS
 
 * ↪️ **[Bloqueo de anuncios DNS](privacidad.md#-bloqueo-de-anuncios-dns)**
-* ⭐ **[wBlock](https://skula.me/project/wblock/)** - Safari Adblocker / [GitHub](https://github.com/0xCUB3/wBlock)
-* ⭐ **[AdGuard](https://adguard.com/en/adguard-ios/overview.html)** - bloqueador de anuncios / [Guía](https://avieshek.wordpress.com/2024/07/07/how-to-filter-ads-and-block-popups-on-iphone-and-macos/), [2](https://justpaste.it/adguard) / [Pro](https://t.me/blatants) (requires patch) / [Subreddit](https://www.reddit.com/r/Adguard/)
-* ⭐ **[Brave](https://apps.apple.com/app/id1052879175)** - Adblock Browser
-* [Orion](https://orionbrowser.com/) - Adblock Browser w/ Extensions / [Discord](https://discord.gg/Yk8Aj8AxGw)
-* [⁠uBO Lite Safari](https://apps.apple.com/app/ublock-origin-lite/id6745342698) - Safari Adblocker / [GitHub](https://github.com/uBlockOrigin/uBOL-home)
-* [iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock) - Skip YouTube Sponsorships
-* [SponsorBlock for YT Music](https://github.com/dayanch96/SponsorBlock-YouTubeMusic) - Skip Non-Music Segments in YouTube Music
+* ⭐ **[wBlock](https://skula.me/project/wblock/)** - Bloqueador de anuncios de Safari / [GitHub](https://github.com/0xCUB3/wBlock)
+* ⭐ **[AdGuard](https://adguard.com/en/adguard-ios/overview.html)** - bloqueador de anuncios / [Guía](https://avieshek.wordpress.com/2024/07/07/how-to-filter-ads-and-block-popups-on-iphone-and-macos/), [2](https://justpaste.it/adguard) / [Pro](https://t.me/blatants) (requiere parche) / [Subreddit](https://www.reddit.com/r/Adguard/)
+* ⭐ **[Brave](https://apps.apple.com/app/id1052879175)** - Navegador de bloques de anuncios
+* [Orion](https://orionbrowser.com/) - Navegador Adblock con extensiones / [Discord](https://discord.gg/Yk8Aj8AxGw)
+* [⁠uBO Lite Safari](https://apps.apple.com/app/ublock-origin-lite/id6745342698) - Bloqueador de anuncios de Safari / [GitHub](https://github.com/uBlockOrigin/uBOL-home)
+* [iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock) - Saltar los patrocinios de YouTube
+* [SponsorBlock for YT Music](https://github.com/dayanch96/SponsorBlock-YouTubeMusic) - Saltar segmentos que no sean musicales en YouTube Music
 
 ***
 
@@ -1316,49 +1316,49 @@
 
 * ↪️ **[Mensajeros cifrados](privacidad.md#-mensajeros-cifrados)**
 * ↪️ **[iOS 2FA](privacidad.md#-privacidad-de-contraseña--2fa)**
-* ⭐ **[Brave](https://apps.apple.com/app/id1052879175)** o [Firefox Focus](https://www.firefox.com/en-US/mobile/focus/) - Privacy-Focused Browsers
-* ⭐ **[Onion Browser](https://onionbrowser.com/)** - Tor-Based Browser
-* [DNSecure](https://apps.apple.com/en/app/dnsecure/id1533413232) - Encrypted DNS / [GitHub](https://github.com/kkebo/DNSecure)
-* [DNS Party](https://encrypted-dns.party/) - Encrypted DNS Profiles
-* [Proton Mail](https://apps.apple.com/app/id979659905) - Encrypted Emailing Service / [Discord](https://discord.com/invite/proton)
+* ⭐ **[Brave](https://apps.apple.com/app/id1052879175)** o [Firefox Focus](https://www.firefox.com/en-US/mobile/focus/) - Navegadores centrados en la privacidad
+* ⭐ **[Onion Browser](https://onionbrowser.com/)** - Navegador basado en Tor
+* [DNSecure](https://apps.apple.com/en/app/dnsecure/id1533413232) - DNS cifrado / [GitHub](https://github.com/kkebo/DNSecure)
+* [DNS Party](https://encrypted-dns.party/) - Perfiles DNS cifrados
+* [Proton Mail](https://apps.apple.com/app/id979659905) - Servicio de correo electrónico cifrado / [Discord](https://discord.com/invite/proton)
 * [Orbot](https://apps.apple.com/us/app/orbot/id1609461599) - Apps de proxy Tor
 
 ***
 
 # ► IPAs para iOS
 
-* 🌐 **[Open-Source iOS Apps](https://github.com/dkhamsing/open-source-ios-apps)** - Open-Source Apps
-* 🌐 **[Awesome TestFlight](https://github.com/pluwen/awesome-testflight-link)**, [⁠Departures](https://departures.to/) o [TestFlight Spreadsheet](https://docs.google.com/spreadsheets/d/1Uej3AQPxRcLRXnmthUXR-7oGkNV_GsMFgCoNnuPtSwI/) - TestFlight App Indexes
-* 🌐 **[⁠App Store Tracker](https://appstoretracker.com/)** - App Store Analytics / Tracker
-* 🌐 **[iOS Console Emulators](https://www.reddit.com/r/EmulationOniOS/wiki/emulators)** - Gaming Emulator Index
-* ⭐ **[⁠ShrubLibrary](https://shrublibrary.pages.dev/)** - IPA Repo Aggregator / Buscador / [Discord](https://discord.gg/Zt3cgdSvkd) / [GitHub](https://github.com/zoinkdoggie94/ShrubLibrary)
+* 🌐 **[Open-Source iOS Apps](https://github.com/dkhamsing/open-source-ios-apps)** - Apps de código abierto
+* 🌐 **[Awesome TestFlight](https://github.com/pluwen/awesome-testflight-link)**, [⁠Departures](https://departures.to/) o [TestFlight Spreadsheet](https://docs.google.com/spreadsheets/d/1Uej3AQPxRcLRXnmthUXR-7oGkNV_GsMFgCoNnuPtSwI/) - Índices de apps TestFlight
+* 🌐 **[⁠App Store Tracker](https://appstoretracker.com/)** - Análisis de la tienda de apps / Tracker
+* 🌐 **[iOS Console Emulators](https://www.reddit.com/r/EmulationOniOS/wiki/emulators)** - Índice de emuladores de juegos
+* ⭐ **[⁠ShrubLibrary](https://shrublibrary.pages.dev/)** - Agregador de repositorios IPA / Buscador / [Discord](https://discord.gg/Zt3cgdSvkd) / [GitHub](https://github.com/zoinkdoggie94/ShrubLibrary)
 * ⭐ **PDALife** - [Juegos](https://pdalife.com/ios/games) / [Apps](https://pdalife.com/ios/programmy/) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)
 * [IPALibrary](https://ipalibrary.me/) - Apps modificadas
-* [4PDA](https://4pda.to/forum/) - Apps modificadas / Use Safari to Translate / [Captcha Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/captcha-4pda.md)
-* [AppDB](https://appdb.to) - App Library
+* [4PDA](https://4pda.to/forum/) - Apps modificadas / Utiliza Safari para traducir / [Captcha Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/captcha-4pda.md)
+* [AppDB](https://appdb.to) - Biblioteca de apps
 * [iOSVizor](https://iosvizor.com/) - Apps modificadas / [Request](https://iosvizor.com/suggest/) / [Telegram](https://t.me/iosvizor)
-* [DriftyWinds](https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json) - AltStore App Source
-* [⁠Alan's Gigantic Repo](https://fastsign.dev/) - Tweaked App Library / [Discord](https://discord.gg/UAYA4ZuKXD)
-* [⁠iosBoom](https://iosboom.com/) - Tweaked App Library
-* [fnd](https://fnd.io/) - App Store Search
-* [Accretion](https://getaccretion.app/) - AltStore & SideStore App Search
+* [DriftyWinds](https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json) - Fuente de la app AltStore
+* [⁠Alan's Gigantic Repo](https://fastsign.dev/) - Biblioteca de apps modificada / [Discord](https://discord.gg/UAYA4ZuKXD)
+* [⁠iosBoom](https://iosboom.com/) - Biblioteca de apps modificada
+* [fnd](https://fnd.io/) - Búsqueda en la tienda de apps
+* [Accretion](https://getaccretion.app/) - Búsqueda de apps AltStore y SideStore
 * [TrollStore-IPAs](https://github.com/Neoncat-OG/TrollStore-IPAs) - Apps modificadas
 * [Moe's App Hub](https://rentry.co/FMHYB64#moes-app) - Apps modificadas
 * [CyPwn](https://ipa.cypwn.xyz/) - Apps modificadas / [AltStore](https://ipa.cypwn.xyz/cypwn.json) / [Telegram](https://telegram.me/cypwngroup) / [Discord](https://discord.com/invite/UvHZz3HfN9)
 * [PlatinMods](https://platinmods.com/) - Apps modificadas / Requiere registro
 * [AppTesters](https://repository.apptesters.org/) - Apps modificadas / [Telegram](https://t.me/AppleTesters)
-* [IPA Archive](https://stuffed18.github.io/ipa-archive-updated) - App Archive / Buscador
-* [⁠Legacy Store](https://legacystore.app/) / [GitHub](https://github.com/samhenrigold/jangle) o [iOSObscura](https://archive.org/details/iOSObscura) / [Búsqueda](https://iosapps.litten.ca/) - Classic App Archives / Búsqueda
-* [AppleCensorship](https://applecensorship.com/) - Censored App Store Apps
-* [IPATool](https://github.com/majd/ipatool) - Búsqueda / Download App Packages
-* [ARM Store](https://armconverter.com/store/us) o [AnyIPA](https://anyipa.me/) / [Telegram](https://t.me/AnyIPAme) / [Discord](https://discord.gg/c233DYUzsw) - Decrypted iOS Apps
+* [IPA Archive](https://stuffed18.github.io/ipa-archive-updated) - Archivo de apps / Buscador
+* [⁠Legacy Store](https://legacystore.app/) / [GitHub](https://github.com/samhenrigold/jangle) o [iOSObscura](https://archive.org/details/iOSObscura) / [Búsqueda](https://iosapps.litten.ca/) - Archivos de apps clásicas / Búsqueda
+* [AppleCensorship](https://applecensorship.com/) - Apps censuradas de la tienda de apps
+* [IPATool](https://github.com/majd/ipatool) - Búsqueda / Descargar paquetes de apps
+* [ARM Store](https://armconverter.com/store/us) o [AnyIPA](https://anyipa.me/) / [Telegram](https://t.me/AnyIPAme) / [Discord](https://discord.gg/c233DYUzsw) - Apps iOS descifradas
 
 ***
 
 ## ▷ Canales de telegramas
 
 * ⭐ **[Blatant's IPA Library](https://blatants.fyi/)**, [2](https://t.me/blatants) - Apps modificadas / [Telegram](https://t.me/blatantbruh)
-* ⭐ **[Eevee IPA Decrypter](https://t.me/eeveedecrypterbot)** o **[FastDecryptBot](https://t.me/FastDecryptBot)** - iOS App Decrypters
+* ⭐ **[Eevee IPA Decrypter](https://t.me/eeveedecrypterbot)** o **[FastDecryptBot](https://t.me/FastDecryptBot)** - Descifradores de apps iOS
 * [⁠Jayden’s IPAs](https://t.me/compiledipas) - Apps modificadas
 * [binnichtaktivsipas](https://t.me/binnichtaktivsipas) - Apps modificadas
 * [IPA Dark](https://t.me/ipa_dark) - Juegos
@@ -1368,9 +1368,9 @@
 * [⁠Cie's IPAs](https://t.me/ciesIPAs) - Apps modificadas
 * [⁠Sa1y0miii](https://t.me/Sa1y0miii) - Apps modificadas
 * [⁠Spy_G’s Vault](https://t.me/spyg_vault) - Apps modificadas
-* [GLESign](https://t.me/glesign) - Apps modificadas / Games & Game Ports
-* [TDMBest](https://t.me/tdmbest_ipas) - Game Ports
-* [⁠iOSDecrypted](https://t.me/+ZyDPcj76C99lNzQy) / [2](https://t.me/iosdecryptedchat) / [3](https://t.me/iosdecrypted) / [4](https://t.me/+F-4BkYc6yz4yZDIy) o [⁠IPA Vault](https://t.me/ipavault) - Modded Social Media Apps
+* [GLESign](https://t.me/glesign) - Apps modificadas / Juegos y puertos de juegos
+* [TDMBest](https://t.me/tdmbest_ipas) - Puertos de juego
+* [⁠iOSDecrypted](https://t.me/+ZyDPcj76C99lNzQy) / [2](https://t.me/iosdecryptedchat) / [3](https://t.me/iosdecrypted) / [4](https://t.me/+F-4BkYc6yz4yZDIy) o [⁠IPA Vault](https://t.me/ipavault) - Apps de redes sociales modificadas
 
 ***
 
@@ -1381,40 +1381,40 @@
 * ⭐ **[Acorn](https://acorn.blue/)** / [Discord](https://discord.gg/sWzw5GU5RV), [⁠Hydra](https://hydraapp.io/) / [Discord](https://discord.com/invite/ypaD4KYJ3R) / [GitHub](https://github.com/dmilin1/hydra), [RedditFilter](https://github.com/level3tjg/RedditFilter) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/redditfilter-note.md), [Apollo Reborn](https://apolloreborn.app/) / [Subreddit](https://www.reddit.com/r/ApolloReborn/) / [GitHub](https://github.com/Apollo-Reborn/Apollo-Reborn) o [Lurker](https://apps.apple.com/app/lurkur-for-reddit/id6470203216) - Clientes de Reddit / Asegúrate de seguir el [Guía](https://rentry.co/FMHYB64#rguide)
 * ⭐ **[Voyager](https://apps.apple.com/app/id6451429762)** / [GitHub](https://github.com/aeharding/voyager), [Mlem](https://apps.apple.com/app/id6450543782) / [GitHub](https://github.com/mlemgroup/mlem) o [Thunder](https://thunderapp.dev/) / [GitHub](https://github.com/thunder-app/thunder) - Clientes de Lemmy
 * ⭐ **[Ice Cubes](https://apps.apple.com/us/app/ice-cubes-for-mastodon/id6444915884)**, [Gazzetta](https://apps.apple.com/app/id6738706671) o [Mastodon App](https://apps.apple.com/app/id1571998974) / [GitHub](https://github.com/mastodon/mastodon-ios) - Clientes de mastodonte
-* ⭐ **[BHTwitter](https://github.com/BandarHL/BHTwitter)** o [NeoFreeBird](https://github.com/NeoFreeBird/app) - Twitter / X.com Apps
-* ⭐ **[Swiftgram](https://swiftgram.app/)** - Telegram App / [Telegram](https://t.me/s/SwiftgramLinks) / [GitHub](https://github.com/Swiftgram/Telegram-iOS)
-* ⭐ **[⁠RyukGram](https://t.me/ryukgram)** / [GitHub](https://github.com/faroukbmiled/RyukGram), [⁠Sparkle](https://github.com/efibalogh/sparkle-ig/) / [Telegram](https://t.me/sparkle_ig) o [SCInsta](https://github.com/SoCuul/SCInsta) - Instagram Tweaks
-* ⭐ **[OpenInYT](https://apps.apple.com/app/id1591585819)** - Adds "Open In" Popup to iOS Social Media Apps
-* [Openvibe](https://openvibe.social/) - Combine Social Media Apps
+* ⭐ **[BHTwitter](https://github.com/BandarHL/BHTwitter)** o [NeoFreeBird](https://github.com/NeoFreeBird/app) - Twitter / Apps X.com
+* ⭐ **[Swiftgram](https://swiftgram.app/)** - App de telegrama / [Telegram](https://t.me/s/SwiftgramLinks) / [GitHub](https://github.com/Swiftgram/Telegram-iOS)
+* ⭐ **[⁠RyukGram](https://t.me/ryukgram)** / [GitHub](https://github.com/faroukbmiled/RyukGram), [⁠Sparkle](https://github.com/efibalogh/sparkle-ig/) / [Telegram](https://t.me/sparkle_ig) o [SCInsta](https://github.com/SoCuul/SCInsta) - Ajustes de Instagram
+* ⭐ **[OpenInYT](https://apps.apple.com/app/id1591585819)** - Agrega la ventana emergente "Abrir en" a las apps de redes sociales de iOS
+* [Openvibe](https://openvibe.social/) - Combina apps de redes sociales
 * [OldLander](https://github.com/OctoNezd/oldlander) - Mejorar el antiguo Reddit
 * [Sink It](https://apps.apple.com/us/app/sink-it-for-reddit/id6449873635) - Navegación de comentarios de Reddit mejorada
-* [SNMessenger](https://github.com/NguyenASang/SNMessenger) - Facebook Messenger Tweak
+* [SNMessenger](https://github.com/NguyenASang/SNMessenger) - Ajuste de Facebook Messenger
 * [Frosty](https://www.frostyapp.io/) / [GitHub](https://github.com/tommyxchow/frosty) o [⁠TwitchUnblock](https://github.com/MXFia19/TwitchUnblock) - Clientes de contracción
-* [Chatsen](https://chatsen.app/) - Cross-Platform Twitch Chat / [Discord](https://discord.com/invite/5G8hpgHkXB) / [GitHub](https://github.com/chatsen/chatsen)
-* [Graysky](https://graysky.app/), [Skeets](https://www.skeetsapp.com/) o [Bluesky Social](https://apps.apple.com/app/bluesky-social/id6444370199) - Bluesky Clients
-* [⁠Bluesky Tracker](https://blueskytracker.app/) - Bluesky Network Manager / Perspectivas
-* [Chance](https://github.com/moffatman/chan) - 4chan App
+* [Chatsen](https://chatsen.app/) - Chat de Twitch multiplataforma / [Discord](https://discord.com/invite/5G8hpgHkXB) / [GitHub](https://github.com/chatsen/chatsen)
+* [Graysky](https://graysky.app/), [Skeets](https://www.skeetsapp.com/) o [Bluesky Social](https://apps.apple.com/app/bluesky-social/id6444370199) - Clientes de Bluesky
+* [⁠Bluesky Tracker](https://blueskytracker.app/) - Administrador de red Bluesky / Perspectivas
+* [Chance](https://github.com/moffatman/chan) - App 4chan
 * [Monal](https://monal-im.org) - App XMPP / [GitHub](https://github.com/monal-im/Monal)
-* [Watusi](https://watusi.fouadraheb.com/) - WhatsApp Patchers / [GitHub](https://github.com/FouadRaheb/Watusi-for-WhatsApp)
-* [Whatsapp Backup Reader](https://whatsappbr.netlify.app/) - Read Exported Whatsapp Chats
-* [FakeWhats](https://www.fakewhats.com/) o [FakeInfo](https://fakeinfo.net/fake-whatsapp-chat-generator) - Fake WhatsApp Messages
+* [Watusi](https://watusi.fouadraheb.com/) - Parcheadores de WhatsApp / [GitHub](https://github.com/FouadRaheb/Watusi-for-WhatsApp)
+* [Whatsapp Backup Reader](https://whatsappbr.netlify.app/) - Leer chats de Whatsapp exportados
+* [FakeWhats](https://www.fakewhats.com/) o [FakeInfo](https://fakeinfo.net/fake-whatsapp-chat-generator) - Mensajes falsos de WhatsApp
 
 ***
 
 # ► Audio en iOS
 
-* 🌐 **[⁠TubeVault](https://t.me/tubevault)** - Modded YouTube Music & Spotify App Archive / [Discord](https://discord.gg/M9f6aMr33Y)
-* ⭐ **[⁠8SPINE](https://apps.apple.com/app/8spine-the-music-app/id6755934415)** - Module-Based Streaming / Descargando / [Modules](https://8spine-modules.pages.dev/)
+* 🌐 **[⁠TubeVault](https://t.me/tubevault)** - Archivo de apps de YouTube Music y Spotify modificados / [Discord](https://discord.gg/M9f6aMr33Y)
+* ⭐ **[⁠8SPINE](https://apps.apple.com/app/8spine-the-music-app/id6755934415)** - Streaming basado en módulos / Descargando / [Modules](https://8spine-modules.pages.dev/)
 * ⭐ **[EeveeSpotifyReincarnated](https://t.me/eeveespotify_hazel)** - Spotify / Sin anuncios / Instalación externa (sideload) / [GitHub](https://github.com/estrogencat/EeveeIPA) / [2](https://github.com/SideloadLabs/EeveeSpotifyReincarnated)
-* ⭐ **[MaxMusic](https://github.com/Mark02-2012/MaxMusic)** - Modded YouTube Music / Sin anuncios
-* ⭐ **[Mornye](https://mornye.com/)** - Descargador de audio multisitio / Playlist Extractor / [Extensión](https://github.com/mornyeapp/Mornye-Extension)
+* ⭐ **[MaxMusic](https://github.com/Mark02-2012/MaxMusic)** - Música de YouTube modificada / Sin anuncios
+* ⭐ **[Mornye](https://mornye.com/)** - Descargador de audio multisitio / Extractor de listas de reproducción / [Extensión](https://github.com/mornyeapp/Mornye-Extension)
 * [SpotC++](https://spotc.yodaluca.dev/) - Spotify / Sin anuncios / Instalación externa (sideload) / [GitHub](https://github.com/SpotCompiled/SpotC-Plus-Plus)
 * [⁠Shrubify](https://shrubify.pages.dev/) - Spotify / Sin anuncios / Instalación externa (sideload) / [GitHub](https://github.com/ShrubHub-iOS/Shrubify)
 * [⁠Vitrine](https://github.com/My-Name-Is-Jeff/vitrine) - Spotify / Sin anuncios / Instalación externa (sideload)
 * [⁠Taurus](https://github.com/samj-exe/taurus) - Spotify / Sin anuncios / Instalación externa (sideload)
 * [Cosmos Music Player](https://github.com/clquwu/Cosmos-Music-Player), [VOX](https://apps.apple.com/app/id916215494), [⁠Offline Music Player](https://apps.apple.com/app/id6756036292), [Jewelcase](https://jewelcase.app/), [FooBar](https://apps.apple.com/us/app/foobar2000/id1072807669), [⁠Lumiya](https://apps.apple.com/tr/app/lumiya-music/id6768666953) (iOS 27) or [Melodista](https://apps.apple.com/app/id1293175325) - Reproductores de audio
-* [⁠Eclipse](https://eclipsemusic.app/) - Module-Based Streaming / [Discord](https://discord.gg/sNG37F27eY)
-* [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Plugin-Based Streaming / [Discord](https://discord.gg/85jnfZGfV5) / [GitHub](https://github.com/TheVolecitor/BeatBoss)
+* [⁠Eclipse](https://eclipsemusic.app/) - Streaming basado en módulos / [Discord](https://discord.gg/sNG37F27eY)
+* [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Transmisión basada en complementos / [Discord](https://discord.gg/85jnfZGfV5) / [GitHub](https://github.com/TheVolecitor/BeatBoss)
 * [Demus](https://demus.app/) - Streaming
 * [Octave](https://octavestreaming.com/download) - Streaming / Sin pérdidas / Requiere discordia / [Discord](https://discord.gg/5cZAbW3Tbg)
 * [⁠Shimu](https://help.shiopa.com/docs/shimu#get-shimu) - Streaming
@@ -1423,11 +1423,11 @@
 * [Audiomack](https://apps.apple.com/app/id921765888) - Streaming
 * [Deezer](https://apps.apple.com/app/id292738169) - Streaming / [Availability](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/deezer-availability.md)
 * [Spotify](https://apps.apple.com/app/spotify-music-and-podcasts/id324684580) - Streaming
-* [⁠Arpeggi](https://github.com/argie-w/Arpeggi-App) - Navidromo / Subsonic Client
+* [⁠Arpeggi](https://github.com/argie-w/Arpeggi-App) - Navidromo / Cliente subsónico
 * [GarageBand](https://apps.apple.com/app/id408709785) - editor de audio / Creador
 * [Music Speed Changer](https://apps.apple.com/us/app/music-speed-changer/id1595494271) - Multiherramienta de audio / Ecualizador
-* [⁠ByeTunes](https://github.com/EduAlexxis/ByeTunes) - Bypass iTunes + Directly Add Music / Tonos de llamada
-* [stats.fm](https://stats.fm/) - Spotify Listening Stats
+* [⁠ByeTunes](https://github.com/EduAlexxis/ByeTunes) - Omitir iTunes + Agregar música directamente / Tonos de llamada
+* [stats.fm](https://stats.fm/) - Estadísticas de escucha de Spotify
 * [Fix My Speakers](https://fixmyspeakers.com/) - Expulsar agua de los parlantes del teléfono
 
 ***
@@ -1472,18 +1472,18 @@
 * [⁠Shirox](https://shiroxapp.github.io/) - Películas / Series / Anime / [TestFlight](https://testflight.apple.com/join/jvGzcXYh) / [Modules](https://library.cufiy.net/library/), [2](https://sora-modules.xdfke.me/#/library) / [Discord](https://discord.gg/6CuZuYYnKc) / [GitHub](https://github.com/xibrox/Shirox)
 * [OutPlayer](https://outplayer.app/), [VLC](https://apps.apple.com/app/id650377962), [FlickJot](https://apps.apple.com/app/id1454098557) o [Infuse](https://github.com/dayanch96/InfusePlus) - Reproductores de vídeo
 * [⁠StrexoPlayer](https://strexoplayer.onrender.com/) - Reproductor de vídeo con Stremio Sync
-* [⁠Web Video Cast](https://apps.apple.com/app/web-video-cast-browser-to-tv/id1400866497) - Browser Video to TV Casting App
-* [Streamyfin](https://github.com/streamyfin/streamyfin) o [Swiftfin](https://apps.apple.com/app/id1604098728) - Jellyfin Client
+* [⁠Web Video Cast](https://apps.apple.com/app/web-video-cast-browser-to-tv/id1400866497) - App de transmisión de vídeo a TV del navegador
+* [Streamyfin](https://github.com/streamyfin/streamyfin) o [Swiftfin](https://apps.apple.com/app/id1604098728) - Cliente Jellyfin
 * [Pluto](https://apps.apple.com/app/id751712884) - Películas / Series
 * [⁠Fly Stream](https://flystream.net/apps) - Películas / Series / Anime / [Discord](https://discord.gg/flystream)
 * [Tubi](https://apps.apple.com/app/id886445756) - Películas / Series
 * [⁠Uriel](https://uriel-app.vercel.app/) - Películas / Series / Anime / [Discord](https://discord.gg/dM2RUMdSZV)
 * [Mometu](https://apps.apple.com/us/app/mometu/id1609138069) - Películas / Series
 * [⁠NebuloIPTV](https://github.com/mongoosemonke504/NebuloIPTV) - Deportes en directo
-* [Channels Pro](https://apps.apple.com/us/app/channels-pro-iptv-player/id1491605049) - Deportes en directo / Insert "veve.pro"
+* [Channels Pro](https://apps.apple.com/us/app/channels-pro-iptv-player/id1491605049) - Deportes en directo / Insertar "veve.pro"
 * [Found TV](https://apps.foundtv.com/) - Películas de metraje encontrado / Requiere registro
 * [Viki](https://apps.apple.com/app/id445553058) o [aDrama](https://adrama.app/) - Dramas asiáticos
-* [TVBAnywhere](https://apps.apple.com/app/id1191642382) - Chinese Drama
+* [TVBAnywhere](https://apps.apple.com/app/id1191642382) - drama chino
 * [Tunity](https://tunity.com/) - Escuchar televisores silenciados / Solo EE. UU.
 
 ***
@@ -1494,34 +1494,34 @@
 * [Manatan](https://manatan.com/) / [GitHub](https://github.com/KolbyML/Manatan)
 * [⁠Tatakai](https://tatakai.app/) - Basado en extensión / [Discord](https://discord.com/invite/TWmbr7NYAW) / [GitHub](https://github.com/snozxyx/tatakai)
 * [AnymeX](https://anymex.vercel.app/) / [Extension Guide](https://wotaku.wiki/ext/mangayomi) / [GitHub](https://github.com/RyanYuuki/AnymeX)
-* [MyAnimeList Client](https://apps.apple.com/app/id1469330778) o [Kitsune](https://apps.apple.com/app/id6466716447) - MyAnimeList Clients
-* [Otraku](https://github.com/lotusprey/otraku), [MyAnilist](https://apps.apple.com/us/app/myanilist/id741257899), [Ryuusei](https://ryuusei.moe/) o [AniHyou](https://axiel7.github.io/anihyou) / [GitHub](https://github.com/axiel7/AniHyou-android) - AniList Apps
+* [MyAnimeList Client](https://apps.apple.com/app/id1469330778) o [Kitsune](https://apps.apple.com/app/id6466716447) - Clientes de MyAnimeList
+* [Otraku](https://github.com/lotusprey/otraku), [MyAnilist](https://apps.apple.com/us/app/myanilist/id741257899), [Ryuusei](https://ryuusei.moe/) o [AniHyou](https://axiel7.github.io/anihyou) / [GitHub](https://github.com/axiel7/AniHyou-android) - Apps AniList
 
 ***
 
 ## ▷ Apps de YouTube para iOS
 
-* 🌐 **[⁠TubeVault](https://t.me/tubevault)** - Modded YouTube App Archive / [Discord](https://discord.gg/M9f6aMr33Y)
-* ⭐ **[Yattee](https://github.com/yattee/yattee)** - YouTube Player
-* [⁠YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA) - YouTube IPA Builder
-* [⁠YTKACE](https://github.com/itzzace/ytkace) - Modded YouTube App
-* [⁠uYouEnhanced](https://github.com/arichornlover/uYouEnhanced) - Modded YouTube App
-* [YouMod](https://github.com/Tonwalter888/YouMod) - Modded YouTube App
-* [MaxTube](https://github.com/Mark02-2012/MaxTube) - Modded YouTube App
+* 🌐 **[⁠TubeVault](https://t.me/tubevault)** - Archivo de apps de YouTube modificado / [Discord](https://discord.gg/M9f6aMr33Y)
+* ⭐ **[Yattee](https://github.com/yattee/yattee)** - Reproductor de YouTube
+* [⁠YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA) - Creador de IPA de YouTube
+* [⁠YTKACE](https://github.com/itzzace/ytkace) - App de YouTube modificada
+* [⁠uYouEnhanced](https://github.com/arichornlover/uYouEnhanced) - App de YouTube modificada
+* [YouMod](https://github.com/Tonwalter888/YouMod) - App de YouTube modificada
+* [MaxTube](https://github.com/Mark02-2012/MaxTube) - App de YouTube modificada
 * [⁠ProTube](https://apps.apple.com/app/protube-block-ads-on-video/id6748081431) - App de YouTube
-* [OpenYouTubeSafariExtension](https://github.com/BillyCurtis/OpenYouTubeSafariExtension) - Add "Open In" Alert to Sideloaded YouTube Apps
+* [OpenYouTubeSafariExtension](https://github.com/BillyCurtis/OpenYouTubeSafariExtension) - Agregue la alerta "Abrir en" a las apps de YouTube descargadas
 
 ***
 
 # ► Lectura en iOS
 
-* ↪️ **[Lectores multiplataforma](lectura.md#-lectores-de-libros-electrónicos)** - Ebook Reader Index
+* ↪️ **[Lectores multiplataforma](lectura.md#-lectores-de-libros-electrónicos)** - Índice de lectores de libros electrónicos
 * ⭐ **[Paperback](https://paperback.moe/)** - Lector de manga / [Extensiones](https://inkdex.github.io/) / [Discord](https://discord.paperback.moe/)
 * ⭐ **[Aidoku](https://aidoku.app/)** - Lector de manga / [Extensiones](https://github.com/Nyora-Manga/nyora-aidoku) / [GitHub](https://github.com/Aidoku/Aidoku)
 * ⭐ **[Tachimanga](https://tachimanga.app/)** - Lector de manga / Freemium / [Discord](https://discord.gg/8aMcdYdaBz)
 * ⭐ **[Readera](https://readera.org/)** - Lector de ebooks
-* [Suwatte](https://github.com/suwatte) - Comic Reader / [Discord](https://discord.gg/8wmkXsT6h5)
-* [Prologue](https://prologue.audio/) - Audiobooks for Plex
+* [Suwatte](https://github.com/suwatte) - Lector de cómics / [Discord](https://discord.gg/8wmkXsT6h5)
+* [Prologue](https://prologue.audio/) - Audiolibros para Plex
 * [JellyBook](https://github.com/JellyBookOrg/JellyBook) - Lector de ebooks
 * [Anx Reader](https://anx.anxcye.com/) - Lector de ebooks / [GitHub](https://github.com/anxcye/anx-reader)
 * [eBoox](https://eboox.app/) - Lector de ebooks
@@ -1531,9 +1531,9 @@
 * [FBReader](https://apps.apple.com/app/fbreader-epub-and-fb2-reader/id1067172178) - Lector de ebooks
 * [SideBooks](https://apps.apple.com/app/id409777225) - Lector de PDF
 * [BookPlayer](https://github.com/TortugaPower/BookPlayer) - Reproductor de audiolibros / [Discord](https://discord.gg/MjCUXgU)
-* [Panels](https://apps.apple.com/app/id1236567663) - Comic Reader
+* [Panels](https://apps.apple.com/app/id1236567663) - Lector de cómics
 * [Manatan](https://manatan.com/) - Lector de manga / [GitHub](https://github.com/KolbyML/Manatan)
 * [Mangayomi](https://github.com/kodjodevf/mangayomi) - Lector de manga / [Discord](https://discord.com/invite/EjfBuYahsP)
 * [ZETSU](https://apps.apple.com/app/id1510161371) - Lector de manga / [Discord](https://discord.com/invite/NzJtsSf7t3)
 * [⁠MangaPin](https://apps.apple.com/us/app/mangapin/id6466486279) - Lector de manga
-* [Libby](https://apps.apple.com/app/id1076402606) - Digital Library Books / Extend Time via Offline or Airplane Mode
+* [Libby](https://apps.apple.com/app/id1076402606) - Libros de la biblioteca digital / Ampliar el tiempo mediante el modo sin conexión o avión
