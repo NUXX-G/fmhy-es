@@ -9,42 +9,60 @@ function enLinea(md) {
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 }
 
+// Icono y color de cada subcategoría.
+const TIPOS = [
+  { re: /descarga/i, tipo: 'descargas', icono: '💾' },
+  { re: /torrent/i, tipo: 'torrents', icono: '🌀' },
+  { re: /streaming/i, tipo: 'streaming', icono: '📺' },
+  { re: /lectura|libro/i, tipo: 'lectura', icono: '📗' },
+  { re: /otras secciones/i, tipo: 'otras', icono: '🔗' },
+  { re: /.*/, tipo: 'general', icono: '📌' }
+];
+const plano = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
 function cuerpo(md) {
-  const html = [];
-  let enLista = false, enSeccion = false;
-  const cerrarLista = () => { if (enLista) { html.push('</ul>'); enLista = false; } };
+  // 1) Estructura: idiomas (##) → subcategorías (###) → entradas.
+  const idiomas = [];
+  let idioma = null, sub = null;
   for (const l of md.split('\n')) {
     let m;
-    if (!l.trim() || /^\*{3,}$/.test(l.trim())) { cerrarLista(); continue; }
-    if ((m = l.match(/^(#{1,3})\s+(.*)$/))) {
-      cerrarLista();
-      const nivel = m[1].length;
-      const texto = m[2].replace(/^[►▷]\s*/, '');
-      if (nivel <= 2) {
-        if (enSeccion) html.push('</section>');
-        html.push(`<section><h2>${enLinea(texto)}</h2>`);
-        enSeccion = true;
-      } else html.push(`<h3>${enLinea(texto)}</h3>`);
-      continue;
-    }
+    if (!l.trim() || /^\*{3,}$/.test(l.trim())) continue;
+    if ((m = l.match(/^#{1,2}\s+(.*)$/))) { idioma = { titulo: m[1], intro: [], subs: [] }; idiomas.push(idioma); sub = null; continue; }
+    if (!idioma) { idioma = { titulo: 'General', intro: [], subs: [] }; idiomas.push(idioma); }
+    if ((m = l.match(/^###\s+(.*)$/))) { sub = { titulo: m[1].replace(/^[►▷]\s*/, ''), items: [] }; idioma.subs.push(sub); continue; }
     if ((m = l.match(/^(\s*)[*-]\s+(.*)$/))) {
-      if (!enLista) { html.push('<ul>'); enLista = true; }
+      if (!sub) { sub = { titulo: 'General', items: [] }; idioma.subs.push(sub); }
       const t = m[2];
       const clases = [m[1].length ? 'sub' : '', /^(⭐|🌟)/.test(t) ? 'top' : '', /\*\*(Nota|Aviso)\*\*/.test(t) ? 'nota' : ''].filter(Boolean).join(' ');
-      html.push(`<li${clases ? ` class="${clases}"` : ''}>${enLinea(t)}</li>`);
+      sub.items.push(`<li${clases ? ` class="${clases}"` : ''}>${enLinea(t)}</li>`);
       continue;
     }
-    cerrarLista();
     const q = l.match(/^>\s*(.*)$/);
-    html.push(q ? `<blockquote>${enLinea(q[1])}</blockquote>` : `<p>${enLinea(l)}</p>`);
+    (sub ? sub.items : idioma.intro).push(q ? `<p class="intro-idioma">${enLinea(q[1])}</p>` : `<p>${enLinea(l)}</p>`);
   }
-  cerrarLista();
-  if (!enSeccion) return html.join('\n');
-  // Lo que va antes de la primera sección es la lista general.
-  const primera = html.findIndex((h) => h.startsWith('<section>'));
-  const antes = html.slice(0, primera);
-  const resto = html.slice(primera);
-  return (antes.length ? `<section><h2>General</h2>${antes.join('\n')}</section>\n` : '') + resto.join('\n') + '\n</section>';
+
+  // 2) HTML: cada idioma es una tarjeta con botones de salto, y cada subcategoría un bloque de color.
+  return idiomas.map((idi) => {
+    const idId = plano(idi.titulo) || 'general';
+    const subs = idi.subs.map((s) => {
+      const { tipo, icono } = TIPOS.find((t) => t.re.test(s.titulo));
+      const n = s.items.filter((i) => i.startsWith('<li') && !i.includes('class="nota') && !i.includes('class="sub')).length;
+      return { ...s, tipo, icono, n, id: `${idId}-${plano(s.titulo)}` };
+    });
+    const saltos = subs.map((s) =>
+      `<a class="salto t-${s.tipo}" href="#${s.id}">${s.icono} ${enLinea(s.titulo)} <span class="n">${s.n}</span></a>`).join('');
+    const bloques = subs.map((s) => `
+  <div class="subcat t-${s.tipo}" id="${s.id}">
+    <h3><span class="ico">${s.icono}</span>${enLinea(s.titulo)}<span class="n">${s.n}</span></h3>
+    <ul>${s.items.filter((i) => i.startsWith('<li')).join('\n')}</ul>
+    ${s.items.filter((i) => !i.startsWith('<li')).join('\n')}
+  </div>`).join('');
+    return `<section class="idioma" id="${idId}">
+  <h2>${enLinea(idi.titulo)}</h2>
+  ${idi.intro.join('\n')}
+  <nav class="saltos">${saltos}</nav>${bloques}
+</section>`;
+  }).join('\n');
 }
 
 export function generarWeb(md, { fecha, repo }) {
@@ -72,9 +90,34 @@ export function generarWeb(md, { fecha, repo }) {
   .filtros button[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:#fff; }
   main { max-width:960px; margin:0 auto; padding:16px 20px 40px; }
   .intro { color:var(--muted); font-size:14px; margin:4px 0 16px; }
-  section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:6px 18px 12px; margin:14px 0; }
-  h2 { font-size:18px; margin:12px 0 6px; }
-  h3 { font-size:15px; margin:14px 0 4px; color:var(--muted); }
+  /* Colores por subcategoría: --c = color, --cb = fondo suave */
+  .t-descargas { --c:#2563eb; --cb:#eff6ff; }
+  .t-torrents  { --c:#16a34a; --cb:#f0fdf4; }
+  .t-streaming { --c:#dc2626; --cb:#fef2f2; }
+  .t-lectura   { --c:#d97706; --cb:#fffbeb; }
+  .t-general   { --c:#7c3aed; --cb:#f5f3ff; }
+  .t-otras     { --c:#64748b; --cb:#f8fafc; }
+  @media (prefers-color-scheme: dark) {
+    .t-descargas { --c:#60a5fa; --cb:#172554; }
+    .t-torrents  { --c:#4ade80; --cb:#052e16; }
+    .t-streaming { --c:#f87171; --cb:#450a0a; }
+    .t-lectura   { --c:#fbbf24; --cb:#451a03; }
+    .t-general   { --c:#a78bfa; --cb:#2e1065; }
+    .t-otras     { --c:#94a3b8; --cb:#1e293b; }
+  }
+  section.idioma { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:8px 18px 18px; margin:18px 0 28px; }
+  h2 { font-size:22px; margin:12px 0 4px; }
+  .intro-idioma { color:var(--muted); font-size:14px; margin:0 0 10px; }
+  nav.saltos { display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 16px; }
+  a.salto { display:inline-flex; align-items:center; gap:6px; padding:6px 12px; border-radius:999px; background:var(--cb); color:var(--c); border:1px solid var(--c); font-size:14px; }
+  a.salto:hover { text-decoration:none; filter:brightness(1.08); }
+  .n { font-size:12px; font-weight:700; min-width:22px; padding:1px 7px; border-radius:999px; background:var(--c); color:var(--card); text-align:center; }
+  .subcat { border:1px solid var(--line); border-left:5px solid var(--c); border-radius:10px; margin:14px 0 0; overflow:hidden; scroll-margin-top:90px; }
+  .subcat h3 { display:flex; align-items:center; gap:10px; margin:0; padding:10px 14px; font-size:17px; background:var(--cb); color:var(--c); }
+  .subcat h3 .n { margin-left:auto; }
+  .subcat .ico { font-size:20px; }
+  .subcat ul { padding:2px 14px 6px; }
+  .subcat > p { padding:0 14px; }
   ul { list-style:none; padding:0; margin:0; }
   li { padding:7px 0; border-top:1px solid var(--line); }
   li:first-child { border-top:0; }
@@ -128,6 +171,14 @@ ${cuerpo(md)}
       const ok = okFiltro && (!q || li.dataset.t.includes(q)) && (!li.classList.contains('nota') || (!filtro && !q));
       li.classList.toggle('oculto', !ok);
       if (ok) visibles++;
+    }
+    // Cada subcategoría: se oculta si queda vacía y su contador muestra las webs visibles.
+    for (const sc of document.querySelectorAll('#lista .subcat')) {
+      const n = sc.querySelectorAll('li:not(.oculto):not(.nota):not(.sub)').length;
+      sc.classList.toggle('oculto', n === 0);
+      sc.querySelector('h3 .n').textContent = n;
+      const salto = document.querySelector('a.salto[href="#' + sc.id + '"]');
+      if (salto) { salto.classList.toggle('oculto', n === 0); salto.querySelector('.n').textContent = n; }
     }
     for (const s of document.querySelectorAll('#lista section')) {
       s.classList.toggle('oculto', !s.querySelector('li:not(.oculto)'));
