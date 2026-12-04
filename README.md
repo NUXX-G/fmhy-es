@@ -8,7 +8,7 @@
 
 [Web (solo enlaces en español)](https://nuxx-g.github.io/fmhy-es/) · [Contenido en español](ESPANOL.md) · [Todo el contenido](#todo-el-contenido)
 
-<sub>Última actualización: 4 de diciembre de 2026 a las 2:41 · Se actualiza solo cada día a las 19:00 (hora de España)</sub>
+<sub>Última actualización: 4 de diciembre de 2026 a las 2:42 · Se actualiza solo cada día a las 19:00 (hora de España)</sub>
 
 </div>
 
