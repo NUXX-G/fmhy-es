@@ -153,7 +153,7 @@ ${cuerpo(md)}
   <p class="vacio" id="vacio">No hay resultados.</p>
 </main>
 <footer>
-  Fork en castellano de <a href="https://github.com/fmhy/edit" target="_blank" rel="noopener">FMHY</a> · ¡Gracias al equipo de FMHY por su trabajo! ·
+  Fork en español de <a href="https://github.com/fmhy/edit" target="_blank" rel="noopener">FMHY</a> · ¡Gracias al equipo de FMHY por su trabajo! ·
   <a href="${repo}" target="_blank" rel="noopener">Repositorio</a> · Esta página solo enlaza a webs de terceros; no aloja ningún archivo.
 </footer>
 <script>

@@ -1,0 +1,29 @@
+name: Corregir una traducción
+description: Un texto está mal traducido, suena raro o sigue en inglés
+title: "[Traducción] "
+labels: ["traducción"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Parte de la traducción es automática, así que algunas frases pueden sonar raras. Tus correcciones se añaden al glosario y se aplican en todo el repositorio.
+  - type: input
+    id: donde
+    attributes:
+      label: ¿Dónde está?
+      description: Enlace al archivo o sección.
+      placeholder: "Ej.: contenido/peliculas-series-anime.md, sección Webs de streaming"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Texto actual
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Traducción propuesta
+    validations:
+      required: true

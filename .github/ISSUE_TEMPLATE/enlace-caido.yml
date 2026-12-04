@@ -1,0 +1,44 @@
+name: Enlace caído o dominio nuevo
+description: Una web ya no funciona o se ha mudado a otro dominio
+title: "[Caído] "
+labels: ["enlace caído"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Los enlaces se sincronizan cada día con FMHY, así que muchos cambios de dominio se arreglan solos en uno o dos días.
+        Si la web está en las listas generales de FMHY, avisar también en su [Discord](https://rentry.co/fmhy-invite) o en su [repositorio](https://github.com/fmhy/edit) ayuda a que se corrija para todo el mundo.
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre de la web
+    validations:
+      required: true
+  - type: input
+    id: viejo
+    attributes:
+      label: Enlace que ya no funciona
+      placeholder: "https://…"
+    validations:
+      required: true
+  - type: input
+    id: nuevo
+    attributes:
+      label: Enlace nuevo (si lo sabes)
+      placeholder: "https://…"
+  - type: input
+    id: fuente
+    attributes:
+      label: ¿Dónde has visto el enlace nuevo?
+      description: "Su Telegram, X, Discord, una redirección… Ayuda a confirmar que es el oficial y no una copia falsa."
+  - type: dropdown
+    id: estado
+    attributes:
+      label: ¿Qué le pasa?
+      options:
+        - No carga / ha desaparecido
+        - Se ha mudado a otro dominio
+        - Ahora tiene malware o anuncios peligrosos
+        - Otro
+    validations:
+      required: true

@@ -1,0 +1,72 @@
+name: Proponer una web en español
+description: Añadir una web con contenido en español, o corregir su idioma (castellano, latino…)
+title: "[Web] "
+labels: ["añadir web"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por colaborar! Antes de enviarlo, busca la web en la [lista en español](https://github.com/NUXX-G/fmhy-es/blob/main/ESPANOL.md) por si ya está.
+        Si la web **no es en español**, es mejor proponerla directamente a [FMHY](https://github.com/fmhy/edit): así llega a todo el mundo y aquí se recibe sola.
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: ¿Qué quieres hacer?
+      options:
+        - Añadir una web nueva
+        - Corregir el idioma de una web que ya está
+    validations:
+      required: true
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre de la web
+      placeholder: "Ej.: PelisEnHD"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Enlace
+      placeholder: "https://…"
+    validations:
+      required: true
+  - type: dropdown
+    id: seccion
+    attributes:
+      label: Sección
+      options:
+        - Descargas
+        - Torrents
+        - Streaming
+        - Lectura
+        - Otra
+    validations:
+      required: true
+  - type: checkboxes
+    id: idiomas
+    attributes:
+      label: Idiomas disponibles
+      description: Marca todos los que tenga.
+      options:
+        - label: Castellano (España)
+        - label: Latino (Latinoamérica)
+        - label: Subtitulado en español
+        - label: Doblado (sin saber la variante)
+  - type: input
+    id: contenido
+    attributes:
+      label: Qué tiene
+      placeholder: "Ej.: Películas, series, anime, 4K, requiere registro…"
+  - type: textarea
+    id: comentarios
+    attributes:
+      label: Comentarios
+      description: Lo que creas útil, por ejemplo si tiene muchos anuncios o si necesita VPN.
+  - type: checkboxes
+    id: seguridad
+    attributes:
+      label: Comprobaciones
+      options:
+        - label: He usado la web y no tiene malware ni descargas engañosas que yo sepa.
+          required: true

@@ -1,7 +1,7 @@
 // Genera todo el repo a partir de una copia de FMHY (github.com/fmhy/edit):
-//   contenido/*.md  → todo FMHY traducido al castellano
+//   contenido/*.md  → todo FMHY traducido al español
 //   ESPANOL.md      → solo el contenido en español (+ tus extras)
-//   README.md       → portada en castellano (desde plantillas/README.md)
+//   README.md       → portada en español (desde plantillas/README.md)
 //   site/index.html → la web de GitHub Pages (solo enlaces en español)
 //
 // Uso: node scripts/construir.mjs [--upstream carpeta] [--sin-automatica]

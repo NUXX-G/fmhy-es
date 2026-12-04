@@ -1,4 +1,4 @@
-// Traductor inglés → castellano.
+// Traductor inglés → español.
 // Orden de prioridad: glosario hecho a mano → caché → traducción automática (Google, gratis, sin clave).
 // Lo traducido automáticamente se guarda en la caché, así cada día solo se traduce lo nuevo.
 

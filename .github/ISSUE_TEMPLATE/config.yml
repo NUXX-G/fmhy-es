@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Proponer webs en otros idiomas (FMHY)
+    url: https://github.com/fmhy/edit
+    about: Las webs que no son en español se proponen directamente a FMHY. Aquí llegan solas al día siguiente.
+  - name: Discord de FMHY
+    url: https://rentry.co/fmhy-invite
+    about: Para dudas generales, ayuda o comprobar si una web es segura.
