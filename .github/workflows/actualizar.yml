@@ -1,0 +1,81 @@
+name: Actualizar desde FMHY
+
+on:
+  schedule:
+    # GitHub usa hora UTC. Hay dos horarios para cubrir el cambio de hora en España:
+    - cron: '0 17 * * *'   # 19:00 en España en horario de verano (UTC+2)
+    - cron: '0 18 * * *'   # 19:00 en España en horario de invierno (UTC+1)
+  workflow_dispatch:        # botón "Run workflow" para lanzarlo a mano
+  push:
+    branches: [main]
+    paths: ['extras.json', 'traducciones/glosario.json', 'plantillas/**', 'scripts/**']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    outputs:
+      seguir: ${{ steps.hora.outputs.seguir }}
+    steps:
+      - name: ¿Toca hoy a esta hora?
+        id: hora
+        run: |
+          # Solo se ejecuta el horario que corresponde a la hora actual de España (verano/invierno).
+          OFFSET=$(TZ=Europe/Madrid date +%z)
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "seguir=si" >> "$GITHUB_OUTPUT"
+          elif [ "$OFFSET" = "+0200" ] && [ "${{ github.event.schedule }}" = "0 17 * * *" ]; then echo "seguir=si" >> "$GITHUB_OUTPUT"
+          elif [ "$OFFSET" = "+0100" ] && [ "${{ github.event.schedule }}" = "0 18 * * *" ]; then echo "seguir=si" >> "$GITHUB_OUTPUT"
+          else echo "seguir=no" >> "$GITHUB_OUTPUT"; echo "No toca (España está en UTC$OFFSET)."; fi
+
+      - uses: actions/checkout@v4
+        if: steps.hora.outputs.seguir == 'si'
+
+      - uses: actions/setup-node@v4
+        if: steps.hora.outputs.seguir == 'si'
+        with:
+          node-version: 22
+
+      - name: Descargar la última versión de FMHY
+        if: steps.hora.outputs.seguir == 'si'
+        run: git clone --depth 1 https://github.com/fmhy/edit upstream
+
+      - name: Traducir y generar
+        if: steps.hora.outputs.seguir == 'si'
+        run: node scripts/construir.mjs --upstream upstream
+
+      - name: Guardar cambios
+        if: steps.hora.outputs.seguir == 'si'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md ESPANOL.md contenido traducciones
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -m "Actualización diaria desde FMHY ($(TZ=Europe/Madrid date +%d/%m/%Y))"
+            git push
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.hora.outputs.seguir == 'si'
+        with:
+          path: site
+
+  publicar-web:
+    needs: actualizar
+    if: needs.actualizar.outputs.seguir == 'si'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

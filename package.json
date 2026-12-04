@@ -1,0 +1,8 @@
+{
+  "name": "fmhy-es",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "construir": "node scripts/construir.mjs"
+  }
+}

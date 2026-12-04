@@ -1,0 +1,10 @@
+{
+  "_info": "Tus enlaces propios. Si el enlace ya está en FMHY, se le añaden las etiquetas de idioma que falten. Si no está, se añade a la sección de español (en 'seccion', o en 'Añadidos a mano' si no pones sección). Idiomas válidos: Castellano, Latino, Subtitulado, Doblado.",
+  "enlaces": [
+    { "url": "https://hacktorrent.cc/", "nombre": "Hacktorrent", "seccion": "Torrents", "etiquetas": ["Películas", "Series"], "idiomas": ["Castellano", "Latino", "Subtitulado"] },
+    { "url": "https://pelisenhd.org/", "nombre": "PelisEnHD", "seccion": "Descargas", "etiquetas": ["Películas", "Series"], "idiomas": ["Castellano", "Latino", "Subtitulado"] },
+    { "url": "https://peliculas-dvdrip.com/", "nombre": "Mega DVDRip", "seccion": "Descargas", "etiquetas": ["Películas", "Series"], "idiomas": ["Castellano", "Latino", "Subtitulado"] },
+    { "url": "https://www.latinomegahd.net/", "nombre": "LatinoMegaHD", "seccion": "Descargas", "etiquetas": ["Películas", "Series"], "idiomas": ["Latino", "Subtitulado"] },
+    { "url": "https://pasateatorrent.org/", "nombre": "PasateaTorrent", "seccion": "Torrents", "etiquetas": ["Películas", "Series"], "idiomas": ["Castellano"] }
+  ]
+}
