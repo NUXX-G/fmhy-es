@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/internet-tools.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🌐 Herramientas de internet
+# Herramientas de internet
 
 > Navegadores, extensiones, buscadores, correo…. Traducido de [FMHY](https://fmhy.net/internet-tools).
 

@@ -24,31 +24,31 @@ export const WEB = 'https://nuxx-g.github.io/fmhy-es/';
 
 // Categorías en el orden del índice de FMHY.
 const CATEGORIAS = [
-  { src: 'beginners-guide', dst: 'guia-para-principiantes', titulo: '📚 Guía para principiantes', desc: 'Guía básica y preguntas frecuentes' },
-  { src: 'privacy', dst: 'privacidad', titulo: '📛 Bloqueo de anuncios / Privacidad', desc: 'Bloqueadores de anuncios, privacidad, VPN, proxies, antivirus' },
-  { src: 'ai', dst: 'inteligencia-artificial', titulo: '🤖 Inteligencia artificial', desc: 'Chatbots, generadores de texto e imágenes, herramientas de IA' },
-  { src: 'video', dst: 'peliculas-series-anime', titulo: '📺 Películas / Series / Anime', desc: 'Ver online, descargar y torrents de vídeo' },
-  { src: 'audio', dst: 'musica-podcasts-radio', titulo: '🎵 Música / Podcasts / Radio', desc: 'Escuchar online, descargar y torrents de audio' },
-  { src: 'gaming', dst: 'videojuegos', titulo: '🎮 Videojuegos / Emulación', desc: 'Descargar juegos, ROMs y emuladores' },
-  { src: 'reading', dst: 'lectura', titulo: '📗 Libros / Cómics / Manga', desc: 'Libros, cómics, revistas y periódicos' },
-  { src: 'downloading', dst: 'descargas', titulo: '💾 Descargas', desc: 'Webs de descargas, software y directorios abiertos' },
-  { src: 'torrenting', dst: 'torrents', titulo: '🌀 Torrents', desc: 'Clientes de torrents, webs de torrents y trackers' },
-  { src: 'educational', dst: 'educacion', titulo: '🧠 Educación', desc: 'Cursos, documentales y recursos para aprender' },
-  { src: 'internet-tools', dst: 'herramientas-internet', titulo: '🌐 Herramientas de internet', desc: 'Navegadores, extensiones, buscadores, correo…', grupo: 'herramientas' },
-  { src: 'system-tools', dst: 'herramientas-sistema', titulo: '💻 Herramientas del sistema', desc: 'Windows, personalización, mantenimiento…', grupo: 'herramientas' },
-  { src: 'file-tools', dst: 'herramientas-archivos', titulo: '🗃️ Herramientas de archivos', desc: 'Gestores de descargas, alojamiento y conversión de archivos', grupo: 'herramientas' },
-  { src: 'video-tools', dst: 'herramientas-video', titulo: '🎞️ Herramientas de vídeo', desc: 'Reproductores, edición, subtítulos…', grupo: 'herramientas' },
-  { src: 'image-tools', dst: 'herramientas-imagen', titulo: '📷 Herramientas de imagen', desc: 'Edición, generación y descarga de imágenes', grupo: 'herramientas' },
-  { src: 'text-tools', dst: 'herramientas-texto', titulo: '📝 Herramientas de texto', desc: 'Editores, notas, PDF, fuentes…', grupo: 'herramientas' },
-  { src: 'gaming-tools', dst: 'herramientas-videojuegos', titulo: '👾 Herramientas para videojuegos', desc: 'Lanzadores, mods, multijugador…', grupo: 'herramientas' },
-  { src: 'social-media-tools', dst: 'herramientas-redes-sociales', titulo: '💬 Herramientas para redes sociales', desc: 'YouTube, Reddit, Discord, Twitter/X…', grupo: 'herramientas' },
-  { src: 'developer-tools', dst: 'herramientas-desarrollo', titulo: '🖥️ Herramientas para desarrolladores', desc: 'Programación, IDEs, hosting…', grupo: 'herramientas' },
-  { src: 'mobile', dst: 'android-ios', titulo: '📱 Android / iOS', desc: 'Apps, jailbreak y emuladores de Android' },
-  { src: 'linux-macos', dst: 'linux-macos', titulo: '🐧 Linux / macOS', desc: 'Apps, webs de software y juegos' },
-  { src: 'non-english', dst: 'otros-idiomas', titulo: '🌏 Otros idiomas', desc: 'Webs en otros idiomas (la de español está destacada arriba)' },
-  { src: 'misc', dst: 'miscelanea', titulo: '📂 Miscelánea', desc: 'Extensiones, índices, noticias, salud, comida, ocio' },
-  { src: 'storage', dst: 'almacen', titulo: '🗄️ Almacén', desc: 'Secciones extra que no caben en el resto' },
-  { src: 'unsafe', dst: 'sitios-no-seguros', titulo: '⚠️ Sitios no seguros', desc: 'Webs y programas que conviene evitar' }
+  { src: 'beginners-guide', dst: 'guia-para-principiantes', titulo: 'Guía para principiantes', desc: 'Guía básica y preguntas frecuentes' },
+  { src: 'privacy', dst: 'privacidad', titulo: 'Bloqueo de anuncios / Privacidad', desc: 'Bloqueadores de anuncios, privacidad, VPN, proxies, antivirus' },
+  { src: 'ai', dst: 'inteligencia-artificial', titulo: 'Inteligencia artificial', desc: 'Chatbots, generadores de texto e imágenes, herramientas de IA' },
+  { src: 'video', dst: 'peliculas-series-anime', titulo: 'Películas / Series / Anime', desc: 'Ver online, descargar y torrents de vídeo' },
+  { src: 'audio', dst: 'musica-podcasts-radio', titulo: 'Música / Podcasts / Radio', desc: 'Escuchar online, descargar y torrents de audio' },
+  { src: 'gaming', dst: 'videojuegos', titulo: 'Videojuegos / Emulación', desc: 'Descargar juegos, ROMs y emuladores' },
+  { src: 'reading', dst: 'lectura', titulo: 'Libros / Cómics / Manga', desc: 'Libros, cómics, revistas y periódicos' },
+  { src: 'downloading', dst: 'descargas', titulo: 'Descargas', desc: 'Webs de descargas, software y directorios abiertos' },
+  { src: 'torrenting', dst: 'torrents', titulo: 'Torrents', desc: 'Clientes de torrents, webs de torrents y trackers' },
+  { src: 'educational', dst: 'educacion', titulo: 'Educación', desc: 'Cursos, documentales y recursos para aprender' },
+  { src: 'internet-tools', dst: 'herramientas-internet', titulo: 'Herramientas de internet', desc: 'Navegadores, extensiones, buscadores, correo…', grupo: 'herramientas' },
+  { src: 'system-tools', dst: 'herramientas-sistema', titulo: 'Herramientas del sistema', desc: 'Windows, personalización, mantenimiento…', grupo: 'herramientas' },
+  { src: 'file-tools', dst: 'herramientas-archivos', titulo: 'Herramientas de archivos', desc: 'Gestores de descargas, alojamiento y conversión de archivos', grupo: 'herramientas' },
+  { src: 'video-tools', dst: 'herramientas-video', titulo: 'Herramientas de vídeo', desc: 'Reproductores, edición, subtítulos…', grupo: 'herramientas' },
+  { src: 'image-tools', dst: 'herramientas-imagen', titulo: 'Herramientas de imagen', desc: 'Edición, generación y descarga de imágenes', grupo: 'herramientas' },
+  { src: 'text-tools', dst: 'herramientas-texto', titulo: 'Herramientas de texto', desc: 'Editores, notas, PDF, fuentes…', grupo: 'herramientas' },
+  { src: 'gaming-tools', dst: 'herramientas-videojuegos', titulo: 'Herramientas para videojuegos', desc: 'Lanzadores, mods, multijugador…', grupo: 'herramientas' },
+  { src: 'social-media-tools', dst: 'herramientas-redes-sociales', titulo: 'Herramientas para redes sociales', desc: 'YouTube, Reddit, Discord, Twitter/X…', grupo: 'herramientas' },
+  { src: 'developer-tools', dst: 'herramientas-desarrollo', titulo: 'Herramientas para desarrolladores', desc: 'Programación, IDEs, hosting…', grupo: 'herramientas' },
+  { src: 'mobile', dst: 'android-ios', titulo: 'Android / iOS', desc: 'Apps, jailbreak y emuladores de Android' },
+  { src: 'linux-macos', dst: 'linux-macos', titulo: 'Linux / macOS', desc: 'Apps, webs de software y juegos' },
+  { src: 'non-english', dst: 'otros-idiomas', titulo: 'Otros idiomas', desc: 'Webs en otros idiomas (la de español está destacada arriba)' },
+  { src: 'misc', dst: 'miscelanea', titulo: 'Miscelánea', desc: 'Extensiones, índices, noticias, salud, comida, ocio' },
+  { src: 'storage', dst: 'almacen', titulo: 'Almacén', desc: 'Secciones extra que no caben en el resto' },
+  { src: 'unsafe', dst: 'sitios-no-seguros', titulo: 'Sitios no seguros', desc: 'Webs y programas que conviene evitar' }
 ];
 const POR_SRC = Object.fromEntries(CATEGORIAS.map((c) => [c.src, c]));
 
@@ -97,7 +97,7 @@ function crearEnlazador(base) {
 // ---------- Extras (tus enlaces) ----------
 
 const dominio = (u) => { try { return new URL(u).hostname.replace(/^www\d*\./, ''); } catch { return null; } };
-const ETIQUETA_IDIOMA = { Castellano: '🇪🇸 Castellano', Latino: 'Latino', Subtitulado: 'Subtitulado', Doblado: 'Doblado' };
+const ETIQUETA_IDIOMA = { Castellano: 'Castellano', Latino: 'Latino', Subtitulado: 'Subtitulado', Doblado: 'Doblado' };
 const extrasEncontrados = new Set();
 
 function aplicarExtras(linea) {
@@ -128,9 +128,9 @@ function lineaExtra(e) {
 // Una web con las dos versiones aparece en Castellano y en Latino.
 
 const GRUPOS = [
-  { id: 'cas', titulo: '🇪🇸 Castellano', intro: 'Webs con contenido en castellano (doblaje o contenido de España).' },
-  { id: 'lat', titulo: '🌎 Latino', intro: 'Webs con contenido en español latino (Latinoamérica).' },
-  { id: 'gen', titulo: '🌐 Español general', intro: 'Webs en español que no indican variante: herramientas, diccionarios, anime, subtítulos, etc.' }
+  { id: 'cas', titulo: 'Castellano', intro: 'Webs con contenido en castellano (doblaje o contenido de España).' },
+  { id: 'lat', titulo: 'Latino', intro: 'Webs con contenido en español latino (Latinoamérica).' },
+  { id: 'gen', titulo: 'Español general', intro: 'Webs en español que no indican variante: herramientas, diccionarios, anime, subtítulos, etc.' }
 ];
 
 function agruparPorIdioma(lineas) {
@@ -240,11 +240,11 @@ function generar() {
   const espanol = construirEspanol(procRaiz);
   salida.set('ESPANOL.md',
     `<!-- Generado automáticamente. Para añadir tus enlaces edita extras.json -->\n\n` +
-    `# 🇪🇸 Contenido en español\n\n` +
+    `# Contenido en español\n\n` +
     `> Todas las webs con contenido en español que recoge FMHY, traducidas y ordenadas, más las que añades tú en \`extras.json\`.\n` +
     `> Última actualización: **${fecha}** (hora de España).\n\n` +
-    `**Leyenda:** ⭐ recomendado por FMHY · 🇪🇸 **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos\n\n` +
-    `**[◄◄ Volver al índice](README.md)** · **[🌐 Ver en la web](${WEB})**\n\n***\n\n` +
+    `**Leyenda:** ⭐ recomendado por FMHY · **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos\n\n` +
+    `**[◄◄ Volver al índice](README.md)** · **[Ver en la web](${WEB})**\n\n***\n\n` +
     espanol.join('\n').trim() + '\n');
 
   // 4) README desde la plantilla.
@@ -267,7 +267,7 @@ function generar() {
   const indice = [
     '| Categoría | Qué hay |', '|---|---|',
     ...CATEGORIAS.filter((c) => !c.grupo).slice(0, 10).map(fila),
-    '| **🔧 Herramientas** | |',
+    '| **Herramientas** | |',
     ...CATEGORIAS.filter((c) => c.grupo === 'herramientas').map(fila),
     ...CATEGORIAS.filter((c) => !c.grupo).slice(10).map(fila)
   ].join('\n');
@@ -311,4 +311,4 @@ fs.writeFileSync(path.join(RAIZ, 'traducciones/estado.json'), JSON.stringify({
   pendientes_de_traducir: sinTraducir
 }, null, 2) + '\n');
 
-console.log(`✅ Generados ${salida.size} archivos. Textos nuevos traducidos: ${tr.nuevas}. Pendientes: ${sinTraducir}.`);
+console.log(`Generados ${salida.size} archivos. Textos nuevos traducidos: ${tr.nuevas}. Pendientes: ${sinTraducir}.`);

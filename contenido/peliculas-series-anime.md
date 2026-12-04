@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/video.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 📺 Películas / Series / Anime
+# Películas / Series / Anime
 
 > Ver online, descargar y torrents de vídeo. Traducido de [FMHY](https://fmhy.net/video).
 

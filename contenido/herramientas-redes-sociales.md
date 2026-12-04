@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/social-media-tools.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 💬 Herramientas para redes sociales
+# Herramientas para redes sociales
 
 > YouTube, Reddit, Discord, Twitter/X…. Traducido de [FMHY](https://fmhy.net/social-media-tools).
 

@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/mobile.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 📱 Android / iOS
+# Android / iOS
 
 > Apps, jailbreak y emuladores de Android. Traducido de [FMHY](https://fmhy.net/mobile).
 

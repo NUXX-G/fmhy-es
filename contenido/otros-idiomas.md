@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/non-english.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🌏 Otros idiomas
+# Otros idiomas
 
 > Webs en otros idiomas (la de español está destacada arriba). Traducido de [FMHY](https://fmhy.net/non-english).
 
@@ -1435,15 +1435,15 @@
 
 ## ▷ Descargas
 
-* ⭐ **[eMule](https://www.emule-project.com/home/perl/help.cgi?l=17&rm=show_topic&topic_id=586)** - Vídeo / Audio / Lectura / NSFW / 🇪🇸 Castellano
+* ⭐ **[eMule](https://www.emule-project.com/home/perl/help.cgi?l=17&rm=show_topic&topic_id=586)** - Vídeo / Audio / Lectura / NSFW / Castellano
 * ⭐ **[Curso_vip](https://t.me/Curso_vip)** - Cursos / Libros
-* [Zinfinal](https://zinfinal.com/) - Vídeo / Audio / Lectura / Latino / 🇪🇸 Castellano / Requiere registro / [Discord](https://discord.com/invite/TyxzVb5xPA)
-* [ExVagos](https://www.exvagos.org/) - Vídeo / Audio / Lectura / 🇪🇸 Castellano
-* [Gun's Cave](https://lacuevadeguns.com/forum/index.php?action=forum) - Vídeo / Audio / Lectura / 🇪🇸 Castellano
+* [Zinfinal](https://zinfinal.com/) - Vídeo / Audio / Lectura / Latino / Castellano / Requiere registro / [Discord](https://discord.com/invite/TyxzVb5xPA)
+* [ExVagos](https://www.exvagos.org/) - Vídeo / Audio / Lectura / Castellano
+* [Gun's Cave](https://lacuevadeguns.com/forum/index.php?action=forum) - Vídeo / Audio / Lectura / Castellano
 * [latabernadelcangrejo](https://www.latabernadelcangrejo.eu/) - Vídeo / Audio / Registro
 * [SomosMovies](https://somosmovies.org/) - Películas / Series / 1080p
 * [Fiuxy2](https://fiuxy2.co/) - Vídeo / Audio / Lectura / NSFW
-* [PelisEnHD](https://pelisenhd.org/) - Películas / Series / Anime / 4K / Latino / 🇪🇸 Castellano / Subtitulado
+* [PelisEnHD](https://pelisenhd.org/) - Películas / Series / Anime / 4K / Latino / Castellano / Subtitulado
 * [LatinoMegaHD](https://www.latinomegahd.net/) - Películas / Series / 4K / 1080p / Latino / Subtitulado
 * [⁠Descargatepelis](https://descargatepelis.com/) - Películas / Series / [Telegram](https://t.me/descargatepelis_oficial)
 * [Hackstore.rs](https://hackstore2.com/) - Películas / Series / Anime / 1080p / Latino
@@ -1454,17 +1454,17 @@
 * [relampagomovies](https://relampagomovies.com/) - Películas / Series
 * [subtituladas.com](https://subtituladas.com/) - Películas / Subtitulado / 720p
 * [Bajalo Gratis](https://bajalogratis.com/) - Películas / Latino
-* [Mega DVDRip](https://peliculas-dvdrip.com/) - Películas / Series / Latino / 🇪🇸 Castellano / Subtitulado
+* [Mega DVDRip](https://peliculas-dvdrip.com/) - Películas / Series / Latino / Castellano / Subtitulado
 * [Gatonplayseries](https://gatonplayseries.com/) - Películas / Series / Latino / Anime
 * [Peliculas Google Drive](https://www.peliculasgd.net/) - Películas / Latino
 * [TodoDVDFull](https://www.tododvdfull.com/) - Películas / Latino
-* [DescargasDD](https://descargasdd.org/) - Vídeo / Audio / 🇪🇸 Castellano / Latino / Requiere lista de espera / [Telegram](https://t.me/joinchat/VAWOu0TNfOXfnauA)
+* [DescargasDD](https://descargasdd.org/) - Vídeo / Audio / Castellano / Latino / Requiere lista de espera / [Telegram](https://t.me/joinchat/VAWOu0TNfOXfnauA)
 * [Info Real](https://rentry.co/FMHYB64#info-real) - Cine argentino
 * [RetroCanal](https://retrocanal.net/) - Cine clásico / Series
 * [DivX Clásico](http://www.divxclasico.com/) - Cine clásico / Series / ED2K Links
 * [RebeldeMule](https://www.rebeldemule.org/) - Películas / Clásicos / Series / Documentales / Lectura / ED2K Links / [Telegram](https://telegram.me/rebeldemule)
 * [exploradoresp2p](https://exploradoresp2p.com/) - Películas / Clásicos / Series / Documentales / ED2K Links
-* [Shadow-Rangers](https://shadowrangers.net/) - Anime / Subtitulado / Doblado / Latino / 🇪🇸 Castellano
+* [Shadow-Rangers](https://shadowrangers.net/) - Anime / Subtitulado / Doblado / Latino / Castellano
 * [Daemon Anime](https://www.daemonanime.net/) - Anime / Subtitulado / Doblado / Latino
 * [japanpaw](https://japanpaw.com/) - Anime
 * [ivanime](https://www.ivanime.com/) - Anime / [Discord](https://discord.gg/PTbSKQbBJc)
@@ -1480,24 +1480,24 @@
 
 ## ▷ Torrents
 
-* ⭐ **[MejorTorrent](https://www46.mejortorrent.eu/)** - Películas / Series / Documentales / 🇪🇸 Castellano / [Estado](https://privtr.ee/@mejortorrent)
-* [DonTorrent](https://dontorrent.moi/), [2](https://donproxies.com/) - Películas / Series / Documentales / 🇪🇸 Castellano / [.onion](https://dontorufwmbqhnoe2wvko5ynis6axf7bqod6wkmdvxmjyek64tantlqd.onion/) / [Estado](https://privtr.ee/@dontorrent) / [Telegram](https://t.me/s/DonTorrent)
+* ⭐ **[MejorTorrent](https://www46.mejortorrent.eu/)** - Películas / Series / Documentales / Castellano / [Estado](https://privtr.ee/@mejortorrent)
+* [DonTorrent](https://dontorrent.moi/), [2](https://donproxies.com/) - Películas / Series / Documentales / Castellano / [.onion](https://dontorufwmbqhnoe2wvko5ynis6axf7bqod6wkmdvxmjyek64tantlqd.onion/) / [Estado](https://privtr.ee/@dontorrent) / [Telegram](https://t.me/s/DonTorrent)
 * [EliteTorrent](https://www.elitetorrent.com/) - Películas / Series
 * [Wolfmax4k](https://wolfmax4k.com/) - Películas / Series / 4K / 1080p
 * [CalidadTorrent](https://calidadtorrent.com/) - Películas / Series / Documentales / casti
-* [PasateaTorrent](https://pasateatorrent.org/) - Películas / Series / 🇪🇸 Castellano
+* [PasateaTorrent](https://pasateatorrent.org/) - Películas / Series / Castellano
 * [DiXvA](https://www.sinsitio.site/) - Películas / Series / Música / NSFW / [Telegram](https://t.me/+YSdB1y9VdjAzNDkx)
-* [Hacktorrent](https://hacktorrent.cc/) - Películas / Series / Anime / Latino / 🇪🇸 Castellano / Subtitulado
+* [Hacktorrent](https://hacktorrent.cc/) - Películas / Series / Anime / Latino / Castellano / Subtitulado
 * [Unionfansub](https://foro.unionfansub.com/index.php) - Anime
 * [Akiba-kei](http://akiba-team.org/) - Anime / [Discord](https://discord.com/invite/8bPmS3q)
 
 ## ▷ Streaming
 
-* ⭐ **[HDFull](https://dominioshdfull.com/)** - Películas / Series / Anime / 1080p / Requiere registro / 🇪🇸 Castellano / Latino
+* ⭐ **[HDFull](https://dominioshdfull.com/)** - Películas / Series / Anime / 1080p / Requiere registro / Castellano / Latino
 * ⭐ **[PelisForte](https://pelisforte.se/)** - Películas / Series / [Telegram](https://t.me/+AoDIyo4alws1OGMx)
 * ⭐ **[Cinubo](https://cinubo.com/)** - Películas / Series / Anime / Requiere registro / [Estado](https://enlaces.ly/) / [Telegram](https://t.me/seriesly) / [Discord](https://discord.com/invite/pmDQYHxjnA)
 * ⭐ **[AnimeAV1](https://animeav1.com/)** - Anime
-* ⭐ **[LaQuay TDT Channels](https://www.tdtchannels.com/)** - TV en directo / Radio en directo / IPTV / 🇪🇸 Castellano / [GitHub](https://github.com/LaQuay/TDTChannels)
+* ⭐ **[LaQuay TDT Channels](https://www.tdtchannels.com/)** - TV en directo / Radio en directo / IPTV / Castellano / [GitHub](https://github.com/LaQuay/TDTChannels)
 * [Zonaleros](https://www.zona-leros.com/peliculas-hd-online-lat) - Películas / Series / 1080p / Latino
 * [Solo Latino](https://sololatino.net/) - Películas / Series / Anime / 1080p / Latino
 * [⁠VyseTV](https://vysetv.cc/) - Todas las plataformas / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)

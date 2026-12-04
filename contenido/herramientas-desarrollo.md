@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/developer-tools.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🖥️ Herramientas para desarrolladores
+# Herramientas para desarrolladores
 
 > Programación, IDEs, hosting…. Traducido de [FMHY](https://fmhy.net/developer-tools).
 

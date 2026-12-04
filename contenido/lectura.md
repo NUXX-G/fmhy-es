@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/reading.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 📗 Libros / Cómics / Manga
+# Libros / Cómics / Manga
 
 > Libros, cómics, revistas y periódicos. Traducido de [FMHY](https://fmhy.net/reading).
 

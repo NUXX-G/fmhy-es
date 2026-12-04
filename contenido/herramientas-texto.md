@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/text-tools.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 📝 Herramientas de texto
+# Herramientas de texto
 
 > Editores, notas, PDF, fuentes…. Traducido de [FMHY](https://fmhy.net/text-tools).
 

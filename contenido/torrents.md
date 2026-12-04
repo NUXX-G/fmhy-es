@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/torrenting.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🌀 Torrents
+# Torrents
 
 > Clientes de torrents, webs de torrents y trackers. Traducido de [FMHY](https://fmhy.net/torrenting).
 

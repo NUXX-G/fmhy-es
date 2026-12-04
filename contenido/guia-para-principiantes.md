@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/beginners-guide.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 📚 Guía para principiantes
+# Guía para principiantes
 
 > Guía básica y preguntas frecuentes. Traducido de [FMHY](https://fmhy.net/beginners-guide).
 

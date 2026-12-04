@@ -11,12 +11,12 @@ function enLinea(md) {
 
 // Icono y color de cada subcategoría.
 const TIPOS = [
-  { re: /descarga/i, tipo: 'descargas', icono: '💾' },
-  { re: /torrent/i, tipo: 'torrents', icono: '🌀' },
-  { re: /streaming/i, tipo: 'streaming', icono: '📺' },
-  { re: /lectura|libro/i, tipo: 'lectura', icono: '📗' },
-  { re: /otras secciones/i, tipo: 'otras', icono: '🔗' },
-  { re: /.*/, tipo: 'general', icono: '📌' }
+  { re: /descarga/i, tipo: 'descargas' },
+  { re: /torrent/i, tipo: 'torrents' },
+  { re: /streaming/i, tipo: 'streaming' },
+  { re: /lectura|libro/i, tipo: 'lectura' },
+  { re: /otras secciones/i, tipo: 'otras' },
+  { re: /.*/, tipo: 'general' }
 ];
 const plano = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -45,15 +45,15 @@ function cuerpo(md) {
   return idiomas.map((idi) => {
     const idId = plano(idi.titulo) || 'general';
     const subs = idi.subs.map((s) => {
-      const { tipo, icono } = TIPOS.find((t) => t.re.test(s.titulo));
+      const { tipo } = TIPOS.find((t) => t.re.test(s.titulo));
       const n = s.items.filter((i) => i.startsWith('<li') && !i.includes('class="nota') && !i.includes('class="sub')).length;
-      return { ...s, tipo, icono, n, id: `${idId}-${plano(s.titulo)}` };
+      return { ...s, tipo, n, id: `${idId}-${plano(s.titulo)}` };
     });
     const saltos = subs.map((s) =>
-      `<a class="salto t-${s.tipo}" href="#${s.id}">${s.icono} ${enLinea(s.titulo)} <span class="n">${s.n}</span></a>`).join('');
+      `<a class="salto t-${s.tipo}" href="#${s.id}">${enLinea(s.titulo)} <span class="n">${s.n}</span></a>`).join('');
     const bloques = subs.map((s) => `
   <div class="subcat t-${s.tipo}" id="${s.id}">
-    <h3><span class="ico">${s.icono}</span>${enLinea(s.titulo)}<span class="n">${s.n}</span></h3>
+    <h3>${enLinea(s.titulo)}<span class="n">${s.n}</span></h3>
     <ul>${s.items.filter((i) => i.startsWith('<li')).join('\n')}</ul>
     ${s.items.filter((i) => !i.startsWith('<li')).join('\n')}
   </div>`).join('');
@@ -73,7 +73,7 @@ export function generarWeb(md, { fecha, repo }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>FMHY en español</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇪🇸</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23c2410c'/><text x='50' y='68' font-size='52' font-family='sans-serif' font-weight='700' fill='white' text-anchor='middle'>ES</text></svg>">
 <style>
   :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --card:#fff; --line:#e7e5e4; --accent:#c2410c; --chip:#f5f5f4; }
   @media (prefers-color-scheme: dark) {
@@ -115,7 +115,6 @@ export function generarWeb(md, { fecha, repo }) {
   .subcat { border:1px solid var(--line); border-left:5px solid var(--c); border-radius:10px; margin:14px 0 0; overflow:hidden; scroll-margin-top:90px; }
   .subcat h3 { display:flex; align-items:center; gap:10px; margin:0; padding:10px 14px; font-size:17px; background:var(--cb); color:var(--c); }
   .subcat h3 .n { margin-left:auto; }
-  .subcat .ico { font-size:20px; }
   .subcat ul { padding:2px 14px 6px; }
   .subcat > p { padding:0 14px; }
   ul { list-style:none; padding:0; margin:0; }
@@ -135,11 +134,11 @@ export function generarWeb(md, { fecha, repo }) {
 <body>
 <header>
   <div class="barra">
-    <h1>🇪🇸 FMHY en español</h1>
+    <h1>FMHY en español</h1>
     <input type="search" id="buscar" placeholder="Buscar webs, por ejemplo: torrent, anime, 4K…" autocomplete="off">
     <div class="filtros" role="group" aria-label="Filtrar por idioma">
       <button data-f="" aria-pressed="true">Todo</button>
-      <button data-f="castellano" aria-pressed="false">🇪🇸 Castellano</button>
+      <button data-f="castellano" aria-pressed="false">Castellano</button>
       <button data-f="latino" aria-pressed="false">Latino</button>
       <button data-f="subtitulado" aria-pressed="false">Subtitulado</button>
       <button data-f="top" aria-pressed="false">⭐ Recomendados</button>

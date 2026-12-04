@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/misc.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 📂 Miscelánea
+# Miscelánea
 
 > Extensiones, índices, noticias, salud, comida, ocio. Traducido de [FMHY](https://fmhy.net/misc).
 

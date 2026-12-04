@@ -1,72 +1,72 @@
 <!-- Generado automáticamente. Para añadir tus enlaces edita extras.json -->
 
-# 🇪🇸 Contenido en español
+# Contenido en español
 
 > Todas las webs con contenido en español que recoge FMHY, traducidas y ordenadas, más las que añades tú en `extras.json`.
-> Última actualización: **4 de diciembre de 2026 a las 2:39** (hora de España).
+> Última actualización: **4 de diciembre de 2026 a las 2:41** (hora de España).
 
-**Leyenda:** ⭐ recomendado por FMHY · 🇪🇸 **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos
+**Leyenda:** ⭐ recomendado por FMHY · **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos
 
-**[◄◄ Volver al índice](README.md)** · **[🌐 Ver en la web](https://nuxx-g.github.io/fmhy-es/)**
+**[◄◄ Volver al índice](README.md)** · **[Ver en la web](https://nuxx-g.github.io/fmhy-es/)**
 
 ***
 
-## 🇪🇸 Castellano
+## Castellano
 
 > Webs con contenido en castellano (doblaje o contenido de España).
 
 ### ▷ Descargas
 
-* ⭐ **[eMule](https://www.emule-project.com/home/perl/help.cgi?l=17&rm=show_topic&topic_id=586)** - Vídeo / Audio / Lectura / NSFW / 🇪🇸 Castellano
-* [Zinfinal](https://zinfinal.com/) - Vídeo / Audio / Lectura / Latino / 🇪🇸 Castellano / Requiere registro / [Discord](https://discord.com/invite/TyxzVb5xPA)
-* [ExVagos](https://www.exvagos.org/) - Vídeo / Audio / Lectura / 🇪🇸 Castellano
-* [Gun's Cave](https://lacuevadeguns.com/forum/index.php?action=forum) - Vídeo / Audio / Lectura / 🇪🇸 Castellano
-* [PelisEnHD](https://pelisenhd.org/) - Películas / Series / Anime / 4K / Latino / 🇪🇸 Castellano / Subtitulado
-* [Mega DVDRip](https://peliculas-dvdrip.com/) - Películas / Series / Latino / 🇪🇸 Castellano / Subtitulado
-* [DescargasDD](https://descargasdd.org/) - Vídeo / Audio / 🇪🇸 Castellano / Latino / Requiere lista de espera / [Telegram](https://t.me/joinchat/VAWOu0TNfOXfnauA)
-* [Shadow-Rangers](https://shadowrangers.net/) - Anime / Subtitulado / Doblado / Latino / 🇪🇸 Castellano
+* ⭐ **[eMule](https://www.emule-project.com/home/perl/help.cgi?l=17&rm=show_topic&topic_id=586)** - Vídeo / Audio / Lectura / NSFW / Castellano
+* [Zinfinal](https://zinfinal.com/) - Vídeo / Audio / Lectura / Latino / Castellano / Requiere registro / [Discord](https://discord.com/invite/TyxzVb5xPA)
+* [ExVagos](https://www.exvagos.org/) - Vídeo / Audio / Lectura / Castellano
+* [Gun's Cave](https://lacuevadeguns.com/forum/index.php?action=forum) - Vídeo / Audio / Lectura / Castellano
+* [PelisEnHD](https://pelisenhd.org/) - Películas / Series / Anime / 4K / Latino / Castellano / Subtitulado
+* [Mega DVDRip](https://peliculas-dvdrip.com/) - Películas / Series / Latino / Castellano / Subtitulado
+* [DescargasDD](https://descargasdd.org/) - Vídeo / Audio / Castellano / Latino / Requiere lista de espera / [Telegram](https://t.me/joinchat/VAWOu0TNfOXfnauA)
+* [Shadow-Rangers](https://shadowrangers.net/) - Anime / Subtitulado / Doblado / Latino / Castellano
 
 ### ▷ Torrents
 
-* ⭐ **[MejorTorrent](https://www46.mejortorrent.eu/)** - Películas / Series / Documentales / 🇪🇸 Castellano / [Estado](https://privtr.ee/@mejortorrent)
-* [DonTorrent](https://dontorrent.moi/), [2](https://donproxies.com/) - Películas / Series / Documentales / 🇪🇸 Castellano / [.onion](https://dontorufwmbqhnoe2wvko5ynis6axf7bqod6wkmdvxmjyek64tantlqd.onion/) / [Estado](https://privtr.ee/@dontorrent) / [Telegram](https://t.me/s/DonTorrent)
-* [PasateaTorrent](https://pasateatorrent.org/) - Películas / Series / 🇪🇸 Castellano
-* [Hacktorrent](https://hacktorrent.cc/) - Películas / Series / Anime / Latino / 🇪🇸 Castellano / Subtitulado
+* ⭐ **[MejorTorrent](https://www46.mejortorrent.eu/)** - Películas / Series / Documentales / Castellano / [Estado](https://privtr.ee/@mejortorrent)
+* [DonTorrent](https://dontorrent.moi/), [2](https://donproxies.com/) - Películas / Series / Documentales / Castellano / [.onion](https://dontorufwmbqhnoe2wvko5ynis6axf7bqod6wkmdvxmjyek64tantlqd.onion/) / [Estado](https://privtr.ee/@dontorrent) / [Telegram](https://t.me/s/DonTorrent)
+* [PasateaTorrent](https://pasateatorrent.org/) - Películas / Series / Castellano
+* [Hacktorrent](https://hacktorrent.cc/) - Películas / Series / Anime / Latino / Castellano / Subtitulado
 
 ### ▷ Streaming
 
-* ⭐ **[HDFull](https://dominioshdfull.com/)** - Películas / Series / Anime / 1080p / Requiere registro / 🇪🇸 Castellano / Latino
-* ⭐ **[LaQuay TDT Channels](https://www.tdtchannels.com/)** - TV en directo / Radio en directo / IPTV / 🇪🇸 Castellano / [GitHub](https://github.com/LaQuay/TDTChannels)
+* ⭐ **[HDFull](https://dominioshdfull.com/)** - Películas / Series / Anime / 1080p / Requiere registro / Castellano / Latino
+* ⭐ **[LaQuay TDT Channels](https://www.tdtchannels.com/)** - TV en directo / Radio en directo / IPTV / Castellano / [GitHub](https://github.com/LaQuay/TDTChannels)
 
-## 🌎 Latino
+## Latino
 
 > Webs con contenido en español latino (Latinoamérica).
 
 ### ▷ Descargas
 
-* [Zinfinal](https://zinfinal.com/) - Vídeo / Audio / Lectura / Latino / 🇪🇸 Castellano / Requiere registro / [Discord](https://discord.com/invite/TyxzVb5xPA)
-* [PelisEnHD](https://pelisenhd.org/) - Películas / Series / Anime / 4K / Latino / 🇪🇸 Castellano / Subtitulado
+* [Zinfinal](https://zinfinal.com/) - Vídeo / Audio / Lectura / Latino / Castellano / Requiere registro / [Discord](https://discord.com/invite/TyxzVb5xPA)
+* [PelisEnHD](https://pelisenhd.org/) - Películas / Series / Anime / 4K / Latino / Castellano / Subtitulado
 * [LatinoMegaHD](https://www.latinomegahd.net/) - Películas / Series / 4K / 1080p / Latino / Subtitulado
 * [Hackstore.rs](https://hackstore2.com/) - Películas / Series / Anime / 1080p / Latino
 * [MegaPeliculasRip](https://megapeliculasrip.me/) - Películas / Clásicos / Series / Animación / 1080p / Latino
 * [SeiresHD](https://seireshd.com/) - Películas / Series / Animación / 1080p / Latino
 * [mirandopeliculas](https://www.mirandopeliculas.com/) - Películas / Series / Latino
 * [Bajalo Gratis](https://bajalogratis.com/) - Películas / Latino
-* [Mega DVDRip](https://peliculas-dvdrip.com/) - Películas / Series / Latino / 🇪🇸 Castellano / Subtitulado
+* [Mega DVDRip](https://peliculas-dvdrip.com/) - Películas / Series / Latino / Castellano / Subtitulado
 * [Gatonplayseries](https://gatonplayseries.com/) - Películas / Series / Latino / Anime
 * [Peliculas Google Drive](https://www.peliculasgd.net/) - Películas / Latino
 * [TodoDVDFull](https://www.tododvdfull.com/) - Películas / Latino
-* [DescargasDD](https://descargasdd.org/) - Vídeo / Audio / 🇪🇸 Castellano / Latino / Requiere lista de espera / [Telegram](https://t.me/joinchat/VAWOu0TNfOXfnauA)
-* [Shadow-Rangers](https://shadowrangers.net/) - Anime / Subtitulado / Doblado / Latino / 🇪🇸 Castellano
+* [DescargasDD](https://descargasdd.org/) - Vídeo / Audio / Castellano / Latino / Requiere lista de espera / [Telegram](https://t.me/joinchat/VAWOu0TNfOXfnauA)
+* [Shadow-Rangers](https://shadowrangers.net/) - Anime / Subtitulado / Doblado / Latino / Castellano
 * [Daemon Anime](https://www.daemonanime.net/) - Anime / Subtitulado / Doblado / Latino
 
 ### ▷ Torrents
 
-* [Hacktorrent](https://hacktorrent.cc/) - Películas / Series / Anime / Latino / 🇪🇸 Castellano / Subtitulado
+* [Hacktorrent](https://hacktorrent.cc/) - Películas / Series / Anime / Latino / Castellano / Subtitulado
 
 ### ▷ Streaming
 
-* ⭐ **[HDFull](https://dominioshdfull.com/)** - Películas / Series / Anime / 1080p / Requiere registro / 🇪🇸 Castellano / Latino
+* ⭐ **[HDFull](https://dominioshdfull.com/)** - Películas / Series / Anime / 1080p / Requiere registro / Castellano / Latino
 * [Zonaleros](https://www.zona-leros.com/peliculas-hd-online-lat) - Películas / Series / 1080p / Latino
 * [Solo Latino](https://sololatino.net/) - Películas / Series / Anime / 1080p / Latino
 * [PelisPedia](https://pelispedia.mov/) - Películas / Series / Latino
@@ -76,7 +76,7 @@
 * [LatinLucha](https://latinlucha.es/) - wwe / Repeticiones de MMA / Latino
 * [EventosHQ](https://www.eventoshq.me/) - wwe / Repeticiones de MMA / Latino
 
-## 🌐 Español general
+## Español general
 
 > Webs en español que no indican variante: herramientas, diccionarios, anime, subtítulos, etc.
 

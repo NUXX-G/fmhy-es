@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/system-tools.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 💻 Herramientas del sistema
+# Herramientas del sistema
 
 > Windows, personalización, mantenimiento…. Traducido de [FMHY](https://fmhy.net/system-tools).
 

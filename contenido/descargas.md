@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/downloading.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 💾 Descargas
+# Descargas
 
 > Webs de descargas, software y directorios abiertos. Traducido de [FMHY](https://fmhy.net/downloading).
 

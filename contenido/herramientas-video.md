@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/video-tools.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🎞️ Herramientas de vídeo
+# Herramientas de vídeo
 
 > Reproductores, edición, subtítulos…. Traducido de [FMHY](https://fmhy.net/video-tools).
 

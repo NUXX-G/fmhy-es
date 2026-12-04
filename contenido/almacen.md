@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/storage.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🗄️ Almacén
+# Almacén
 
 > Secciones extra que no caben en el resto. Traducido de [FMHY](https://fmhy.net/storage).
 

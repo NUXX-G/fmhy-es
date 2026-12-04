@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/linux-macos.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🐧 Linux / macOS
+# Linux / macOS
 
 > Apps, webs de software y juegos. Traducido de [FMHY](https://fmhy.net/linux-macos).
 

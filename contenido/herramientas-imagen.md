@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/image-tools.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 📷 Herramientas de imagen
+# Herramientas de imagen
 
 > Edición, generación y descarga de imágenes. Traducido de [FMHY](https://fmhy.net/image-tools).
 

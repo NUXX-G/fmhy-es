@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/privacy.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 📛 Bloqueo de anuncios / Privacidad
+# Bloqueo de anuncios / Privacidad
 
 > Bloqueadores de anuncios, privacidad, VPN, proxies, antivirus. Traducido de [FMHY](https://fmhy.net/privacy).
 

@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/educational.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🧠 Educación
+# Educación
 
 > Cursos, documentales y recursos para aprender. Traducido de [FMHY](https://fmhy.net/educational).
 

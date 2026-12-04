@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/ai.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🤖 Inteligencia artificial
+# Inteligencia artificial
 
 > Chatbots, generadores de texto e imágenes, herramientas de IA. Traducido de [FMHY](https://fmhy.net/ai).
 

@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/file-tools.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🗃️ Herramientas de archivos
+# Herramientas de archivos
 
 > Gestores de descargas, alojamiento y conversión de archivos. Traducido de [FMHY](https://fmhy.net/file-tools).
 

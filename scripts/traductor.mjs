@@ -103,7 +103,7 @@ export class Traductor {
       try {
         resultado = await this.#pedir(lote.join('\n'));
       } catch (e) {
-        log(`⚠️  Traducción automática detenida (${e.message}). Lo que falta queda en inglés y se reintentará mañana.`);
+        log(`AVISO: Traducción automática detenida (${e.message}). Lo que falta queda en inglés y se reintentará mañana.`);
         break;
       }
       let partes = resultado.split('\n');

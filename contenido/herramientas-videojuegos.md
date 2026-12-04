@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/gaming-tools.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 👾 Herramientas para videojuegos
+# Herramientas para videojuegos
 
 > Lanzadores, mods, multijugador…. Traducido de [FMHY](https://fmhy.net/gaming-tools).
 

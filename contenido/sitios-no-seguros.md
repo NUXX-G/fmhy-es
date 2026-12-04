@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/unsafe.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# ⚠️ Sitios no seguros
+# Sitios no seguros
 
 > Webs y programas que conviene evitar. Traducido de [FMHY](https://fmhy.net/unsafe).
 

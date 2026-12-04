@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/gaming.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🎮 Videojuegos / Emulación
+# Videojuegos / Emulación
 
 > Descargar juegos, ROMs y emuladores. Traducido de [FMHY](https://fmhy.net/gaming).
 

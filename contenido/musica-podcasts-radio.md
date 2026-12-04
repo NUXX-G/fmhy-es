@@ -1,6 +1,6 @@
 <!-- Generado automáticamente desde FMHY (docs/audio.md). No lo edites a mano: se sobrescribe cada día. -->
 
-# 🎵 Música / Podcasts / Radio
+# Música / Podcasts / Radio
 
 > Escuchar online, descargar y torrents de audio. Traducido de [FMHY](https://fmhy.net/audio).
 
