@@ -707,7 +707,7 @@
 ## ▷ CSS
 
 * 🌐 **[Awesome CSS](https://github.com/awesome-css-group/awesome-css)** - Recursos CSS
-* 🌐 **[Awesome CSS Frameworks](https://github.com/troxler/awesome-css-frameworks)** - Índice de marcos CSS
+* 🌐 **[Awesome CSS Frameworks](https://frontaid.ch/web/ui/libraries.html)** - Índice de marcos CSS / [GitHub](https://github.com/troxler/awesome-css-frameworks)
 * 🌐 **[Classless CSS](https://github.com/dbohdan/classless-css)** - Temas y marcos CSS sin clases
 * 🌐 **[Awesome TailwindCSS](https://github.com/aniftyco/awesome-tailwindcss)** - Recursos CSS de viento de cola
 * ↪️ **[Herramientas de marco CSS](almacen.md)**
@@ -1047,7 +1047,7 @@
 * [OpenPanel](https://openpanel.com/) / [GitHub](https://github.com/stefanpejcic/openpanel) o [Moonlight](https://moonlightpanel.xyz/) / [GitHub](https://github.com/Moonlight-Panel/Moonlight) - Paneles de alojamiento web
 * [24x7](https://www.site24x7.com/tools.html) - Varias herramientas de alojamiento
 * [Uptime Kuma](https://uptime.kuma.pet/) / [GitHub](https://github.com/louislam/uptime-kuma), [Checkmate](https://checkmate.so/) / [GitHub](https://github.com/bluewave-labs/Checkmate), [⁠Gatus](https://gatus.io/) / [GitHub](https://github.com/TwiN/gatus) o [UptimeRobot](https://uptimerobot.com/) - Monitores de tiempo de actividad
-* [Kener](https://kener.ing/) / [GitHub](https://github.com/rajnandan1/kener) o [cState](https://cstate.uncascade.com/) / [GitHub](https://github.com/cstate/cstate) - Páginas de estado autohospedadas
+* [Kener](https://kener.ing/) / [GitHub](https://github.com/rajnandan1/kener), [⁠Cachet](https://cachethq.io/) / [GitHub](https://github.com/cachethq/cachet) o [cState](https://cstate.uncascade.com/) / [GitHub](https://github.com/cstate/cstate) - Páginas de estado autohospedadas
 * [redirect.name](https://redirect.name/) - Reenvío de URL / [GitHub](https://github.com/frolic/redirect.name)
 * [iana](https://www.iana.org/), [arin](https://www.arin.net/), [lacnic](https://www.lacnic.net/), [afrinic](https://www.afrinic.net/) o [apnic](https://www.apnic.net/) - Sitios de registro de Internet
 * [AtSameIP](https://intercode.info/webtools/atsameip/) - Encuentre sitios web en la misma IP

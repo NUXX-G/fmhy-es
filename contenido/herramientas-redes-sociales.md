@@ -364,7 +364,7 @@
 ## ▷ Reproductores / Frontends
 
 * ↪️ **[Android](android-ios.md#-apps-de-youtube-para-android)** / **[iOS](android-ios.md#-apps-de-youtube-para-ios)** - Apps móviles de YouTube
-* ⭐ **[FreeTube](https://freetubeapp.io/)** / [GitHub](https://github.com/FreeTubeApp/FreeTube), [⁠OpenTubeX](https://opentubex.org/) / [GitHub](https://github.com/OpenTubeX/OpenTubeX) o [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Apps de escritorio de YouTube 
+* ⭐ **[⁠OpenTubeX](https://opentubex.org/)** / [GitHub](https://github.com/OpenTubeX/OpenTubeX), **[FreeTube](https://freetubeapp.io/)** / [GitHub](https://github.com/FreeTubeApp/FreeTube) o [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Apps de escritorio de YouTube 
 * ⭐ **[Invidious](https://invidious.io/)** o [Materialious](https://materialio.us/) - Frontend de YouTube / [Instancias](https://api.invidious.io/), [2](https://redirect.invidious.io/) / [TUI](https://github.com/darkhz/invidtui) / [GitHub](https://github.com/iv-org/invidious/)
 * ⭐ **[GrayJay](https://grayjay.app/)** - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
 * [YouT-ube](https://www.yout-ube.com/) o [MUI Tube](https://muitube.com/) - Utiliza el reproductor de ventana completa de YouTube / Omitir el retraso de uBO
@@ -604,6 +604,7 @@
 * 🌐 **[⁠ATStore](https://atstore.fyi/)** - Apps web basadas en protocolo AT
 * ⭐ **[Bluesky](https://bsky.app/)** - Alternativa federada de Twitter
 * [⁠WitchSky](https://witchsky.app/) - Interfaz de Bluesky
+* [BskyViewer](https://bskyviewer.app/) - ⁠Visor Bluesky
 * [Follower Bridge](https://www.sky-follower-bridge.dev/) - Importar seguidores desde Twitter/X / [GitHub](https://github.com/kawamataryo/sky-follower-bridge)
 * [Twitter/X Import](https://tangled.org/marcomaroni.it/twitter-to-bluesky) - Importar tweets desde Twitter/X
 * [Tuisky](https://github.com/sugyan/tuisky) - Cliente TUI

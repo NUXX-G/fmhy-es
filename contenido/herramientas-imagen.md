@@ -535,9 +535,9 @@
 
 # ► Modelos 3D
 
-* ⭐ **[Thingiverse](https://www.thingiverse.com/)** - Compartir / Descargar Modelos 3D
+* ⭐ **[Thingiverse](https://www.thingiverse.com/)** o [Open3DLab](https://open3dlab.com/) - Compartir / Descargar Modelos 3D
 * ⭐ **[Printables](https://www.printables.com/)** - Encuentre modelos 3D prácticos listos para imprimir
-* [PolyHaven](https://polyhaven.com/), [CadNav](https://www.cadnav.com/), [Open3dModel](https://open3dmodel.com/), [Archibase](https://archibase.co/), [Sketchfab](https://sketchfab.com/), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail), [3DArchive](https://t.me/ArchiveStl), [⁠3D Jungle](https://3djungle.net/), [All STL](https://t.me/allstll), [cgtrader](https://www.cgtrader.com/free-3d-models) o [3dsky](https://3dsky.org/) - Descargar Modelos 3D
+* [PolyHaven](https://polyhaven.com/), [CadNav](https://www.cadnav.com/), [Open3dModel](https://open3dmodel.com/), [Archibase](https://archibase.co/), [Sketchfab](https://sketchfab.com/) / [GLB / FBX Export](https://greasyfork.org/scripts/600578), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail), [3DArchive](https://t.me/ArchiveStl), [⁠3D Jungle](https://3djungle.net/), [All STL](https://t.me/allstll), [cgtrader](https://www.cgtrader.com/free-3d-models) o [3dsky](https://3dsky.org/) - Descargar Modelos 3D
 * [Cults](https://cults3d.com/), [Thangs](https://thangs.com/), [MakerWorld](https://makerworld.com/) o [Pinshape](https://pinshape.com/) - Modelos 3D imprimibles / Requiere registro
 * [⁠3DSearch](https://3dsearch.net/) / [Discord](https://discord.gg/BEYvDKEGkT), [⁠PrintWhat](https://printwhat.app/), [⁠3D Assets](https://3dassets.one/) o [STLFinder](https://www.stlfinder.com/) - Búsqueda de modelos 3D en varios sitios
 * [3D Warehouse](https://3dwarehouse.sketchup.com/) - Modelos 3D compatibles con SketchUp / Requiere registro

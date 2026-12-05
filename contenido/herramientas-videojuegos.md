@@ -25,6 +25,7 @@
 * ⭐ **[Moonlight](https://moonlight-stream.org/)** - Cliente de escritorio remoto para juegos / [Discord](https://discord.com/invite/CGg5JxN) / [GitHub](https://github.com/moonlight-stream)
 * [⁠Greenlight](https://github.com/unknownskl/greenlight) - Cliente xCloud mejorado / Juegos en la nube de Xbox
 * [⁠Better xCloud](https://better-xcloud.github.io/) - Agregar funciones a xCloud / [X](https://x.com/redphx) / [Telegram](https://t.me/betterxcloud) / [GitHub](https://github.com/redphx/better-xcloud)
+* [⁠PrintedWaste](https://printedwaste.com/gfn) - Rastreador de tiempo de cola GeForce NOW
 * [Ghost Hunter Pro](https://github.com/MarchTheDev/GhostHunterPro) - Elimina los archivos sobrantes del juego
 * [⁠Arcade Database](https://zenius-i-vanisher.com/v5.2/arcades.php) - Mapa del juego Arcade + Base de datos
 * [⁠Lets Play Index](https://www.letsplayindex.com/) - Índice de Lets Plays / obras largas

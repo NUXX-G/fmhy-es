@@ -24,8 +24,8 @@
 * ⭐ **[DeepSeek](https://chat.deepseek.com/)** - DeepSeek V4.1 Flash 1017 / Registro / [Subreddit](https://www.reddit.com/r/DeepSeek/) / [Discord](https://discord.com/invite/Tc7c45Zzu5) / [GitHub](https://github.com/deepseek-ai)
 * ⭐ **[Qwen Studio](https://chat.qwen.ai/)** - Qwen4 máximo / Qwen3.8-Max / Agente / Registro / [Subreddit](https://www.reddit.com/r/Qwen_AI/) / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)
 * ⭐ **[Tencent AI Studio](https://aistudio.tencent.ai/)** - hy4 / Ilimitado / Registro
-* ⭐ **[⁠Z.ai](https://chat.z.ai/)** - Flash GLM 5.3 / Agente / Diapositivas / Registro / [Discord](https://discord.gg/QR7SARHRxK) / [GitHub](https://github.com/zai-org)
 * ⭐ **[⁠Ask Brave](https://search.brave.com/ask)** - valiente león
+* [⁠Z.ai](https://chat.z.ai/) - Flash GLM 5.3 / Agente / Diapositivas / Registro / [Discord](https://discord.gg/QR7SARHRxK) / [GitHub](https://github.com/zai-org)
 * [Meta AI](https://www.meta.ai/) - Musa chispa 1.3 / Muse Glimmer 30B / Puede requerir registro / Ilimitado
 * [ChatGPT](https://chatgpt.com/) - GPT-5.6 Luna / [Ilimitado](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq#how-do-rate-limits-work-on-the-free-tier) / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [r/OpenAI](https://www.reddit.com/r/OpenAI/) / [r/ChatGPT](https://www.reddit.com/r/ChatGPT/) / [Discord](https://discord.com/invite/openai)
 * [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Kimi K2.6 / Diapositivas / Se requiere inicio de sesión de Google o número de teléfono / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)
@@ -34,7 +34,7 @@
 * [MiniMax AI](https://agent.minimax.io/) - Flash MiniMax M3.1 / Agente / Registro / [GitHub](https://github.com/MiniMax-AI/)
 * [Grok](https://grok.com/) - Grok 4.5 / Agente / Basado en el tráfico / [Rate Display](https://greasyfork.org/en/scripts/558017), [2](https://chromewebstore.google.com/detail/grok-rate-limit-display/fcoijmefliggikpeofhojmkpoooocifk) / [Subreddit](https://www.reddit.com/r/grok/) / [Discord](https://discord.com/invite/kqCc86jM55)
 * [⁠Chat Motif](https://chat.motiftech.io/chat) - Motivo 3 / Ilimitado
-* [Microsoft Copilot](https://copilot.microsoft.com) - Registro / [Límites](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas)
+* [Microsoft Copilot](https://copilot.microsoft.com) - AMI / Registro / [Límites](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas)
 * [Mistral](https://chat.mistral.ai) o [Mistral Studio](https://console.mistral.ai/home) - Mistral Medio 3.5 / [Subreddit](https://www.reddit.com/r/MistralAI/) / [Discord](https://discord.gg/mistralai)
 * [⁠StepFun](https://studio.stepfun.ai/) - Paso 5 / Ilimitado
 * [Claude](https://claude.ai/) - Soneto de Claudio 5.5 / Claude Haiku 5.5 / Requiere registro + A veces número de teléfono / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Recursos](https://awesomeclaude.ai/) / [Aprendizaje](https://github.com/ComposioHQ/awesome-claude-skills), [2](https://github.com/BehiSecc/awesome-claude-skills) / [Usage Tracker](https://github.com/lugia19/Claude-Usage-Extension) / [Subreddit](https://www.reddit.com/r/ClaudeAI/) / [Discord](https://discord.com/invite/6PPFFzqPDZ)
@@ -115,7 +115,7 @@
 
 * 🌐 **[Awesome Local LLM](https://github.com/rafska/awesome-local-llm/)** - Plataformas LLM locales / Recursos
 * ⭐ **[llama.cpp](https://llama.app/)** - LLM autohospedados basados ​​en transformadores / [GitHub](https://github.com/ggml-org/llama.cpp)
-* ⭐ **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** - llama.cpp con API + GUI / [ROCm](https://github.com/YellowRoseCx/koboldcpp-rocm) / [Colab](https://colab.research.google.com/github/LostRuins/koboldcpp/blob/concedo/colab.ipynb)
+* ⭐ **[KoboldCpp](https://koboldcpp.net/)** - llama.cpp con API + GUI / [ROCm](https://github.com/YellowRoseCx/koboldcpp-rocm) / [Colab](https://colab.research.google.com/github/LostRuins/koboldcpp/blob/concedo/colab.ipynb) / [GitHub](https://github.com/LostRuins/koboldcpp)
 * ⭐ **[⁠Unsloth](https://unsloth.ai/)** - Autoalojado / [Notebooks](https://github.com/unslothai/notebooks) / [Guía](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide) / [GitHub](https://github.com/unslothai/unsloth)
 * ⭐ **[Sonar](https://sonar.dphn.ai/)** - Ofrezca LLM a escala con las API de Kobold y OpenAI / [Colab](https://colab.research.google.com/github/AlpinDale/misc-scripts/blob/main/Aphrodite.ipynb) / [GitHub](https://github.com/dphnAI/sonar)
 * [Leon](https://getleon.ai/) - Autoalojado / [Discord](https://discord.gg/MNQqqKg) / [GitHub](https://github.com/leon-ai/leon)

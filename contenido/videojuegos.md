@@ -790,7 +790,6 @@
 * [⁠GamePuma](https://gamepuma.com/) - Agregador de juegos de navegador
 * [RoundGames](https://www.roundgames.com/) - Agregador de juegos de navegador
 * [⁠Agame](https://www.agame.com/), [2](https://games.co.uk/), [3](https://www.gamesgames.com/) - Agregador de juegos de navegador
-* [Flash by Night](http://www.flashbynight.com/) - Agregador de juegos de navegador
 * [FlashLegacy](https://www.flashlegacy.com/) - Agregador de juegos de navegador
 * [⁠Web Design Museum](https://www.webdesignmuseum.org/flash-games) - Agregador de juegos de navegador
 * [iogames.space](https://iogames.space/) - Agregador de juegos de navegador

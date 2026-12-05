@@ -167,12 +167,12 @@
 * [HydraHD](https://hydrahd.gd/), [2](https://hydrahd.com/) - 13 fuentes / [Estado](https://hydrahd.info/) / [Telegram](https://t.me/HDHYDRAHD)
 * [HDToday](https://hdtoday.com.tr/) - 38 fuentes / Sin pop-ups ni redirecciones
 * [Cineshine](https://cineshine.org/) - 38 fuentes / Sin pop-ups ni redirecciones
+* [Heartive](https://heartivewatch.pages.dev/) - 12 fuentes / Sin pop-ups ni redirecciones
 * [VylaTube](https://yt.vyla.cc/) - 66 fuentes / Sin pop-ups ni redirecciones
 * [CineWave](https://watch.cinewave.qzz.io/) - 22 fuentes
 * [Aloso](https://aloso.vercel.app/) - 46 fuentes / Sin pop-ups ni redirecciones
 * [Comvie](https://comvie.lol/) - 39 fuentes / Sin pop-ups ni redirecciones / [Discord](https://discord.gg/3jbb3fXJWj)
 * [Youflex](https://youflex.top/) - 30 fuentes / Sin pop-ups ni redirecciones
-* [Heartive](https://heartivewatch.pages.dev/) - 12 fuentes / Sin pop-ups ni redirecciones
 * [Flyflix](https://flyflix.app/) - 23 fuentes / Sin pop-ups ni redirecciones / [Discord](https://discord.gg/sssvheMsVT)
 * [WatchSeries](https://watchseries.bar/), [2](https://watchseries.show/) - 8 fuentes / Ad-Toggle / [Espejos](https://watchseries.domains/)
 * [Flixvo](https://flixvo.pro/), [2](https://flixvo.fun/) - 30 fuentes / Sin pop-ups ni redirecciones
@@ -313,7 +313,7 @@
 * 🌟 **[animepahe](https://animepahe.pw/)** - Submarino duro / Doblado / Algo de NSFW / [Mejoras](https://update.greasyfork.org/scripts/520048/AnimePahe%20Improvements.user.js) / [Descargador](https://github.com/KevCui/animepahe-dl)
 * 🌟 **[KotoPlay](https://kotoplay.to/)** o [Anisuge](https://animesuge.cz/) - Subtitulado / Doblado / Siguiente automático / [Backups](https://anikoto.site/), [2](https://animesuge.bid/) / [Subreddit](https://www.reddit.com/r/animekoto/) / [Telegram](https://t.me/animesugetv) / [Discord](https://discord.gg/dWGYBYjs9)
 * 🌟 **[Re:ANIME](https://reanime.cz/)**, [2](https://reanime.wtf/) o [AniDream](https://anidream.to/) - Subtitulado / Doblado / Siguiente automático / [Índice](https://reindex.to/) / [Estado](https://restatus.me/) / [Discord](https://discord.gg/SMNYA4Q6vD)
-* 🌟 **[Miruro](https://miruro.cx)** o [AniVault](https://anivault.tv/) - Submarinos duros / Subs blandos / Doblado / Siguiente automático / [Estado](https://status.miruro.com/) / [Subreddit](https://www.reddit.com/r/miruro/) / [Discord](https://discord.com/invite/kuon)
+* 🌟 **[Miruro](https://miruro.cx)** o [AniVault](https://anivault.moe/) - Submarinos duros / Subs blandos / Doblado / Siguiente automático / [Estado](https://status.miruro.com/) / [Subreddit](https://www.reddit.com/r/miruro/) / [Discord](https://discord.com/invite/kuon)
 * ⭐ **[⁠Gotaku](https://gotaku.to/)**, [2](https://gotaku.ch), [3](https://gotaku.li) - Subtitulado / Doblado / Siguiente automático / [Espejos](https://igotaku.to/)
 * ⭐ **[MKissa](https://mkissa.to/)** o [All Manga](https://allmanga.to/) - Subtitulado / Doblado / [Discord](https://discord.com/invite/6nce6cyJyM)
 * ⭐ **[Ani.pm](https://anipm.pk/)**, [2](https://ani.nz/), [3](https://ani.vg/), [4](https://anipm.tv/), [5](https://ani.pm/) - Subtitulado / Doblado / [Estado](https://anipm.tv/) / [Discord](https://discord.com/invite/anipm)
@@ -334,12 +334,13 @@
 * [⁠animeY](https://animey.to/) - Subtitulado / Doblado / Siguiente automático
 * [Aniwave](https://aniwaves.tv/), [2](https://hianimes.ru/) o [123anime](https://123animehub.cc/) - Subtitulado / Doblado / Siguiente automático
 * [AniZone](https://anizone.to/) - Subtitulado
+* [⁠HinataTV](https://hinatatv.site/) - Subtitulado / Siguiente automático
+* [⁠bAnime](https://banime.top/) - Subtitulado / Doblado / Siguiente automático / [Estado](https://status.banime.top/) / [Discord](https://discord.gg/tJqRjg5WzH)
 * [⁠Lunar](https://lunarx.to/) - Subtitulado / Doblado / [Telegram](https://t.me/lunarcommunity)
 * [AniSnatch](https://anisnatch.cz/), [2](https://anisnatch.site/) - Subtitulado / Doblado / [Telegram](https://t.me/anisnatch) / [Discord](https://discord.com/invite/3zrNYqeT4e)
 * [AnimeStream](https://anime.uniquestream.net/) - Subtitulado
 * [⁠AniGato](https://anigato.lol/) - Subtitulado / Doblado / Siguiente automático
 * [⁠Anikage](https://anikage.cc/) - Subtitulado / Doblado
-* [⁠bAnime](https://banime.top/) - Subtitulado / Doblado / Siguiente automático / [Estado](https://status.banime.top/) / [Discord](https://discord.gg/tJqRjg5WzH)
 * [⁠YumeZone](https://yumezone.live/) - Submarinos duros / Subs blandos / Doblado / Siguiente automático / [Discord](https://discord.gg/VPNSMcG6jM)
 * [⁠AniChan](https://anichan.to/) - Subtitulado / Doblado
 * [⁠AnimoTVSlash](https://animotvslash.org/) - Subtitulado / Doblado / Siguiente automático
@@ -563,12 +564,12 @@
 * [BINTV](https://www.bintv.app) / [Discord](https://discord.com/invite/fp3EQjFAJQ)
 * [Strumyk](https://strumyk.pk/) o [Strims24](https://strims24.st/)/[Estado](https://strumyk.domains/)
 * [Cinevid](https://cinevid.sbs/events) / [Estado](https://cinevid.link/)
+* [Reedstreams](https://reedstreams.pk/), [2](https://reedstreams.st/) - Agregador de transmisiones / [Espejos](https://reedstreams.link/)
 * [RoxieStreams](https://roxiestreams.su/), [2](https://roxiestreams.info/), [3](https://roxiestreams.biz/) / [Estado](https://roxiestreams.cc/)
 * [⁠Futbol-X](https://www.futbol-x.xyz/), [2](https://www.futbol-x.top/) - Eventos en directo / [Espejos](https://mirrors.futx.fs.kg/) / [Discord](https://discord.gg/awqDT7c7z4)
 * [NTV](https://ntv.cx/), [2](https://ntvs.cx/) / [Discord](https://discord.gg/uY3ud5gcpW)
 * [LiveTV](https://livetv.sx/enx/)
 * [⁠ScoreZone TV](https://scorezonetv.cv/)
-* [Reedstreams](https://reedstreams.pk/), [2](https://reedstreams.st/) - Agregador de transmisiones / [Espejos](https://reedstreams.link/)
 * [StreamEast](https://streameast.ga/), [2](https://streameast.ph/), [3](https://www.streameast.cf/), [4](https://www.streameast.ch/), [5](https://v2.streameast.ga/), [6](https://www.streameast.fi/) / [Estado](https://status.streamea.st/) / [Espejos](https://v5.gostreameast.link/) / [Telegram](https://t.me/streameastmirror)
 * [DaddyLiveHD](https://daddylive.mov/), [2](https://daddylive.app/), [3](https://daddylive.li/) / [Espejos](https://rentry.co/daddylivehd) / [Telegram](https://t.me/addlist/khVpZrgJToIxNTJl) / [Discord](https://discord.gg/qc4jksxk7a)
 * [Sportsurge](https://v2.sportsurge.net/)
@@ -928,12 +929,11 @@
 * ⭐ **[ExT](https://ext.to/)**, [2](https://search.extto.com/) / [Proxy](https://extranet.torrentbay.st/)
 * ⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) o [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - Películas / Series / Anime / [Estado](https://rentry.co/rivestream)
 * ⭐ **[EZTV](https://eztvx.to/)** - Series / Anime
-* [Video Torrent CSE](https://cse.google.com/cse?cx=006516753008110874046:gaoebxgop7j) o [1Tube](https://www.1tube.org/torrent) - Búsqueda en varias webs
+* [Heartive](https://heartivewatch.pages.dev/) - Películas / Series / Anime
 * [⁠DVDeez](https://dvdeez.top/) - DVD + Bluray ISO
 * [Youplex Torrents](https://youplex.cc/) - Películas / Series / Anime / 4K
 * [TPB Movies](https://thepiratebay.org/search.php?q=top100:200) - Películas / Series / 4K / **Evitar software / Juegos**
 * [LimeTorrents](https://www.limetorrents.fun/) - Películas / Series
-* [Heartive](https://heartivewatch.pages.dev/) - Películas / Series / Anime
 * [CinemaCity](https://cinemacity.cc/) - Películas / Series / Anime / [Telegram](https://t.me/CinemaCity_rip)
 * [⁠Kontrast](https://kontrast.top/) - Películas / Series
 * [TorrentSurf](https://torrentsurf.to/) - Películas / Series
@@ -944,6 +944,7 @@
 * [JapaneseTorrents](https://japanesetorrents.wordpress.com/) - Dramas asiáticos
 * [IMDb Link em All](https://greasyfork.org/en/scripts/17154-imdb-link-em-all) o [IMDb-Scout-Mod](https://github.com/Purfview/IMDb-Scout-Mod) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/partitioned-cookies.md) - Resultados del sitio de torrents en IMDb
 * [srrextra](https://github.com/srrDB/srrextra) - Seguimiento de lanzamiento de escenas en IMDb
+* [Video Torrent CSE](https://cse.google.com/cse?cx=006516753008110874046:gaoebxgop7j) o [1Tube](https://www.1tube.org/torrent) - Búsqueda en varias webs
 
 ***
 

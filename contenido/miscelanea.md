@@ -699,8 +699,8 @@
 ## ▷ Agregadores
 
 * ↪️ **[Lectores RSS](herramientas-internet.md#-lectores-rss)**
+* ⭐ **[Kagi News](https://news.kagi.com/)** - Agregador / Resúmenes / [GitHub](https://github.com/kagisearch/kite-public)
 * [QotNews](https://news.t0.vc/) - Noticias de piratas informáticos / Reddit / langostas / tildes
-* [Kagi News](https://news.kagi.com/) - Agregador / Resúmenes / [GitHub](https://github.com/kagisearch/kite-public)
 * [NewsMinimalist](https://www.newsminimalist.com/) - Agregador / Resúmenes
 * [⁠Particle](https://particle.news/) - Agregador / Resúmenes
 * [Spike News](https://readspike.com/), [2](https://spike.news/)
@@ -1917,6 +1917,7 @@
 * ⭐ **[Library of Babel](https://libraryofbabel.info/)** - Cada libro del pasado, presente y futuro
 * [OpenChaos.dev](https://www.openchaos.dev/) - Proyecto de código abierto en evolución gobernado por votos de la comunidad
 * [Grant Kot](https://grantkot.com/) - Juguetes / Juegos
+* [Flash by Night](http://www.flashbynight.com/) - Juguetes / Juegos
 * [R74n](https://r74n.com/) - Juguetes / Juegos
 * [Oimo](https://oimo.io/works) - Juguetes / Juegos
 * [AIDN](https://aidn.jp/) - Juguetes / Juegos

@@ -488,7 +488,7 @@
 * ⭐ **[Mail.tm](https://mail.tm/)** - Para siempre / 7 días / 1 dominio
 * ⭐ **[temp-mail.org](https://temp-mail.org/)** - Para siempre / 2 horas / N/A / [Telegram Bot](https://t.me/TempMail_org_bot)
 * ⭐ **[temp-mail.io](https://temp-mail.io/)** - 1 día / 1 día / 12 dominios
-* [EduMail](https://edumailfree.com/), [Zenvex](https://zenvex.dev/) / [2](https://tempsmail.org/free-edu-mail) / [3](https://www.emailgenerator.org/) / [4](https://edumail.su/) / [5](https://run2mail.com/), [mtempmail](https://mtempmail.com/), [⁠Freetempmail](https://freetempmail.com/), [VanishInbox](https://vanishinbox.com/temp-edu-email), [⁠InstantEduMail](https://instantedumail.com/) o [etempmail](https://eTempMail.com/) - .Edu (pl) Direcciones
+* [EduMail](https://edumailfree.com/), [Zenvex](https://zenvex.dev/) / [2](https://tempsmail.org/free-edu-mail) / [3](https://www.emailgenerator.org/) / [4](https://edumail.su/) / [5](https://run2mail.com/), [mtempmail](https://mtempmail.com/), [⁠Freetempmail](https://freetempmail.com/), [VanishInbox](https://vanishinbox.com/temp-edu-email), [⁠InstantEduMail](https://instantedumail.com/), [temp.tf](https://temp.tf/) o [etempmail](https://eTempMail.com/) - .Edu (pl) Direcciones
 * [Guerrilla Mail](https://www.guerrillamail.com/) - Para siempre / 1 hora / 11 dominios / [SharkLasers](https://www.sharklasers.com/)
 * [Bloody Vikings!](https://addons.mozilla.org/en-US/firefox/addon/bloody-vikings/) - Extensión de correo electrónico temporal
 * [Tmail.io](https://tmail.io/) - Gmail / Para siempre / 1 día / 4 dominios
@@ -501,6 +501,7 @@
 * [22.Do](https://22.do/) - Gmail / 1 día / 1 día / 3 dominios
 * [MailTicking](https://www.mailticking.com/) - Gmail / 2 dominios
 * [TempmailHub](https://tempmailhub.org/) - Gmail / 30 minutos / 1 dominio
+* [⁠temp.tf](https://temp.tf/) - 3 dominios / Gmail / perspectiva / hotmail
 * [⁠Ghost Inbox (Gmail)](https://ghostinbox.net/) - Gmail / 1 día / 1 día / 10 dominios
 * [YOPmail](https://yopmail.com/email-generator) - Para siempre / 8 dias / Más de 100 dominios
 * [TempMail Cloud](https://tempmail.cloud/) - Para siempre / Para siempre (con cuenta) / 21 dominios

@@ -777,6 +777,7 @@
 * [If It Were My Home](https://www.ifitweremyhome.com/), [GlobalEdge](https://globaledge.msu.edu/) o [MyLifeElsewhere](https://www.mylifeelsewhere.com/) - Comparaciones de datos de países
 * [⁠CityPopulation](https://citypopulation.de/) - Ubicación / Datos de población
 * [City Data](https://www.city-data.com/) - Datos de ciudades de EE. UU.
+* [⁠Glottolog](https://glottolog.org/) - Catálogo global de idiomas, coordenadas de mapas y más
 * [⁠Pantheon](https://pantheon.world/) - Base de datos de figuras históricas + Trivia
 * [Rulers.org](https://rulers.org/), [⁠World Statesmen](https://www.worldstatesmen.org/) o [EveryPolitician](https://everypolitician.org/) / [GitHub](https://github.com/opensanctions/everypolitician.org) - Bases de datos de jefes de estado y de gobierno del mundo
 * [OpenSanctions](https://www.opensanctions.org/) - Base de datos de sanciones gubernamentales / [GitHub](https://github.com/opensanctions/opensanctions)
@@ -963,6 +964,7 @@
 * [Learning Music](https://learningmusic.ableton.com/) o [Musicca](https://www.musicca.com/) - Lecciones de creación musical
 * [Midiano](https://midiano.com/) / [Discord](https://discord.com/invite/SfFdbunEm2), [Piano Trainer](https://midi-piano-trainer.netlify.app/) / [GitHub](https://github.com/Floopdible/piano_trainer), [ZaneH Piano Trainer](https://zaneh.itch.io/piano-trainer) / [GitHub](https://github.com/ZaneH/piano-trainer), [Chord Nebula](https://chords.yottanami.com/), [sightread](https://sightread.dev/), [⁠Playsheet](https://playsheet.app/) o [PianoCheetah](https://pianocheetah.app) - Práctica de piano / Aprendizaje
 * [⁠Fundamentals of Piano Practice](http://www.pianopractice.org/) - Libro de práctica de piano
+* [⁠Omni](https://femurdesign.com/omni/) - Toca y aprende sobre escalas musicales
 * [TrueToneGuitar](https://www.truetoneguitar.co.uk/tools/guitar-practice-routine-generator), [Songsterr](https://www.songsterr.com/) / [Descargador](https://www.songsterr-downloader.com/), [FAChords](https://www.fachords.com/) o [ChordBook](https://chordbook.com/) - Herramientas de guitarra
 * [FretFlip](https://fretflip.com/guitar-scales), [Oolimo](https://www.oolimo.com/en/index.php), [StringScales](https://stringscales.com/), [My Fretboard Trainer](https://myfretboardtrainer.com/home/), [QFGM](https://quinnfetrowsguitarmachines.com/) o [GuitarScale](https://www.guitarscale.org/) - aprender escalas de guitarra / Acordes
 * [JamStart](https://jamstart.app/) - Tablas de acordes de Spotify
@@ -1895,7 +1897,7 @@
 
 ## ▷ Herramientas de investigación
 
-* 🌐 **[Awesome Research](https://github.com/emptymalei/awesome-research)**, [Scolary](https://scolary.com/) o [KausalFlow](https://tools.kausalflow.com/) - Índices de herramientas de investigación
+* 🌐 **[Awesome Research](https://tools.kausalflow.com/tools/)** / [GitHub](https://github.com/emptymalei/awesome-research), [Scolary](https://scolary.com/) o [KausalFlow](https://tools.kausalflow.com/) - Índices de herramientas de investigación
 * ↪️ **[Documentos / Artículos](lectura.md#-documentos--artículos)** / **[Artículos Académicos](lectura.md#-artículos-académicos)**
 * ↪️ **[Chatbots para artículos de investigación](inteligencia-artificial.md#-chatbots-especializados)**
 * ⭐ **[Zotero](https://www.zotero.org/)**, **[Mendeley](https://www.mendeley.com/)** / [Data](https://data.mendeley.com/) / [Reference Manager](https://www.mendeley.com/download-reference-manager/) o [⁠JabRef](https://www.jabref.org/) / [GitHub](https://github.com/JabRef/jabref) - Responsables de investigación

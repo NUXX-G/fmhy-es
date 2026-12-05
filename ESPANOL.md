@@ -3,7 +3,7 @@
 # Contenido en español
 
 > Todas las webs con contenido en español que recoge FMHY, traducidas y ordenadas, más las que añades tú en `extras.json`.
-> Última actualización: **5 de diciembre de 2026 a las 1:34** (hora de España).
+> Última actualización: **6 de diciembre de 2026 a las 0:46** (hora de España).
 
 **Leyenda:** ⭐ recomendado por FMHY · **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos
 

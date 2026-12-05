@@ -100,6 +100,7 @@
 * [Yazi](https://yazi-rs.github.io/) / [GitHub](https://github.com/sxyazi/yazi) o [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - Administradores de archivos de terminales
 * [OneCommander](https://www.onecommander.com/) - Gestor de archivos
 * [FreeCommander](https://freecommander.com/) - Gestor de archivos
+* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) - Gestor de archivos
 * [Q-Dir](https://www.softwareok.com/?seite=Freeware/Q-Dir) - Gestor de archivos
 * [Files](https://files.community/) - Administrador de archivos personalizable / Utiliza el instalador clásico / [Discord](https://discord.gg/files) / [GitHub](https://github.com/files-community/Files)
 * [Explorer++](https://explorerplusplus.com/) - Administrador de archivos ligero de Windows / [GitHub](https://github.com/derceg/explorerplusplus)
@@ -354,16 +355,17 @@
 * [⁠CryptFiles](https://cryptfiles.cloud/) - 10GB / Hasta 30 GB (activo) / 1 año (inactivo)
 * [⁠pone](https://pone.rs/) - 1GB / Para siempre
 * [⁠Plik](https://up2store.de/) - 50GB / Para siempre
-* [⁠MaraFile](https://marafile.cc/) - 1GB / Para siempre
+* [⁠MaraFile](https://marafile.cc/) - 1GB / 90 días
 * [⁠Linx](https://linx.sny.sh/) - 25GB / Para siempre / [GitHub](https://github.com/gabe565/linx-server)
 * [Hxfile](https://hxfile.co/), [2](https://down.mdiaload.com/), [3](https://down.fast-down.com/) - 5GB / 180 días después de la última vista
 * [DataNodes](https://datanodes.to/) - 5GB / 5 días (después de la última descarga) / 25GB / 7 días después de la última descarga (con cuenta) / **Usa uBlock** / [Discord](https://discord.gg/mKyBMyeKvh)
 * [⁠Filester](https://filester.me/), [2](https://filester.sh/), [3](https://filester.si/), [4](https://filester.gg/) - 10GB / 45 días después de la última descarga
 * [⁠Stashr](https://stashr.wtf/) - 1GB / 30 dias
-* [⁠ATM](https://atm.rip/) - 10GB / Para siempre
+* [⁠ATM](https://atm.rip/) - 5GB / Para siempre
 * [⁠file.cafe](https://file.cafe/) - 20GB / 7 días (30 días con cuenta)
 * [eDisk](https://www.edisk.cz/) - 10GB / 30 días
 * [⁠Origrid](https://origrid.io/) - 100GB / 25GB / 7 días después de la última descarga (30 con cuenta, nunca con Plus)
+* [Imagenetz](https://www.imagenetz.de/?setLang=en) - 15GB / 30 días después de la última descarga
 * [⁠DropMeFiles (ua)](https://dropmefiles.com.ua/) - 100GB / 14 días
 * [⁠filedrop](https://r7zxn.cc/filedrop/) - 10GB / 30 días / [Código fuente](https://codeberg.org/r7zxn/filedrop)
 * [hostb](https://hostb.org/) - Ilimitado / 30 días después de la última descarga / [Código fuente](https://r-w-x.org/r/hostb.git)
@@ -384,11 +386,10 @@
 * [UploadNow](https://uploadnow.io/) - 100GB / 7 días después de la última descarga
 * [SwissTransfer](https://www.swisstransfer.com/) - 50GB / 30 días / 250 descargas
 * [Depositfiles](https://depositfiles.com/) - 10GB / 90 días
-* [⁠TheUserCloud](https://theuser.cloud/) - 10GB / 60 días
+* [⁠TheUserCloud](https://theuser.cloud/) - 10GB / 60 días / Requiere registro
 * [Hexupload](https://hexload.com/) - 15GB / 30 días
 * [Tempcloud](https://temp.kotol.cloud/) - 10GB / 3 días
 * [GrosFichiers](https://www.grosfichiers.com/) - 10GB / 14 días
-* [Imagenetz](https://www.imagenetz.de/?setLang=en) - 5GB / 30 días después de la última descarga
 * [FilePort](https://fileport.io/) - 5GB / 7 días
 * [MegaUp](https://megaup.net/) - 5GB / 30 días
 * [uDrop](https://www.udrop.com/) - 5GB / Para siempre
@@ -402,7 +403,6 @@
 * [Internxt Send](https://send.internxt.com/) - 5GB / 15 dias
 * [⁠SendGB](https://www.sendgb.com/) - 5GB / 7 días
 * [Send](https://send.vis.ee/) - 2,5 GB / 3 días / 30 descargas / [CLI](https://github.com/timvisee/ffsend) / [Instancias](https://gitlab.com/timvisee/send-instances)
-* [⁠JuiceBox](https://box.juicey.dev/) - 15GB / 14 días
 * [⁠Dosya Upload](http://www.dosyaupload.com/) - 4GB / 60 días
 * [pCloud Transfer](https://transfer.pcloud.com/) o [Tresorit Send](https://send.tresorit.com/) - 5GB / 7 días / Requiere correo electrónico
 * [Temp.sh](https://temp.sh/) - 4GB / 3 días
@@ -415,8 +415,8 @@
 * [pasted.sh](https://pasted.sh/) - 1GB / Para siempre / [GitHub](https://github.com/amnexya/pasted)
 * [DropMB](https://dropmb.com/) - 512 MB / 5 años
 * [⁠2share](https://2share.su/) - 500MB / Para siempre
-* [⁠Lufi](https://upload.adminforge.de/), [2](https://upload.disroot.org/) - 2GB / 30 días
-* [FileGo](https://filego.app/) - 2GB / 30 días / Requiere registro
+* [⁠Lufi](https://upload.disroot.org/), [2](https://upload.adminforge.de/) - 2GB / 90 días
+* [FileGo](https://filego.app/) - 2GB / 30 días
 * [FilesPayouts](https://filespayouts.com/) - 10GB / Para siempre / Requiere registro
 * [Clicknupload](https://clicknupload.click) - 10GB / 8 dias / Requiere registro
 * [Smash](https://fromsmash.com/) - 2GB / 7 días / Requiere correo electrónico

@@ -60,7 +60,6 @@
 * [SmartSystemMenu](https://github.com/AlexanderPro/SmartSystemMenu) - Menú del sistema modificado
 * [Shell](https://nilesoft.org/) / [GitHub](https://github.com/moudey/shell) o [RCWM](https://github.com/GChuf/RCWM) - modificado / Menús contextuales personalizados
 * [Explorer Tab Utility](https://github.com/w4po/ExplorerTabUtility) - Mejorado / Exploradores de archivos modificados
-* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) o [Quick Access Popup](https://www.quickaccesspopup.com/) - Administradores de archivos
 * [Spencer](https://www.the-sz.com/products/spencer/) - Menú de inicio clásico
 * [yasb](https://yasb.dev/) - Barra de tareas modificada / [GitHub](https://github.com/amnweb/yasb)
 * [Taskbar Tweaker](https://ramensoftware.com/7-taskbar-tweaker) - Funciones avanzadas de la barra de tareas / Gana 10 / [GitHub](https://github.com/m417z/7-Taskbar-Tweaker)
@@ -167,7 +166,7 @@
 ## ▷ Administradores de ventanas
 
 * ⭐ **[GlazeWM](https://github.com/glzr-io/glazewm)** - Administrador de ventanas en mosaico
-* ⭐ **[Komorebi](https://github.com/LGUG2Z/komorebi)** - Administrador de ventanas en mosaico
+* ⭐ **[Komorebi](https://lgug2z.github.io/komorebi/)** - Administrador de ventanas en mosaico / [GitHub](https://github.com/LGUG2Z/komorebi)
 * [⁠Seelen UI](https://github.com/eythaann/Seelen-UI) - Administrador de ventanas en mosaico / [Discord](https://discord.gg/ABfASx5ZAJ)
 * [Whim](https://github.com/dalyIsaac/Whim/) - Administrador de ventanas dinámicas conectable
 * [DWM](https://github.com/prabirshrestha/dwm-win32) - Puerto de X11 dwm a Windows
