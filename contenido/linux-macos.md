@@ -788,7 +788,7 @@
 * [GPG Suite](https://gpgtools.org/) - Cifrar y firmar datos / Comunicaciones
 * [What's Your Sign?](https://objective-see.org/products/whatsyoursign.html) - Ver firmas criptográficas de archivos
 * [Tracker Zapper](https://rknight.me/apps/tracker-zapper/) - Eliminar elementos de seguimiento de URL
-* [LinkLiar](https://halo.github.io/LinkLiar/) - Dirección MAC falsa
+* [LinkLiar](https://halo.github.io/LinkLiar/) - Cambiador de dirección MAC
 * [Kextviewr](https://objective-see.org/products/kextviewr.html) - Ver todos los módulos del kernel
 * [mac_apt](https://github.com/ydkhatri/mac_apt) - Herramienta de análisis de artefactos
 * [Tunnelblick](https://tunnelblick.net/) o [Passepartout](https://partout.io/passepartout/) - Túnel VPN
@@ -880,14 +880,14 @@
 * [OpenMTP](https://openmtp.ganeshrvel.com/) - macOS / Transferencia de archivos de Android / [GitHub](https://github.com/ganeshrvel/openmtp)
 * [Progress](https://github.com/Xfennec/progress) - Mostrar el progreso de los datos copiados
 * [Bruji](https://www.bruji.com/) - Paquete de software de catalogación de medios
-* [superfile](https://superfile.dev/) - Administrador de archivos de terminal / [GitHub](https://github.com/yorukot/superfile)
+* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) o [superarchivo](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile)- Administradores de archivos
 * [macFUSE](https://macfuse.github.io/) - Integración de archivos Mac / [GitHub](https://github.com/macfuse/macfuse)
 * [JDownloader](https://jdownloader.org/) - Administrador de descarga de archivos / [Debloat](https://clarasguide.valeena.workers.dev/Guides/jdownloader2/) / [Dark Theme](https://redd.it/q3xrgj), [2](https://github.com/moktavizen/material-darker-jdownloader/) / [Dracula Theme](https://draculatheme.com/jdownloader2)
 * [Go Speed](https://gopeed.com/) - Administrador de descarga de archivos / [Extensión](https://github.com/GopeedLab/browser-extension) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [GitHub](https://github.com/GopeedLab/gopeed)
 * [Progressive Downloader](https://macpsd.net/) - Administrador de descarga de archivos
 * [Transnomino](https://www.transnomino.com/) - Archivo masivo / Cambio de nombre de carpeta
 * [fzf](https://github.com/junegunn/fzf), [⁠Television](https://github.com/alexpasmantier/television) o [skim](https://github.com/skim-rs/skim) - Buscadores difusos
-* [FlyingCarpet](https://github.com/spieglt/FlyingCarpet) - Lanzamiento aéreo multiplataforma / [Guía](https://redd.it/vthltc)
+* [FlyingCarpet](https://github.com/spieglt/FlyingCarpet) / [Guía](https://redd.it/vthltc) o [⁠Owly](https://github.com/t4t5/owly) - Apple AirDrop para Linux
 
 ***
 

@@ -36,6 +36,7 @@
 * [⁠Chat Motif](https://chat.motiftech.io/chat) - Motivo 3 / Ilimitado
 * [Microsoft Copilot](https://copilot.microsoft.com) - Registro / [Límites](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas)
 * [Mistral](https://chat.mistral.ai) o [Mistral Studio](https://console.mistral.ai/home) - Mistral Medio 3.5 / [Subreddit](https://www.reddit.com/r/MistralAI/) / [Discord](https://discord.gg/mistralai)
+* [⁠StepFun](https://studio.stepfun.ai/) - Paso 5 / Ilimitado
 * [Claude](https://claude.ai/) - Soneto de Claudio 5.5 / Claude Haiku 5.5 / Requiere registro + A veces número de teléfono / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Recursos](https://awesomeclaude.ai/) / [Aprendizaje](https://github.com/ComposioHQ/awesome-claude-skills), [2](https://github.com/BehiSecc/awesome-claude-skills) / [Usage Tracker](https://github.com/lugia19/Claude-Usage-Extension) / [Subreddit](https://www.reddit.com/r/ClaudeAI/) / [Discord](https://discord.com/invite/6PPFFzqPDZ)
 * [⁠Ai2 Playground](https://playground.allenai.org/) - Olmo 3.1 32B Piensa / Sin registro / Ilimitado / [Discord](https://discord.gg/NE5xPufNwu)
 * [⁠Solar](https://solar-chat.upstage.ai/), [2](https://console.upstage.ai/playground/chat) - Solar Pro 4 / Sin registro / [Discord](https://discord.com/invite/Cge9FYjV4h)
@@ -241,7 +242,7 @@
 ## ▷ Guías / Herramientas
 
 * 🌐 **[Paper2GUI](https://github.com/Baiyuetribe/paper2gui/blob/main/README_en.md)**, [sdg-link](https://rentry.co/sdg-link), [LocalModelsLinks](https://rentry.org/LocalModelsLinks) o [SDTools](https://sdtools.org) - Recursos de imágenes de IA
-* 🌐 **[Civitai](https://civitai.com/)** - Índice de modelo SD / [Archivo](https://civarchive.com/) / [Subreddit](https://www.reddit.com/r/civitai/) / [Discord](https://discord.gg/UwX5wKwm6c) / [GitHub](https://github.com/civitai/civitai)
+* 🌐 **[Civitai](https://civitai.com/)** - Imagen local / Centro de modelos de vídeo / [Models](https://civitai.com/models) / [Archivo](https://civarchive.com/) / [Subreddit](https://www.reddit.com/r/civitai/) / [Discord](https://discord.gg/UwX5wKwm6c) / [GitHub](https://github.com/civitai/civitai)
 * 🌐 **[⁠Awesome GPT Image](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)**, [Awesome Nano Banana Pro Prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) - Índices de mensajes de imagen
 * ⭐ **[A Traveler's Guide to the Latent Space](https://sweet-hall-e72.notion.site/A-Traveler-s-Guide-to-the-Latent-Space-85efba7e5e6a40e5bd3cae980f30235f)** - Guía de arte de IA
 * [⁠ImagePromptGuru](https://imagepromptguru.net/) o [CLIP Interrogator](https://huggingface.co/spaces/fffiloni/CLIP-Interrogator-2) / [Colab](https://colab.research.google.com/github/pharmapsychotic/clip-interrogator/blob/main/clip_interrogator.ipynb), [2](https://colab.research.google.com/github/pharmapsychotic/clip-interrogator/blob/open-clip/clip_interrogator.ipynb) - Determinar indicaciones de imagen
@@ -406,6 +407,7 @@
 * ⭐ **[Prompt Engineering Guide](https://www.promptingguide.ai)** / [Discord](https://discord.gg/FUyz9vPAwf) / [GitHub](https://github.com/dair-ai/Prompt-Engineering-Guide), [Google Whitepaper](https://www.kaggle.com/whitepaper-prompt-engineering), [Prompt_Engineering](https://github.com/NirDiamant/Prompt_Engineering), [LearnPrompting](https://learnprompting.org/docs/introduction), [OpenAI Guide](https://developers.openai.com/api/docs/guides/prompt-engineering) o [Claude Prompts](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) / [Discord](https://discord.com/invite/6PPFFzqPDZ) - Guías de indicaciones
 * [ChatGPT System Prompt](https://github.com/LouisShark/chatgpt_system_prompt) - Directorio rápido
 * [⁠system-prompts](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) - Directorio rápido
+* [⁠AgentCraft](https://agentcraft.dev/en/prompts/) - Directorio rápido
 * [The Big Prompt Library](https://github.com/0xeb/TheBigPromptLibrary) - Directorio rápido
 * [Jailbreak Listings](https://rentry.org/jb-listing) - Directorios rápidos / Jailbreaks
 * [⁠System Prompts Leaks](https://github.com/asgeirtj/system_prompts_leaks) - Indicaciones del sistema de IA

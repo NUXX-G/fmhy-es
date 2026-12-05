@@ -138,7 +138,7 @@
 * [Raccoon](https://raccoon.onyxbits.de/) - Descargador de APK privado
 * [APKeep](https://github.com/EFForg/apkeep) - Descargar APK CLI
 * [CorePatch](https://github.com/LSPosed/CorePatch) - Deshabilitar la verificación de firma / [Telegram](https://t.me/core_patch_chat)
-* [Zygisk Detach](https://github.com/j-hc/zygisk-detach) - Separar APK de Google Play Store / [Telegram](https://t.me/rv_magisk)
+* [Zygisk Detach](https://github.com/j-hc/zygisk-detach) - Separar APK de Google Play Store
 * [Beta Maniac](https://play.google.com/store/apps/details?id=it.mirko.beta) - Notificaciones de versión beta
 * [Let Me Downgrade](https://github.com/DavidBerdik/Let-Me-Downgrade) - Degradar apps en Android 12/13 / raíz
 
@@ -874,7 +874,6 @@
 * ⭐ **[Dantotsu](https://discord.com/invite/4HPZ5nAWwM)** - Lector de manga / [Extension Guide](https://wotaku.wiki/ext/mihon) / [Telegram](https://t.me/+gzBCQExtLQo1YTNh) / [Código fuente](https://git.rebelonion.dev/rebelonion/Dantotsu/)
 * [Futon](https://landing-futon.pages.dev) / [Discord](https://discord.gg/9sqBHXhwzz) / [GitHub](https://github.com/AppFuton/Futon/), [⁠Usagi](https://yumemi.moe/) / [Plugins](https://github.com/InvalidDavid/UMA) / [GitHub](https://github.com/UsagiApp/Usagi) o [⁠Kotatsu-Redo](https://github.com/Kotatsu-Redo/Kotatsu-Redo) / [Discord](https://discord.com/invite/sfPJSQNxfW) - Lectores de manga / Horquillas Kotatsu
 * [⁠Zangetsu](https://zangetsu.online/) - Lector de manga / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu)
-* [Mangayomi](https://github.com/kodjodevf/mangayomi) - Lector de manga / [Discord](https://discord.com/invite/EjfBuYahsP)
 * [⁠Xangetsu](https://projectjust.xyz/xangetsu) - Lector de manga
 * [Perfect Viewer](android-ios.md#-apk-modificados) (búsqueda) - Visor de archivos Manga
 * [Kitsune](https://github.com/Drumber/Kitsune) - Rastreador de manga
@@ -884,38 +883,19 @@
 # ► Audio en Android
 
 * ↪️ **[Apps de identificación de canciones](musica-podcasts-radio.md#-identificación-de-canciones)**
-* ⭐ **[⁠ArchiveTune](https://archivetune.miuka.moe/)** - Streaming multiplataforma / [Modules](https://github.com/rukamori/ArchiveTuneModules) / [Telegram](https://t.me/ArchiveTuneGC) / [Discord](https://discord.com/invite/XF2fpb9rTq) / [GitHub](https://github.com/rukamori/ArchiveTune)
-* ⭐ **[⁠Seal+](https://sealplus.in/)** - Descargador de audio multisitio / [GitHub](https://github.com/MaheshTechnicals/Sealplus)
-* ⭐ **[YTDLnis](https://ytdlnis.org/)** - Descargador de audio multisitio / [GitHub](https://github.com/deniscerri/ytdlnis)
-* ⭐ **[Mornye](https://mornye.com/)** - Descargador de audio multisitio / Listas de reproducción / [Extensión](https://github.com/mornyeapp/Mornye-Extension) / [GitHub](https://github.com/mornyeapp/Mornye)
-* ⭐ **[Seeker](https://github.com/jackBonadies/SeekerAndroid)** - Descargador de audio / Interfaz de búsqueda de almas
 * ⭐ **[Poweramp Equalizer](android-ios.md#-apk-modificados)** (search) / [Foro](https://forum.powerampapp.com/), **[RootlessJamesDSP](https://github.com/timschneeb/RootlessJamesDSP)** / [Guía](https://rentry.co/rootlessjamesdsp-guide), [FlowEQ](https://play.google.com/store/apps/details?id=com.floweq.equalizer), [⁠Echo Equalizer](https://play.google.com/store/apps/details?id=com.hapibits.soundlift), [Wavelet](https://play.google.com/store/apps/details?id=com.pittvandewitt.wavelet) o [Flat Equalizer](https://play.google.com/store/apps/details?id=com.jazibkhan.equalizer) - Ecualizadores de audio
 * ⭐ **[AutomaTag](http://automatag.com/)** - Organizador de metadatos
 * ⭐ **[AudioRelay](android-ios.md#-apk-modificados)** (search) or [Audio Share](https://github.com/mkckr0/audio-share) - Transmitir audio entre dispositivos
 * ⭐ **[Pano Scrobbler](https://kawaiidango.github.io/pano-scrobbler/)** - Scrobbler de Android / [GitHub](https://github.com/kawaiiDango/pano-scrobbler)
 * ⭐ **[CApod](https://github.com/d4rken-org/capod)**, [OpenPods](https://github.com/adolfintel/OpenPods) o [MaterialPods](https://play.google.com/store/apps/details?id=com.pryshedko.materialpods) - Monitores AirPod / Rastreadores de batería
-* [Spotify (official)](https://play.google.com/store/apps/details?id=com.spotify.music) - App Spotify / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/android-spotify-note.md)
 * Herramientas de Spotify: [Friend Activity](https://spotivity.me/) / [Mute Ads](https://play.google.com/store/apps/details?id=live.teekamsuthar.mutify), [2](https://github.com/aghontpi/ad-silence) / [Estadísticas](https://stats.fm/) / [Improved Lyrics](https://github.com/WXRIW/Lyricify-App)
-* [Murglar](https://murglar.app/) - Descargador de audio multisitio
 * [⁠LibrePods](https://github.com/kavishdevar/librepods) - Agregue funciones de AirPod a Android / [Root Requirements](https://github.com/kavishdevar/librepods#root-requirement)
 * [FastLyrics](https://github.com/TecCheck/FastLyrics) o [Rush](https://github.com/shub39/Rush) - Apps de letras en directo
 * [ListenBrainz](https://github.com/metabrainz/listenbrainz-android) o [MusicSearch](https://github.com/lydavid/MusicSearch) - Seguimiento de música / Calificación
-* [NewPipe](https://newpipe.net/) - Streaming multiplataforma / [Backup Convert/Merge](https://kraxen72.github.io/npconv/) / [GitHub](https://github.com/TeamNewPipe/NewPipe/)
-* [Redomi](https://github.com/acszo/Redomi/) - Streaming multiplataforma
-* [Echo](https://echomusicdocs.vercel.app/) - Streaming multiplataforma / [Discord](https://discord.com/invite/J3WvbBUU8Z) / [GitHub](https://github.com/brahmkshatriya/echo)
-* [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Streaming multiplataforma / [Discord](https://discord.gg/85jnfZGfV5) / [GitHub](https://github.com/TheVolecitor/BeatBoss)
-* [⁠Eclipse](https://eclipsemusic.app/) - Streaming multiplataforma / [Discord](https://discord.gg/sNG37F27eY)
-* [⁠Shimu](https://help.shiopa.com/docs/shimu#get-shimu) - Streaming
-* [Octave](https://octavestreaming.com/download) - Streaming / Sin pérdidas / Requiere discordia / [Discord](https://discord.gg/5cZAbW3Tbg)
-* [SoundCloud](https://play.google.com/store/apps/details?id=com.soundcloud.android) - Streaming
-* [Soundbound App](https://soundbound.app/) - Streaming / Descarga / [Telegram](https://t.me/soundboundofficial)
-* [Saturn](https://github.com/Sheathed/Saturn) o [Refreezer](https://github.com/DJDoubleD/refreezer) - Deezer / FLAC / Requiere Premium (Firehawk52)
-* [Trebel](https://home.trebel.io/) - Streaming
-* [Deezer](https://play.google.com/store/apps/details?id=deezer.android.app) - Streaming / [Availability](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/deezer-availability.md)
 * [Music Time Travel](https://play.google.com/store/apps/details?id=com.zh.musictimetravel) - Descubrimiento musical
 * [Airbuds](https://play.google.com/store/apps/details?id=com.capp.poplive) - Actividad de escucha de amigos
 * [Music Speed Changer](https://play.google.com/store/apps/details?id=com.smp.musicspeed) - Multiherramienta de audio / Ecualizador
-* [⁠QuickBuds](https://github.com/spizganed/QuickBuds) - Administrador de auriculares inalámbricos + ecualizador
+* [⁠PairFree](https://omega-destroyer.github.io/PairFree/) / [GitHub](https://github.com/Omega-Destroyer/PairFree) o [⁠QuickBuds](https://github.com/spizganed/QuickBuds) - Administradores de auriculares inalámbricos + ecualizadores
 * [Super Sound](https://play.google.com/store/apps/details?id=com.tianxingjian.supersound) - editor de audio
 * [audio-analyzer](https://github.com/woheller69/audio-analyzer-for-android) o [Spectroid](https://play.google.com/store/apps/details?id=org.intoorbit.spectrum) - Analizadores de espectro de audio / Espectrogramas
 * [Musekit](https://github.com/Kwasow/Musekit) o [Tack](https://github.com/patzly/tack-android) - Diapasón / metrónomo
@@ -944,8 +924,27 @@
 * [Phonograph Plus](https://github.com/chr56/Phonograph_Plus)
 * [Lotus](https://github.com/dn0ne/lotus), [2](https://f-droid.org/packages/com.dn0ne.lotus)
 * [Salt Player](https://github.com/Moriafly/SaltPlayerSource)
-* [Harmonoid](https://harmonoid.com/) / [Discord](https://discord.gg/2Rc3edFWd8) / [GitHub](https://github.com/harmonoid/harmonoid)
+* [Harmonoid](https://harmonoid.com/) / [GitHub](https://github.com/harmonoid/harmonoid)
 * [Finamp](https://github.com/finamp-app/finamp) o [Fintunes](https://www.fintunes.app/) / [GitHub](https://github.com/leinelissen/jellyfin-audio-player) - Reproductores de audio Jellyfin
+
+***
+
+## ▷ Transmisión de música de Android
+
+* ⭐ **[⁠ArchiveTune](https://archivetune.miuka.moe/)** - Streaming multiplataforma / [Modules](https://github.com/rukamori/ArchiveTuneModules) / [Telegram](https://t.me/ArchiveTuneGC) / [Discord](https://discord.com/invite/XF2fpb9rTq) / [GitHub](https://github.com/rukamori/ArchiveTune)
+* [NewPipe](https://newpipe.net/) - Streaming multiplataforma / [Backup Convert/Merge](https://kraxen72.github.io/npconv/) / [GitHub](https://github.com/TeamNewPipe/NewPipe/)
+* [Redomi](https://github.com/acszo/Redomi/) - Streaming multiplataforma
+* [Echo](https://echomusicdocs.vercel.app/) - Streaming multiplataforma / [Discord](https://discord.com/invite/J3WvbBUU8Z) / [GitHub](https://github.com/brahmkshatriya/echo)
+* [Spotify (official)](https://play.google.com/store/apps/details?id=com.spotify.music) - App Spotify / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/android-spotify-note.md)
+* [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Streaming multiplataforma / [Discord](https://discord.gg/85jnfZGfV5) / [GitHub](https://github.com/TheVolecitor/BeatBoss)
+* [⁠Eclipse](https://eclipsemusic.app/) - Streaming multiplataforma / [Discord](https://discord.gg/sNG37F27eY)
+* [⁠Shimu](https://help.shiopa.com/docs/shimu#get-shimu) - Streaming
+* [Octave](https://octavestreaming.com/download) - Streaming / Sin pérdidas / Requiere discordia / [Discord](https://discord.gg/5cZAbW3Tbg)
+* [SoundCloud](https://play.google.com/store/apps/details?id=com.soundcloud.android) - Streaming
+* [Soundbound App](https://soundbound.app/) - Streaming / Descarga / [Telegram](https://t.me/soundboundofficial)
+* [Saturn](https://github.com/Sheathed/Saturn) o [Refreezer](https://github.com/DJDoubleD/refreezer) - Deezer / FLAC / Requiere Premium (Firehawk52)
+* [Trebel](https://home.trebel.io/) - Streaming
+* [Deezer](https://play.google.com/store/apps/details?id=deezer.android.app) - Streaming / [Availability](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/deezer-availability.md)
 
 ***
 
@@ -968,6 +967,16 @@
 * [⁠Meld](https://github.com/FrancescoGrazioso/Meld) - Reproductor de YouTube Music / Integración de Spotify
 * [Namida](https://github.com/namidaco/namida) - Reproductor de YouTube Music / [Telegram](https://t.me/namida_official) / [Discord](https://discord.gg/WeY7DTVChT)
 * [Gyawun](https://github.com/jhelumcorp/gyawun) - Reproductor de YouTube Music
+
+***
+
+## ▷ Descargadores de música para Android
+
+* ⭐ **[⁠Seal+](https://sealplus.in/)** - Descargador de audio multisitio / [GitHub](https://github.com/MaheshTechnicals/Sealplus)
+* ⭐ **[YTDLnis](https://ytdlnis.org/)** - Descargador de audio multisitio / [GitHub](https://github.com/deniscerri/ytdlnis)
+* ⭐ **[Mornye](https://mornye.com/)** - Descargador de audio multisitio / Listas de reproducción / [Extensión](https://github.com/mornyeapp/Mornye-Extension) / [GitHub](https://github.com/mornyeapp/Mornye)
+* ⭐ **[Seeker](https://github.com/jackBonadies/SeekerAndroid)** - Descargador de audio / Interfaz de búsqueda de almas
+* [Murglar](https://murglar.app/) - Descargador de audio multisitio
 
 ***
 
@@ -1153,6 +1162,7 @@
 * [⁠SimplyFilter SMS](https://github.com/adibendahan/SimplyFilterSMS-iOS) - Bloquear mensajes de spam / [Filter Rules](https://github.com/ooqua/simply-filter-rules)
 * [The National Do Not Call Registry](https://www.donotcall.gov/) - Optar por no recibir llamadas de telemercadeo
 * [touchHLE](https://github.com/touchHLE/touchHLE) - Emulador de escritorio de apps iOS / [Compatibilidad](https://appdb.touchhle.org/)
+* [⁠Swipterm](https://github.com/swipt-automation/Swipterm) - Entorno Linux y terminal basado en Ghostty
 * [⁠Husk](https://github.com/Leviidev/Husk) - Ejecute APK de Android en iOS
 * [⁠Madeira](https://github.com/willfaust/Madeira) - Ejecute juegos de PC x86-64 en iOS / [Discord](https://discord.gg/4t5mNjwCn7)
 * [⁠Applesauce](https://github.com/johnny901901901/touchHLE) - Ejecute juegos iOS heredados de 32 bits en iDevices modernos
@@ -1160,6 +1170,7 @@
 * [⁠Inferno](https://chefkiss.dev/applehax/inferno/) - Emulador de silicio de Apple / [Código fuente](https://git.chefkiss.dev/AppleHax/Inferno)
 * [⁠Delayed OTAs](https://dhinakg.github.io/delayed-otas.html) - Actualice dispositivos iOS utilizando perfiles OTA retrasados
 * [MuffinStore](https://github.com/mineek/MuffinStore) o [Downgrade Apps](https://github.com/qnblackcat/How-to-Downgrade-apps-on-AppStore-with-iTunes-and-Charles-Proxy/) - Degradadores de apps iOS
+* [⁠GetMoreRam](https://github.com/hugeBlack/GetMoreRam) - Permite un mayor límite de memoria para apps descargadas 
 * [OSS Document Scanner](https://apps.apple.com/app/oss-document-scanner/id6472918564) - Escáner de documentos
 * [Drafts](https://getdrafts.com/), [Strflow](https://strflow.app/), [⁠NotesPlus](https://www.notesplus.com/), [FreeNotes](https://apps.apple.com/app/id6464237904), [Google Keep](https://apps.apple.com/us/app/google-keep-notes-and-lists/id1029207872) o [Bear](https://bear.app/) - Toma de notas / Editores de texto
 * [Google Sheets](https://apps.apple.com/us/app/google-sheets/id842849113) - Editor de documentos / Lector
@@ -1294,6 +1305,7 @@
 * [r/Sideloaded](https://reddit.com/r/sideloaded) - Subreddit de descarga lateral
 * [Feather](https://github.com/claration/feather) - Firmante de apps (iOS 15.0 y superiores) / Requiere certificado de desarrollo de Apple
 * [⁠Ksign](https://github.com/Nyasami/Ksign) - Firmante de la app / Tenedor de pluma
+* [NexStore](https://sideloading.net/nexstore/) - Firmante de la app / Tenedor de pluma / [GitHub](https://github.com/NexSideloading/NexStore)
 * [SignTools](https://github.com/SignTools/SignTools) - Firmante de apps autohospedado
 * [Cyan](https://github.com/asdfzxcvbn/pyzule-rw) - Modificar IPA / Inyectar ajustes
 
@@ -1305,6 +1317,7 @@
 * ⭐ **[wBlock](https://skula.me/project/wblock/)** - Bloqueador de anuncios de Safari / [GitHub](https://github.com/0xCUB3/wBlock)
 * ⭐ **[AdGuard](https://adguard.com/en/adguard-ios/overview.html)** - bloqueador de anuncios / [Guía](https://avieshek.wordpress.com/2024/07/07/how-to-filter-ads-and-block-popups-on-iphone-and-macos/), [2](https://justpaste.it/adguard) / [Pro](https://t.me/blatants) (requiere parche) / [Subreddit](https://www.reddit.com/r/Adguard/)
 * ⭐ **[Brave](https://apps.apple.com/app/id1052879175)** - Navegador de bloques de anuncios
+* [DNSecure](https://apps.apple.com/en/app/dnsecure/id1533413232) - bloqueador de anuncios / [GitHub](https://github.com/kkebo/DNSecure)
 * [Orion](https://orionbrowser.com/) - Navegador Adblock con extensiones / [Discord](https://discord.gg/Yk8Aj8AxGw)
 * [⁠uBO Lite Safari](https://apps.apple.com/app/ublock-origin-lite/id6745342698) - Bloqueador de anuncios de Safari / [GitHub](https://github.com/uBlockOrigin/uBOL-home)
 * [iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock) - Saltar los patrocinios de YouTube
@@ -1533,7 +1546,6 @@
 * [BookPlayer](https://github.com/TortugaPower/BookPlayer) - Reproductor de audiolibros / [Discord](https://discord.gg/MjCUXgU)
 * [Panels](https://apps.apple.com/app/id1236567663) - Lector de cómics
 * [Manatan](https://manatan.com/) - Lector de manga / [GitHub](https://github.com/KolbyML/Manatan)
-* [Mangayomi](https://github.com/kodjodevf/mangayomi) - Lector de manga / [Discord](https://discord.com/invite/EjfBuYahsP)
 * [ZETSU](https://apps.apple.com/app/id1510161371) - Lector de manga / [Discord](https://discord.com/invite/NzJtsSf7t3)
 * [⁠MangaPin](https://apps.apple.com/us/app/mangapin/id6466486279) - Lector de manga
 * [Libby](https://apps.apple.com/app/id1076402606) - Libros de la biblioteca digital / Ampliar el tiempo mediante el modo sin conexión o avión

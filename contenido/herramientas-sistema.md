@@ -60,7 +60,7 @@
 * [SmartSystemMenu](https://github.com/AlexanderPro/SmartSystemMenu) - Menú del sistema modificado
 * [Shell](https://nilesoft.org/) / [GitHub](https://github.com/moudey/shell) o [RCWM](https://github.com/GChuf/RCWM) - modificado / Menús contextuales personalizados
 * [Explorer Tab Utility](https://github.com/w4po/ExplorerTabUtility) - Mejorado / Exploradores de archivos modificados
-* [Quick Access Popup](https://www.quickaccesspopup.com/) - Gestor de archivos
+* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) o [Quick Access Popup](https://www.quickaccesspopup.com/) - Administradores de archivos
 * [Spencer](https://www.the-sz.com/products/spencer/) - Menú de inicio clásico
 * [yasb](https://yasb.dev/) - Barra de tareas modificada / [GitHub](https://github.com/amnweb/yasb)
 * [Taskbar Tweaker](https://ramensoftware.com/7-taskbar-tweaker) - Funciones avanzadas de la barra de tareas / Gana 10 / [GitHub](https://github.com/m417z/7-Taskbar-Tweaker)
@@ -257,6 +257,7 @@
 * [RadeonSoftwareSlimmer](https://github.com/GSDragoon/RadeonSoftwareSlimmer) - Desbloquear controladores AMD
 * [R.ID](https://rdn-id.com/) - Controladores AMD de terceros / [Discord](https://discord.gg/rdnid)
 * [PresentMon](https://github.com/GameTechDev/PresentMon) - Evaluación comparativa de GPU
+* [⁠gputaskman](https://github.com/shanselman/gputaskman) - Monitor de proceso de GPU
 * [Universal x86 Tuning Utility](https://amdaputuningutility.com/) - Controlador GPU para portátil / [GitHub](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility)
 * [RyzenAdj](https://github.com/FlyGoat/RyzenAdj) - Controlador GPU para portátiles Ryzen
 

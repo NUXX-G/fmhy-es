@@ -32,6 +32,7 @@
 * [FRAMED](https://framedsc.com/index.htm) - Consejos para tomar capturas de pantalla en el juego
 * [NIWA](https://www.niwanetwork.org/) - Alianza Wiki Independiente de Nintendo / [Discord](https://discord.gg/59Mq6qB)
 * [MiiCharacters](https://www.miicharacters.com/) - Guías de creación de Mii famosos
+* [⁠Mii Renderer](https://mii-unsecure.ariankordi.net/) - Representador Web Mii
 * [Buzz In](https://buzzin.live/) o [JustBuzz](https://justbuzz.in/) - Sistemas de timbre en línea
 * [Challonge](https://challonge.com/), [Easy Bracket](https://lvup.gg/en/easy) o [Lorenzi's Game Boards](https://gb.hlorenzi.com/) - Creadores de torneos / Gestores
 * [Keystrokes](https://www.deviantart.com/jaxoriginals/art/Keystrokes-v1-3-889349339) - Superposición de pulsaciones de teclas
@@ -397,7 +398,7 @@
 * ⭐ **[Goldberg Fork](https://github.com/Detanup01/gbe_fork)** / [Guía](https://rentry.co/goldberg_emulator) o [SmartSteamEmu](https://cs.rin.ru/forum/viewtopic.php?f=29&t=62935&sid=c6b5dadd40d56ac20a8789121bb743c5) - Vapor sin conexión / Emuladores multijugador
 * ⭐ **[Nemirtingas Epic Emulator](https://cs.rin.ru/forum/viewtopic.php?f=29&t=105551)** - Emulador de servicio en línea épico
 * [BetterSteamTools](https://github.com/madoiscool/BetterSteamTools) - Juego Steam + Desbloqueador DLC
-* [⁠SmokeAPI](https://github.com/acidicoala/SmokeAPI) - Desbloqueador de DLC de Steam
+* [Smoke](https://github.com/acidicoala/Smoke) - Desbloqueador de DLC de Steam
 * [CreamInstaller Revival](https://cs.rin.ru/forum/viewtopic.php?f=20&t=154539) - Desbloqueador de DLC de Steam / [GitHub](https://github.com/FroggMaster/CreamInstaller)
 * [Koalageddon](https://gitlab.com/DumbCodeGenerator/koalageddon) - Contenido descargable de vapor / Desbloqueador familiar
 * [DreamAPI](https://cs.rin.ru/forum/viewtopic.php?f=10&t=111520) - Desbloqueador de DLC para Origin y EA
@@ -435,7 +436,6 @@
 * [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)
 * [Streamline](https://github.com/dane-9/Streamline-Workshop-Downloader)
 * [Steam Workshop Downloader](https://github.com/shadoxxhd/steamworkshopdownloader)
-* [Wallpaper Engine Workshop Downloader](https://gitlab.com/steamautocracks/wallpaperengineworkshopdownloader)
 * [Steamworkshop.download](http://steamworkshop.download/) - Basado en web
 * [Skymods](https://catalogue.smods.ru) - Basado en web
 
@@ -522,7 +522,6 @@
 * [CryMP](https://crymp.org/) - Renacimiento multijugador de Crysis 1 / [Discord](https://discord.gg/kY8hb2n) / [GitHub](https://github.com/crymp-net/)
 * [⁠Crysis Wars MP](https://crysiswarsmp.com/) - Resurgimiento multijugador de Crysis Warhead / [Discord](https://discord.gg/RBmvztP)
 * [FXPGunZ](https://fxpgunz.com/) - Renacimiento multijugador de GunZ
-* [⁠Tekken 6 Native Online](https://github.com/Ekspym/Tekken6-native-online/) - Puerto Tekken 6 / Renacimiento multijugador 
 * [⁠Modded Evolve](https://modded-evolve.com/) - Evolve (2015) Renacimiento multijugador
 * [OpenFusion](https://openfusion.dev/) - Resurgimiento del servidor FusionFall / [GitHub](https://github.com/OpenFusionProject/OpenFusion)
 * [⁠Cypress](https://github.com/PvZ-Cypress/Cypress) o [GardenGate](https://github.com/nocss42/GardenGate) / [Discord](https://discord.gg/sEs9NcUrF9) - PvZ Garden Warfare 1 + 2 y Battle for Neighborville Servidores Privados
@@ -654,8 +653,9 @@
 * ⭐ **[Vita Hacks Guide](https://vita.hacks.guide/)** - Guía de elaboración casera de Vita
 * [⁠PSX Place](https://www.psx-place.com/) - Foros de Playstation Homebrew
 * [PSDevWiki](https://www.psdevwiki.com/) - Desarrollador de PlayStation / Wiki Cerveza casera
-* [Chiaki](https://git.sr.ht/~thestr4ng3r/chiaki) / [GitHub](https://github.com/streetpea/chiaki-ng) o [RemotePlay](https://remoteplay.dl.playstation.net/remoteplay/lang/gb/) - Clientes de uso remoto de Playstation
+* [Chiaki](https://chiaki-ng.github.io/chiaki-ng/) / [GitHub](https://github.com/chiaki-ng/chiaki-ng) o [RemotePlay](https://remoteplay.dl.playstation.net/remoteplay/lang/gb/) - Clientes de uso remoto de Playstation
 * [r/PS5Homebrew](https://www.reddit.com/r/ps5homebrew/) o [r/PS5_Jailbreak](https://www.reddit.com/r/PS5_Jailbreak/) - Subreddits caseros de PS5
+* [⁠ProsperoStore](https://github.com/darkxex/ProsperoStore/) - Tienda de cerveza casera de PS5 / [Versión web](https://prosperostore.net/)
 * [r/PS4Homebrew](https://www.reddit.com/r/ps4homebrew/) - Subreddit casero de PS4
 * [⁠OrbisPatches](https://orbispatches.com/) o [ProsperoPatches](https://www.prosperopatches.com/) - PS4 / Actualizaciones de juegos de PS5 / [Discord](https://discord.com/invite/2ApmZKs)
 * [PS4 Package Extractor](https://www.nexusmods.com/bloodborne/mods/194) - Herramienta de extracción de paquetes de PS4 / Multijuego
@@ -1296,3 +1296,18 @@
 * [CreateYourFrisk (CYF)](https://github.com/RhenaudTheLukark/CreateYourFrisk) - Motor de batalla Undertale modificable por Lua / Tenedor unitale / [Deltarune Mod](https://github.com/RhenaudTheLukark/CreateYourKris) / [Documentación](https://rhenaudthelukark.github.io/CreateYourFrisk/) / [Subreddit](https://www.reddit.com/r/Unitale/)
 * [Kristal](https://kristal.cc/) - DELTARUNE Fangame y motor de batalla / [GitHub](https://github.com/KristalTeam/Kristal)
 * [Unitale](https://jevilhumor.itch.io/undertale-engine) - Motor Undertale original modificable por Lua
+
+***
+
+## ▷ Herramientas muertas a la luz del día
+
+* ⭐ **[NightLight](https://nightlight.gg/)** - Estadísticas de la comunidad / Seguimiento de partidos / Paquetes de iconos
+* ⭐ **[Otzdarva](https://otzdarva.com/)** - Guías / construye / Listas de niveles / Información del personaje
+* ⭐ **[Dead by Daylight Wiki](https://deadbydaylight.wiki.gg/wiki/Dead_by_Daylight_Wiki)** - Contenido Wiki / Enciclopedia
+* [DBDVault](https://dbdvault.com/) - construye / Listas de niveles / Rastreadores de desafíos
+* [Official Stats Tracker](https://stats.deadbydaylight.com/) - Estadísticas personales / Historial de partidos / Es necesario registrarse
+* [Dead by Stats](https://deadbystats.eu/) o [NightLight Steam Stats](https://nightlight.gg/steam-stats) - Estadísticas del jugador de Steam / Rankings
+* [DBD Randomizer](https://dbd-rando.com/) - Personaje / Aleatorizador de equipamiento
+* [AllMyPerks](https://allmyperks.com/) - Base de datos de beneficios / Diseños de mapas / cuestionarios
+* [Black Vale](https://www.blackvale.gg/skill-checks) o [LucaServers](https://dbd.lucaservers.com/) - Simuladores de verificación de habilidades
+* [DBDLeague](https://www.dbdleague.com/) - DBD competitivo / Torneos de deportes electrónicos

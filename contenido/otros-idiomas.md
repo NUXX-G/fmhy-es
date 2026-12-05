@@ -1253,6 +1253,7 @@
 * [luminsangelsseriale](https://luminsangelsseriale.com/) - Películas / Series
 * [DozaAnimată](https://www.dozaanimata.net/) - Anime / Dibujos animados / Subtitulado / Doblado / 720p
 * [Cool TV Online](https://www.cool-etv.net/) - TV en directo / Deportes
+* [⁠TvTun](https://tvtun.com/ ) - TV en directo
 * [Subs.ro](https://subs.ro/), [Subtitrari](https://www.subtitrari-noi.ro/) o [Titrari](https://www.titrari.ro/) - Subtítulos
 
 ***
@@ -1481,7 +1482,7 @@
 ## ▷ Torrents
 
 * ⭐ **[MejorTorrent](https://www46.mejortorrent.eu/)** - Películas / Series / Documentales / Castellano / [Estado](https://privtr.ee/@mejortorrent)
-* [DonTorrent](https://dontorrent.moi/), [2](https://donproxies.com/) - Películas / Series / Documentales / Castellano / [.onion](https://dontorufwmbqhnoe2wvko5ynis6axf7bqod6wkmdvxmjyek64tantlqd.onion/) / [Estado](https://privtr.ee/@dontorrent) / [Telegram](https://t.me/s/DonTorrent)
+* [DonTorrent](https://dontorrent.moi/), [2](https://donproxies.com/) - Películas / Series / Documentales / Castellano / [.onion](https://dontorufwmbqhnoe2wvko5ynis6axf7bqod6wkmdvxmjyek64tantlqd.onion/) / [Estado](https://privtr.ee/@dontorrent)
 * [EliteTorrent](https://www.elitetorrent.com/) - Películas / Series
 * [Wolfmax4k](https://wolfmax4k.com/) - Películas / Series / 4K / 1080p
 * [CalidadTorrent](https://calidadtorrent.com/) - Películas / Series / Documentales / casti
@@ -1506,7 +1507,7 @@
 * [LaMovie](https://lamovie.org/) - Películas / Series / Anime / [Telegram](https://t.me/centrodeactividades)
 * [hackstore2](https://hackstore2.com/) - Películas / Series
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Estado](https://rentry.co/aetherdomains) / [Discord](https://discord.gg/MadMF7xb5q)
-* [Cinezo](https://www.cinezo.st/) - Películas / Series / Anime / Siguiente automático / Ver en grupo / [Discord](https://discord.gg/yWWKfMbtm3)
+* [Cinezo](https://www.cinezo.st/) - Películas / Series / Anime / Siguiente automático / Ver en grupo
 * [RaroVHS](https://www.rarovhs.com/) - Contenido raro en español
 * [PelisPedia](https://pelispedia.mov/) - Películas / Series / Latino
 * [⁠CompucaliTV](https://compucalitv.lol/) - Películas / Series / [Telegram](https://t.me/compucalitv_peliculas)

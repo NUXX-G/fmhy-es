@@ -25,7 +25,6 @@
 * [RARBG Dump](https://rarbgdump.com/) - Vídeo / Audio / Juegos / Libros / Proyecto de continuación
 * [LimeTorrents](https://www.limetorrents.fun/) - Vídeo / Audio / Libros
 * [rutor.info](https://rutor.is/), [2](https://rutor.info/) - Vídeo / Audio / Libros / ROMs / Revistas / Utiliza [Traductor](herramientas-texto.md#-traductores)
-* [TR4KER](https://tr4ker.net/) - Vídeo / Audio / Libros / Requiere registro
 * [UZTracker](https://uztracker.me), [2](https://uztracker.ru/) - Vídeo / Audio / Libros / Utiliza [Traductor](herramientas-texto.md#-traductores)
 * [NNM-Club](https://nnmclub.to/) - Vídeo / Audio
 * [Torrenting](https://www.torrenting.com/) - Vídeo / Audio / Libros / Requiere registro

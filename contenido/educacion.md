@@ -946,7 +946,7 @@
 
 ## ▷ Música
 
-* 🌐 **[Awesome Music Theory](https://github.com/vpavlenko/study-music)** - Recursos de teoría musical
+* 🌐 **[Awesome Music Theory](https://rawl.rocks/)** - Recursos de teoría musical / [GitHub](https://github.com/vpavlenko/study-music)
 * ↪️ **[Partitura / Notación](musica-podcasts-radio.md#-partitura--notación)**
 * ⭐ **[Muted](https://muted.io/)**, **[Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)** / [2](https://openmusictheory.github.io/), [Chromatone](https://chromatone.center/), [Teoria](https://www.teoria.com/index.php), [SimplifyingTheory](https://www.simplifyingtheory.com/), [⁠Teoria](https://www.teoria.com/), [LightNote](https://www.lightnote.co/) o [Music Theory](https://www.musictheory.net/) - Aprendizaje de teoría musical
 * [LibreTexts Music](https://human.libretexts.org/Bookshelves/Music) - Aprendizaje musical
@@ -1268,7 +1268,6 @@
 * [Memento](https://ripose-jp.github.io/Memento/) - Reproductor de vídeo de aprendizaje japonés
 * [Supernative](https://supernative.tv/) o [LearnNatively](https://learnnatively.com/) - Aprende japonés a través de los medios
 * [Manabi](https://reader.manabi.io/) - Aprende japonés a través de libros
-* [⁠VNClub](https://vnclub.org/) - Aprende japonés a través de novelas visuales
 * [Learn Japanese Grammar](https://kimallen.sheepdogdesign.net/) o [BunPro](https://bunpro.jp/) - Aprende gramática japonesa
 * [OJAD](https://www.gavo.t.u-tokyo.ac.jp/ojad/eng/pages/home) - Diccionario de acento japonés
 * [DelvinLanguage](http://delvinlanguage.com/) - Complete las palabras japonesas que faltan
@@ -1395,7 +1394,7 @@
 * [Rochester ASL / LSF](https://projects.lib.rochester.edu/lsf-asl-app/) - ASL / LSF / Haz clic en Diccionario
 * [SignLex](https://signlex.framer.website/) - Diccionario de signos interactivo / Aprendizaje
 * [⁠Helping Hands](https://helpinghands.gg/) - Práctica de lenguaje de señas basada en realidad virtual / Clases / [Discord](https://discord.com/invite/helpinghands)
-* [Signbank](https://auslan.org.au/) - Diccionario de lengua de signos australiana
+* [Signbank](https://auslan.org.au/) o [Auslan Dictionary](https://app.auslandictionary.org/) - Diccionario de lengua de signos australiana
 * [NZSL](https://nzsl.nz/) - Diccionario de lengua de signos de Nueva Zelanda
 * [SSC](https://www.ssc.education.ed.ac.uk/BSL/) - Diccionario de términos académicos BSL
 * [BKS](https://bks.org.uk/) - Signos de palabras clave británicas
@@ -1641,7 +1640,7 @@
 ## ▷ Ciencia de datos
 
 * 🌐 **[Awesome Data Science](https://github.com/academic/awesome-datascience)** - Recursos de ciencia de datos
-* 🌐 **[⁠Awesome Data Analysis](https://github.com/PavelGrigoryevDS/awesome-data-analysis)** - Recursos de análisis de datos
+* 🌐 **[⁠Awesome Data Analysis](https://pavelgrigoryevds.github.io/awesome-data-analysis/)** - Recursos de análisis de datos / [GitHub](https://github.com/PavelGrigoryevDS/awesome-data-analysis)
 * 🌐 **[Data Engineer Handbook](https://github.com/DataExpert-io/data-engineer-handbook)** - Recursos para ingenieros de datos
 * ⭐ **[OSSU Data Science](https://github.com/ossu/data-science)** - Hoja de ruta de la ciencia de datos / [Discord](https://discord.gg/wuytwK5s9h)
 * [Mage](https://www.mage.ai/) - Canalizaciones de ciencia de datos

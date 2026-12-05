@@ -35,6 +35,7 @@
 * [⁠net-merge](https://github.com/rohit267/net-merge) o [⁠MultiPath](https://github.com/uditya-kumar/MultiPath) - Herramientas combinadoras de redes multiconexión
 * [MyPublicWiFi](https://www.mypublicwifi.com/) - Convierta su PC en un punto de acceso Wi-Fi
 * [Netbalancer](https://netbalancer.com/) - Control de tráfico de Internet
+* [⁠TMAC](https://technitium.com/tmac/) - Cambiador de dirección MAC
 * [⁠Reticulum](https://reticulum.network/) - Pila de redes de malla criptográfica / [Multi-Platform Client](https://github.com/ratspeak/Ratspeak) / [Microcontroller Support](https://github.com/attermann/microReticulum)
 * [⁠Meshtastic](https://meshtastic.org/) - Guía de comunicación de red en malla fuera de la red
 * [Project NOMAD](https://www.projectnomad.us/) - Conocimiento autónomo fuera de línea + base de datos fuera de la red / [GitHub](https://github.com/Crosstalk-Solutions/project-nomad)
@@ -446,7 +447,7 @@
 * 🌐 **[Email Providers](https://wikipedia.org/wiki/Comparison_of_webmail_providers)** - Comparaciones de proveedores
 * ↪️ **[Servicios/herramientas de privacidad de correo electrónico](privacidad.md#-privacidad-del-correo-electrónico)**
 * ⭐ **[InboxReads](https://inboxreads.co/)** o [Readsom](https://readsom.com/) - Archivo de boletines por correo electrónico
-* [⁠Aster Mail](https://astermail.org/), [navi.land](https://navi.land/), [⁠Mailo](https://mailo.com/), [Outlook](https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook), [⁠nix.to](https://nix.to/), [⁠Secria Mail](https://secria.me/mail/), [Atomic Mail](https://atomicmail.io/), [Private.Ki](https://private.ki/), [⁠Murena](https://murena.com/workspace/) o [Neir](https://neir.io/) - Correo electrónico sin número
+* [⁠Aster Mail](https://astermail.org/), [navi.land](https://navi.land/), [⁠Mailo](https://mailo.com/), [Outlook](https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook), [⁠nix.to](https://nix.to/), [⁠Secria Mail](https://secria.me/mail/), [Atomic Mail](https://atomicmail.io/), [Private.Ki](https://private.ki/), [⁠Murena](https://murena.com/workspace/), [⁠QRYPTY Mail](https://qrypty.com/) o [Neir](https://neir.io/) - Correo electrónico sin número
 * [⁠Zoho Mail](https://www.zoho.com/mail) - Alojamiento de correo electrónico gratuito / Dominios personalizados
 * [Delta Chat](https://delta.chat/) - Mensajero basado en correo electrónico
 * [Boomerang](https://www.boomeranggmail.com/), [NudgeMail](https://nudgemail.com/) o [FollowupThen](https://www.followupthen.com/) - Envío de correo electrónico programado y recordatorios
@@ -885,10 +886,10 @@
 * ↪️ **[Archivado de Twitter](herramientas-redes-sociales.md#-twitterx-archivado)**
 * ↪️ **[Archivado de YouTube](herramientas-redes-sociales.md#-archivado-de-youtube)**
 * ⭐ **[ArchiveBox](https://archivebox.io)** - Archivo web autohospedado / [GitHub](https://github.com/archivebox/archivebox)
+* ⭐ **[MarkSnip](https://github.com/DhruvParikh1/MarkSnip)** o [MarkdownDown](https://markdowndown.vercel.app/) - Herramientas de sitio para rebajas
 * ⭐ **[HTTrack](https://www.httrack.com/)** - Descargador de sitios web / [GitHub](https://github.com/xroche/httrack)
 * ⭐ **[Kiwix](https://get.kiwix.org/en/solutions/applications/download-options/)** / [Library](https://browse.library.kiwix.org/) / [Zim Converter](https://zimit.kiwix.org/) / [Wiki DL Guide](https://practicalbetterments.com/download-all-of-wikipedia-on-your-phone/) / [Subreddit](https://www.reddit.com/r/Kiwix/) / [GitHub](https://github.com/kiwix/) o [DownloadNet (dn)](https://github.com/DO-SAY-GO/dn) - Lectores de sitios web sin conexión
 * ⭐ **[datahoarder-website-to-markdown](https://github.com/passthesh3ll/datahoarder-website-to-markdown)** - Herramienta de índice de rebajas
-* [MarkdownDown](https://markdowndown.vercel.app/) - Descargar páginas web como archivos Markdown
 * [Tubeup](https://github.com/bibanon/tubeup) - Servicio multi-VOD para cargador IA
 * [Irchiver](https://irchiver.com/) - Capturas de pantalla automáticas del navegador web
 * [Monolith](https://github.com/Y2Z/monolith) o [Single File](https://addons.mozilla.org/en-US/firefox/addon/single-file) - Guardar páginas web como HTML

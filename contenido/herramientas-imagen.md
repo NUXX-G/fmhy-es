@@ -95,6 +95,7 @@
 
 ## ▷ Efectos de imagen
 
+* ↪️ **[Arte ASCII](herramientas-texto.md#-arte-ascii)**
 * ⭐ **[⁠Grainrad](https://grainrad.com/)**, [PhotoFunia](https://photofunia.com/), [effect.app](https://effect.app/), [Mosh](https://moshpro.app/), [Polaroma](https://www.polaroma.online/), [⁠Tooooools](https://tooooools.app/) o [Image Mage](https://imagemageage.github.io/) - Efectos de imagen / Filtros
 * [⁠Image Glitcher](https://patorjk.com/image-glitcher/) o [glitch2](https://akx.github.io/glitch2/) - Imágenes de falla
 * [⁠Image95](https://image95.com/) - Efectos de imagen retro / Filtros
@@ -177,7 +178,6 @@
 
 * 🌐 **[Awesome Pixel Art](https://github.com/Siilwyn/awesome-pixel-art)** - Índice de recursos de pixel art
 * ↪️ **[Animación de arte de píxeles](herramientas-video.md#-herramientas-de-animación)**
-* ↪️ **[Arte ASCII](herramientas-texto.md#-arte-ascii)**
 * ⭐ **[Aseprite](https://github.com/aseprite/aseprite)** - Editor de pixel art / Windows, macOS, Linux / [Guía](https://youtu.be/Z4Enx-Nb43E)
 * ⭐ **[LibreSprite](https://libresprite.github.io/)** - Editor de pixel art / Windows, macOS, Linux / [GitHub](https://github.com/LibreSprite/LibreSprite)
 * ⭐ **[Piskel](https://www.piskelapp.com/)** - Editor de pixel art / Web
@@ -211,7 +211,7 @@
 
 * ⭐ **[Gifski](https://gif.ski/)** - Codificador GIF / Windows, macOS, Linux / [GitHub](https://github.com/ImageOptim/gifski)
 * ⭐ **[EZGif](https://ezgif.com/)**, [⁠Klipy](https://klipy.com/create/gif-maker/) o [GIFnText](https://www.gifntext.com/) - Generadores de GIF / Web
-* [⁠3D Gif Maker](https://www.3dgifmaker.com/) - Herramientas GIF en línea / [Discord](https://discord.com/invite/8EF3X7jQaP)
+* [⁠GIFBloom](https://gifbloom.com/tools) o [⁠3D Gif Maker](https://www.3dgifmaker.com/) / [Discord](https://discord.com/invite/8EF3X7jQaP) - Herramientas GIF en línea
 * [⁠PicMix](https://www.picmix.com/) - Creador de GIF con estilo brillante
 * [Gifsicle](http://www.lcdf.org/gifsicle/) - Generador de GIF / Windows, macOS, Linux / [GitHub](https://github.com/kohler/gifsicle)
 * [Giphy](https://giphy.com/), [Tenor](https://tenor.com/), [Gifer](https://gifer.com/en), [GIFVibe](https://gifvibe.com/), [GifCities](https://gifcities.org/), [Animations](https://bleuje.com/animationsite/) o [GIFBin](https://gifbin.com/) - Ver / Descargar GIF
@@ -828,9 +828,9 @@
 * ⭐ **[Catbox](https://catbox.moe/)** - 200MB / Para siempre / [Proxy](https://fatbox.moe/) / [ShareX Config](https://files.catbox.moe/w4ztcf.sxcu) / [Tools / Extensions](https://catbox.moe/tools.php)
 * [sxcu.net](https://sxcu.net/) - Servicio gratuito de carga de ShareX / 95MB / N/A
 * [FreeImage.Host](https://freeimage.host/) - 64 MB (128 MB con cuenta) / Para siempre
+* [YourImageShare](https://yourimageshare.com/) - 200MB / Para siempre
 * [i](https://tikolu.net/i/) - 8MB / Para siempre
-* [IMGPile](https://imgpile.com/) - 100MB / Para siempre
-* [YourImageShare](https://yourimageshare.com/) - 100MB / Para siempre
+* [IMGPile](https://imgpile.com/) - 97MB / Para siempre
 * [GIFYU](https://gifyu.com/) - 50 MB (100 MB con cuenta) / Para siempre
 * [ThumbSnap](https://thumbsnap.com/) - 48MB / Para siempre
 * [⁠AnonPic](https://anonpic.net/) - 32MB / Para siempre
@@ -839,7 +839,7 @@
 * [Lutim](https://lutim.ggc-project.de/) - Para siempre
 * [⁠Img Fish](https://img.fish/) - 95MB / Para siempre
 * [imgbox](https://imgbox.com/) - 10MB / Para siempre
-* [Pikky](https://pikky.net/) - 20MB / Para siempre
+* [Pikky](https://pikky.net/) - 19,5MB / Para siempre
 * [⁠Lightshot](https://prnt.sc/) - Para siempre
 * [imagebam](https://www.imagebam.com/) - 20MB / Para siempre
 * [imagevenue](https://www.imagevenue.com/) - 20MB / Para siempre
@@ -925,7 +925,7 @@
 * [exiftool](https://exiftool.org/) / [GUI](https://github.com/FrankBijnen/ExifToolGui/) / [GitHub](https://github.com/exiftool/exiftool), [EXIFRemove](https://www.exifremove.com/), [scrambled-exif](https://gitlab.com/juanitobananas/scrambled-exif), [MetaEditor](https://metaeditor.picvario.com/), [Metadata-Remover](https://github.com/Anish-M-code/Metadata-Remover), [adarsus](https://www.adarsus.com/en/remove-metadata-online-document-image-video/) o [VerExif](https://www.verexif.com/en/) - Eliminar meta / Datos EXIF
 * [Pic2Map](https://www.pic2map.com/) - Visor de datos EXIF de imágenes con soporte GPS
 * [TheExifer](https://www.thexifer.net/), [Photini](https://github.com/jim-easterbrook/Photini) o [ColorPilot](https://www.colorpilot.com/exif.html) - Editores de datos EXIF de imágenes
-* [Picarta](https://picarta.ai/) / [Discord](https://discord.gg/g5BAd2UFbs) o [GeoSpy](https://geospy.net/) - Geolocalización de imágenes / Estimación de ubicación
+* [Picarta](https://picarta.ai/) / [Discord](https://discord.gg/g5BAd2UFbs), [Wherepix](https://wherepix.app/) o [GeoSpy](https://geospy.net/) - Herramientas de geolocalización de imágenes
 * [Image Identification Project](https://www.imageidentify.com/) - Herramienta de identificación de imágenes
 * [StegOnline](https://georgeom.net/StegOnline/upload), [OpenStego](https://www.openstego.com/), [OpenPuff](https://embeddedsw.net/OpenPuff_Steganography_Home.html), [stegano](https://bztsrc.gitlab.io/stegano/), [hide-text](https://all-tools.github.io/hide-text-in-image/) o [stegpy](https://github.com/izcoser/stegpy) - Herramientas de esteganografía de imágenes
 * [Aperisolve](https://aperisolve.fr/) / [2](https://www.aperisolve.com/) o [stegextract](https://github.com/evyatarmeged/stegextract) - Herramienta de análisis de esteganografía

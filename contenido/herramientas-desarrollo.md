@@ -312,12 +312,13 @@
 
 * 🌐 **[PCGamingWiki Engine List](https://www.pcgamingwiki.com/wiki/Category:Engines)**, [Wiki Engine List](https://wikipedia.org/wiki/List_of_game_engines), [Awesome Game Engine](https://github.com/stevinz/awesome-game-engine-dev) o [Game-Engines](https://rentry.co/Game-Engines) - Recursos de desarrollo de motores de juegos
 * 🌐 **[EnginesDatabase](https://enginesdatabase.com/)** - Base de datos de motores de juegos
-* 🌐 **[Awesome Game Dev](https://github.com/Calinou/awesome-gamedev)** - Recursos para desarrolladores de juegos
+* 🌐 **[Awesome Game Dev](https://fronkongames.github.io/)** - Recursos para desarrolladores de juegos / [GitHub](https://github.com/Calinou/awesome-gamedev)
 * 🌐 **[⁠Valve Developer Community](https://developer.valvesoftware.com/)** - Comunidad de desarrolladores de válvulas / Recursos 
 * 🌐 **[Awesome Game Production](https://github.com/vhladiienko/awesome-game-production)** - Recursos de producción de juegos
 * ↪️ **[Aprenda el desarrollo de juegos](educacion.md#-desarrollo-de-juegos)**
 * [⁠GameDev Torch](https://gamedevtorch.com/) - Motor de búsqueda para desarrolladores de juegos multisitio
 * [HiddenPalace](https://hiddenpalace.org/) - Archivo de medios de desarrollo de juegos
+* [⁠Interface In Game](https://interfaceingame.com/) - Inspiración para el diseño de la interfaz del juego
 * [Tommti Systems](https://www.tommti-systems.de/go.html?http://www.tommti-systems.de/main-Dateien/files.html) - Herramientas de referencia 3D
 * [Tracy Profiler](https://github.com/wolfpld/tracy) - Perfilador de marco
 * [⁠RenderDoc](https://renderdoc.org/) - Herramienta de depuración de gráficos / [GitHub](https://github.com/baldurk/renderdoc)
@@ -1215,7 +1216,7 @@
 * [⁠The Crawler Zoo](https://crawlerzoo.com/) - Base de datos del rastreador web / Guías de bloqueo de bots
 * [SupaBase](https://supabase.com/), [PocketBase](https://pocketbase.io/) / [Código fuente](https://ganigeorgiev.com/pocketbase/pocketbase), [⁠Convex](https://www.convex.dev/) / [GitHub](https://github.com/convex) o [Neon](https://neon.com/) / [GitHub](https://github.com/neondatabase/neon) - Plataformas backend de código abierto
 * [WebAuthn](https://webauthn.guide/) - API de autenticación web: [Demo](https://webauthn.io/)
-* [Hydra](https://github.com/ory/hydra) - Servidor OAuth 2.0 / Proveedor de conexión OpenID
+* [Hydra](https://github.com/ory/hydra), [⁠Tinyauth](https://tinyauth.app/) / [GitHub](https://github.com/tinyauthapp/tinyauth) o [⁠Keycloak](https://www.keycloak.org/) - Servidores OAuth 2.0 / Proveedores de conexión OpenID
 * [SuperTokens](https://supertokens.com/), [⁠Better Auth](https://better-auth.com/) o [Lucia](https://lucia-auth.com/) - Autenticación de usuario
 * [⁠crt.name](https://crt.name/) - Índice de subdominio pasivo / Búsqueda
 * [SubDomainizer](https://github.com/nsonaniya2010/SubDomainizer), [Google Console](https://search.google.com/search-console/), [MerkleMap](https://www.merklemap.com/) o [SD Finder](https://subdomainfinder.c99.nl/) - Encuentra subdominios ocultos

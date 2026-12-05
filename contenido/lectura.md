@@ -352,6 +352,7 @@
 * [FullLengthAudiobooks](https://fulllengthaudiobooks.com/)
 * [Mapple](https://mapple.fun/audiobooks)
 * [HotAudioBooks](https://hotaudiobooks.com/)
+* [Parable](https://252537486.xyz/), [2](https://430117728.xyz/), [3](https://028426552.xyz/), [4](https://006947976.xyz/)
 * [BookAudiobook](https://bookaudiobooks.com/)
 * [CozyAudiobooks](https://cozyaudiobooks.com/category/) / Algunos NSFW
 * [Audiozaic](https://audiozaic.com/)
@@ -404,7 +405,7 @@
 * [⁠Comic Studio](https://comic.studio/browse) - Webcómics / [Discord](https://discord.gg/UCtUShgZSc)
 * [Comic Book Library](http://nv3x2jozywh63fkohn5mwp2d73vasusjixn3im3ueof52fmbjsigw6ad.onion/) - Requiere Tor
 * [ComicEater](https://github.com/kanjieater/ComicEater) - Herramientas de archivo de cómics
-* [Comics Downloader](https://github.com/Girbons/comics-downloader), [⁠yoink](https://github.com/Rigil-Kent/yoink-go), [Comic Library Utilities](https://clucomics.org/) / [GitHub](https://github.com/allaboutduncan/comic-utils), [Mylar3](https://github.com/mylar3/mylar3) - Descargadores de cómics
+* [Comics Downloader](https://github.com/Girbons/comics-downloader), [⁠yoink](https://github.com/Rigil-Kent/yoink-go), [Comic Library Utilities](https://clucomics.org/) / [GitHub](https://github.com/allaboutduncan/comic-utils), [Mylar3](https://github.com/mylar3/mylar3) o [Manga Downloader](https://mangadownloader.cat/) / [GitHub](https://github.com/elboletaire/manga-downloader) - Herramientas de descarga de cómics
 * [ComicReader](https://comicreader.netlify.app/) o [KThoom](https://github.com/codedread/kthoom) - Lector de cómics en línea
 * [ComicFury](https://comicfury.com/) - Cómics creados por usuarios
 * [Comic Translate](https://github.com/ogkalu2/comic-translate) - Traductor de cómics
@@ -425,7 +426,7 @@
 * 🌐 **[EverythingMoe](https://everythingmoe.com/section/manga)** - Índice de sitios de manga / [Subreddit](https://www.reddit.com/r/everythingmoe/) / [Discord](https://discord.gg/GuueaDgKdS)
 * 🌐 **[⁠JustIndex](https://justindex.cc/)** - Índice de sitios de manga / [Espejos](https://projectjust.xyz/) / [Subreddit](https://www.reddit.com/r/ProjectJust) / [Discord](https://discord.gg/P3yqksmGun)
 * 🌐 **[Rawmangaz](https://clarasguide.valeena.workers.dev/Guides/rawmangaz/)** - Lista de sitios de manga sin formato
-* ⭐ **[Kagane](https://kagane.org/)** / [Discord](https://discord.gg/kaganeto)
+* ⭐ **[Kagane](https://kagane.org/)**
 * ⭐ **[MangaDot](https://mangadot.net/)**, [2](https://manga.st/), [3](https://mangadot.st/), [4](https://mangadot.to/) / [Matrix](https://fuckdm.ca/)
 * ⭐ **[Weeb Central](https://weebcentral.com/)**
 * ⭐ **[Atsumaru](https://atsu.moe/)** / [Discord](https://discord.gg/Tj4QmEF4uV)
@@ -448,7 +449,7 @@
 * [MangaHere](https://www.mangahere.cc/) o [MangaFox](https://fanfox.net/)
 * [⁠Mangastash](https://mangastash.org/)
 * [⁠JustManga](https://justmanga.cc/) / [Espejos](https://projectjust.xyz/) / [Subreddit](https://www.reddit.com/r/ProjectJust) / [Discord](https://discord.gg/P3yqksmGun)
-* [Rive](https://www.rivestream.app/manga), [2](https://rivestream.st/manga), [3](https://rivestream.pro/manga), [4](https://rivestream.cz/manga) - drama coreano / Series / Películas / [Estado](https://rentry.co/rivestream) / [Discord](https://discord.gg/6xJmJja8fV)
+* [Rive](https://www.rivestream.app/manga), [2](https://rivestream.st/manga), [3](https://rivestream.pro/manga), [4](https://rivestream.cz/manga) - drama coreano / Series / Películas / [Estado](https://rentry.co/rivestream)
 * [MangaTown](https://www.mangatown.com/)
 * [All Manga](https://allmanga.to/) o [MKissa](https://mkissa.to/)/[Discord](https://discord.com/invite/6nce6cyJyM)
 * [The Manga Library](https://rentry.co/FMHYB64#the-manga-library)
@@ -485,7 +486,7 @@
 * [LANraragi](https://github.com/Difegue/LANraragi) - Lector de manga
 * [Unyo](https://github.com/K3vinb5/Unyo) - Lector de manga
 * [Manga-Manager](https://github.com/MangaManagerORG/Manga-Manager) - Gerente de manga
-* [Comics Downloader](https://github.com/Girbons/comics-downloader), [work_crawler](https://github.com/kanasimi/work_crawler/blob/master/document/README.en-US.md), [HDoujinDownloader](https://github.com/HDoujinDownloader/HDoujinDownloader), [FMD2](https://github.com/dazedcat19/FMD2) o [anime-dl](https://github.com/vrienstudios/anime-dl) - Herramientas de descarga de manga
+* [Comics Downloader](https://github.com/Girbons/comics-downloader), [work_crawler](https://github.com/kanasimi/work_crawler/blob/master/document/README.en-US.md), [HDoujinDownloader](https://github.com/HDoujinDownloader/HDoujinDownloader), [Manga Downloader](https://mangadownloader.cat/) / [GitHub](https://github.com/elboletaire/manga-downloader), [FMD2](https://github.com/dazedcat19/FMD2) o [anime-dl](https://github.com/vrienstudios/anime-dl) - Herramientas de descarga de manga
 * [BallonsTranslator](https://github.com/dmMaze/BallonsTranslator/blob/master/README_EN.md), [Koharu](https://koharu.rs/) / [GitHub](https://github.com/koharu-rs/koharu), [Cotrans](https://cotrans.touhou.ai/) o [Scanlate](https://scanlate.io/) - Traductores de manga
 * [Seanime](https://seanime.app/) / [Discord](https://discord.com/invite/3AuhRGqUqh), [KavitaReader](https://www.kavitareader.com/), [Komga](https://komga.org/) / [GitHub](https://github.com/gotson/komga) / [Discord](https://discord.gg/TdRpkDu) o [atsumeru](https://atsumeru.xyz/) - Lectores de manga autohospedados
 * [Webcomic Reader](https://openuserjs.org/scripts/anka-213/Webcomic_Reader) - Precarga imágenes, recuerda el progreso y admite teclado
@@ -912,7 +913,7 @@
 # ► Seguimiento de libros / Bases de datos
 
 * ⭐ **[StoryGraph](https://www.thestorygraph.com/)** - Rastreador de lectura / Estadísticas detalladas / Recomendaciones basadas en el estado de ánimo
-* ⭐ **[Hardcover](https://hardcover.app/)** - Seguimiento de libros / Reseñas / Recomendaciones / [KOReader Plugin](https://github.com/billiam/hardcoverapp.koplugin) / [Discord](https://discord.com/invite/hardcover)
+* ⭐ **[Hardcover](https://hardcover.app/)** - Seguimiento de libros / Reseñas / Recomendaciones / [KOReader Plugin](https://github.com/billiam/hardcoverapp.koplugin)
 * ⭐ **[Goodreads](https://www.goodreads.com/)** - Seguimiento de libros / Reseñas / Listas de lectura / Recomendaciones / [Frontend](https://biblioreads.eu.org/)
 * ⭐ **[LibraryThing](https://www.librarything.com/)** - Catalogación de biblioteca personal / Reseñas / Recomendaciones / [Talpa Search](https://www.talpasearch.com/)
 * ⭐ **[Open Library](https://openlibrary.org/)** - Base de datos bibliográfica abierta / Ediciones / Listas de lectura / [API](https://openlibrary.org/developers/api)
@@ -971,6 +972,7 @@
 * ⭐ **[MangaBaka](https://mangabaka.org/)** - Agregador multisitio para manga / Manhwa / Manhua / OEL / Novelas ligeras con seguimiento y base de datos / [Discord](https://mangabaka.org/discord)
 * ⭐ **[Novel Updates](https://www.novelupdates.com/)** o [⁠RanobeDB](https://ranobedb.org/) - Seguimiento de novelas ligeras / Bases de datos
 * [MangaUpdates](https://www.mangaupdates.com/) - Seguimiento de manga
+* [⁠Taizen](https://taizen.moe/) - Base de datos manga / [Discord](https://discord.gg/2tM4SUqsRH)
 
 ***
 

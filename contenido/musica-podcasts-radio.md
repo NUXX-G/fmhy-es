@@ -414,7 +414,7 @@
 ## ▷ Sitios de extracción de audio
 
 * ⭐ **[lucida](https://lucida.to/)** - Música Amazonas / nube de sonido / FLAC / AAC / MP3 / [Estado](https://status.lucida.to/status/lmbr) / [Telegram](https://t.me/lucidahasmusic) / [Discord](https://discord.com/invite/dXEGRWqEbS)
-* ⭐ **[Monochrome](https://monochrome.st/)** - Multisitio / FLAC / AAC / MP3 / E-AC3 / AC-4 / [Discord](https://monochrome.samidy.com/discord) / [GitHub](https://github.com/monochrome-music/monochrome)
+* ⭐ **[Monochrome](https://monochrome.st/)** - Multisitio / FLAC / AAC / MP3 / E-AC3 / AC-4 / [Discord](https://monochrome.st/discord) / [GitHub](https://github.com/monochrome-music/monochrome)
 * ⭐ **[Antra Web](https://antra.hoshi.cfd/)** - Multisitio / FLAC / AAC / MP3 / Requiere registro / [Telegram](https://t.me/antraaverse) / [Discord](https://discord.gg/J4yMnnMjqt)
 * ⭐ **[DoubleDouble](https://doubledouble.top/)** - Música Amazonas / nube de sonido / FLAC / [Telegram](https://t.me/lucidahasmusic)
 * [Jumo-DL](https://jumo-dl.pages.dev/) - Qobuz / FLAC / MP3
@@ -429,7 +429,7 @@
 * [Spotisaver](https://spotisaver.net/) - YouTube / MP3 a 320 kbps / Acepta enlaces de Spotify pero usa YouTube
 * [⁠Riplet](https://riplet.cc/) - YouTube / MP3 a 320 kbps
 * [YTiz](https://ytiz.xyz/) - SoundCloud / Campamento de banda / AAC de 128kb
-* [⁠Lossless Music Download](https://flac.music.hi.cn/) - kuwo / MP3 / FLAC / Utiliza [Traductor](herramientas-texto.md#-traductores)
+* [⁠Lossless Music Download](https://flac.music.hi.cn/) - kuwo / MP3 / FLAC / Contraseña: `白拿好礼` / Utiliza [Traductor](herramientas-texto.md#-traductores)
 * [cobalt](https://cobalt.directory/), [2](https://cobalt.tools/) - SoundCloud / MP3 de 128kb / [X](https://x.com/justusecobalt) / [Discord](https://discord.com/invite/pQPt8HBUPu) / [GitHub](https://github.com/imputnet/cobalt)
 * [squid.wtf](https://squid.wtf/) - KHInsider / jiosaavn / FLAC
 * [Rhythmax JioSaavn Downloader](https://saavn.odskyler.com/) - jiosaavn / 320kb CAA / [Discord](https://discord.gg/PAKgD6Jhfm) / [GitHub](https://github.com/ODSkyler/saavn-dl)
@@ -447,6 +447,7 @@
 * [⁠Antra](https://github.com/anandprtp/Antra) - Qobuz / Tidal / Música Amazonas / búsqueda de alma / Convierte desde múltiples sitios / [Telegram](https://t.me/antraaverse) / [Discord](https://discord.gg/J4yMnnMjqt)
 * [Votify](https://github.com/GladistonXD/votify-fix) - Spotify / 128 kbps gratis / 256kb premium / AAC / Requiere claves WVD / [Discord](https://discord.gg/aBjMEZ9tnq)
 * [streamrip](https://github.com/nathom/streamrip) - Deezer / Tidal / Qobuz / 128 kbps gratis / FLAC / Utiliza Firehawk52 / [Colab](https://github.com/privateersclub/rip)
+* [⁠loudl](https://loudl.top/) - Tidal / Campamento de banda / SoundCloud
 * [OrpheusDL](https://github.com/OrfiTeam/OrpheusDL) - Deezer / Qobuz / 128 kbps gratis / FLAC / Utiliza Firehawk52 / [Deezer Mod](https://github.com/uhwot/orpheusdl-deezer)
 * [DeemixFix](https://gitlab.com/deeplydrumming/DeemixFix), [Deemix Revival](https://github.com/bambanah/deemix) o [SaturnMusic](https://github.com/SaturnMusic/) - Deezer / FLAC
 * [Murglar](https://murglar.app/) - Deezer / SoundCloud / VK / MP3 a 320 kbps
@@ -654,7 +655,7 @@
 * [⁠Adtunes](https://adtunes.com/) - Comercial / Comunidad de banda sonora de medios de tráiler
 * [KDramaOST](https://kdramaost.com/en/) - KDrama Bandas sonoras
 * [AniPlaylist](https://aniplaylist.com/), [SakuraOST](https://www.sakuraost.com/), [OSAnime](https://osanime.com/), [VGMdb](https://vgmdb.net/), [JMAX](https://discord.gg/hCw8VqJV8J) o [OSAnime](https://osanime.com/) - Bandas sonoras de anime
-* [Miu](https://discord.gg/pwkuanXBJh), [⁠Kara.moe](https://kara.moe/), [AnimeDex Music](https://animedex.fun/music) o [AnimeThemes](https://animethemes.moe/) / [Discord](https://discord.com/invite/m9zbVyQ) / [GitHub](https://github.com/AnimeThemes) - Apertura de anime / Temas de cierre
+* [Miu](https://discord.gg/pwkuanXBJh), [⁠Kara.moe](https://kara.moe/), [⁠AnisongDB](https://anisongdb.com/), [AnimeDex Music](https://animedex.fun/music) o [AnimeThemes](https://animethemes.moe/) / [Discord](https://discord.com/invite/m9zbVyQ) / [GitHub](https://github.com/AnimeThemes) - Apertura de anime / Temas de cierre
 * [OtakuOst](https://otakuost.net/) - Bandas sonoras de anime y música japonesa
 * [AMV](https://www.animemusicvideos.org/) - Vídeos musicales de anime
 * [Doujin Cafe (Discord)](https://discord.com/invite/doujincafe) o [DoujinStyle](https://doujinstyle.com/) / [Discord](https://discord.com/invite/z2QDFdA) - Música Doujin
@@ -693,7 +694,7 @@
 
 * ⭐ **[RateYourMusic](https://rateyourmusic.com/)** - Valoraciones / Reseñas / [Resources / Extensions](https://rentry.co/rymtools) / [Añade funciones](https://rateyourmusic.com/list/kknq/evenbetterrym-browser-extension/) / [Auto List Maker](https://zettaexa.github.io/autolists/) / [Foro](https://rym.fm/)
 * ⭐ **[Discogs](https://www.discogs.com/)** - Valoraciones / Reseñas / [Timestamps](https://martinbarker.me/tagger) / [Sale Notifications](https://discdogs.app/) / [Scout](https://greasyfork.org/en/scripts/439452-discogs-scout) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/partitioned-cookies.md)
-* ⭐ **[Last.fm](https://www.last.fm/home)** / [Herramientas](musica-podcasts-radio.md#-herramientas-de-lastfm), [Libre.fm](https://libre.fm/) o [ListenBrainz](https://listenbrainz.org/) - Seguimiento de los hábitos de escucha / Canciones
+* ⭐ **[Last.fm](https://www.last.fm/home)** / [Herramientas](musica-podcasts-radio.md#-herramientas-de-lastfm), [Sonosphere](https://sonosphere.fm/), [Libre.fm](https://libre.fm/) o [ListenBrainz](https://listenbrainz.org/) - Seguimiento de los hábitos de escucha / Canciones
 * ⭐ **[Muspy](https://muspy.com/)**, [⁠Midloop](https://midloop.net/) / [Discord](https://discord.gg/AvUxR59Yv5), [MusicButler](https://www.musicbutler.io/) o [Brew.fm](https://www.brew.fm/) - Obtenga actualizaciones de lanzamiento de álbumes
 * ⭐ **[Tunefind](https://www.tunefind.com/)** - Buscar música de películas / Programas de televisión
 * ⭐ **[MixesDB](https://www.mixesdb.com/)** - Base de datos de sesiones de DJ / [Essentials List](https://rentry.co/dancemixbible/)
@@ -810,6 +811,7 @@
 * ↪️ **[Herramientas de audio del sistema](herramientas-sistema.md#-audio-del-sistema)**
 * ↪️ **[Cambio de voz/clonación](inteligencia-artificial.md#-cambio-de-vozclonación)**
 * ↪️ **[Texto a voz](inteligencia-artificial.md#-texto-a-voz)**
+* ↪️ **[Juguetes de audio/música](miscelanea.md#-músicaaudio)**
 * ⭐ **[Audio Glossary](https://wotaku.wiki/glossary/audio)** - Glosario de términos de audio
 * ⭐ **[FFmpeg](https://ffmpeg.org/)**, [fre:ac](https://www.freac.org/) / [GitHub](https://github.com/enzo1982/freac), [Shutter Encoder](https://www.shutterencoder.com/) / [GitHub](https://github.com/paulpacifico/shutter-encoder), [FlicFlac](https://github.com/DannyBen/FlicFlac), [LameXP](https://sourceforge.net/projects/lamexp/) o [Sox](https://sourceforge.net/projects/sox/) - Convertidores de audio
 * [Xconvert](https://www.xconvert.com/audio-tools) o [FreeConvert](https://www.freeconvert.com/audio-converter) - Conversores de audio en línea
@@ -844,7 +846,7 @@
 * [XMPlay](https://www.un4seen.com/xmplay.html) - Compatible con módulos / [Skins](https://www.un4seen.com/xmplay.html#skins) / [Plugins](https://www.un4seen.com/xmplay.html#plugins) / Windows
 * [Butterchurn Visualizer](https://butterchurnviz.com/), [MusicVid](https://musicvid.org/), [MangoWave](https://mangowave.app/) / [GitHub](https://github.com/Louis-Mascari/MangoWave) o [Vizzy](https://vizzy.io/) - Visualizadores de audio en línea
 * [CatNip](https://github.com/noriah/catnip) - Visualizador de audio basado en terminal / Windows, macOS, Linux
-* [Harmonoid](https://harmonoid.com/) - Reproductor de audio / Windows, macOS, Linux, Android / [Discord](https://discord.gg/2Rc3edFWd8) / [GitHub](https://github.com/harmonoid/harmonoid)
+* [Harmonoid](https://harmonoid.com/) - Reproductor de audio / Windows, macOS, Linux, Android / [GitHub](https://github.com/harmonoid/harmonoid)
 * [PartyEngine](https://aggrocrab.itch.io/partyengine) - Visualizador de fiesta de audio / Windows
 * [Fooyin](https://www.fooyin.org/) - Reproductor de audio / Windows, Linux / [GitHub](https://github.com/fooyin/fooyin)
 * [⁠Nagi](https://github.com/Anthonyy232/Nagi) - Reproductor de audio / Windows

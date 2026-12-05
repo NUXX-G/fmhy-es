@@ -3,7 +3,7 @@
 # Contenido en español
 
 > Todas las webs con contenido en español que recoge FMHY, traducidas y ordenadas, más las que añades tú en `extras.json`.
-> Última actualización: **4 de diciembre de 2026 a las 2:46** (hora de España).
+> Última actualización: **5 de diciembre de 2026 a las 1:34** (hora de España).
 
 **Leyenda:** ⭐ recomendado por FMHY · **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos
 
@@ -29,7 +29,7 @@
 ### ▷ Torrents
 
 * ⭐ **[MejorTorrent](https://www46.mejortorrent.eu/)** - Películas / Series / Documentales / Castellano / [Estado](https://privtr.ee/@mejortorrent)
-* [DonTorrent](https://dontorrent.moi/), [2](https://donproxies.com/) - Películas / Series / Documentales / Castellano / [.onion](https://dontorufwmbqhnoe2wvko5ynis6axf7bqod6wkmdvxmjyek64tantlqd.onion/) / [Estado](https://privtr.ee/@dontorrent) / [Telegram](https://t.me/s/DonTorrent)
+* [DonTorrent](https://dontorrent.moi/), [2](https://donproxies.com/) - Películas / Series / Documentales / Castellano / [.onion](https://dontorufwmbqhnoe2wvko5ynis6axf7bqod6wkmdvxmjyek64tantlqd.onion/) / [Estado](https://privtr.ee/@dontorrent)
 * [PasateaTorrent](https://pasateatorrent.org/) - Películas / Series / Castellano
 * [Hacktorrent](https://hacktorrent.cc/) - Películas / Series / Anime / Latino / Castellano / Subtitulado
 
@@ -138,7 +138,7 @@
 * [LaMovie](https://lamovie.org/) - Películas / Series / Anime / [Telegram](https://t.me/centrodeactividades)
 * [hackstore2](https://hackstore2.com/) - Películas / Series
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Estado](https://rentry.co/aetherdomains) / [Discord](https://discord.gg/MadMF7xb5q)
-* [Cinezo](https://www.cinezo.st/) - Películas / Series / Anime / Siguiente automático / Ver en grupo / [Discord](https://discord.gg/yWWKfMbtm3)
+* [Cinezo](https://www.cinezo.st/) - Películas / Series / Anime / Siguiente automático / Ver en grupo
 * [RaroVHS](https://www.rarovhs.com/) - Contenido raro en español
 * [⁠CompucaliTV](https://compucalitv.lol/) - Películas / Series / [Telegram](https://t.me/compucalitv_peliculas)
 * [⁠Descargatepelis](https://descargatepelis.com/) - Películas / Series / [Telegram](https://t.me/descargatepelis_oficial)

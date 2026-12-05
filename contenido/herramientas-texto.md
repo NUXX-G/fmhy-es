@@ -446,7 +446,7 @@
 * ⭐ **[TAAG](https://patorjk.com/software/taag/)**, [Kammerl](https://www.kammerl.de/ascii/AsciiSignature.php), [ASCII Art Studio](https://www.majorgeeks.com/files/details/ascii_art_studio.html) o [ASCII Today](https://ascii.today/) - Arte ASCII / Generadores de texto
 * [REXPaint](https://www.gridsagegames.com/rexpaint/), [Asciistrator](https://wieslawsoltes.github.io/Asciistrator/), [ASCII Sketch](https://files.littlebird.com.au/ascii-sketch.html), [Playscii](https://jp.itch.io/playscii), [⁠Monosketch](https://monosketch.io/), [Asciify](https://asciify.org/editor) o [PabloDraw](https://picoe.ca/products/pablodraw/) - Editores ASCII / Dibujo
 * [ASCII Paint](https://ascii.alienmelon.com/), [⁠TextPaint](https://textpaint.com/) o [⁠ASCII Blaster](https://asdf.us/asciiblaster/), [2](https://ircart.github.io/asciiblaster/) / [GitHub](https://github.com/ircart/asciiblaster) - Herramientas de pintura ASCII
-* [⁠shabzefilters](https://lumo-flt.vercel.app/), [ascii-art-generator](https://www.ascii-art-generator.org/), [asciiart](https://asciiart.club/), [ascii-image-converter](https://github.com/TheZoraiz/ascii-image-converter), [Monospace](https://codepen.io/Mikhail-Bespalov/pen/JoPqYrz), [ITOA](https://itoa.hex.dance/), [text-image](https://www.text-image.com/) o [ASCII-art-creator](https://github.com/CherryPill/ASCII-art-creator) - Imagen / Vídeo a arte ASCII
+* [⁠shabzefilters](https://lumo-flt.vercel.app/), [ascii-art-generator](https://www.ascii-art-generator.org/), [asciiart](https://asciiart.club/), [ascii-image-converter](https://github.com/TheZoraiz/ascii-image-converter), [Monospace](https://codepen.io/Mikhail-Bespalov/pen/JoPqYrz), [⁠Atelier ASCII](https://atelier.eltand.com/) / [GitHub](https://github.com/D1R0/Atelier-ASCII), [ITOA](https://itoa.hex.dance/), [text-image](https://www.text-image.com/) o [ASCII-art-creator](https://github.com/CherryPill/ASCII-art-creator) - Imagen / Vídeo a arte ASCII
 * [Love ASCII](http://loveascii.com/), [asciiart.eu](https://www.asciiart.eu/), [EmojiCombos](https://emojicombos.com/), [16colors](https://16colo.rs/), [ascii.co](https://ascii.co.uk/art) o [RoySAC](https://www.roysac.com/sitemap.html) - Navegar / Copiar arte ASCII
 * [Image to Braille](https://505e06b2.github.io/Image-to-Braille/) - Convertir imágenes a Braille
 * [AnsiLove](https://www.ansilove.org/downloads.html) o [convert-ascii-to-image](https://onlinetools.com/ascii/convert-ascii-to-image) - ANSI / Convertidores de arte ASCII a PNG
@@ -602,6 +602,7 @@
 * [DS-Fusion](https://ds-fusion.github.io/) - Generador de tipografía AI
 * [Formito](https://formito.com/tools/logo) - Creador de logotipos de tipografía
 * [Type Terms](https://avark.agency/typeterms/) - Hoja de trucos de tipografía
+* [⁠Butterick’s Practical Typography](https://practicaltypography.com/) - Guía de aprendizaje de tipografía / Reservar
 * [The Good Line-Height](https://thegoodlineheight.com/) - Editor de escala de tipografía
 * [⁠Hyperglot](https://hyperglot.rosettatype.com/) - Comprobador de soporte de lenguaje de fuentes
 * [So You Need A Typeface 2.0](https://ianli.github.io/so-you-need-a-typeface/) - Ejemplos de estilos de fuente

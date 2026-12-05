@@ -13,7 +13,7 @@
 # ► Índices
 
 * 🌐 **[Awesome List Index](https://awesome.ecosyste.ms/) / [GitHub](https://github.com/sindresorhus/awesome), [GitHub Topics](https://github.com/topics/awesome)** / [2](https://github.com/topics/awesome-list) - Todas las listas impresionantes
-* 🌐 **[Listas](https://github.com/jnv/lists)** - Índice de listas de listas
+* 🌐 **[Listas](https://jnv.github.io/lists/)** - Índice de listas de listas / [GitHub](https://github.com/jnv/lists)
 * ↪️ **[Índices de IA](inteligencia-artificial.md#-índices-de-ia)**
 * ↪️ **[Índices de privacidad](privacidad.md#-guíasíndices-de-privacidad)**
 * ⭐ **[r/PiratedGames Megathread](https://rentry.org/pgames)** - Índice del sitio de juegos / [Discord](https://discord.gg/dZWwhUy)
@@ -70,7 +70,7 @@
 
 ## ▷ Hosts de servicio/frontend
 
-* 🌐 **[⁠Delightful Libre Hosters](https://codeberg.org/jonatasbaldin/delightful-libre-hosters)** - Índice de hosts de servicios FOSS
+* 🌐 **[⁠Delightful Libre Hosters](https://codeberg.org/jonatasbaldin/delightful-libre-hosters)** o [⁠Surge Indexes](https://cordoba.codeberg.page/surge/public-hosting.html) / [Código fuente](https://codeberg.org/Cordoba/surge) - Índices de hosts de servicios FOSS
 * ⭐ **[Disroot](https://disroot.org/en/services)**
 * [Hoffnung für die Zukunft](https://hoffnungfuerdiezukunft.net/), [2](https://evilasswebsite.com/)
 * [⁠Radical Servers](https://help.riseup.net/en/security/resources/radical-servers)
@@ -911,6 +911,7 @@
 ## ▷ Desintoxicación / Sobriedad
 
 * ⭐ **[r/NoSurf](https://www.reddit.com/r/nosurf/wiki/index)** - Comunidad de desintoxicación digital / [Discord](https://discord.com/invite/QFhXt2F)
+* [⁠End Overdose](https://endoverdose.net/courses/) - Cursos de prevención y respuesta a sobredosis de opioides
 * [Farhan](https://github.com/tahaak67/Farhan), [LockMeOut](https://play.google.com/store/apps/details?id=vikesh.dass.lockmeout), [DetoxDroid](https://github.com/flxapps/DetoxDroid) o [StopScroll](https://play.google.com/store/apps/details?id=com.noscroll.antiscroll) - Controlar la adicción al teléfono
 * [Sobriety](https://github.com/KiARC/Sobriety) - Rastreador de sobriedad
 * [I Am Sober](https://iamsober.com/en/site/home) - Rastreador de sobriedad / Comunidad
@@ -1033,8 +1034,8 @@
 ## ▷ Empleos tecnológicos
 
 * 🌐 **[30-sec](https://30secondsofinterviews.org/)** - Índices de preguntas de entrevistas técnicas
-* 🌐 **[Summer 2026 Internships](https://github.com/SimplifyJobs/Summer2026-Internships)** - Lista de pasantías tecnológicas / [Notifications](https://swelist.com/)
-* 🌐 **[TheRemoteFreelancer](https://github.com/engineerapart/TheRemoteFreelancer)** - Índice de trabajos tecnológicos remotos
+* 🌐 **[Summer 2026 Internships](https://swelist.com/)** - Lista de pasantías tecnológicas / [Notifications](https://swelist.com/) / [GitHub](https://github.com/SimplifyJobs/Summer2026-Internships)
+* 🌐 **[TheRemoteFreelancer](https://theremotefreelancer.com/)** - Índice de trabajos tecnológicos remotos / [GitHub](https://github.com/engineerapart/TheRemoteFreelancer)
 * ↪️ **[Aprender programación](educacion.md#-aprender-a-programar)**
 * ↪️ **[aprender ciencias de la informática](educacion.md#-ciencias-de-la-informática)**
 * ⭐ **[Tech Interview Handbook](https://www.techinterviewhandbook.org/software-engineering-interview-guide/)** o [Frontend Interview Handbook](https://www.frontendinterviewhandbook.com/) - Manuales de entrevistas / [GitHub](https://github.com/yangshun/)
@@ -1457,6 +1458,7 @@
 * [⁠ClipZeal](https://clipzeal.com/) - Vídeo / Audio / Imagen / GIF
 * [⁠VidhyaGen](https://vidhyagen.com/) - Imagen / PDF / Texto
 * [ToolBox](https://footrue.com/) - Imagen / Texto / Código / PDF
+* [⁠Jellykit](https://jellykit.site/) - Imagen / Texto / Código / PDF
 * [Private.coffee](https://private.coffee/services.html) - Texto / Código
 * [RandomTools](https://randomtools.io/) - Redes sociales / Texto / Imagen / Código
 * [delphitools](https://delphi.tools/) - Redes sociales / Texto / Imagen
@@ -1615,6 +1617,7 @@
 * [Random Comic Generator 3.0](https://explosm.net/rcg) - Generador de cómics aleatorios Explosm
 * [Pulp-O-Mizer](https://thrilling-tales.webomator.com/derange-o-lab/pulp-o-mizer/pulp-o-mizer.html) - Generador de portadas de revistas antiguas
 * [Chris Shier](https://www.csh.bz/) - Animaciones de lienzo / GIF
+* [⁠Banner Depot 2000](https://www.banner-depot-2000.net/) - Archivo de banners publicitarios web de los años 90 y principios de los 2000
 * [r/Place Atlas](https://place-atlas.stefanocoding.me/) - r/Información del lugar
 * [LameBook](https://www.lamebook.com/) - Estados divertidos de Facebook
 * [Kittenwar!](https://www.kittenwar.com/) - Calificar gatitos
@@ -1668,6 +1671,34 @@
 
 ***
 
+## ▷ Música/Audio
+
+* [danielx](https://danielx.net/composer/) o [AMS](https://flyx.org/ams/) - Puertos de Mario Paint Composer / [Archivo](https://archive.org/details/mariopaintcomposer_201609)
+* [⁠Beat Battle](https://beat-battle.net/) - Juego de batalla de navegador
+* [⁠Gesture Synth](https://gesturesynth.com/) - Sintetizador de audio interactivo basado en gestos
+* [Typatone](https://www.typatone.com/) - Reproducir música escribiendo
+* [Blossom](https://blossom.alexbainter.com/) - Crear sonidos mediante clics
+* [Drawing Garden](https://drawing.garden/) - Crear sonidos mediante el movimiento del ratón
+* [Fractal Sound Explorer](https://codeparade.itch.io/fractal-sound-explorer) - Crea sonidos a través de fractales
+* [Corruption Loops](https://corruptionloops.alexbainter.com/) - Música ambiental generativa única
+* [Abundant Music](https://pernyblom.github.io/abundant-music/) - Editor de música procesal
+* [⁠BlokDust 2](https://blokdust.funputs.com/) - Construye instrumentos y música que se reproduce sola
+* [typedrummer](http://typedrummer.com/) - Tamborear escribiendo
+* [Soundscape](https://soundscape.world/) - Constructor de paisajes sonoros / Visualizador
+* [MikuTap](https://aidn.jp/mikutap/) - Haz clic para hacer sonidos / Gráficos
+* [Patatap](https://www.patatap.com/) - Escribe para crear melodías / Formas en movimiento
+* [Touch Pianist](http://touchpianist.com/) - App de piano mágico
+* [A.I. DUET](https://experiments.withgoogle.com/ai/ai-duet/view/) - Dúo de piano AI
+* [Pianos.pub](https://pianos.pub/) - encontrar pianos públicos
+* [Pianoverse](https://pianoverse.net/) o [MultiplayerPiano](https://multiplayerpiano.com/) - Piano multijugador
+* [Viola the Bird](https://artsandculture.google.com/experiment/viola-the-bird/nAEJVwNkp-FnrQ?cp) - Violonchelo del navegador
+* [DJ Phonetic](https://djphonetic.brianfoo.com/) - Beatboxing de discurso histórico
+* [bongo.cat](https://bongo.cat/) - Conviértete en el gato Bongo
+* [ambient.garden](https://ambient.garden/) - Paisaje de audio 3D
+* [audio visual generator](https://fredericbriolet.com/avg/) - Generador de audio visual
+
+***
+
 ## ▷ Interactivo
 
 * 🌐 **[David.li](https://david.li/)** - Juegos de fisica
@@ -1676,7 +1707,7 @@
 * ⭐ **[Sandboxels](https://neal.fun/sandboxels/)**, [Powder Game 2](https://dan-ball.jp/en/javagame/dust2/), [Powder Toy](https://powdertoy.co.uk/), [sandspiel.club](https://sandspiel.club/) - Sandbox de física de arena que cae
 * ⭐ **[Genetic Cars 2](https://rednuht.org/genetic_cars_2/)** o [geneticars](https://geneticars.vercel.app/) - Generador de coches 2D aleatorio
 * ⭐ **[Human Benchmark](https://humanbenchmark.com/)** - Juegos mentales y pruebas cognitivas
-* [⁠your ai slop bores me](https://youraislopbores.me/) - Juego de rol interactivo de IA humana / [Discord](https://discord.gg/aislop)
+* [⁠your ai slop bores me](https://youraislopbores.me/) - Juego de rol interactivo de IA humana
 * [DJ3D](https://dj3d.io/) - Mira YouTube en el mundo virtual
 * [⁠Page Rage](https://page-rage.com/) - Destruye cualquier página web
 * [⁠weball](https://www.funwithcomputervision.com/weball/) - Pagina Web Katamari Damacy
@@ -1753,28 +1784,6 @@
 * [DrawAurora](https://www.drawaurora.com/) - dibujar auroras
 * [Neonflames](https://29a.ch/sandbox/2011/neonflames/) - dibujar nebulosas
 * [Leapy Grid](https://codepen.io/Godje/full/mOzpEY/) - Juega con Rainbow Grid
-* [⁠Beat Battle](https://beat-battle.net/) - Juego de batalla de navegador
-* [Pianos.pub](https://pianos.pub/) - encontrar pianos públicos
-* [danielx](https://danielx.net/composer/) o [AMS](https://flyx.org/ams/) - Puertos de Mario Paint Composer / [Archivo](https://archive.org/details/mariopaintcomposer_201609)
-* [⁠Gesture Synth](https://gesturesynth.com/) - Sintetizador de audio interactivo basado en gestos
-* [Typatone](https://www.typatone.com/) - Reproducir música escribiendo
-* [Blossom](https://blossom.alexbainter.com/) - Crear sonidos mediante clics
-* [Drawing Garden](https://drawing.garden/) - Crear sonidos mediante el movimiento del ratón
-* [Fractal Sound Explorer](https://codeparade.itch.io/fractal-sound-explorer) - Crea sonidos a través de fractales
-* [Corruption Loops](https://corruptionloops.alexbainter.com/) - Música ambiental generativa única
-* [Abundant Music](https://pernyblom.github.io/abundant-music/) - Editor de música procesal
-* [typedrummer](http://typedrummer.com/) - Tamborear escribiendo
-* [Soundscape](https://soundscape.world/) - constructor / Visualizador
-* [MikuTap](https://aidn.jp/mikutap/) - Haz clic para hacer sonidos / Gráficos
-* [Patatap](https://www.patatap.com/) - Escribe para crear melodías / Formas en movimiento
-* [Touch Pianist](http://touchpianist.com/) - App de piano mágico
-* [A.I. DUET](https://experiments.withgoogle.com/ai/ai-duet/view/) - Dúo de piano AI
-* [Pianoverse](https://pianoverse.net/) o [MultiplayerPiano](https://multiplayerpiano.com/) - Piano multijugador
-* [DJ Phonetic](https://djphonetic.brianfoo.com/) - Beatboxing de discurso histórico
-* [Viola the Bird](https://artsandculture.google.com/experiment/viola-the-bird/nAEJVwNkp-FnrQ?cp) - Violonchelo del navegador
-* [bongo.cat](https://bongo.cat/) - Conviértete en el gato Bongo
-* [ambient.garden](https://ambient.garden/) - Paisaje de audio 3D
-* [audio visual generator](https://fredericbriolet.com/avg/) - Generador de audio visual
 * [Short Trip](https://alexanderperrin.com.au/paper/shorttrip/) - Juego de gato relajante
 * [Draw a Stickman](https://drawastickman.com/) - Aventura del hombre palo / [Discord](https://discord.com/invite/DFvejdC)
 * [Wonder of Wonder Art](https://aidn.jp/wowa/) - Crea un personaje bailando
@@ -1883,7 +1892,6 @@
 * [WebcamGalore](https://www.webcamgalore.com/)
 * [Windy Webcams](https://www.windy.com/-Webcams/webcams)
 * [LiveCam Croatia](https://www.livecamcroatia.com/en)
-* [⁠TrafficVision](https://trafficvision.live/) - Cámaras de tráfico en directo
 * [Project ⁠Alveus Sanctuary](https://www.alveussanctuary.org/) - Transmisiones educativas en directo sobre vida silvestre las 24 horas, los 7 días de la semana / Proyecto de conservación
 * [Monterey Bay Aquarium](https://www.montereybayaquarium.org/cams-videos/live-cams) o [AquariumOfPacific](https://www.aquariumofpacific.org/exhibits/webcams) - Cámaras web para acuarios
 * [⁠CCTV-World](https://www.cctv-world.kr/) - Cámaras en directo de Corea del Sur

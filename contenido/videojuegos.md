@@ -29,7 +29,7 @@
 * ⭐ **[SteamUnderground](https://steamunderground.net/)** - Descarga / Preinstalado / [Discord](https://discord.gg/hxdv7eJ5Yt)
 * ⭐ **[⁠GOG Revived](https://gog-rev.com/)** - Descarga / Torrent / Solo juegos de GOG / [Discord](https://discord.gg/pH6avrdHHC)
 * ⭐ **[Online Fix](https://online-fix.me/)** - Descarga / Torrent / Multijugador / Contraseña: `online-fix.me` / Utiliza [Traductor](herramientas-texto.md#-traductores) / [Telegram](https://t.me/onlinefix) / [Discord](https://discord.gg/yExgFYncMD)
-* ⭐ **[ZeiGames](https://zeigames.com/)** - Descarga / Preinstalado / Multijugador / [Discord](https://discord.gg/6KWStFYSTj)
+* ⭐ **[ZeiGames](https://zeigames.com/)** - Descarga / Preinstalado / Multijugador
 * ⭐ **[Torrminatorr](https://forum.torrminatorr.com/)** - Descarga / Foro / Requiere registro
 * ⭐ **[⁠HizSearch](https://hizsearch.pages.dev/)** / [Steam Button](https://github.com/hiz0147/HizSteamButton) / [Discord](https://discord.gg/QFnktdhedT), **[Virgil Game Search](https://virgil.samidy.com/?engine=games)**, [2](https://virgil-search.pages.dev/?engine=games) / [GitHub](https://github.com/SamidyFR/Virgil), [Game Download CSE](https://cse.google.com/cse?cx=006516753008110874046:cbjowp5sdqg), [Game Torrent CSE](https://cse.google.com/cse?cx=006516753008110874046:pobnsujblyx) o [r/PiratedGames CSE](https://cse.google.com/cse?cx=20c2a3e5f702049aa) - Motores de búsqueda multisitio
 * [g4u](https://g4u.to/) - Descarga / Contraseña: `404`
@@ -90,7 +90,7 @@
 * 🌐 **[OSGL](https://trilarion.github.io/opensourcegames/)**, [Open Source Games](https://github.com/bobeff/open-source-games), [Awesome Open Source Games](https://github.com/michelpereira/awesome-open-source-games) o [LibreGameWiki](https://libregamewiki.org/List_of_games) - Juegos de código abierto
 * 🌐 **[Awesome Terminal Games](https://ligurio.github.io/awesome-ttygames/)** - Juegos de terminales ASCII
 * ↪️ **[Recursos específicos de género](herramientas-videojuegos.md#-por-género)** / **[Juegos concretos](herramientas-videojuegos.md#-juegos-concretos)**
-* [⁠KRU-ON](https://kruon.net/) - Juegos de terror
+* [⁠KRU-ON](https://kruon.net/) - Juegos de terror / [Discord](https://discord.gg/pH6avrdHHC)
 * [Necromanthus](https://necromanthus.com/) - Juegos de ondas de choque 3D
 * [LemmaSoft](https://lemmasoft.renai.us/) - Juegos de novelas visuales / [Discord](https://discord.gg/6ckxWYm)
 * [⁠Adventure Game Studio](https://www.adventuregamestudio.co.uk/#play) - Juegos de apuntar y hacer clic / [Discord](https://discord.gg/BSvN5ZF) / [GitHub](https://github.com/adventuregamestudio/ags)
@@ -176,7 +176,7 @@
 * 🌐 **[Awesome Unofficial PC Ports](https://github.com/Sebastrion/awesome-unofficial-pc-ports)** - Descompilaciones de juegos / Ports
 * 🌐 **[Galaxy of Games](https://galaxyofgames.neocities.org/)** - Descompilaciones de juegos / Ports
 * 🌐 **[PCGamingWiki Ports](https://www.pcgamingwiki.com/wiki/List_of_unofficial_ports)** - Descompilaciones de juegos / Ports
-* 🌐 **[⁠Awesome Decomp Games](https://github.com/SubmitGame/awesome-decomp-games)** - Descompilaciones de juegos / Ports
+* 🌐 **[⁠Awesome Decomp Games](https://submitgame.github.io/awesome-decomp-games/)** - Descompilaciones de juegos / Ports / [GitHub](https://github.com/SubmitGame/awesome-decomp-games)
 * 🌐 **[⁠Re:Haven](https://recomphaven.com/)** - Descompilaciones de juegos / Ports
 * 🌐 **[⁠PortsDR](https://portsdr.com/)** - Descompilaciones de juegos / Ports
 * 🌐 **[TheGamingEmporium](https://thegamingemporium.com/categories/decompilations-recompilations/)** - Descompilaciones de juegos / Ports
@@ -799,7 +799,6 @@
 * [TheBestarcade](https://html5.thebestarcadescript.com/) - Agregador de juegos de navegador
 * [AlbinoBlackSheep](https://www.albinoblacksheep.com/games/) - Agregador de juegos de navegador
 * [r/WebGames](https://reddit.com/r/WebGames) - Subreddit de juegos de navegador
-* [UB66](https://ub66.vercel.app/) - Agregador de juegos de navegador / Diseño de Gmail
 * [⁠Playlin](https://playlin.io/) o [⁠Listdle](https://listdle.com/) - Agregadores de juegos diarios
 * [Spatial](https://www.spatial.io/) - Juegos de navegador 3D
 * [Curated PICO-8](https://nerdyteachers.com/PICO-8/Games/) - Juegos de navegador PICO-8
