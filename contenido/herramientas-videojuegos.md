@@ -432,6 +432,7 @@
 ## ▷ Descargadores de Steam Workshop
 
 * ⭐ **[WorkshopDL](https://github.com/noitavo/WorkshopDL)**
+* [SteamWorkshop.site](https://steamworkshop.site/) - Basado en web
 * [Nether Workshop Downloader](https://github.com/NethercraftMC5608/NetherWorkshopDownloader) / [Discord](https://discord.com/invite/bs9TMxMJk9)
 * [GGNTW](https://ggntw.com/steam) - Iniciar sesión requerido
 * [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)
@@ -1241,7 +1242,7 @@
 
 ## ▷ Herramientas Roblox
 
-* ⭐ **[RoSeal](https://www.roseal.live/)** / [Discord](https://discord.gg/YemzCFaQPC) / [GitHub](https://github.com/RoSeal-Extension/RoSeal), [RoValra](https://rovalra.com/) / [Discord](https://discord.gg/aw6rEnFSjV) / [GitHub](https://github.com/NotValra/RoValra), [RoLocate](https://oqarshi.github.io/Invite/rolocate/) / [GitHub](https://github.com/Oqarshi/RoLocate), [BTRoblox](https://github.com/AntiBoomz/BTRoblox), [RoGold](https://rogold.live/free) / [Discord](https://discord.com/invite/XMHn9zV3UA) o [RoPro](https://ropro.io/) / [Discord](https://discord.com/invite/8JXKupGY89) - Mejorar el sitio web de Roblox / Añade funciones / Extensiones
+* ⭐ **[RoValra](https://rovalra.com/)** / [Discord](https://discord.gg/aw6rEnFSjV) / [GitHub](https://github.com/NotValra/RoValra), [RoLocate](https://oqarshi.github.io/Invite/rolocate/) / [GitHub](https://github.com/Oqarshi/RoLocate), [BTRoblox](https://github.com/AntiBoomz/BTRoblox), [RoGold](https://rogold.live/free) / [Discord](https://discord.com/invite/XMHn9zV3UA) o [RoPro](https://ropro.io/) / [Discord](https://discord.com/invite/8JXKupGY89) - Mejorar el sitio web de Roblox / Añade funciones / Extensiones
 * ⭐ **[Fishstrap](https://fishstrap.app)** o **[Corestrap](https://corestrap.app/)** / [Discord](https://discord.com/invite/nKjV3mGq6R) / [GitHub](https://github.com/selvoxel/corestrap) - Reproductor Roblox + Bootstrapper de estudio
 * ⭐ **[⁠Nightcap](https://coderdayton.github.io/nightcap/)** - Roblox en Linux / [Vinegar (Studio Only)](https://vinegarhq.org/) / [Discord](https://discord.com/invite/DbAUG9hBFU) / [GitHub](https://github.com/CoderDayton/nightcap/)
 * [Rolimon's](https://www.rolimons.com/games) o [RoMonitor Stats](https://romonitorstats.com/) - Análisis de Roblox / Estadísticas

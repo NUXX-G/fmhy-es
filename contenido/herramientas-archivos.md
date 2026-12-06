@@ -61,6 +61,7 @@
 * [⁠HatchZip](https://hatchzip.dev/) - Extraiga archivos mientras libera espacio en disco / [GitHub](https://github.com/xevrion/hatchzip)
 * [Efficient Compression Tool](https://github.com/fhanau/Efficient-Compression-Tool) o [Minuimus](https://birds-are-nice.me/software/minuimus.html) - Archivadores de archivos / Optimizadores
 * [ezyZip](https://www.ezyzip.com/) - Archivos Zip en línea
+* [⁠Link Unzip](https://linkunzip.app/) - Extraiga archivos ZIP antes de descargarlos / Extensión
 * [unzip-online](https://unzip-online.com/en) - Descomprimir archivos en línea
 * [Unrar online](https://unrar.online/) - Descomprimir archivos en línea
 * [WinRAR](https://www.win-rar.com/), [2](https://www.rarlab.com) - Archivador de archivos / [Remove Popups](https://rentry.co/FMHYB64#winrar) / [Update (Important)](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/winrar-critical.md)

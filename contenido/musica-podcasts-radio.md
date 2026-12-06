@@ -86,7 +86,7 @@
 
 ## ▷ Herramientas de música de YouTube
 
-* ⭐ **[Better Lyrics](https://betterlyrics.org/)** / [Uploader](https://darkforcefreefire.github.io/unison-web/) / [Discord](https://discord.gg/UsHE3d5fWF) / [GitHub](https://github.com/better-lyrics/better-lyrics) o [YouLy+](https://github.com/ibratabian17/YouLyPlus) - Extensiones mejoradas del navegador de letras
+* ⭐ **[Better Lyrics](https://betterlyrics.org/)** / [Uploader](https://darkforcefreefire.github.io/unison-web/) / [Discord](https://discord.gg/UsHE3d5fWF) / [GitHub](https://github.com/better-lyrics/better-lyrics) o [YouLy+](https://youlyplus.prjktla.my.id/) / [GitHub](https://github.com/ibratabian17/YouLyPlus) - Extensiones mejoradas del navegador de letras
 * [Themesong](https://themesong.app/) o [BetterYTM](https://github.com/Sv443/BetterYTM) - Extensiones de mejora
 * [YT Music Deleter](https://github.com/apastel/ytmusic-deleter) - Administrador de biblioteca / Eliminador / Windows, macOS, Linux
 * [Spot Transfer](https://spot-transfer.vercel.app/), [Spotify2YoutubeMusic](https://github.com/mahdi-y/Spotify2YoutubeMusic) o [spotify_to_ytmusic](https://github.com/linsomniac/spotify_to_ytmusic) / [2](https://github.com/sigma67/spotify_to_ytmusic) - Importadores de listas de reproducción de Spotify
@@ -1027,11 +1027,21 @@
 
 ***
 
-## ▷ Editores de audio
+## ▷ Editores de audio / DAW
 
-* ⭐ **[Tenacity](https://tenacityaudio.org/)** / [Código fuente](https://codeberg.org/tenacityteam/tenacity), [Audacity](https://www.audacityteam.org/) / [Discord](https://discord.com/invite/audacity) / [GitHub](https://github.com/audacity/audacity), [Garageband](https://apps.apple.com/us/app/garageband/id682658836?mt=12) (macOS), [Qtractor](https://qtractor.org/) (Linux) or [ocenaudio](https://www.ocenaudio.com/) - Editores de audio
-* ⭐ **[FL Studio](torrents.md#-webs-de-torrents)** (search) / [Guía](https://www.image-line.com/learn) / [2](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual) / [3](https://support.image-line.com/action/knowledgebase), **[Reaper](https://www.reaper.fm/) / [Consejos](https://www.reapertips.com/) / [Recursos](https://www.realinks.net/) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/reaper-note.md)**, [KiraStudio](https://kirastudio.org/) / [GitHub](https://github.com/BleuBleu/KiraStudioPublic), [Zrythm](https://www.zrythm.org/en/index.html) / [GitLab](https://gitlab.zrythm.org/zrythm/zrythm), [Waveform](https://www.tracktion.com/products/waveform-free) o [LMMS](https://lmms.io/) / [Discord](https://discord.com/invite/PruNxpG) / [GitHub](https://github.com/LMMS) - Estaciones de trabajo de audio digital
+* ⭐ **[Tenacity](https://tenacityaudio.org/)** / [Código fuente](https://codeberg.org/tenacityteam/tenacity)
+* ⭐ **[FL Studio](torrents.md#-webs-de-torrents)** (búsqueda) / [Guía](https://www.image-line.com/learn) / [2](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual) / [3](https://support.image-line.com/action/knowledgebase)
+* ⭐ **[Reaper](https://www.reaper.fm/)** / [Consejos](https://www.reapertips.com/) / [Recursos](https://www.realinks.net/) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/reaper-note.md)**
 * ⭐ **[OpenMPT](https://openmpt.org/)** / [Código fuente](https://source.openmpt.org/) / [GitHub](https://github.com/OpenMPT/openmpt/), [Schism Tracker](https://schismtracker.org/) / [GitHub](https://github.com/schismtracker/schismtracker), [Furnace](https://tildearrow.org/furnace/) / [Discord](https://discord.gg/QhA26dXD23) / [GitHub](https://github.com/tildearrow/furnace), [16-Bits](https://16-bits.org/) / [GitHub](https://github.com/8bitbubsy?tab=repositories) o [MilkyTracker](https://milkytracker.org/) / [GitHub](https://github.com/milkytracker/MilkyTracker) - Rastreadores de música
+* [Audacity](https://www.audacityteam.org/) / [Discord](https://discord.com/invite/audacity) / [GitHub](https://github.com/audacity/audacity)
+* [ocenaudio](https://www.ocenaudio.com/)
+* [⁠septabee](https://septabee.nekoweb.org/)
+* [KiraStudio](https://kirastudio.org/) / [GitHub](https://github.com/BleuBleu/KiraStudioPublic)
+* [Zrythm](https://www.zrythm.org/en/index.html) / [GitLab](https://gitlab.zrythm.org/zrythm/zrythm)
+* [Waveform](https://www.tracktion.com/products/waveform-free)
+* [LMMS](https://lmms.io/) / [Discord](https://discord.com/invite/PruNxpG) / [GitHub](https://github.com/LMMS)
+* [Qtractor](https://qtractor.org/)/Linux
+* [Garageband](https://apps.apple.com/us/app/garageband/id682658836?mt=12)/macOS
 * [Team V.R releases](https://rentry.co/FMHYB64#team-vr), [G-MEH](https://g-meh.com/) / [Discord](https://discord.com/invite/g-meh) o [AudioZ](https://audioz.download/) / [Foro](https://audiosex.pro/) - Índices del editor de audio
 * [Ossia](https://ossia.io/) - Secuenciador intermedio / [GitHub](https://github.com/ossia/score)
 * [Mixxx](https://mixxx.org/) / [GitHub](https://github.com/mixxxdj/mixxx), [VirtualDJ](https://www.virtualdj.com/) o [Serato](https://serato.com/) - Software para DJ

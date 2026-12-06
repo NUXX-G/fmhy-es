@@ -220,7 +220,7 @@
 
 ## ▷ Búsqueda en Reddit
 
-* [Reveddit](https://www.reveddit.com/), [rOSINT+](https://rosintplus.vercel.app/), [Undelete](https://undelete.pullpush.io/), [⁠Reddit Restore](https://greasyfork.org/scripts/585120) (Userscript), [redditOSINT](https://www.rosint.dev/) / [GitHub](https://github.com/zuxu4n/RedditOsint), [Ghostddit](https://ghostddit.aeddit.com/) o [Reddit Uncensored](https://github.com/Fubs/reddit-uncensored) - Ver eliminado / Publicaciones ocultas de Reddit + Comentarios
+* [Reveddit](https://www.reveddit.com/), [rOSINT+](https://rosintplus.vercel.app/), [Undelete](https://undelete.pullpush.io/), [⁠Reddit Restore](https://greasyfork.org/scripts/585120) (Userscript), [redditOSINT](https://www.rosint.dev/) / [GitHub](https://github.com/zuxu4n/RedditOsint), [Redveal](https://redveal.com/), [Ghostddit](https://ghostddit.aeddit.com/) o [Reddit Uncensored](https://github.com/Fubs/reddit-uncensored) - Ver eliminado / Publicaciones ocultas de Reddit + Comentarios
 * [⁠Reddit Profile Archive Tools](https://greasyfork.org/scripts/603961) - Agregar menú desplegable del sitio de archivo a los perfiles
 * [New PullPush](https://ihsoyct.github.io/), [PullPush Search](https://search.pullpush.io/) o [Better Reddit Search](https://betterredditsearch.web.app/) - Búsqueda avanzada en Reddit
 * [Arctic Shift](https://arctic-shift.photon-reddit.com/) - Búsqueda de volcado de archivos de Reddit / [GitHub](https://github.com/ArthurHeitmann/arctic_shift)
@@ -558,7 +558,7 @@
 
 * ⭐ **[Trends24](https://trends24.in/)** o [GetDayTrends](https://getdaytrends.com/) - Rastreadores de hashtags de tendencia
 * ⭐ **[r/Twitter](https://reddit.com/r/Twitter)** - Subreddit de X.com
-* ⭐ **[Nitter](https://tw1tter.com/)** / [Redirector](https://xnotme.com/) / [Instancias](https://codeberg.org/shitter/shitter/wiki/Instances) / [2](https://status.d420.de/) / [.onion](http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/), [⁠Twitee](https://twitee.co/), [⁠sotwe](https://www.sotwe.com/), [twstalker](https://twstalker.com/), [Twitter Viewer](https://twitterviewer.net/) o [x⁠TwitterViewer](https://xtwitterviewer.com/) - Interfaces de X.com / Visores
+* ⭐ **[Nitter](https://tw1tter.com/)** / [Redirector](https://xnotme.com/) / [Instancias](https://codeberg.org/shitter/shitter/wiki/Instances) / [2](https://status.d420.de/) / [.onion](http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/), [⁠Twitee](https://twitee.co/), [⁠sotwe](https://www.sotwe.com/), [twstalker](https://twstalker.com/) o [x⁠TwitterViewer](https://xtwitterviewer.com/) - Interfaces de X.com / Visores
 * [Typefully](https://typefully.com/) - Programar tuits
 * [Chirr App](https://getchirrapp.com/) - Convierta artículos en hilos de X.com / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/chirr-app/)
 * [FollowerWonk](https://followerwonk.com/) - Buscar / analizar / Optimizar seguidores

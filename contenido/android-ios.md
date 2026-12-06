@@ -71,7 +71,7 @@
 
 ## ▷ APK de software libre
 
-* 🌐 **[Android FOSS](https://github.com/offa/android-foss)** o [AAA](https://github.com/Psyhackological/AAA) - Índices de apps FOSS
+* 🌐 **[Android FOSS](https://offa.github.io/android-foss/)** / [GitHub](https://github.com/offa/android-foss) o [AAA](https://github.com/Psyhackological/AAA) - Índices de apps FOSS
 * ⭐ **[Droid-ify](https://droidify.app/)** / [GitHub](https://github.com/Droid-ify/client) o [Neo Store](https://github.com/NeoApplications/Neo-Store) / [Telegram](https://t.me/neo_android_store) - Apps de interfaz de F-Droid
 * ⭐ **[F-Droid](https://f-droid.org/)** - Tienda de apps FOSS / [Full App](https://f-droid.org/packages/org.fdroid.fdroid/) / [Basic App](https://f-droid.org/en/packages/org.fdroid.basic/) / [GitLab](https://gitlab.com/fdroid)
 * ⭐ **Herramientas F-Droid** - [Repositories](https://forum.f-droid.org/t/known-repositories/) / [Escritorio](https://github.com/mvdan/fdroidcl) / [Build Status](https://codeberg.org/pstorch/F-Droid_Build_Status) / [Advanced Search](https://github.com/dbeley/fdroid-insights)
@@ -132,7 +132,7 @@
 
 * ⭐ **[App Manager](https://github.com/MuntashirAkon/AppManager)**, [Inure](android-ios.md#-apk-modificados) (search), [⁠Universal Installer](https://github.com/pass-with-high-score/universal-installer) o [Package Manager](https://smartpack.github.io/PackageManager/) / [GitHub](https://github.com/SmartPack/PackageManager) - Administradores de paquetes
 * ⭐ **[Obtainium](https://obtainium.imranr.dev/)** / [Configs](https://apps.obtainium.imranr.dev/) / [GitHub](https://github.com/ImranR98/Obtainium), [ObtainX](https://github.com/bikram-agarwal/ObtainX) o [APKUpdater](https://github.com/rumboalla/apkupdater) - Instaladores de APK / Actualizadores
-* ⭐ **[MP Manager](https://github.com/AbdurazaaqMohammed/MP-Manager)** - Fusionar APK divididos
+* ⭐ **[MP Manager](https://abdurazaaqmohammed.github.io/mpmanager)** - Fusionar APK divididos / [GitHub](https://github.com/AbdurazaaqMohammed/MP-Manager)
 * [InstallerX-Revived](https://github.com/wxxsfxyzm/InstallerX-Revived/) - Reemplazo del instalador universal
 * [InstallWithOptions](https://github.com/zacharee/InstallWithOptions/) - Instalar / Fusionar APK con opciones adicionales
 * [Raccoon](https://raccoon.onyxbits.de/) - Descargador de APK privado
@@ -177,7 +177,7 @@
 * ⭐ **[piko (Instagram)](https://github.com/crimera/piko)** / [Telegram](https://t.me/pikopatches) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/piko.md), [MyInsta](https://myinsta.dev/) / [Telegram](https://t.me/instasmashrepo) / [Discord](https://discord.com/invite/HqkMnY3yX5), [HushGram](https://github.com/SysAdminDoc/HushGram) o [⁠Instafel](https://instafel.mamii.dev/) / [GitHub](https://github.com/mamiiblt/instafel/) - Clientes de Instagram modificados / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/insta-android-critical.md)
 * ⭐ **[Voyager](https://vger.app) / [GitHub](https://github.com/aeharding/voyager)**, [Jerboa](https://github.com/LemmyNet/jerboa), [summit](https://play.google.com/store/apps/details?id=com.idunnololz.summit), [Raccoon](https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy) o [Thunder](https://github.com/thunder-app/thunder) - Clientes de Lemmy / [Índice](https://join-lemmy.org/apps)
 * ⭐ **[Tusky](https://tusky.app/)**, [Mastodon Android](https://github.com/mastodon/mastodon-android), [Dhaaga](https://github.com/suvam0451/dhaaga) o [Pachli](https://pachli.app/) / [GitHub](https://github.com/pachli/pachli-android) - Clientes de mastodonte
-* [Watomatic](https://watomatic.app/) / [Subreddit](https://www.reddit.com/r/watomatic/) / [GitHub](https://github.com/adeekshith/watomatic) o [AutoResponder](https://www.autoresponder.ai/) - Respuestas automáticas de la app de chat
+* [Watomatic](https://watomatic.app/) / [GitHub](https://github.com/adeekshith/watomatic) o [AutoResponder](https://www.autoresponder.ai/) - Respuestas automáticas de la app de chat
 * [⁠Beeper](https://www.beeper.com/) / [GitHub](https://github.com/beeper) o [Openvibe](https://openvibe.social/) / [Discord](https://discord.gg/GduN6fB6NN) - Combinar chat / Apps de redes sociales
 * [Fedilab](https://fedilab.app/) - Cliente Fediverse multiplataforma / [Código fuente](https://codeberg.org/tom79/fedilab)
 * [Graysky](https://graysky.app/) - Cliente Bluesky / [GitHub](https://github.com/mozzius/graysky)
@@ -428,7 +428,7 @@
 
 * ⭐ **[Right Gallery](https://github.com/Goodwy/Gallery)** - Foto / Galería de vídeos
 * ⭐ **[Fossify Gallery](https://github.com/FossifyOrg/Gallery)** - Foto / Galería de vídeos
-* ⭐ **[ReFra](https://github.com/IacobIonut01/ReFra)** - Foto / Galería de vídeos
+* ⭐ **[ReFra](https://iacobionut01.github.io/ReFra/)** - Foto / Galería de vídeos / [GitHub](https://github.com/IacobIonut01/ReFra)
 * ⭐ **[Aves](https://github.com/deckerst/aves)** - Foto / Galería de vídeos
 * [Lumen](https://lumen-photos.app/) - Foto / Galería de vídeos / [GitHub](https://github.com/subhashhhhhh/Lumen)
 * [⁠Photoo](https://github.com/xigua222/photoo/blob/main/README_EN.md) - Organizador de fotos / Galería
@@ -1296,7 +1296,7 @@
 * ⭐ **[SideStore](https://sidestore.io/)** o [⁠SideInstaller](https://sideinstaller.net/)/[GitHub](https://github.com/FrizzleM/SideInstaller) (iOS 27): carga lateral de WiFi (actualización semanal)/iOS 14.0 y superiores/instalación con [⁠iloader](https://iloader.app/)/[Discord](https://discord.gg/sQ5Y8vbYJS)/[GitHub](https://github.com/nab138/iloader/)/[Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/limit-bypass-note.md)
 * ⭐ **[LiveContainer](https://github.com/LiveContainer/LiveContainer)**, [2](https://github.com/LiveContainerMirror/LiveContainer/) - Lanzador de contenedores de apps iOS / [Discord](https://discord.gg/qNMUaC3JA6) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/livecontainer.md)
 * ⭐ **[Sideloadly](https://sideloadly.io/)** - Descarga lateral de WiFi (actualización semanal) (iOS 7.0 y superior)
-* ⭐ **[Impactor](https://impactor.claration.dev/)** - Descarga lateral de WiFi (actualización semanal) / iOS 9.0 y superiores / [GitHub](https://github.com/claration/Impactor)
+* ⭐ **[Impactor](https://impactor.claration.dev/)** - Descarga lateral de WiFi (actualización semanal) / iOS 9.0 y superiores
 * ⭐ **[Avieshek's Sideloading Guide](https://avieshek.wordpress.com/2024/06/11/how-to-sideload-on-ios/)**, [2](https://justpaste.it/sideload) - Guía de descarga de DNS / [Omega](https://github.com/jailbreakdotparty/Omega) (eliminar lista negra de certificados)
 * [⁠NexSideloading](https://sideloading.net/) - Herramientas de descarga de iOS
 * [ios.cfw.guide](https://ios.cfw.guide/sideloading-apps/) - Guías de carga lateral
@@ -1515,12 +1515,12 @@
 ## ▷ Apps de YouTube para iOS
 
 * 🌐 **[⁠TubeVault](https://t.me/tubevault)** - Archivo de apps de YouTube modificado / [Discord](https://discord.gg/M9f6aMr33Y)
-* ⭐ **[Yattee](https://github.com/yattee/yattee)** - Reproductor de YouTube
+* ⭐ **[⁠YTKACE](https://github.com/itzzace/ytkace)** - App de YouTube modificada
+* ⭐ **[MaxTube](https://github.com/Mark02-2012/MaxTube)** - App de YouTube modificada
 * [⁠YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA) - Creador de IPA de YouTube
-* [⁠YTKACE](https://github.com/itzzace/ytkace) - App de YouTube modificada
 * [⁠uYouEnhanced](https://github.com/arichornlover/uYouEnhanced) - App de YouTube modificada
 * [YouMod](https://github.com/Tonwalter888/YouMod) - App de YouTube modificada
-* [MaxTube](https://github.com/Mark02-2012/MaxTube) - App de YouTube modificada
+* [Yattee](https://github.com/yattee/yattee) - Reproductor de YouTube
 * [⁠ProTube](https://apps.apple.com/app/protube-block-ads-on-video/id6748081431) - App de YouTube
 * [OpenYouTubeSafariExtension](https://github.com/BillyCurtis/OpenYouTubeSafariExtension) - Agregue la alerta "Abrir en" a las apps de YouTube descargadas
 

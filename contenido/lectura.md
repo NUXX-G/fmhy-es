@@ -62,6 +62,7 @@
 * [Loyal Books](https://www.loyalbooks.com/)
 * [⁠By the Fireplace](https://bythefireplace.com/) - Clásicos
 * [DigiLibraries](https://digilibraries.com/) - Clásicos
+* [⁠eLibrary](https://elibrary.dev/) - Clásicos
 * [ExClassics](https://www.exclassics.com/) - Libros oscuros
 * [The H.P. Lovecraft Archive](https://www.hplovecraft.com/) - Completa H.P. Archivo de escritos de Lovecraft
 * [sherlock-holm.es](https://sherlock-holm.es/) - Canon completo de Sherlock Holmes
@@ -252,6 +253,7 @@
 * [WebNovel.com](https://www.webnovel.com/) - Novelas web
 * [Royal Road](https://www.royalroad.com/) - Novelas web
 * [Scribblehub](https://www.scribblehub.com/) - Novelas web
+* [⁠Inkserial](https://inkserial.live/) - Traducciones de novelas web chinas
 * [Novels.pl](https://www.novels.pl/) - Novelas / Grabaciones de audio
 * [Baka-Tsuki](https://www.baka-tsuki.org/project/?title=Main_Page) - Novelas / Grabaciones de audio
 * [LN-Crawler-Colab](https://colab.research.google.com/github/HongYue1/LightNovel-Crawler-Colab/blob/main/lightnovel_crawler.ipynb) / [GitHub](https://github.com/HongYue1/LightNovel-Crawler-Colab), [Lightnovel Crawler](https://github.com/dipu-bd/lightnovel-crawler/), [novel-downloader](https://greasyfork.org/en/scripts/406070) o [anime-dl](https://github.com/vrienstudios/anime-dl) - Descargadores de novelas ligeras
@@ -433,7 +435,7 @@
 * ⭐ **[Toonkotsu](https://toonkotsu.com/)**
 * ⭐ **[⁠OniSaga](https://onisaga.com/)**
 * ⭐ **[MangaDex](https://mangadex.org/)** - Cuenta requerida / [Descargador](https://mangadex-dl.mansuf.link/) / [Wiki](https://wikidex.tr25.es/) / [Subreddit](https://www.reddit.com/r/mangadex/) / [Discord](https://discord.gg/mangadex)
-* ⭐ **[⁠Comix](https://comix.to/)**, [2](https://comix.ws/) / [Subreddit](https://reddit.com/r/comix) / [Discord](https://discord.com/invite/kZgWWHUj22)
+* ⭐ **[⁠Comix](https://comix.to/)**, [2](https://comix.ws/) / [Discord](https://discord.com/invite/kZgWWHUj22)
 * ⭐ **[Nyaa Manga / LNs](https://nyaa.si/?f=0&c=3_0&q=)** - Torrents
 * [MangaFire](https://mangafire.to/) / [Subreddit](https://www.reddit.com/r/Mangafire/) / [Discord](https://discord.com/invite/KRQQKzQ6CS)
 * [MangaNato](https://www.manganato.gg/), [2](https://www.nelomanga.net/), [3](https://www.mangakakalot.gg), [4](https://www.natomanga.com/) / [Discord](https://discord.gg/Qhz84GGvE9)

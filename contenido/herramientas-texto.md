@@ -40,6 +40,7 @@
 * ⭐ **[Paster](https://paster.net/)** - Multisintaxis / Compatible con Markdown
 * ⭐ **[Katbin](https://katb.in/)** - Texto sin formato / [GitHub](https://github.com/sphericalkat/katbin)
 * [Text.is](https://text.is/) - Compatible con Markdown
+* [⁠Linx](https://linx.sny.sh/paste) -  Compatible con Markdown / URL personalizadas / [GitHub](https://github.com/gabe565/linx-server)
 * [Bpaste](https://bpa.st/), [2](https://bpa.st/) - Multisintaxis / Compatible con Markdown / [GitHub](https://github.com/supakeen/pinnwand)
 * [snowbin](https://pastes.fmhy.net/), [2](https://paste.fmhy.net/) - Compatible con Markdown / [GitHub](https://github.com/fmhy/snowbin)
 * [Pastebin.com](https://pastebin.com/) - Multisintaxis / [Proxy](https://pastebinp.com/)
@@ -264,6 +265,7 @@
 * [tldraw](https://www.tldraw.com/) - Pizarra
 * [DGM](https://app.dgmjs.dev/) - Pizarra
 * [NotebookCast](https://www.notebookcast.com/) - Pizarra
+* [Drawdy](https://drawdy.io/) - Pizarra
 * [WebWhiteboard](https://webwhiteboard.com/) - Pizarra
 * [Drawnix](https://drawnix.com/) - Pizarra / [GitHub](https://github.com/plait-board/drawnix/blob/develop/README_en.md)
 * [WBO](https://wbo.ophir.dev/) - Pizarra

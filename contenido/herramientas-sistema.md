@@ -482,7 +482,6 @@
 * ⭐ **[⁠WallWidgy](https://www.wallwidgy.app/)** / [GitHub](https://github.com/not-ayan/wallwidgy), [Simple Desktops](https://simpledesktops.com/) o [Minimalistic Wallpaper](https://minimalistic-wallpaper.demolab.com/) - Fondos de pantalla minimalistas
 * ⭐ **[Studio Ghibli Wallpapers](https://www.ghibli.jp/info/013772)** - Fondos de pantalla de Estudio Ghibli
 * ⭐ **[LWP](https://github.com/jszczerbinsky/lwp)**, [DesktopHut](https://www.desktophut.com/) / [Discord](https://discord.com/invite/QzgnQtJdfs), [r/LivingBackgrounds](https://reddit.com/r/LivingBackgrounds), [WALLegend](https://wallegend.net/en/) o [MoeWalls](https://moewalls.com/) - Fondos de pantalla en directo
-* [WallpaperCave](https://wallpapercave.com/) - Buscar fondos de pantalla
 * [⁠WallsCloud](https://wallscloud.net/en/) - Buscar fondos de pantalla
 * [WallpapersCraft](https://wallpaperscraft.com/) - Buscar fondos de pantalla
 * [⁠WallBrowser](https://wallbrowser.com/) - Buscar fondos de pantalla

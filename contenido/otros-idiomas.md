@@ -163,7 +163,7 @@
 
 * 🌐 **[heji](https://233heji.com/)** o [bajins](https://www.bajins.com/) - Sitios chinos / Índices de herramientas
 * 🌐 **[Awesome GitHub Repo](https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo)** - Índice de recursos de programación
-* 🌐 **[RecTG](https://github.com/jackhawks/rectg)** - Grupos de Telegram chinos / robots
+* 🌐 **[RecTG](https://www.rectg.com/)** - Grupos de Telegram chinos / robots / [GitHub](https://github.com/jackhawks/rectg)
 * [Linux Do](https://linux.do/) - Foro de IA, tecnología y Linux
 * [⁠Arch Linux Concise Guide](https://arch.icekylin.online/) o [⁠ArchlinuxCN](https://archlinuxcn.org/) - Guías de Arch Linux
 * [Diaosi Forum](https://assbbs.com/) - Foro de debate sobre piratería
@@ -1253,7 +1253,7 @@
 * [luminsangelsseriale](https://luminsangelsseriale.com/) - Películas / Series
 * [DozaAnimată](https://www.dozaanimata.net/) - Anime / Dibujos animados / Subtitulado / Doblado / 720p
 * [Cool TV Online](https://www.cool-etv.net/) - TV en directo / Deportes
-* [⁠TvTun](https://tvtun.com/ ) - TV en directo
+* [⁠TvTun](https://tvtun.com/) - TV en directo
 * [Subs.ro](https://subs.ro/), [Subtitrari](https://www.subtitrari-noi.ro/) o [Titrari](https://www.titrari.ro/) - Subtítulos
 
 ***

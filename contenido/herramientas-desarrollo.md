@@ -509,7 +509,7 @@
 
 ## ▷ Herramientas de código VS
 
-* 🌐 **[Awesome VSC Extensions](https://hl2guide.github.io/Awesome-Visual-Studio-Code-Extensions/)**, [VS Studio Marketplace](https://marketplace.visualstudio.com/) o [vsixhub](https://www.vsixhub.com/)
+* 🌐 **[Awesome VSC Extensions](https://hl2guide.github.io/Awesome-Visual-Studio-Code-Extensions/)**, [VS Studio Marketplace](https://marketplace.visualstudio.com/) / [⁠VSIX Downloader](https://vsix.2i.gs/) o [vsixhub](https://www.vsixhub.com/)
 * [VSCodium Guide](https://rentry.co/vscodiumguide) - Instalar extensiones de Microsoft Marketplace
 * [VSCode Web](https://code.visualstudio.com/docs/setup/vscode-web) - Versión web de VSCode / Guía
 * [⁠VSCode Neovim](https://github.com/vscode-neovim/vscode-neovim) - Modo Vim para VSCode
@@ -549,7 +549,7 @@
 * [AI SDK](https://ai-sdk.dev/) - IA para programar / [GitHub](https://github.com/vercel/ai)
 * [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) - Intérprete de código local / Sin registro / [Discord](https://discord.gg/Hvz9Axh84z)
 * [⁠T3 Code](https://t3.codes/) - Cliente de agente multiplataforma / [GitHub](https://github.com/pingdotgg/t3code)
-* [Code Web Chat](https://github.com/robertpiosik/CodeWebChat) - IA para programar / Sin registro / [Discord](https://discord.com/invite/KJySXsrSX5) / [Subreddit](https://www.reddit.com/r/codewebchat/)
+* [Code Web Chat](https://github.com/robertpiosik/CodeWebChat) - IA para programar / Sin registro / [Discord](https://discord.com/invite/KJySXsrSX5)
 * [Supermaven](https://supermaven.com/) - Codificación de finalización de pestañas AI / Sin registro / [Discord](https://discord.com/invite/QQpqBmQH3w)
 * [Qodo](https://www.qodo.ai/) - IA para programar
 * [⁠ZCode](https://zcode.z.ai/) - IA para programar / [GitHub](https://github.com/zai-org/ZCode)
@@ -818,7 +818,6 @@
 * [Directory Lister](https://directorylister.com/) - Listado de directorios basado en web / [GitHub](https://github.com/DirectoryLister/DirectoryLister)
 * [The SSO Wall of Shame](https://sso.tax/) - Proveedores sin SSO integrado
 * [⁠TestLocally](https://testlocal.ly/) - Captura de pantalla del sitio web global / Localización 
-* [Pocket ID](https://pocket-id.org/) - Proveedor OIDC autohospedado con claves de acceso / [GitHub](https://github.com/pocket-id/pocket-id)
 * [Can I Email?](https://www.caniemail.com/) - Verificación de la funcionalidad del correo electrónico
 * [Typebot](https://typebot.com/) - App de chat integrada
 * [uMap](https://umap-project.org/) - Mapas integrables personalizados para sitios web / [GitHub](https://github.com/umap-project/umap/)
@@ -1216,7 +1215,7 @@
 * [⁠The Crawler Zoo](https://crawlerzoo.com/) - Base de datos del rastreador web / Guías de bloqueo de bots
 * [SupaBase](https://supabase.com/), [PocketBase](https://pocketbase.io/) / [Código fuente](https://ganigeorgiev.com/pocketbase/pocketbase), [⁠Convex](https://www.convex.dev/) / [GitHub](https://github.com/convex) o [Neon](https://neon.com/) / [GitHub](https://github.com/neondatabase/neon) - Plataformas backend de código abierto
 * [WebAuthn](https://webauthn.guide/) - API de autenticación web: [Demo](https://webauthn.io/)
-* [Hydra](https://github.com/ory/hydra), [⁠Tinyauth](https://tinyauth.app/) / [GitHub](https://github.com/tinyauthapp/tinyauth) o [⁠Keycloak](https://www.keycloak.org/) - Servidores OAuth 2.0 / Proveedores de conexión OpenID
+* [Hydra](https://github.com/ory/hydra), [Pocket ID](https://pocket-id.org/) / [GitHub](https://github.com/pocket-id/pocket-id), [⁠Tinyauth](https://tinyauth.app/) / [GitHub](https://github.com/tinyauthapp/tinyauth) o [⁠Keycloak](https://www.keycloak.org/) - Servidores OAuth 2.0 / Proveedores de conexión OpenID
 * [SuperTokens](https://supertokens.com/), [⁠Better Auth](https://better-auth.com/) o [Lucia](https://lucia-auth.com/) - Autenticación de usuario
 * [⁠crt.name](https://crt.name/) - Índice de subdominio pasivo / Búsqueda
 * [SubDomainizer](https://github.com/nsonaniya2010/SubDomainizer), [Google Console](https://search.google.com/search-console/), [MerkleMap](https://www.merklemap.com/) o [SD Finder](https://subdomainfinder.c99.nl/) - Encuentra subdominios ocultos

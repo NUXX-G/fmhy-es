@@ -36,7 +36,7 @@
 * [⁠Chat Motif](https://chat.motiftech.io/chat) - Motivo 3 / Ilimitado
 * [Microsoft Copilot](https://copilot.microsoft.com) - AMI / Registro / [Límites](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas)
 * [Mistral](https://chat.mistral.ai) o [Mistral Studio](https://console.mistral.ai/home) - Mistral Medio 3.5 / [Subreddit](https://www.reddit.com/r/MistralAI/) / [Discord](https://discord.gg/mistralai)
-* [⁠StepFun](https://studio.stepfun.ai/) - Paso 5 / Ilimitado
+* [⁠StepFun](https://studio.stepfun.ai/) - Paso 5
 * [Claude](https://claude.ai/) - Soneto de Claudio 5.5 / Claude Haiku 5.5 / Requiere registro + A veces número de teléfono / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Recursos](https://awesomeclaude.ai/) / [Aprendizaje](https://github.com/ComposioHQ/awesome-claude-skills), [2](https://github.com/BehiSecc/awesome-claude-skills) / [Usage Tracker](https://github.com/lugia19/Claude-Usage-Extension) / [Subreddit](https://www.reddit.com/r/ClaudeAI/) / [Discord](https://discord.com/invite/6PPFFzqPDZ)
 * [⁠Ai2 Playground](https://playground.allenai.org/) - Olmo 3.1 32B Piensa / Sin registro / Ilimitado / [Discord](https://discord.gg/NE5xPufNwu)
 * [⁠Solar](https://solar-chat.upstage.ai/), [2](https://console.upstage.ai/playground/chat) - Solar Pro 4 / Sin registro / [Discord](https://discord.com/invite/Cge9FYjV4h)
@@ -412,7 +412,7 @@
 * [Jailbreak Listings](https://rentry.org/jb-listing) - Directorios rápidos / Jailbreaks
 * [⁠System Prompts Leaks](https://github.com/asgeirtj/system_prompts_leaks) - Indicaciones del sistema de IA
 * [InjectPrompt Companion](https://companion.injectprompt.com/) - Asistente de aviso de jailbreak AI
-* [⁠Heretic](https://github.com/p-e-w/heretic) - Jailbreak de IA / Herramienta anticensura / [Discord](https://discord.gg/gdXc48gSyT)
+* [⁠Heretic](https://github.com/Vinay-Umrethe/heretic) - Jailbreak de IA / Herramienta anticensura / [Discord](https://discord.gg/gdXc48gSyT)
 * [promptfoo](https://www.promptfoo.dev/) - Patios de juegos rápidos / [Discord](https://discord.gg/gHPS9jjfbs) / [GitHub](https://github.com/promptfoo/promptfoo)
 * [Gandalf](https://gandalf.lakera.ai/) / [GitHub](https://github.com/lakeraai) - Juegos de habilidad para incitar
 * [Gobble Bot](https://gobble.bot/) - Generar archivos de texto para chatbots

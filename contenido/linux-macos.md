@@ -233,7 +233,7 @@
 ## ▷ audio de linux
 
 * 🌐 **[Awesome Linux Audio](https://gitlab.com/nodiscc/awesome-linuxaudio)** - Recursos de audio en directo
-* ↪️ **[Editores de audio de Linux](musica-podcasts-radio.md#-editores-de-audio)**
+* ↪️ **[Editores de audio de Linux](musica-podcasts-radio.md)**
 * ⭐ **[SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash)** o [spotify-adblock](https://github.com/abba23/spotify-adblock) - Bloqueadores de anuncios de Spotify
 * ⭐ **[Spicetify](https://spicetify.app/)** - Temas y complementos de Spotify / [Improved Lyrics](https://spicylyrics.org/) / [Discord](https://discord.gg/VnevqPp2Rr) / [GitHub](https://github.com/spicetify/cli) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/spicetify-note.md)
 * ⭐ **[Shortwave](https://flathub.org/en/apps/de.haeckerfelix.Shortwave)** / [GitLab](https://gitlab.gnome.org/World/Shortwave) o [QMPlay2](https://github.com/zaps166/QMPlay2) - Reproductores de radio
@@ -298,7 +298,7 @@
 * ⭐ **[Bottles](https://usebottles.com/)** - Administrar contenedores de vino / [Discord](https://discord.com/invite/wF4JAdYrTR) / [GitHub](https://github.com/bottlesdevs/Bottles)
 * ⭐ **[SLSsteam](https://cs.rin.ru/forum/viewtopic.php?f=29&t=146352&hilit=SLSsteam)** - Steamclient Mod con desbloqueador de DLC y logros emulados / [Auto Install / Update](https://github.com/Deadboy666/h3adcr-b) / [Discord](https://discord.com/invite/j3ZzjeV4eQ) / [GitHub](https://github.com/AceSLS/SLSsteam)
 * ⭐ **[Accela](https://github.com/ciscosweater/enter-the-wired)** - Juego Steam + Desbloqueador DLC / [Setup Guide](https://redd.it/1tniqhc)
-* ⭐ **[ProtonPlus](https://github.com/Vysp3r/ProtonPlus)** o [ProtonUp-QT](https://davidotek.github.io/protonup-qt/) / [GitHub](https://github.com/DavidoTek/ProtonUp-Qt/) - Administradores de herramientas de compatibilidad de Linux
+* ⭐ **[ProtonPlus](https://protonplus.vysp3r.com/)** / [GitHub](https://github.com/Vysp3r/ProtonPlus) o [ProtonUp-QT](https://davidotek.github.io/protonup-qt/) / [GitHub](https://github.com/DavidoTek/ProtonUp-Qt/) - Administradores de herramientas de compatibilidad de Linux
 * ⭐ **[GE-Proton](https://github.com/GloriousEggroll/proton-ge-custom)** - Versión personalizada de protones / [Discord](https://discord.com/invite/6y3BdzC)
 * ⭐ **[Kapital Sin](https://www.kapitalsin.com/forum/index.php?board=4.0)** - Juegos para Linux / Utiliza [Traductor](herramientas-texto.md#-traductores)
 * ⭐ **[Torrminatorr](https://forum.torrminatorr.com/)** - Juegos para Linux / Requiere registro
@@ -359,12 +359,11 @@
 * ⭐ **[CryptSetup](https://gitlab.com/cryptsetup/cryptsetup)**, [gocryptfs](https://nuetzlich.net/gocryptfs) / [GitHub](https://github.com/rfjakob/gocryptfs) o [Tomb](https://dyne.org/software/tomb/) - Cifrado de archivos
 * [Securely Wipe Disk](https://wiki.archlinux.org/title/Securely_wipe_disk) o [SSD Memory Cell Clearing](https://wiki.archlinux.org/title/Solid_state_drive/Memory_cell_clearing) - Guías de limpieza de discos de Linux
 * [Lynis](https://github.com/CISOfy/lynis) - Herramienta de auditoría de seguridad de Linux
-* [Mistborn](https://gitlab.com/cyber5k/mistborn) - Administrar apps de seguridad en la nube
 * [OpenSnitch](https://github.com/evilsocket/opensnitch) - Cortafuegos de Linux
 * [Tracee](https://aquasecurity.github.io/tracee/latest) - Seguridad en tiempo de ejecución y análisis forense
 * [vnStat](https://github.com/vergoh/vnstat) - Monitores de red
 * [Howdy](https://github.com/boltgolt/howdy) o [⁠Gaze](https://github.com/GunduLabs/gaze) - Autenticación facial de Linux
-* [USBGuard](https://github.com/USBGuard/usbguard) - Implementar políticas de autorización de dispositivos USB
+* [USBGuard](https://usbguard.github.io/) - Implementar políticas de autorización de dispositivos USB / [GitHub](https://github.com/USBGuard/usbguard)
 * [ShuffleStacks](https://shufflecake.net/) - Crear volúmenes ocultos
 * [Collision](https://flathub.org/apps/dev.geopjr.Collision) - Comprobar hashes de archivos
 * [WhoAmI Project](https://owerdogan.github.io/whoami-project) - Privacidad / Herramienta de anonimato / [GitHub](https://github.com/owerdogan/whoami-project)
@@ -394,14 +393,13 @@
 * [Bandwhich](https://github.com/imsnif/bandwhich) - Herramienta de utilización del ancho de banda del terminal
 * [iperf](https://github.com/esnet/iperf) - Prueba de ancho de banda de red
 * [sttr](https://github.com/abhimanyu003/sttr) - Cifrado Base64 / TUI de descifrado
-* [Netflix Proxy](https://github.com/ab77/netflix-proxy/) - Proxy de servicio de transmisión
 * [Teams for Linux](https://github.com/IsmaelMartinez/teams-for-linux) - Plataforma de colaboración
 * [⁠Brave Origin](https://brave.com/origin/) - Versión más ligera de Brave
 * [Luakit](https://luakit.github.io/) - Navegador Linux ligero
 * [browsh](https://www.brow.sh/) - Navegador basado en texto
 * [mx moment](https://mx-moment.xyz/) - Cliente de chat cifrado
-* [Adium](https://adium.im/), [Polari](https://apps.gnome.org/Polari/) / [GitLab](https://gitlab.gnome.org/GNOME/polari), [Irssi](https://github.com/irssi/irssi) o [Weechat](https://weechat.org/) - Clientes IRC
-* [Dino](https://dino.im/) - XMPP Client
+* [Polari](https://apps.gnome.org/Polari/) / [GitLab](https://gitlab.gnome.org/GNOME/polari), [Irssi](https://github.com/irssi/irssi) o [Weechat](https://weechat.org/) - Clientes IRC
+* [Dino](https://dino.im/) - XMPP Client / [GitHub](https://github.com/dino/dino)
 * [gurk-rs](https://github.com/boxdot/gurk-rs) - Cliente de señal
 * [ZapZap](https://rtosta.com/zapzap/) - Cliente WhatsApp / [GitHub](https://github.com/rafatosta/zapzap)
 * [YouTube-Viewer](https://github.com/trizen/youtube-viewer), [Pipe Viewer](https://github.com/trizen/pipe-viewer) o [Pipeline](https://gitlab.com/schmiddi-on-mobile/pipeline) - Clientes de YouTube
@@ -572,7 +570,7 @@
 * ⭐ **[awesomewm](https://awesomewm.org)** / [GitHub](https://github.com/awesomeWM/awesome), **[xmonad](https://xmonad.org)**, [Qtile](https://qtile.org/) / [GitHub](https://github.com/qtile/qtile/) o [dwm](https://dwm.suckless.org) / [Código fuente](https://git.suckless.org/dwm/log.html) - Administradores de ventanas de mosaico dinámico
 * ⭐ **[Hyprland](https://hypr.land/)** - Compositor dinámico de mosaicos Wayland / [Recursos](https://github.com/hyprland-community/awesome-hyprland) / [Arch Wiki](https://wiki.archlinux.org/title/Hyprland) / [Simple Config](https://github.com/mylinuxforwork/dotfiles), [2](https://ii.clsty.link/en/) / [Test Configs](https://github.com/amarsbar/rice-cooker) / [Discord](https://discord.com/invite/hQ9XvMUjjr) / [GitHub](https://github.com/hyprwm/Hyprland)
 * ⭐ **[niri](https://github.com/YaLTeR/niri)** - Compositor Wayland con mosaicos desplazables / [Config](https://github.com/srinivasr/nirimod)
-* ⭐ **[Sway](https://github.com/swaywm/sway)** / [Arch Wiki](https://wiki.archlinux.org/title/Sway) o [SwayFx](https://github.com/WillPower3309/swayfx) - Compositores Wayland compatibles con i3
+* ⭐ **[Sway](https://swaywm.org/)** / [Arch Wiki](https://wiki.archlinux.org/title/Sway) / [GitHub](https://github.com/swaywm/sway) o [SwayFx](https://github.com/WillPower3309/swayfx) - Compositores Wayland compatibles con i3
 * [Waycheck](https://gitlab.freedesktop.org/serebit/waycheck) - Enumera los protocolos implementados por un compositor Wayland
 * [mangowm](https://mangowm.github.io/) - Compositor dinámico de mosaicos Wayland / [Discord](https://discord.gg/CPjbDxesh5) / [GitHub](https://github.com/mangowm/mango)
 * [BSPWM](https://github.com/baskerville/bspwm) - Administrador de ventanas de mosaico híbrido
@@ -706,7 +704,7 @@
 
 ## ▷ audio mac
 
-* ↪️ **[Editores de audio para Mac](musica-podcasts-radio.md#-editores-de-audio)**
+* ↪️ **[Editores de audio para Mac](musica-podcasts-radio.md)**
 * ⭐ **[SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash)** - Bloqueadores de anuncios de Spotify
 * ⭐ **[Spicetify](https://spicetify.app/)** - Temas y complementos de Spotify / [Improved Lyrics](https://spicylyrics.org/) / [Discord](https://discord.gg/VnevqPp2Rr) / [GitHub](https://github.com/spicetify/cli) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/spicetify-note.md)
 * [foobar2000](https://www.foobar2000.org/mac) o [VOX Mac Music Player](https://vox.rocks/mac-music-player) - Reproductores de audio

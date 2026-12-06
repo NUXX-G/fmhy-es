@@ -1223,7 +1223,7 @@
 * [Technical City](https://technical.city/) - Tecnología / Comparativas de hardware
 * [Techspecs](https://techspecs.io/) - Tecnología / Comparativas de hardware
 * [ComparisonTabl.es](https://comparisontabl.es/) - Compare lectores electrónicos, teléfonos, parlantes, etc.
-* [⁠r/HTBuyingGuides](https://www.reddit.com/r/HTBuyingGuides/) - Guías de compra de cine en casa
+* [⁠AVS Forum](https://www.avsforum.com/) o [⁠r/HTBuyingGuides](https://www.reddit.com/r/HTBuyingGuides/) - Comunidades de cine en casa / Reseñas
 * [VRcompare](https://vr-compare.com/) - Comparaciones de auriculares VR y AR
 * [⁠The Great MicroSD Card Survey](https://www.bahjeez.com/the-great-microsd-card-survey/) - Pruebas de MicroSD / Comparativas
 * [DrawTab](https://docs.sevenpens.com/drawtab) - Información de la tableta de dibujo / Wiki

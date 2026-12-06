@@ -718,6 +718,7 @@
 * [Jelly Mario](https://jellymar.io/) - Jalea Super Mario
 * [DB Evolution](https://www.txori.com/dbdevolution) - Juego de lucha de Dragon Ball
 * [⁠Cut the Rope Home](https://ctrhome.github.io/play/) - Juegos de cortar la cuerda
+* [candies.monster](https://candies.monster/) - Corta la cuerda con niveles personalizados
 * [Club Penguin Legacy](https://play.cplegacy.com/) o [Club Penguin Journey](https://cpjourney.net/) - ⁠Renacimientos de Club Penguin / [Servers](https://penguintrack.com/)
 * [Snubby](https://rentry.co/FMHYB64#sr-game) - Navegador Slime Rancher
 * [CelesteClassic](https://maddymakesgamesinc.itch.io/celesteclassic) - Celeste Clásico Completo
