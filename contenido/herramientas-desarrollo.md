@@ -221,7 +221,7 @@
 * [Skill Icons](https://skillicons.dev/) o [⁠Badges 4 README](https://github.com/alexandresanlim/Badges4-README.md-Profile) - Insignias de habilidad para el archivo Léame de GitHub / CV
 * [For the Badge](https://forthebadge.com/) o [⁠Fancy Badges](https://jmcrafter26.github.io/badges/) / [GitHub](https://github.com/JMcrafter26/badges) - Insignias personalizadas de GitHub
 * [⁠Profile Readme Generator](https://github.com/maurodesouza/profile-readme-generator) - Generador de perfiles de GitHub / Editor
-* [GitHub Spray](https://annihil.github.io/github-spray-generator) - Dibujar en la página de contribución de GitHub
+* [GitHub Spray](https://annihil.github.io/github-spray-generator) - Dibujar en la página de contribución de GitHub / [GitHub](https://github.com/Annihil/github-spray)
 * [GitHub Snake](https://dev.to/mishmanners/how-to-enable-github-actions-on-your-profile-readme-for-a-contribution-graph-4l66) - Habilite el juego Snake en el archivo Léame de GitHub
 * [GitHub Profile Readme Generator](https://rahuldkjain.github.io/gh-profile-readme-generator/) - Generadores de Léame de GitHub
 * [GitStalk](https://gitstalk.netlify.app/) - Búsqueda de información de perfil de GitHub
@@ -1010,7 +1010,7 @@
 * [SVG Path](https://svg-path-visualizer.netlify.app/) - Visualizador de ruta SVG
 * [svg-path-editor](https://yqnn.github.io/svg-path-editor/) - Editor de rutas SVG
 * [SVGWave](https://svgwave.in/) / [GitHub](https://github.com/anup-a/svgwave) - Generador de ondas SVG
-* [AutoTracer](https://www.autotracer.org/), [⁠Vectorize Image](https://vectorize-image.app/) o [⁠vtracer](https://www.visioncortex.org/vtracer/) / [GitHub](https://github.com/visioncortex/vtracer) - Vectorizadores de imágenes / Autotrazadores
+* [AutoTracer](https://www.autotracer.org/), [⁠Vectorize Image](https://vectorize-image.app/), [Unraster](https://unraster.app/) o [⁠vtracer](https://www.visioncortex.org/vtracer/) / [GitHub](https://github.com/visioncortex/vtracer) - Vectorizadores de imágenes / Autotrazadores
 
 ***
 
@@ -1140,6 +1140,7 @@
 * 🌐 **[⁠Awesome Formal Verification](https://github.com/ElNiak/awesome-formal-verification)** - Verificación / Índice de técnicas de verificación de modelos
 * 🌐 **[⁠Cyber Threat Intelligence](https://www.shenouda.nl/threat-intelligence-platform-comparison/)** - Directorio CTI y Explorador de precios
 * ⭐ **[pyWhat](https://github.com/bee-san/pyWhat)**, [horsicq](https://ntinfo.biz/) / [GitHub](https://github.com/horsicq/) o [⁠CheckFileType](https://www.checkfiletype.com/) - Herramientas de identificación de tipos de archivos
+* [⁠CyberArsenal](https://cyberarsenal.org/) - Cybersecurity Community / Foro
 * [Nuclei](https://docs.projectdiscovery.io/opensource/nuclei/overview) / [GitHub](https://github.com/projectdiscovery/nuclei), [Synk](https://security.snyk.io/) o [NVD](https://nvd.nist.gov/) - Seguimiento de vulnerabilidades / Escaneo
 * [Open Source Security Software](https://open-source-security-software.net/) - Software de ciberseguridad
 * [osquery](https://osquery.io) o [Nmap](https://nmap.org/) / [Results](https://nmap.org/ndiff/) - Monitores de seguridad

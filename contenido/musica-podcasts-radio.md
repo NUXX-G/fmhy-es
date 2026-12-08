@@ -694,6 +694,7 @@
 
 * ⭐ **[RateYourMusic](https://rateyourmusic.com/)** - Valoraciones / Reseñas / [Resources / Extensions](https://rentry.co/rymtools) / [Añade funciones](https://rateyourmusic.com/list/kknq/evenbetterrym-browser-extension/) / [Auto List Maker](https://zettaexa.github.io/autolists/) / [Foro](https://rym.fm/)
 * ⭐ **[Discogs](https://www.discogs.com/)** - Valoraciones / Reseñas / [Timestamps](https://martinbarker.me/tagger) / [Sale Notifications](https://discdogs.app/) / [Scout](https://greasyfork.org/en/scripts/439452-discogs-scout) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/partitioned-cookies.md)
+* ⭐ **[Sputnikmusic](https://www.sputnikmusic.com/)** - Valoraciones / Reseñas
 * ⭐ **[Last.fm](https://www.last.fm/home)** / [Herramientas](musica-podcasts-radio.md#-herramientas-de-lastfm), [Sonosphere](https://sonosphere.fm/), [Libre.fm](https://libre.fm/) o [ListenBrainz](https://listenbrainz.org/) - Seguimiento de los hábitos de escucha / Canciones
 * ⭐ **[Muspy](https://muspy.com/)**, [⁠Midloop](https://midloop.net/) / [Discord](https://discord.gg/AvUxR59Yv5), [MusicButler](https://www.musicbutler.io/) o [Brew.fm](https://www.brew.fm/) - Obtenga actualizaciones de lanzamiento de álbumes
 * ⭐ **[Tunefind](https://www.tunefind.com/)** - Buscar música de películas / Programas de televisión
@@ -736,7 +737,6 @@
 * ⭐ **[Bandcamp Daily](https://daily.bandcamp.com/)** - Recomendaciones de música independiente / [Hidden Gems](https://daily.bandcamp.com/hidden-gems)
 * ⭐ **[The Quietus](https://thequietus.com/charts/)** - Reseñas de música independiente / Gráficos mensuales y anuales
 * [AllMusic](https://www.allmusic.com/) - Reseñas de álbumes de expertos / Recomendaciones de artistas
-* [Sputnikmusic](https://www.sputnikmusic.com/) - Reseñas de álbumes de personal y usuarios
 * [Pitchfork](https://pitchfork.com/) / [The Fork](https://the-fork.vercel.app/) - Reseñas de álbumes / Base de datos de reseñas con capacidad de búsqueda
 * [Resident Advisor](https://ra.co/reviews) - Reseñas de música electrónica / Lanzamientos recomendados
 * [⁠TWGEEMA](https://twgeema.com/) - Recomendaciones de música electrónica

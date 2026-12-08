@@ -205,7 +205,7 @@
 * [Arena](https://arena.ai/image/direct) - Múltiples generadores / Edición / 15 diarios / Registro / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
 * [⁠MAI Labs](https://labs.microsoft.ai/chat?model=mai-image-2-7) - MAI-Imagen-2.7 / MAI-Imagen-2.7 Flash / 10 diarios / Registro
 * [ModelScope Images](https://modelscope.ai/civision/image-generation) - Editar imagen de Qwen / Turbo de imagen Z / 100 créditos diarios / El costo del modelo varía / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelscope.md)
-* [Z-GEN TURBO](https://z-gen-turbo.vercel.app/), [ImageFree](https://imagefree.net/), [Freegen](https://freegen.app/), [AIGazou](https://muryou-aigazou.com/) / [Discord](https://discord.gg/v6KzUbPeKh) o [AIFreeForever](https://aifreeforever.com/image-generators) - Turbo de imagen Z
+* [ImageFree](https://imagefree.net/), [Freegen](https://freegen.app/), [AIGazou](https://muryou-aigazou.com/) / [Discord](https://discord.gg/v6KzUbPeKh) o [AIFreeForever](https://aifreeforever.com/image-generators) - Turbo de imagen Z
 * [ERNIE (HF)](https://huggingface.co/spaces/akhaliq/ERNIE-Image-Turbo) - Edición / Registro
 * [LongCat AI](https://longcat.ai/chat/) - 100 diarios / Edición
 * [⁠ChatGPT Images](https://chatgpt.com/images/) - Imagen GPT 2 / 8 diarios / Registro

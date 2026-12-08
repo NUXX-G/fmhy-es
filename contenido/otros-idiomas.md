@@ -574,7 +574,7 @@
 * ⭐ **[Movie2k](https://movie2k.cx/)** - Películas / Series / Doblado
 * ⭐ **[FilmPalast](https://filmpalast.to)** - Películas / Series / Doblado / 720p
 * [Kinoking](https://kinoking.cc/) - Películas / Series / Anime / Doblado / 1080p
-* [flixfilmplus](https://flixfilmplus.de/) - Películas / Series / Anime / Requiere registro
+* [flixfilmplus](https://flixfilmplus.de/) - Películas / Series / Anime
 * [Filmo](https://filmo.to/) - Películas / Series / Anime / 720p / [Espejos](https://filmo.domains/)
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Discord](https://discord.gg/MadMF7xb5q)
 * [megakino3](https://megakino20.com/) - Películas / Series / Anime
@@ -763,6 +763,7 @@
 * [⁠MX Player on Prime](https://www.primevideo.com/collection/streamfree?tr=in) - Películas / Series / Gratis con anuncios
 * [IndianCine](https://indiancine.ma/) - corto indio / Películas clásicas
 * [⁠Anixo](https://anixohindi.cc/) - Anime
+* [⁠AniDisk](https://anidisk.org/) - Anime
 * [⁠Anime Sky](https://animesky.app/) - Anime
 * [1XAnime](https://1xanimes.com/) - Anime / [Telegram](https://t.me/onexanimes)
 * [Aniflix](https://aniflix.uno/) - Anime / [Telegram](https://t.me/Aniflix_Anime_Requests)
@@ -1681,7 +1682,6 @@
 * [kultfilmler](https://kultfilmler.net/) - Películas / Series / Anime
 * [Diziyou](https://www.diziyou.one/) - Series / Subtitulado / Doblado / 1080p
 * [Dizibox](https://www.dizibox.live/), [2](https://yabancidizi.news/) - Series / Subtitulado / 1080p
-* [Jet Film izle](https://jetfilmizle.app/) - Películas / Requiere VPN
 * [Turkish123](https://turkish123.wtf/) o [Yoturkish](https://yoturkish.to/) - TV turca con subtítulos en inglés
 * [WebDramaTurkey](https://webdramaturkey2.com/) - Dramas asiáticos
 * [⁠AniHub](https://anihub.com.tr/) - Anime / Bloqueo regional
@@ -1774,7 +1774,7 @@
 * [NGUỒN C](https://phim.nguonc.com/) - Películas / Series / Anime / Subtitulado / Doblado / 1080p / [Telegram](https://t.me/+nGQkkhEvZuk5MGI1)
 * [⁠Trạm Phim](https://tramphim.beer/) - Películas / Series / Anime / Subtitulado / Doblado / 1080p / 4K / [Threads](https://www.threads.com/@tram_phim) / [Telegram](https://t.me/tramphimorgTV)
 * [AnimeTVN](https://animetvn.gay/) - Anime / Animación china / Subtitulado / 1080p
-* [AnimeVietsub](https://animevietsub.zone/) - Anime / Animación china / Subtitulado / 1080p / [Telegram](https://t.me/animevietsub)
+* [AnimeVietsub](https://animevietsub.zone/) - Anime / Animación china / Subtitulado / 1080p / Geobloqueado / [Telegram](https://t.me/animevietsub)
 * [⁠XemTV](https://hd1.xemtv.net/) - TV en directo / 720p
 * [HCMUT ⁠Courseware](https://www.hcmut-courseware.org/courses) - Cursos no oficiales de HCMUT
 

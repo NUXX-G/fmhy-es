@@ -281,8 +281,8 @@
 
 ## ▷ Productividad / Calendarios
 
-* [todo](https://github.com/sioodmy/todo/) o [Planify](https://github.com/alainm23/planify) - Apps de tareas pendientes
-* [⁠Planify](https://useplanify.com/) - Administrador de tareas / App para hacer
+* [todo](https://github.com/sioodmy/todo/) - Apps de tareas pendientes
+* [⁠Planify](https://useplanify.com/) - Administrador de tareas / App para hacer / [GitHub](https://github.com/alainm23/planify)
 * [Mindfulness at the Computer](https://fswb.codeberg.page/mindfulness-at-the-computer/) - Gerentes de productividad
 * [GNOME Evolution](https://help.gnome.org/evolution/) - Calendario de escritorio
 * [dLine](https://github.com/jazz-it/dline) o [⁠calcurse](https://calcurse.org/) - Calendarios CLI
@@ -324,7 +324,7 @@
 * [Steam for Linux](https://github.com/ValveSoftware/steam-for-linux) - Seguimiento de problemas de Steam Linux Beta
 * [Minigalaxy](https://wijsman.de/minigalaxy/) - Cliente GOG
 * [⁠Online-Fix Linux](https://github.com/ZzEdovec/onlinefix-linux) - Lanzar juegos con parches de corrección en línea
-* [⁠Nightcap](https://coderdayton.github.io/nightcap/) - Roblox en Linux / [Vinegar (Studio Only)](https://vinegarhq.org/) / [Discord](https://discord.com/invite/DbAUG9hBFU) / [GitHub](https://github.com/CoderDayton/nightcap)
+* [⁠Nightcap](https://coderdayton.github.io/nightcap/) / [Discord](https://discord.com/invite/DbAUG9hBFU) / [GitHub](https://github.com/CoderDayton/nightcap) o [Stud](https://github.com/CatPieLeaf/Stud) - Roblox en Linux / [Vinegar (Studio Only)](https://vinegarhq.org/) 
 * [⁠LVRA Wiki](https://vronlinux.org/) / [Discord](https://discord.gg/EHAYe3tTYa) - Guías de juegos de realidad virtual para Linux
 * [Vice](https://splitshotz.github.io/Vice-Website/) - Grabación de juegos / Recorte / [GitHub](https://github.com/splitshotz/Vice)
 * [⁠Amethyst Mod Manager](https://github.com/ChrisDKN/Amethyst-Mod-Manager) o [Limo](https://github.com/limo-app/limo) - Administradores de modificaciones
@@ -398,12 +398,12 @@
 * [Luakit](https://luakit.github.io/) - Navegador Linux ligero
 * [browsh](https://www.brow.sh/) - Navegador basado en texto
 * [mx moment](https://mx-moment.xyz/) - Cliente de chat cifrado
-* [Polari](https://apps.gnome.org/Polari/) / [GitLab](https://gitlab.gnome.org/GNOME/polari), [Irssi](https://github.com/irssi/irssi) o [Weechat](https://weechat.org/) - Clientes IRC
+* [Polari](https://apps.gnome.org/Polari/) / [GitLab](https://gitlab.gnome.org/GNOME/polari), [Irssi](https://irssi.org/) / [GitHub](https://github.com/irssi/irssi) o [Weechat](https://weechat.org/) - Clientes IRC
 * [Dino](https://dino.im/) - XMPP Client / [GitHub](https://github.com/dino/dino)
 * [gurk-rs](https://github.com/boxdot/gurk-rs) - Cliente de señal
 * [ZapZap](https://rtosta.com/zapzap/) - Cliente WhatsApp / [GitHub](https://github.com/rafatosta/zapzap)
 * [YouTube-Viewer](https://github.com/trizen/youtube-viewer), [Pipe Viewer](https://github.com/trizen/pipe-viewer) o [Pipeline](https://gitlab.com/schmiddi-on-mobile/pipeline) - Clientes de YouTube
-* [GrayJay](https://grayjay.app/) - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
+* [Grayjay](https://grayjay.app/) - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
 * [Discover](https://github.com/trigg/Discover) - Superposición de discordia
 * [dvm](https://github.com/diced/dvm) - Administrador de versiones de Discord
 
@@ -418,7 +418,7 @@
 * 🌐 **[⁠RackRat](https://rackrat.net/)** - Precios de servidores montados en bastidor de eBay / Comparativas
 * ↪️ **[Servidores/herramientas multimedia](herramientas-video.md#-servidores-multimedia)**
 * ↪️ **[Galerías de imágenes autohospedadas](herramientas-imagen.md#-galerías-sin-conexión)**
-* ⭐ **[Homepage](https://gethomepage.dev/)** / [GitHub](https://github.com/gethomepage/homepage), **[Dashy](https://dashy.to/)** / [GitHub](https://github.com/Lissy93/dashy), [Flame](https://github.com/pawelmalak/flame), [Homer](https://github.com/bastienwirtz/homer), [Lab Dash](https://github.com/AnthonyGress/lab-dash), [mafl](https://mafl.hywax.space/), [Homarr](https://homarr.dev/) / [GitHub](https://github.com/homarr-labs/homarr) o [Organizr](https://github.com/causefx/Organizr) - Páginas de inicio del servidor doméstico / Paneles de control
+* ⭐ **[Homepage](https://gethomepage.dev/)** / [GitHub](https://github.com/gethomepage/homepage), **[Dashy](https://dashy.to/)** / [GitHub](https://github.com/Lissy93/dashy), [Flame](https://github.com/pawelmalak/flame), [Homer](ttps://github.com/homer-dashboard/homer), [Lab Dash](https://github.com/AnthonyGress/lab-dash), [mafl](https://mafl.hywax.space/), [Homarr](https://homarr.dev/) / [GitHub](https://github.com/homarr-labs/homarr) o [Organizr](https://github.com/causefx/Organizr) - Páginas de inicio del servidor doméstico / Paneles de control
 * [Glance](https://github.com/glanceapp/glance) - Panel de alimentación
 * [⁠ThingsBoard](https://github.com/thingsboard/thingsboard) - Administrador de dispositivos IoT / Visualizador / Recopilación de datos
 * [Self Managed Life](https://wiki.futo.org/) - FOSS / Guía de autohospedaje / [Vídeo](https://youtu.be/Et5PPMYuOc8), [2](https://youtu.be/3fW9TV1WQi8)
@@ -459,7 +459,7 @@
 * ⭐ **[lf](https://github.com/gokcehan/lf)**, [ranger](https://ranger.fm/) / [Código fuente](https://codeberg.org/ranger/pages), [⁠broot](https://dystroy.org/broot) / [GitHub](https://github.com/Canop/broot), [nnn](https://github.com/jarun/nnn), [clifm](https://github.com/leo-arch/clifm), [Yazi](https://yazi-rs.github.io/) / [GitHub](https://github.com/sxyazi/yazi), [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile), [walk](https://github.com/antonmedv/walk) o [Joshuto](https://github.com/kamiyaa/joshuto) - Administradores de archivos de terminales
 * ⭐ **[Baobab](https://gitlab.gnome.org/GNOME/baobab)**, **[Filelight](https://apps.kde.org/en-gb/filelight/)** - Analizadores de uso de disco / GUI
 * ⭐ **[dut](https://codeberg.org/201984/dut)**, **[gdu](https://github.com/dundee/gdu)**, **[NCDU](https://dev.yorhel.nl/ncdu)** - Analizadores de uso de disco / CLI
-* [ANGRYsearch](https://github.com/DoTheEvo/ANGRYsearch), [gocatcli](https://github.com/deadc0de6/gocatcli/), [xplr](https://xplr.dev/) / [Discord](https://discord.com/invite/JmasSPCcz3) / [GitHub](https://github.com/sayanarijit/xplr), [logo-ls](https://github.com/Yash-Handa/logo-ls) o [ugrep](https://ugrep.com) / [GitHub](https://github.com/Genivia/ugrep) - Exploradores de archivos / Búsqueda
+* [ANGRYsearch](https://github.com/DoTheEvo/ANGRYsearch), [gocatcli](https://github.com/deadc0de6/gocatcli/), [xplr](https://xplr.dev/) / [Discord](https://discord.com/invite/JmasSPCcz3) / [GitHub](https://github.com/sayanarijit/xplr), [FSearch](https://github.com/cboxdoerfer/fsearch), [logo-ls](https://github.com/Yash-Handa/logo-ls) o [ugrep](https://ugrep.com) / [GitHub](https://github.com/Genivia/ugrep) - Exploradores de archivos / Búsqueda
 * [The Filesystem Hierarchy Standard](https://i.ibb.co/Mx53xj3R/image.png), [2](https://files.catbox.moe/2390ha.png), [3](https://i.imgur.com/0vfM4dm.png) - Gráfico del sistema de archivos Linux
 * [Dolphin](https://userbase.kde.org/Dolphin) / [Código fuente](https://invent.kde.org/system/dolphin), [Strata](https://stratafiles.io/) / [GitHub](https://github.com/lgse/strata) o [SpaceFM](https://ignorantguru.github.io/spacefm/) - Administradores de archivos
 * [PeaZip](https://peazip.github.io/) / [GitHub](https://github.com/peazip/PeaZip/), [pigz](https://zlib.net/pigz/) / [GitHub](https://github.com/madler/pigz), [p7zip](https://p7zip.sourceforge.net/) o [GNU Gzip](https://www.gnu.org/software/gzip/) - Archivadores de archivos / Descremalleras / Compresión

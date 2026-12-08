@@ -15,7 +15,7 @@
 * ↪️ **[Hosts de servicio/frontend](miscelanea.md#-hosts-de-serviciofrontend)**
 * ↪️ **[Sitios de chat/foro](miscelanea.md#-chat--foros)**
 * ↪️ **[Android](android-ios.md#-apps-de-redes-sociales)** / **[iOS](android-ios.md)** - Apps de redes sociales móviles
-* ⭐ **[GrayJay](https://grayjay.app/)** - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
+* ⭐ **[Grayjay](https://grayjay.app/)** - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
 * ⭐ **[SocialBlade](https://socialblade.com/)** - Estadísticas de redes sociales
 * ⭐ **[LiveCounts](https://livecounts.io/)** - Estadísticas en directo de redes sociales
 * ⭐ **[LibRedirect](https://libredirect.manerakai.com/)** / [GitHub](https://github.com/libredirect/browser_extension), [Predirect](https://github.com/libreom/predirect) o [Proxy Redirect](https://openuserjs.org/scripts/sjehuda/Proxy_Redirect) - Extensiones de redireccionamiento frontal
@@ -364,7 +364,7 @@
 ## ▷ Reproductores / Frontends
 
 * ↪️ **[Android](android-ios.md#-apps-de-youtube-para-android)** / **[iOS](android-ios.md#-apps-de-youtube-para-ios)** - Apps móviles de YouTube
-* ⭐ **[⁠OpenTubeX](https://opentubex.org/)** / [GitHub](https://github.com/OpenTubeX/OpenTubeX), **[FreeTube](https://freetubeapp.io/)** / [GitHub](https://github.com/FreeTubeApp/FreeTube) o [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Apps de escritorio de YouTube 
+* ⭐ **[⁠OpenTubeX](https://opentubex.org/)** / [Fluxer](https://fluxer.opentubex.org/) / [GitHub](https://github.com/OpenTubeX/OpenTubeX), **[FreeTube](https://freetubeapp.io/)** / [GitHub](https://github.com/FreeTubeApp/FreeTube) o [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Apps de escritorio de YouTube 
 * ⭐ **[Invidious](https://invidious.io/)** o [Materialious](https://materialio.us/) - Frontend de YouTube / [Instancias](https://api.invidious.io/), [2](https://redirect.invidious.io/) / [TUI](https://github.com/darkhz/invidtui) / [GitHub](https://github.com/iv-org/invidious/)
 * ⭐ **[GrayJay](https://grayjay.app/)** - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
 * [YouT-ube](https://www.yout-ube.com/) o [MUI Tube](https://muitube.com/) - Utiliza el reproductor de ventana completa de YouTube / Omitir el retraso de uBO
@@ -725,7 +725,6 @@
 * [Fediwall](https://fediwall.social/) - Ver cronogramas públicos / Hashtags
 * [Followgraph](https://followgraph.vercel.app/) o [StreetPass](https://streetpass.social/) - Buscar usuarios de Mastodon
 * [MastoGizmos](https://mastogizmos.com/) - Herramientas de búsqueda de mastodontes
-* [western.social](https://western.social/) - Búsqueda de usuarios
 * [Tootfinder](https://www.tootfinder.ch/) - Optar por la búsqueda de texto completo
 * [Mastodon Scheduler](https://scheduler.mastodon.tools/) o [FediPlan](https://plan.fedilab.app/) - Programar publicaciones
 * [Mastodon List Manager](https://www.mastodonlistmanager.org/main) o [Mastodon Lists Manager](https://mastodon-lists-manager.huey.xyz/) - Editores de listas masivas

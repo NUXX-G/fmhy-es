@@ -35,10 +35,7 @@
 
 ## ▷ Filtros de bloqueo de anuncios
 
-* **Nota** - Siempre verifique los filtros uBO adicionales en la configuración antes de probar listas de filtros de terceros.
-
-Es una buena idea verificar (y habilitar) listas de filtros adicionales presentes en su sistema Adblocking antes de probar filtros personalizados de terceros. 
-
+* **Nota** - Siempre verifique los filtros uBO adicionales en la configuración antes de probar listas de filtros de terceros. Es una buena idea verificar (y habilitar) listas de filtros adicionales presentes en su sistema Adblocking antes de probar filtros personalizados de terceros.
 
 ***
 
@@ -85,7 +82,7 @@ Es una buena idea verificar (y habilitar) listas de filtros adicionales presente
 * [HaGeZi DNS](https://github.com/hagezi/dns-servers) - Servidores DNS de la UE gratuitos y no comerciales
 * [CleanBrowsing](https://cleanbrowsing.org/filters/) o [DNS for Family](https://dnsforfamily.com/) - Filtrado familiar con búsqueda segura y protección contra malware
 * [Control D](https://controld.com/free-dns) - Controlar DNS gratuitos / [X](https://x.com/controldns) / [Subreddit](https://reddit.com/r/ControlD/) / [Discord](https://discord.gg/dns)
-* [dns.sb](https://dns.sb/) - Resolvedor de DNS público gratuito, rápido y sin registros
+* [dns.sb](https://dns.sb/) - Resolvedor de DNS público gratuito, rápido y sin registros / [GitHub](https://github.com/dns-sb/dns.sb)
 
 ***
 

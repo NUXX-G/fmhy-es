@@ -88,6 +88,7 @@
 * [Shinobi](https://shinobi.video/) - Grabador de vídeo en red / Mac OS, Linux / [Discord](https://discord.com/invite/mdhmvuH) / [GitLab](https://gitlab.com/Shinobi-Systems/Shinobi)
 * [MythTV](https://www.mythtv.org/) - Grabador de vídeo digital (DVR) / Windows, macOS, Linux / [GitHub](https://github.com/MythTV/mythtv)
 * [FFmpeg](https://ffmpeg.org/) / Windows, macOS, Linux / [GitHub](https://github.com/FFmpeg/FFmpeg) / [Herramientas](herramientas-video.md#-herramientas-ffmpeg)
+* [⁠ApexShot](https://apexshot.org/)/Windows, Linux/[GitHub](https://github.com/apex-shot/apexshot)
 * [Recordly](https://recordly.dev/)/Windows, macOS, Linux/[GitHub](https://github.com/webadderallorg/Recordly)
 * [ShareX](https://getsharex.com/)/Windows/[Discord](https://discord.com/invite/ShareX)/[GitHub](https://github.com/ShareX/ShareX)
 * [vokoscreenNG](https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html)/Windows, Linux/[GitHub](https://github.com/vkohaupt/vokoscreenNG)
@@ -212,21 +213,21 @@
 * 🌐 **[Awesome Video](https://github.com/krzemienski/awesome-video)** - Recursos de transmisión de vídeo
 * 🌐 **[Video Help](https://www.videohelp.com/software/sections/video-players?orderby=Rating)** - Índice del reproductor de vídeo
 * 🌐 **[MPV Clients](https://mpv.rocks/)** - Índice de clientes basado en MPV
-* ⭐ **[MPV](https://mpv.io/)** - Reproductor de vídeo / [Improved UI](https://github.com/tomasklaen/uosc) / [Custom Builder](https://mpv-easy.github.io/mpv-build/) / [Frontends](https://github.com/mpv-player/mpv/wiki/Applications-using-mpv) / [GitHub](https://github.com/mpv-player/mpv)
-* ⭐ **[MPC-HC](https://github.com/clsid2/mpc-hc/)** o [MPC-BE](https://sourceforge.net/projects/mpcbe/) / [GitHub](https://github.com/Aleksoid1978/MPC-BE) - Reproductor de vídeo / [YT-DL Support](https://www.free-codecs.com/guides/how_to_stream_videos_with_mpc-hc.htm) / [OpenSubtitles Bypass](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mp-opensubs.md)
-* ⭐ **[MPC-QT](https://mpc-qt.github.io/)** - Reproductor de vídeo / MPC UI con reproductor interno MPV / Fácil configuración / [GitHub](https://github.com/mpc-qt/mpc-qt)
-* ⭐ **[VLC](https://nightlies.videolan.org/)**, [2](https://www.videolan.org/) - Reproductor de vídeo / Úsalo todas las noches para obtener colores correctos / [GitHub](https://github.com/videolan/vlc)
-* ⭐ **[FastStream](https://faststream.online/)** - Extensión de transmisión de fragmentación / [Firefox Note](https://github.com/Andrews54757/FastStream?tab=readme-ov-file#notice-for-firefox-extension-store-users) / [GitHub](https://github.com/Andrews54757/FastStream/)
-* ⭐ **[OpenVideo](https://openvideofs.github.io)** o [Stream-Bypass](https://github.com/ByteDream/stream-bypass) - Utiliza sitios de streaming en un reproductor sin publicidad con suscriptores, control de velocidad y más
+* ⭐ **[MPV](https://mpv.io/)** / [Frontend](https://github.com/tomasklaen/uosc) / [Custom Builder](https://mpv-easy.github.io/mpv-build/) / [Frontends](https://github.com/mpv-player/mpv/wiki/Applications-using-mpv) / Windows, macOS, Linux / [GitHub](https://github.com/mpv-player/mpv)
+* ⭐ **[MPC-HC](https://github.com/clsid2/mpc-hc/)** o [MPC-BE](https://sourceforge.net/projects/mpcbe/) / Windows / [YT-DL Support](https://www.free-codecs.com/guides/how_to_stream_videos_with_mpc-hc.htm) / [OpenSubtitles Bypass](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mp-opensubs.md) / [GitHub](https://github.com/Aleksoid1978/MPC-BE) 
+* ⭐ **[MPC-QT](https://mpc-qt.github.io/)** - MPC UI con reproductor interno MPV / Fácil configuración / Windows, macOS, Linux / [GitHub](https://github.com/mpc-qt/mpc-qt)
+* ⭐ **[VLC](https://nightlies.videolan.org/)**, [2](https://www.videolan.org/) / Usar todas las noches para obtener colores correctos / Windows, macOS, Linux / [GitHub](https://github.com/videolan/vlc)
+* ⭐ **[FastStream](https://faststream.online/)** - Extensión de transmisión de fragmentación / [Firefox Note](https://github.com/Andrews54757/FastStream?tab=readme-ov-file#notice-for-firefox-extension-store-users) / Web / [GitHub](https://github.com/Andrews54757/FastStream/)
+* ⭐ **[OpenVideo](https://openvideofs.github.io)** o [Stream-Bypass](https://github.com/ByteDream/stream-bypass) - Utiliza sitios de streaming en un reproductor sin publicidad con suscriptores, control de velocidad y más / Web
 * [Codec Guide](https://www.codecguide.com/), [ALF FreeWare VideoCODECs](https://codec.kyiv.ua/), or [Free-Codecs](https://www.free-codecs.com/) - Colecciones de códecs de reproductores de vídeo
-* [PotPlayer](https://potplayer.tv/) - Reproductor de vídeo / [Twitch Addon](https://github.com/TwitchPotPlayer/TwitchPotPlayer) / [YouTube Addon](https://chromewebstore.google.com/detail/potplayer-youtube-shortcu/cfdpeaefecdlkdlgdpjjllmhlnckcodp)
-* [Screenbox](https://github.com/huynhsontung/Screenbox) - Reproductor de vídeo
+* [PotPlayer](https://potplayer.tv/)/[Twitch Addon](https://github.com/TwitchPotPlayer/TwitchPotPlayer)/[YouTube Addon](https://chromewebstore.google.com/detail/potplayer-youtube-shortcu/cfdpeaefecdlkdlgdpjjllmhlnckcodp)/Windows
+* [Screenbox](https://github.com/huynhsontung/Screenbox)/Windows
 * [GridPlayer](https://github.com/vzhd1701/gridplayer), [AVPlayer](http://www.awesomevideoplayer.com/) o [ICAT](https://www.nvidia.com/en-us/geforce/technologies/icat/) - Reproductores de múltiples vídeos
-* [ImPlay](https://github.com/tsl0922/ImPlay) - Reproductor de vídeo
-* [SMPlayer](https://www.smplayer.info/), [2](https://sourceforge.net/projects/smplayer/) - Reproductor de vídeo / [SMTube](https://www.smtube.org/) / [GitHub](https://github.com/smplayer-dev/smplayer)
-* [uView](https://www.idruf.com/) - Reproductor de vídeo
-* [Flyleaf](https://github.com/SuRGeoNix/Flyleaf) - Reproductor de vídeo
-* [KikoPlay](https://kikoplay.fun/) - Reproductor de vídeo
+* [ImPlay](https://github.com/tsl0922/ImPlay)/Windows, macOS, Linux
+* [SMPlayer](https://www.smplayer.info/), [2](https://sourceforge.net/projects/smplayer/) / [SMTube](https://www.smtube.org/) / Windows, Linux / [GitHub](https://github.com/smplayer-dev/smplayer)
+* [uView](https://www.idruf.com/)/Windows
+* [Flyleaf](https://github.com/SuRGeoNix/Flyleaf)/Windows
+* [KikoPlay](https://kikoplay.fun/)/Windows, macOS, Linux
 * [h5player](https://h5player.anzz.top/) - Agregue funciones a los reproductores de vídeo HTML5 / [GitHub](https://github.com/xxxily/h5player)
 * [Plyr](https://plyr.io/) - Reproductor HTML5, YouTube y Vimeo en línea / [GitHub](https://github.com/sampotts/plyr)
 * [⁠panoptic](https://panoptic.live/) - Mira múltiples transmisiones en directo a la vez
@@ -375,7 +376,7 @@
 * ↪️ **[Descargadores de vídeos de Twitch](herramientas-redes-sociales.md#-descargadores-de-twitch)**
 * ↪️ **[Gestores de descargas](herramientas-archivos.md#-gestores-de-descargas)**
 * ⭐ **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** o [YTDL-PATCHED](https://github.com/ytdl-patched/ytdl-patched) - Multisitio / [Commands](https://github.com/TheFrenchGhosty/TheFrenchGhostys-Ultimate-YouTube-DL-Scripts-Collection) / Windows, macOS, Linux / [Discord](https://discord.gg/H5MNcFW63r)
-* ⭐ **[cobalt](https://cobalt.directory/)**, [2](https://cobalt.tools/) - Multisitio / Online / [Instancias](https://cobalt.directory/) / [X](https://x.com/justusecobalt) / [Discord](https://discord.com/invite/pQPt8HBUPu) / [GitHub](https://github.com/imputnet/cobalt)
+* ⭐ **[cobalt](https://cobalt.directory/)**, [2](https://cobalt.tools/) - Multisitio / Online / [X](https://x.com/justusecobalt) / [Discord](https://discord.com/invite/pQPt8HBUPu) / [GitHub](https://github.com/imputnet/cobalt)
 * ⭐ **[⁠lostnode](https://dl.lostnode.lol/)** - Multisitio / Online
 * ⭐ **[Cybrox](https://cybrox.pro/)** - Multisitio / Online
 * ⭐ **[9xbuddy](https://9xbuddy.com/)**, [2](https://9xbuddy.site/), [3](https://9xbuddy.in/) - Multisitio / Online
@@ -388,6 +389,7 @@
 * [Musvkrobot](https://t.me/musvkrobot) - Multisitio / Bot de Telegrama
 * [⁠Rip Anything From Anywhere](https://anything.rip/) - Multisitio / Online
 * [vdwn.cloud](https://vdwn.cloud/) - Multisitio / Online
+* [Parabolic](https://github.com/NickvisionApps/Parabolic) - Multisitio / Windows, macOS, Linux
 * [yoink.tools](https://yoink.tools/) - Multisitio / Online
 * [AMP4](https://amp4.cc/) - Multisitio / Online
 * [AudioFetcher (MP4)](https://audiofetcher.com/) - Multisitio / Online / [Discord](https://discord.gg/DFZaejcJfg)

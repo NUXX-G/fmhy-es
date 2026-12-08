@@ -57,13 +57,13 @@
 ## ▷ Eliminadores de contenido
 
 * ⭐ **[Rembg](https://github.com/danielgatis/rembg)** - Quitar fondos / Windows, macOS, Linux, Docker
+* ⭐ **[BGBYE](https://bgbye.io/)** - Quitar fondos / Web / [GitHub](https://github.com/MangoLion/bgbye)
 * [wipe.photos](https://wipe.photos/) o [HAMA](https://www.hama.app/) - Eliminadores de objetos / Web
 * [⁠BG0](https://bg0.dev/) - Quitar fondos / Web / [GitHub](https://github.com/opencoredev/bg0)
 * [Pixelcut](https://www.pixelcut.ai/background-remover) - Quitar fondos / Web
 * [⁠BRIA RMBG 3.0](https://huggingface.co/spaces/briaai/BRIA-RMBG-3.0) - Quitar fondos / Web
 * [Adobe Express Background Remover](https://www.adobe.com/express/feature/image/remove-background) - Quitar fondos / Web
 * [Cutout](https://scadavide55.github.io/cutout/) - Quitar fondos / Web / [GitHub](https://github.com/scadavide55/cutout)
-* [BG Bye](https://bgbye.io/) - Quitar fondos / Web / [GitHub](https://github.com/MangoLion/bgbye)
 * [⁠BrainDeadBackgroundRemover](https://github.com/BizaNator/BrainDeadBackgroundRemover) - Quitar fondos / Windows
 * [⁠OpenScissors](https://github.com/L-at-nnes/OpenScissors) - Quitar fondos / Windows, macOS, Linux
 * [Segment Anything](https://aidemos.meta.com/segment-anything) - Segmentación visual / Web
@@ -332,6 +332,7 @@
 * [⁠ShareTextures](https://www.sharetextures.com/) - Texturas
 * [⁠VasTexture](https://sites.google.com/view/infinitexture/) - Texturas
 * [TextureCan](https://www.texturecan.com/) - Texturas
+* [⁠PBRPX](https://library.pbrpx.com/asset?category=995) - Texturas
 * [TexturesForFree](https://texturesforfree.com/) - Texturas
 * [texture4photoshop](https://t.me/texture4photoshop) - Texturas
 * [MatLib](https://matlib.gpuopen.com/main/materials/all) - Texturas
@@ -537,7 +538,7 @@
 
 * ⭐ **[Thingiverse](https://www.thingiverse.com/)** o [Open3DLab](https://open3dlab.com/) - Compartir / Descargar Modelos 3D
 * ⭐ **[Printables](https://www.printables.com/)** - Encuentre modelos 3D prácticos listos para imprimir
-* [PolyHaven](https://polyhaven.com/), [CadNav](https://www.cadnav.com/), [Open3dModel](https://open3dmodel.com/), [Archibase](https://archibase.co/), [Sketchfab](https://sketchfab.com/) / [GLB / FBX Export](https://greasyfork.org/scripts/600578), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail), [3DArchive](https://t.me/ArchiveStl), [⁠3D Jungle](https://3djungle.net/), [All STL](https://t.me/allstll), [cgtrader](https://www.cgtrader.com/free-3d-models) o [3dsky](https://3dsky.org/) - Descargar Modelos 3D
+* [PolyHaven](https://polyhaven.com/), [CadNav](https://www.cadnav.com/), [Open3dModel](https://open3dmodel.com/), [Archibase](https://archibase.co/), [Sketchfab](https://sketchfab.com/) / [GLB / FBX Export](https://greasyfork.org/scripts/600578), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail), [3DArchive](https://t.me/ArchiveStl), [⁠3D Jungle](https://3djungle.net/), [All STL](https://t.me/allstll), [cgtrader](https://www.cgtrader.com/free-3d-models), [Raw Catalog](https://rawcatalog.com/) o [3dsky](https://3dsky.org/) - Descargar Modelos 3D
 * [Cults](https://cults3d.com/), [Thangs](https://thangs.com/), [MakerWorld](https://makerworld.com/) o [Pinshape](https://pinshape.com/) - Modelos 3D imprimibles / Requiere registro
 * [⁠3DSearch](https://3dsearch.net/) / [Discord](https://discord.gg/BEYvDKEGkT), [⁠3Dmdb](https://3dmdb.com/?free=True), [⁠PrintWhat](https://printwhat.app/), [⁠3D Assets](https://3dassets.one/) o [STLFinder](https://www.stlfinder.com/) - Búsqueda de modelos 3D en varios sitios
 * [3D Warehouse](https://3dwarehouse.sketchup.com/) - Modelos 3D compatibles con SketchUp / Requiere registro
@@ -751,6 +752,7 @@
 * ⭐ **[JPEGView](https://github.com/KrokusPokus/JPEGView_L)** / Windows
 * [⁠Zeiger](https://zeigerviewer.com/)/Windows, macOS
 * [QuickView](https://quickview.viiv.top/)/Windows/[GitHub](https://github.com/justnullname/QuickView)
+* [⁠Fly Photos](https://github.com/riyasy/FlyPhotos)/Windows
 * [FastStone](https://www.faststone.org/index.htm)/Windows
 * [XnView MP](https://www.xnview.com/en/xnview/)/Windows, macOS, Linux
 * [Image Eye](https://www.fmjsoft.com/imageeye.html)/Windows
@@ -763,7 +765,6 @@
 * [PicView](https://picview.org/)/Windows, macOS
 * [Diffractor](https://www.diffractor.com/)/Windows/[GitHub](https://github.com/diffractor/diffractor)
 * [G'MIC](https://gmic.eu/)/Windows, Linux
-* [⁠FlyPhotos](https://github.com/riyasy/FlyPhotos)/Windows
 * [PhotoQt](https://photoqt.org/)/Windows, Linux/[GitHub](https://github.com/luspi/photoqt)
 * [ImagefanReloaded](https://github.com/mihnea-radulescu/imagefanreloaded)/Windows, Linux
 * [⁠Imagine](https://www.nyam.pe.kr/dev/imagine/)/Windows
@@ -805,7 +806,6 @@
 
 * ⭐ **[Postimages](https://postimages.org/)** - 32MB / Para siempre
 * [Rimgo](https://rimgo.codeberg.page/), [2](https://codeberg.org/rimgo/instances) - Interfaz Imgur
-* [tixte](https://tixte.com/) - 15 GB de almacenamiento total / Para siempre / Requiere registro
 * [lookimg](https://lookimg.com/) - 20MB / Para siempre / Requiere registro
 * [Horizon](https://horizon.pics/) - 75 MB (500 MB de almacenamiento) / Para siempre / Requiere registro
 * [imgchest](https://imgchest.com/) - 10 MB (30 MB con cuenta) / Para siempre
@@ -857,6 +857,7 @@
 * [KSnip](https://github.com/ksnip/ksnip)/Windows, macOS, Linux
 * [FuseBase Capture](https://thefusebase.com/screenshot) - Extensión basada en Chrome
 * [PixpinApp](https://pixpin.cn/)/Windows, macOS
+* [⁠ApexShot](https://apexshot.org/)/Windows, Linux/[GitHub](https://github.com/apex-shot/apexshot)
 * [ScreenshotX](https://screenshotx.com/)/Windows
 * [⁠Pilko](https://pilko.studio/) - Herramienta de captura de fotogramas de vídeo
 * [VideoToJPG](https://videotojpg.com/) - Extracción de fotogramas de vídeo / [Discord](https://discord.com/invite/PjJUPzrkRM)

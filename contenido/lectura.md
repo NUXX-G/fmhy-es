@@ -566,7 +566,9 @@
 * [OpenEdition](https://www.openedition.org/) - Libros / Revistas académicas
 * [JSTOR](https://www.jstor.org/) - Libros / Revistas académicas
 * [UCL Press](https://www.uclpress.co.uk/) - Libros / Revistas académicas
+* [](https://doabooks.org/) -
 * [2012 Book Archive](https://2012books.lardbucket.org/) - Libros Creative Commons
+* [⁠DOAB](https://doabooks.org/) - Open Access Books 
 * [CK-12](https://www.ck12.org/browse/) - Libros de texto interactivos
 * [Bookishfrenzy](https://t.me/premium_ebooks) - Libros / Libros de examen
 * [Digital Libraries / Archives](https://oedb.org/ilibrarian/250-plus-killer-digital-libraries-and-archives/) - Bibliotecas universitarias en línea

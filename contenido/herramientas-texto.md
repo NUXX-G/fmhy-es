@@ -164,7 +164,7 @@
 * [CopyChar](https://copychar.cc/) - Índice de caracteres especiales
 * [Graphemica](https://graphemica.com/) - Referencia de tipografía
 * [Unifoundry](https://unifoundry.com/) - Repositorio Unifont
-* [emotes.io](https://emotes.io/), [CuteSymbols](https://www.cutesymbols.net/) / [2](https://www.textemoji.org/), [⁠Kaomoji](https://kaomojicopypaste.org/), [cutesymbols.io](https://cutesymbols.io/) o [GetSymbol](https://www.getsymbol.net/) - Copiar gestos Unicode
+* [emotes.io](https://emotes.io/), [CuteSymbols](https://www.cutesymbols.net/) / [2](https://www.textemoji.org/), [⁠Kaomoji](https://kaomojicopypaste.org/), [⁠KaomojiBox](https://kaomojibox.com/), [cutesymbols.io](https://cutesymbols.io/) o [GetSymbol](https://www.getsymbol.net/) - Unicode Emotes
 * [Character Map](https://github.com/character-map-uwp/Character-Map-UWP) - Fuentes y emojis personalizados / Windows
 
 ***

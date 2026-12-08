@@ -379,7 +379,7 @@
 * [⁠Steam Overlay Customization](https://gist.github.com/JMcrafter26/bad71e96d9bee2900008cbca10075968) - Personalización de superposición de Steam / Guía de extensión
 * [⁠Lib Shammes](https://github.com/Kirkland-Pickles/Shammes) - Buscar / Administrar el arte del juego / Agregar juegos que no sean de Steam en masa
 * [Steam Art Manager](https://github.com/Tormak9970/Steam-Art-Manager) - Buscar / Administrar el arte del juego
-* [Millennium](https://steambrew.app/) - Personalización del cliente Steam / [Discord](https://steambrew.app/discord) / [GitHub](https://github.com/shdwmtr/millennium)
+* [Millennium](https://steambrew.app/) - Personalización del cliente Steam / [Discord](https://steambrew.app/discord) / [GitHub](https://github.com/SteamClientHomebrew/Millennium)
 * [Watt Toolkit](https://steampp.net/) - Mejorar la funcionalidad de Steam / [GitHub](https://github.com/BeyondDimension/SteamTools)
 * [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD) - Cliente Steam de línea de comandos
 * [Adwaita for Steam](https://github.com/tkashkin/Adwaita-for-Steam) - Piel de GNOME de Steam
@@ -788,7 +788,7 @@
 * 🌐 **[Microcontrollers' Alternatives](https://alternatives.microcontrollers.dev/)** - Modificación / Lista de alternativas del cliente / [GitHub](https://github.com/MicrocontrollersDev/Alternatives)
 * 🌐 **[OptiFine Alternatives](https://optifine.alternatives.lambdaurora.dev/)** o [OptiFine Replacements](https://alternatives.microcontrollers.dev/latest/migrating/#optifine-replacements) - Modificaciones alternativas OptiFine para tela
 * [dummy-proof optimization](https://rentry.co/dummyproofminecraftoptimizationguide) - Guía de optimización de Minecraft
-* [⁠Additive](https://skywardmc.org/additive/) o [Fabulously Optimized](https://download.fo/) - Paquetes de modificaciones alternativos OptiFine
+* [⁠Additive](https://skywardmc.org/additive/), [⁠OneClient](https://polyfrost.org/projects/oneclient) o [Fabulously Optimized](https://download.fo/) - Paquetes de modificaciones alternativos OptiFine
 * [ModpackIndex](https://www.modpackindex.com/) / [Discord](https://discord.com/invite/9QfENvm), [FiberMC](https://www.fibermc.com/) / [Discord](https://discord.com/invite/dwh9y7D) o [FTB Wiki](https://ftbwiki.org/Feed_The_Beast_Wiki) / [Discord](https://discord.com/invite/QsbEK52) - Modpack y índices de tela
 * [Planet Minecraft](https://www.planetminecraft.com/) / [Discord](https://discord.com/invite/QQSWwyg) o [Minecraft Forum](https://www.minecraftforum.net/) / [Discord](https://discord.com/invite/wGrQNKX) - Directorios de contenido comunitario
 * [ModBay](https://modbay.org/) / [Discord](https://discord.com/invite/DpNJ5fApJM), [MCPEDL](https://mcpedl.com/), [Curseforge (Bedrock)](https://www.curseforge.com/minecraft-bedrock) o [BedrockExplorer](https://www.bedrockexplorer.com/spotlight/free-content/all/addons/latest) - Modificaciones de lecho de roca / Contenido
@@ -1244,7 +1244,7 @@
 
 * ⭐ **[RoValra](https://rovalra.com/)** / [Discord](https://discord.gg/aw6rEnFSjV) / [GitHub](https://github.com/NotValra/RoValra), [RoLocate](https://oqarshi.github.io/Invite/rolocate/) / [GitHub](https://github.com/Oqarshi/RoLocate), [BTRoblox](https://github.com/AntiBoomz/BTRoblox), [RoGold](https://rogold.live/free) / [Discord](https://discord.com/invite/XMHn9zV3UA) o [RoPro](https://ropro.io/) / [Discord](https://discord.com/invite/8JXKupGY89) - Mejorar el sitio web de Roblox / Añade funciones / Extensiones
 * ⭐ **[Fishstrap](https://fishstrap.app)** o **[Corestrap](https://corestrap.app/)** / [Discord](https://discord.com/invite/nKjV3mGq6R) / [GitHub](https://github.com/selvoxel/corestrap) - Reproductor Roblox + Bootstrapper de estudio
-* ⭐ **[⁠Nightcap](https://coderdayton.github.io/nightcap/)** - Roblox en Linux / [Vinegar (Studio Only)](https://vinegarhq.org/) / [Discord](https://discord.com/invite/DbAUG9hBFU) / [GitHub](https://github.com/CoderDayton/nightcap/)
+* ⭐ **[⁠Nightcap](https://coderdayton.github.io/nightcap/)** / [Discord](https://discord.com/invite/DbAUG9hBFU) / [GitHub](https://github.com/CoderDayton/nightcap) o [Stud](https://github.com/CatPieLeaf/Stud) - Roblox en Linux / [Vinegar (Studio Only)](https://vinegarhq.org/)
 * [Rolimon's](https://www.rolimons.com/games) o [RoMonitor Stats](https://romonitorstats.com/) - Análisis de Roblox / Estadísticas
 * [Better Discovery](https://www.roblox.com/games/15317947079/) - Encuentra juegos de Roblox
 * [Roblox Studio Mod Manager](https://github.com/MaximumADHD/Roblox-Studio-Mod-Manager) - Arrancador de estudio de Roblox

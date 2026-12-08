@@ -215,7 +215,7 @@
 * 🌐 **[Manufacturer Specific](https://rentry.org/ekrw4)** - Herramientas móviles específicas del fabricante
 * ↪️ **[Comparaciones de teléfonos](miscelanea.md#-móviles--teléfonos)**
 * ⭐ **[XDA](https://xdaforums.com/)** / [Discord](https://discord.com/invite/e4v8qtkcBw) - Foros de discusión de Android
-* ⭐ **[Aya](https://aya.liriliri.io/)**, **[scrcpy](https://github.com/Genymobile/scrcpy)** / [Mobile App](https://github.com/zwc456baby/ScrcpyForAndroid) / [Subreddit](https://www.reddit.com/r/scrcpy), **[PlainApp](https://github.com/plainhub/plain-app)**, [ADB AppControl](https://adbappcontrol.com/en/) / [Setup Guide](https://rentry.co/adb101) / [Cheat Sheet](https://celenity.dev/posts/resources/adb/), [WebADB](https://app.webadb.com/), [QtScrcpy](https://github.com/barry-ran/QtScrcpy), [Octi](https://github.com/d4rken-org/octi) o [ADB-Explorer](https://github.com/Alex4SSB/ADB-Explorer) / [WebUI](https://80bee.com/) / [Telegram](https://t.me/AdbAppControl_En) - Administradores de dispositivos Android / Controladores
+* ⭐ **[Aya](https://aya.liriliri.io/)**, **[scrcpy](https://github.com/Genymobile/scrcpy)** / [Mobile App](https://github.com/zwc456baby/ScrcpyForAndroid) / [Subreddit](https://www.reddit.com/r/scrcpy), **[PlainApp](https://github.com/plainhub/plain-app)**, [ADB AppControl](https://adbappcontrol.com/en/) / [Setup Guide](https://rentry.co/adb101) / [Cheat Sheet](https://celenity.dev/posts/resources/adb/), [WebADB](https://app.webadb.com/), [⁠Linksy](https://linksy.diary.mg/)  / [GitHub](https://github.com/LinkSy-mg/linksy-desktop) (linux), [QtScrcpy](https://github.com/barry-ran/QtScrcpy), [Octi](https://github.com/d4rken-org/octi) o [ADB-Explorer](https://github.com/Alex4SSB/ADB-Explorer) / [WebUI](https://80bee.com/) / [Telegram](https://t.me/AdbAppControl_En) - Administradores de dispositivos Android / Controladores
 * ⭐ **[Shizuku Fork](https://github.com/thedjchi/Shizuku)**, **[Shizuku](https://shizuku.rikka.app/)** / [GitHub](https://github.com/RikkaApps/Shizuku) o [Dhizuku](https://github.com/iamr0s/Dhizuku) - Permitir que las apps utilicen la API del sistema / [Shizuku Apps](https://github.com/timschneeb/awesome-shizuku)
 * [Plexus](https://plexus.techlore.tech/) - Compatibilidad de dispositivos sin Google / [GitHub](https://github.com/techlore/Plexus-app)
 * [GSMHosting](https://forum.gsmhosting.com/vbb/) - Foro de debate GSM
@@ -936,11 +936,12 @@
 * [Redomi](https://github.com/acszo/Redomi/) - Streaming multiplataforma
 * [Echo](https://echomusicdocs.vercel.app/) - Streaming multiplataforma / [Discord](https://discord.com/invite/J3WvbBUU8Z) / [GitHub](https://github.com/brahmkshatriya/echo)
 * [Spotify (official)](https://play.google.com/store/apps/details?id=com.spotify.music) - App Spotify / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/android-spotify-note.md)
+* [⁠Revera](https://github.com/caruno-git/Revera) - Streaming multiplataforma / Basado en complementos
 * [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Streaming multiplataforma / [Discord](https://discord.gg/85jnfZGfV5) / [GitHub](https://github.com/TheVolecitor/BeatBoss)
 * [⁠Eclipse](https://eclipsemusic.app/) - Streaming multiplataforma / [Discord](https://discord.gg/sNG37F27eY)
 * [⁠Shimu](https://help.shiopa.com/docs/shimu#get-shimu) - Streaming
-* [Octave](https://octavestreaming.com/download) - Streaming / Sin pérdidas / Requiere discordia / [Discord](https://discord.gg/5cZAbW3Tbg)
 * [SoundCloud](https://play.google.com/store/apps/details?id=com.soundcloud.android) - Streaming
+* [⁠Mochy Music](https://mochy.fun/) - Streaming / [GitHub](https://github.com/realidkroo/Mochy-Music)
 * [Soundbound App](https://soundbound.app/) - Streaming / Descarga / [Telegram](https://t.me/soundboundofficial)
 * [Saturn](https://github.com/Sheathed/Saturn) o [Refreezer](https://github.com/DJDoubleD/refreezer) - Deezer / FLAC / Requiere Premium (Firehawk52)
 * [Trebel](https://home.trebel.io/) - Streaming
@@ -977,6 +978,7 @@
 * ⭐ **[Mornye](https://mornye.com/)** - Descargador de audio multisitio / Listas de reproducción / [Extensión](https://github.com/mornyeapp/Mornye-Extension) / [GitHub](https://github.com/mornyeapp/Mornye)
 * ⭐ **[Seeker](https://github.com/jackBonadies/SeekerAndroid)** - Descargador de audio / Interfaz de búsqueda de almas
 * [Murglar](https://murglar.app/) - Descargador de audio multisitio
+* [⁠Revera](https://github.com/caruno-git/Revera) - Descargador de audio / Basado en complementos
 
 ***
 
@@ -1044,6 +1046,7 @@
 * [⁠P-Stream (cfd)](https://github.com/pennythiefuk/P-Stream-Releases) - Películas / Series / Anime
 * [⁠KinoHD](https://kinohd.app/) - Películas / Series / Anime / [Discord](https://discord.gg/C58M47R6he)
 * [Atlantic](https://atlantic.bz/android) - Películas / Series / Anime
+* [⁠Cinephile](https://cinephile.gregoryam.com/) - Películas / Series / Anime
 * [⁠Zangetsu](https://zangetsu.online/) - Películas / Series / Anime / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu)
 * [OnStream](android-ios.md#-apk-modificados) (buscar) - Películas/TV/Requiere SPlayer
 * [FilmPlus](android-ios.md#-apk-modificados) (buscar) - Películas/TV/Requiere BPlayer
@@ -1060,7 +1063,7 @@
 * [aDrama](https://adrama.app/) - Dramas asiáticos
 * [Amnis](https://play.google.com/store/apps/details?id=com.amnis) - Transmitir vídeos desde torrents
 * [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) - Cliente Bilibili mejorado
-* [GrayJay](https://grayjay.app/) - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
+* [Grayjay](https://grayjay.app/) - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
 * [ShowCase](https://github.com/WirelessAlien/MovieDB) - App TMDB
 * [Great Courses Plus Premium](android-ios.md#-apk-modificados) (buscar) - Cursos
 * [Showly](https://github.com/trakt/showly) - Rastreadores de TV
@@ -1120,7 +1123,7 @@
 ## ▷ Apps de YouTube para Android
 
 * ⭐ **[Morphe](https://morphe.software/)** - Parcheador de YouTube sin publicidad / [Recursos](https://xdaforums.com/t/app-guides-unofficial-morphe-megathread.4774994/) / [Easy Install / Updates](https://wispydocs.pages.dev/morphe-piko-obtainium/) / [X](https://x.com/MorpheApp) / [Subreddit](https://reddit.com/r/MorpheApp) / [Patch Index](https://morphe-patches.software/), [2](https://redd.it/1ta0bek), [3](https://awesome-morphe.vercel.app/) / [GitHub](https://github.com/MorpheApp/morphe-manager)
-* ⭐ **[GrayJay](https://grayjay.app/)** - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
+* ⭐ **[Grayjay](https://grayjay.app/)** - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
 * ⭐ **[LibreTube](https://libretube.dev/)** - YouTube sin anuncios / Bloque de patrocinadores / VolverYTNo me gusta / [Backup Convert/Merge](https://kraxen72.github.io/npconv/) / [GitHub](https://github.com/libre-tube/LibreTube)
 * ⭐ **[⁠Flow](https://flow-tube.org/)** - YouTube sin anuncios / Algoritmo local / [GitHub](https://github.com/Flow-Tube/Flow)
 * ⭐ **[PipePipe](https://pipepipe.dev/)** - YouTube sin anuncios / Peertube / media.ccc.de / BiliBili / NikoNiko / Bloque de patrocinadores / VolverYTNo me gusta / [Converter](https://convert.pipepipe.dev/) / [Plugins](https://github.com/InfinityLoop1308/awesome-pipepipe-plugins) / [GitHub](https://github.com/InfinityLoop1308/PipePipe)
@@ -1130,7 +1133,7 @@
 * [⁠NewTube](https://github.com/aleixrodriala/newtube) - YouTube sin anuncios / Bloque de patrocinadores
 * [FluxTube](https://github.com/mu-fazil-vk/FluxTube) - YouTube sin anuncios
 * [⁠Litube](https://github.com/HydeYYHH/litube) - YouTube sin anuncios
-* [FreeTube Android](https://github.com/MarmadileManteater/FreeTubeAndroid) o [⁠OpenTubeX](https://opentubex.org/) / [GitHub](https://github.com/OpenTubeX/OpenTubeX) - Apps de YouTube
+* [FreeTube Android](https://github.com/MarmadileManteater/FreeTubeAndroid) o [⁠OpenTubeX](https://opentubex.org/) / [Fluxer](https://fluxer.opentubex.org/) / [GitHub](https://github.com/OpenTubeX/OpenTubeX) - Apps de YouTube
 * [SkyTube](https://github.com/SkyTubeTeam/SkyTube) o [⁠SkyTubeLegacy](https://github.com/SkyTubeTeam/SkyTubeLegacy) - App de YouTube
 * [BravePipe](https://github.com/bravepipeproject/BravePipe) - YouTube sin anuncios / Peertube / media.ccc.de / retumbar / BitChute / VolverYTNo me gusta
 
@@ -1296,8 +1299,6 @@
 * ⭐ **[SideStore](https://sidestore.io/)** o [⁠SideInstaller](https://sideinstaller.net/)/[GitHub](https://github.com/FrizzleM/SideInstaller) (iOS 27): carga lateral de WiFi (actualización semanal)/iOS 14.0 y superiores/instalación con [⁠iloader](https://iloader.app/)/[Discord](https://discord.gg/sQ5Y8vbYJS)/[GitHub](https://github.com/nab138/iloader/)/[Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/limit-bypass-note.md)
 * ⭐ **[LiveContainer](https://github.com/LiveContainer/LiveContainer)**, [2](https://github.com/LiveContainerMirror/LiveContainer/) - Lanzador de contenedores de apps iOS / [Discord](https://discord.gg/qNMUaC3JA6) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/livecontainer.md)
 * ⭐ **[Sideloadly](https://sideloadly.io/)** - Descarga lateral de WiFi (actualización semanal) (iOS 7.0 y superior)
-* ⭐ **[Impactor](https://impactor.claration.dev/)** - Descarga lateral de WiFi (actualización semanal) / iOS 9.0 y superiores
-* ⭐ **[Avieshek's Sideloading Guide](https://avieshek.wordpress.com/2024/06/11/how-to-sideload-on-ios/)**, [2](https://justpaste.it/sideload) - Guía de descarga de DNS / [Omega](https://github.com/jailbreakdotparty/Omega) (eliminar lista negra de certificados)
 * [⁠NexSideloading](https://sideloading.net/) - Herramientas de descarga de iOS
 * [ios.cfw.guide](https://ios.cfw.guide/sideloading-apps/) - Guías de carga lateral
 * [⁠spanani Store](https://github.com/spananide/spanani-store) - Descarga lateral de WiFi (actualización semanal) / iOS I 17.0 y superior
@@ -1420,7 +1421,7 @@
 * ⭐ **[⁠8SPINE](https://apps.apple.com/app/8spine-the-music-app/id6755934415)** - Streaming basado en módulos / Descargando / [Modules](https://8spine-modules.pages.dev/)
 * ⭐ **[EeveeSpotifyReincarnated](https://t.me/eeveespotify_hazel)** - Spotify / Sin anuncios / Instalación externa (sideload) / [GitHub](https://github.com/estrogencat/EeveeIPA) / [2](https://github.com/SideloadLabs/EeveeSpotifyReincarnated)
 * ⭐ **[MaxMusic](https://github.com/Mark02-2012/MaxMusic)** - Música de YouTube modificada / Sin anuncios
-* ⭐ **[Mornye](https://mornye.com/)** - Descargador de audio multisitio / Extractor de listas de reproducción / [Extensión](https://github.com/mornyeapp/Mornye-Extension)
+* ⭐ **[Mornye](https://mornye.com/)** - Descargador de audio multisitio / Extractor de listas de reproducción / [Extensión](https://github.com/mornyeapp/Mornye-Extension) / [GitHub](https://github.com/mornyeapp/Mornye)
 * [SpotC++](https://spotc.yodaluca.dev/) - Spotify / Sin anuncios / Instalación externa (sideload) / [GitHub](https://github.com/SpotCompiled/SpotC-Plus-Plus)
 * [⁠Shrubify](https://shrubify.pages.dev/) - Spotify / Sin anuncios / Instalación externa (sideload) / [GitHub](https://github.com/ShrubHub-iOS/Shrubify)
 * [⁠Vitrine](https://github.com/My-Name-Is-Jeff/vitrine) - Spotify / Sin anuncios / Instalación externa (sideload)
@@ -1429,7 +1430,6 @@
 * [⁠Eclipse](https://eclipsemusic.app/) - Streaming basado en módulos / [Discord](https://discord.gg/sNG37F27eY)
 * [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Transmisión basada en complementos / [Discord](https://discord.gg/85jnfZGfV5) / [GitHub](https://github.com/TheVolecitor/BeatBoss)
 * [Demus](https://demus.app/) - Streaming
-* [Octave](https://octavestreaming.com/download) - Streaming / Sin pérdidas / Requiere discordia / [Discord](https://discord.gg/5cZAbW3Tbg)
 * [⁠Shimu](https://help.shiopa.com/docs/shimu#get-shimu) - Streaming
 * [Soundcloud](https://soundcloud.com/download) - Streaming / [Tweak](https://github.com/Rov3r/scmusicplus)
 * [⁠Lyra](https://lyramusic.app/) - Música de YouTube / [Discord](https://discord.gg/64fVZ2QdZ9)
@@ -1476,7 +1476,7 @@
 # ► Streaming en iOS
 
 * ↪️ **[Gratis con transmisión de anuncios](peliculas-series-anime.md#-gratis-con-anuncios)**
-* ⭐ **[⁠Nuvio](https://github.com/NuvioMedia/NuvioMobile)** o [⁠Nuvio Enhanced](https://github.com/luqmanfadlli/NuvioMobile-Enhanced) / [Herramientas](peliculas-series-anime.md#-herramientas-stremionuvio) / [Plugins](https://nuvio-plugin-library.vercel.app/) / [Wiki / Guides](https://nuvio.wiki/) / [Discord](https://discord.gg/KVgDTjhA4H) o [Stremio](https://www.stremio.com/) / [2](https://repo.omix4.one/) - Películas / Series / Anime / [Herramientas](peliculas-series-anime.md#-herramientas-stremionuvio)
+* ⭐ **[⁠Nuvio](https://github.com/NuvioMedia/NuvioMobile)** o [⁠Nuvio Enhanced](https://github.com/luqmanfadlli/NuvioMobile-Enhanced) / [Plugins](https://nuvio-plugin-library.vercel.app/) / [Wiki / Guides](https://nuvio.wiki/) / [Discord](https://discord.gg/KVgDTjhA4H) o [Stremio](https://www.stremio.com/) / [2](https://repo.omix4.one/) - Películas / Series / Anime / [Herramientas](peliculas-series-anime.md#-herramientas-stremionuvio)
 * ⭐ **[Shiopa Mobile](https://help.shiopa.com/docs/)** - Películas / Series / Anime / [Telegram](https://t.me/poprink) / [Discord](https://discord.gg/PExYdyjCK4)
 * ⭐ **[⁠VyseTV](https://vysetv.cc/)** - Películas / Series / Anime / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)
 * ⭐ **[Kodi](https://kodi.tv/)** - Películas / Series / Anime / [r/Addons4Kodi](https://www.reddit.com/r/Addons4Kodi/) / [Tracker](https://kinkeadtech.com/best-kodi-streaming-addons/) / [Trending](https://kodiapps.com/addons-chart)
@@ -1546,6 +1546,7 @@
 * [BookPlayer](https://github.com/TortugaPower/BookPlayer) - Reproductor de audiolibros / [Discord](https://discord.gg/MjCUXgU)
 * [Panels](https://apps.apple.com/app/id1236567663) - Lector de cómics
 * [Manatan](https://manatan.com/) - Lector de manga / [GitHub](https://github.com/KolbyML/Manatan)
+* [⁠nemu](https://apps.apple.com/ro/app/nemu-manga-reader/id6808391831) - Lector de manga / [GitHub](https://github.com/nemu-pm/nemu)
 * [ZETSU](https://apps.apple.com/app/id1510161371) - Lector de manga / [Discord](https://discord.com/invite/NzJtsSf7t3)
 * [⁠MangaPin](https://apps.apple.com/us/app/mangapin/id6466486279) - Lector de manga
 * [Libby](https://apps.apple.com/app/id1076402606) - Libros de la biblioteca digital / Ampliar el tiempo mediante el modo sin conexión o avión

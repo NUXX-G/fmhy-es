@@ -225,7 +225,7 @@
 * [Wikibook Recipes](https://wikibooks.org/wiki/Category:Cookbook) - Wiki de recetas
 * [Epicurious](https://www.epicurious.com/) - Buscador de recetas / Índice
 * [PublicDomainRecipes](https://publicdomainrecipes.com/) - Buscador de recetas / [GitHub](https://github.com/ronaldl29/public-domain-recipes)
-* [Buscador de recetas](https://recipe-search.typesense.org/) - Buscador de recetas
+* [Buscador de recetas](https://recipe-search.typesense.org/) - Buscador de recetas / [GitHub](https://github.com/typesense/showcase-recipe-search)
 * [Hari Recipes](https://hari.recipes/) - Buscador de recetas
 * [⁠Delicious Recipes](https://www.gzrecipes.com/en/) - Buscador de recetas
 * [KitchenAid](https://www.kitchenaid.com/recipes.html) - Buscador de recetas
@@ -373,7 +373,7 @@
 * [dropkickd](https://dropkickd.com/) - Tarifa / Seguimiento de eventos de lucha libre
 * [CageMatch](https://www.cagematch.net/) - Base de datos de promoción de lucha libre
 * [⁠FotMob](https://www.fotmob.com/) - Plataforma de estadísticas de fútbol
-* [⁠MatchSimulator](https://matchsimulator.com/) - Simulador de liga de fútbol
+* [⁠MatchSimulator](https://matchsimulator.com/) - Simulador de liga de fútbol / [Discord](https://discord.gg/nvtZUQ8aVT)
 * [HatTrick](https://www.hattrick.org/) - Gerente de liga de fútbol multijugador
 * [⁠Futez](https://www.futez.com.br/) - Tarifa / Revisar partidos de fútbol
 * [⁠raceweek.io](https://raceweek.io/) - Calendario de deportes de motor
@@ -1449,6 +1449,7 @@
 * ⭐ **[TinyWow](https://tinywow.com/)** - Texto / Imagen / PDF / Archivo
 * ⭐ **[⁠HeyTools](https://heytools.app/)** - Texto / PDF / Imagen / Código
 * ⭐ **[PineTools](https://pinetools.com/)** - Texto / Multimedios / Colores / Código
+* [⁠Jellykit](https://jellykit.site/) - Imagen / Texto / Código / PDF
 * [⁠Ou0.cc](https://ou0.cc/) - Texto / Redes sociales / Código / Multimedios
 * [GoOnlineTools](https://goonlinetools.com/) - Texto / Codificar-Decodificar / Código / Aleatorio / Imagen
 * [⁠99Tools](https://99tools.net/) - Texto / Codificar-Decodificar / Código / Aleatorio / Imagen
@@ -1458,7 +1459,6 @@
 * [⁠ClipZeal](https://clipzeal.com/) - Vídeo / Audio / Imagen / GIF
 * [⁠VidhyaGen](https://vidhyagen.com/) - Imagen / PDF / Texto
 * [ToolBox](https://footrue.com/) - Imagen / Texto / Código / PDF
-* [⁠Jellykit](https://jellykit.site/) - Imagen / Texto / Código / PDF
 * [Private.coffee](https://private.coffee/services.html) - Texto / Código
 * [RandomTools](https://randomtools.io/) - Redes sociales / Texto / Imagen / Código
 * [delphitools](https://delphi.tools/) - Redes sociales / Texto / Imagen

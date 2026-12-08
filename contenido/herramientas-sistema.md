@@ -23,7 +23,7 @@
 * ⭐ **[Sysinternals](https://learn.microsoft.com/en-us/sysinternals/)** - Herramientas avanzadas del sistema
 * ⭐ **[SuperF4](https://stefansundin.github.io/superf4/)** / [GitHub](https://github.com/stefansundin/superf4) o [FKill](https://github.com/sindresorhus/fkill-cli) - Asesinos de procesos
 * ⭐ **[CPU-Z](https://www.cpuid.com/softwares/cpu-z.html)**, [CPU Fetch](https://github.com/Dr-Noob/cpufetch), [Glow](https://github.com/turkaysoftware/glow) o [GPU-Z](https://www.techpowerup.com/download/techpowerup-gpu-z/) - Herramientas de información del sistema
-* ⭐ **[Bulk Crap Uninstaller](https://www.bcuninstaller.com/)** / [GitHub](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller), [Revo Uninstaller](https://www.revouninstaller.com/products/revo-uninstaller-free/) o [GeekUninstaller](https://geekuninstaller.com/) - Herramientas de desinstalación masiva
+* ⭐ **[Bulk Crap Uninstaller](https://www.bcuninstaller.com/)** / [GitHub](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller), [Revo Uninstaller](https://www.revouninstaller.com/products/revo-uninstaller-free/) / [Pro](descargas.md#-webs-de-software) (search) or [GeekUninstaller](https://geekuninstaller.com/) - Herramientas de desinstalación masiva
 * [NanaRun](https://github.com/M2Team/NanaRun) - Herramientas de administración del sistema
 * [BleachBit](https://www.bleachbit.org/) - Almacenamiento del sistema limpio / [GitHub](https://github.com/bleachbit/bleachbit)
 * [PolicyPlus](https://github.com/Fleex255/PolicyPlus) - Editor de políticas de grupo local
@@ -152,7 +152,7 @@
 
 ## ▷ Administradores de portapapeles
 
-* ⭐ **[Ditto](https://ditto-cp.sourceforge.io/)**/Windows/[GitHub](https://sabrogden.github.io/Ditto/)
+* ⭐ **[Ditto](https://sabrogden.github.io/Ditto/)**/Windows/[GitHub](https://github.com/sabrogden/Ditto)
 * [PasteBar](https://www.pastebar.app/)/Windows, macOS/[GitHub](https://github.com/PasteBar/PasteBarApp)
 * [CrossPaste](https://crosspaste.com/)/Windows, macOS, Linux/[GitHub](https://github.com/crosspaste/crosspaste-desktop)
 * [UniClipboard](https://www.uniclipboard.app/) / Windows, macOS, Linux, Android, iOS / [GitHub](https://github.com/UniClipboard/UniClipboard)

@@ -20,7 +20,7 @@
 * 🌐 **[Wotaku](https://wotaku.wiki/games)** / [Discord](https://discord.gg/vShRGx8ZBC) o **[EverythingMoe](https://everythingmoe.com/section/game)** / [Discord](https://discord.gg/GuueaDgKdS) - Índices de juegos otaku
 * ↪️ **[Clientes de descarga de juegos](herramientas-videojuegos.md#-lanzadores-de-juegos)** - Lanzadores con descarga y torrents integrados
 * ⭐ **[CS.RIN.RU](https://cs.rin.ru/forum)** - Descarga / Registro / Contraseña: `cs.rin.ru / csrin.org` / [.onion](http://csrinrutkb3tshptdctl5lyei4et35itl22qvk5ktdcat6aeavy6nhid.onion/forum)
-* ⭐ **Herramientas CS.RIN** - [Estado](https://csrinstaff.writeas.com/) / [Mejoras](https://github.com/SubZeroPL/cs-rin-ru-enhanced-mod) / [Steam Buttons](https://github.com/Altansar69/CS.RIN.RU-Enhanced-external) / [Steam Hover](https://greasyfork.org/scripts/580613) / [Search Guide](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/csrin-search.md)
+* ⭐ **Herramientas CS.RIN** - [Estado](https://csrinstaff.writeas.com/) / [Mejoras](https://github.com/SubZeroPL/cs-rin-ru-enhanced-mod) / [Steam Buttons](https://github.com/Altansar69/CS.RIN.RU-Enhanced-external) / [Cover Hover + Grid View](https://greasyfork.org/scripts/560361) / [Steam Hover](https://greasyfork.org/scripts/580613) / [Search Guide](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/csrin-search.md)
 * ⭐ **[AnkerGames](https://ankergames.net/)** - Descarga / Torrent (registro, 7 meses) / Preinstalado / [Lanzador](https://ankergames.net/launcher) / [Fluxer](https://chat.ankergames.net/invite/03pHdqbK) / [Subreddit](https://www.reddit.com/r/Anker_Games_/) / [Discord](https://discord.gg/XcXf7kzZD)
 * ⭐ **[SteamRIP](https://steamrip.com/)** - Descarga / Preinstalado / Contraseña: `steamrip.com` / [Subreddit](https://www.reddit.com/r/SteamRip/) / [Discord](https://discord.gg/NBVFJsmy9y)
 * ⭐ **[AstralGames](https://astralgames.net/)** - Descarga / Preinstalado / Logros / [Subreddit](https://www.reddit.com/r/AstralGames/)
@@ -29,12 +29,13 @@
 * ⭐ **[SteamUnderground](https://steamunderground.net/)** - Descarga / Preinstalado / [Discord](https://discord.gg/hxdv7eJ5Yt)
 * ⭐ **[⁠GOG Revived](https://gog-rev.com/)** - Descarga / Torrent / Solo juegos de GOG / [Discord](https://discord.gg/pH6avrdHHC)
 * ⭐ **[Online Fix](https://online-fix.me/)** - Descarga / Torrent / Multijugador / Contraseña: `online-fix.me` / Utiliza [Traductor](herramientas-texto.md#-traductores) / [Telegram](https://t.me/onlinefix) / [Discord](https://discord.gg/yExgFYncMD)
-* ⭐ **[ZeiGames](https://zeigames.com/)** - Descarga / Preinstalado / Multijugador
+* ⭐ **[ZeiGames](https://zeigames.com/)** - Descarga / Preinstalado / Multijugador / [Discord](https://discord.gg/R7QyypRn8B)
 * ⭐ **[Torrminatorr](https://forum.torrminatorr.com/)** - Descarga / Foro / Requiere registro
 * ⭐ **[⁠HizSearch](https://hizsearch.pages.dev/)** / [Steam Button](https://github.com/hiz0147/HizSteamButton) / [Discord](https://discord.gg/QFnktdhedT), **[Virgil Game Search](https://virgil.samidy.com/?engine=games)**, [2](https://virgil-search.pages.dev/?engine=games) / [GitHub](https://github.com/SamidyFR/Virgil), [Game Download CSE](https://cse.google.com/cse?cx=006516753008110874046:cbjowp5sdqg), [Game Torrent CSE](https://cse.google.com/cse?cx=006516753008110874046:pobnsujblyx) o [r/PiratedGames CSE](https://cse.google.com/cse?cx=20c2a3e5f702049aa) - Motores de búsqueda multisitio
 * [g4u](https://g4u.to/) - Descarga / Contraseña: `404`
 * [scene cat](https://rentry.co/FMHYB64#scenec) o [warez-chan](https://rentry.co/FMHYB64#warez-chan) - Descargas de lanzamiento de escenas
 * [GLoad](https://gload.to/) - Descarga / Utiliza [Traductor](herramientas-texto.md#-traductores)
+* [⁠The Dark Games](https://the-dark-games.com/) - Descarga / Preinstalado / [Subreddit](https://www.reddit.com/r/WorldofPCGamess/)
 * [SteamGG](https://steamgg.net/) - Descarga / Preinstalado / [Subreddit](https://www.reddit.com/r/NotSteamGG/) / [Discord](https://discord.com/invite/Rw6AT3hZZE)
 * [appnetica](https://appnetica.com/) - Descarga / Torrent / Preinstalado / Juegos GOG / Utiliza [Traductor](herramientas-texto.md#-traductores) / [Telegram](https://t.me/+MoOJzMf3MJgyMzZi)
 * [⁠Cracked-Games](https://cracked-games.org/) - Descarga / Usa un bloqueador de anuncios / [Discord](https://discord.com/invite/hG4TEBTBjw)
@@ -44,7 +45,6 @@
 * [SteamOra](https://steamora.net/) - Descarga / Preinstalado / [Discord](https://discord.gg/2bRYgFS8Rj)
 * [TriahGames](https://triahgames.com/) - Descarga / Contraseña: `www.triahgames.com` / [Discord](https://discord.gg/vRxJNNcJNh)
 * [GamePCFull](https://gamepcfull.com/) - Descarga
-* [⁠The Dark Games](https://the-dark-games.com/) - Descarga / Preinstalado / [Subreddit](https://www.reddit.com/r/WorldofPCGamess/)
 * [⁠GOG Archive](https://gog.squid.wtf/) o [FreeGOGPCGames](https://freegogpcgames.com/) / [Hash Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/freegogpcgames-note.md) - Torrent / Archivos de juegos de GOG
 * [⁠The Vulpes Archives](https://rentry.co/the-vulpes-archives) - Descarga
 * [RuTracker Uploaders](https://rentry.co/rutrackertrustedgameuploaders) - ⁠Cargadores de juegos confiables de RuTracker
@@ -393,10 +393,10 @@
 * ⭐ **[hShop](https://hshop.erista.me/)** / [Discord](https://discord.gg/dYKm279) o [3DS ROMS](https://3dsroms.org) - ROMs / 3DS
 * ⭐ **[WiiUDownloader](https://github.com/Xpl0itU/WiiUDownloader)**, [WiiUSBHelper](https://github.com/FailedShack/USBHelperInstaller/releases) o [JNUSTool](https://gbatemp.net/threads/jnustool-nusgrabber-and-cdecrypt-combined.413179/) - ROMs / wii-u
 * ⭐ **[NesFiles](https://www.nesfiles.com/)** o [FC Gallery](https://fcpic.nesbbs.com/index_en.html) - ROMs / NES / Famicom
+* [Sakura Shop](https://sakurashop.st/) - ROMs / Switch
 * [Homebrew Hub](https://hh.gbdev.io/) - ROM caseras / NES / chico del juego
 * [64DD.org](https://64dd.org/) - ROMs / 64DD
 * [NSWGame](https://nswgf.com/) - ROMs / DS / 3DS / Switch / wii / wiiu / Evita los juegos de PC
-* [Sakura Shop](https://sakurashop.st/) - ROMs / Switch
 * [Tensearch](https://tensear.ch/) - ROMs / Switch
 * [ROMSLAB](https://romslab.com/) - ROMs / Cambiar 2 / Switch / [Telegram](https://t.me/GameCentrala) / [Discord](https://discord.com/invite/MmTjxwYvG9)
 * [NXBrew](https://nxbrew.net/) - ROMs / Cambiar 2 / Switch
@@ -766,6 +766,7 @@
 * [Flash Arch](https://flasharch.com/en) - Agregador de juegos de navegador / [Discord](https://discord.com/invite/guQ9Afn)
 * [⁠wasm.rip](https://wasm.rip/) - Puertos de juegos de PC del navegador / [Discord](https://discord.gg/uubyGYPHQw)
 * [Arcadia](https://arcadia.baby/) - Puertos de juegos de PC del navegador / Agregador
+* [⁠Lemon Web Games](https://www.lemon-web.net/applications/lemon-web-games) - Puertos de juegos de PC del navegador
 * [⁠Fancade](https://play.fancade.com/) - Mundo de juegos de navegador / Creador
 * [Andkon](https://andkon.com/arcade/) - Agregador de juegos de navegador
 * [Addicting Games](https://www.addictinggames.com/) - Agregador de juegos de navegador
@@ -1007,7 +1008,7 @@
 * [⁠Aesthetic City Builder](https://game.theaestheticcity.com/) - ⁠Juego de construcción de ciudades estéticas
 * [IsoCoaster](https://iso-coaster.com/) - Juego de construcción de parques temáticos / [GitHub](https://github.com/amilich/isometric-city)
 * [HatTrick](https://www.hattrick.org/) - Gerente de liga de fútbol multijugador
-* [⁠MatchSimulator](https://matchsimulator.com/) - Simulador de liga de fútbol
+* [⁠MatchSimulator](https://matchsimulator.com/) - Simulador de liga de fútbol / [Discord](https://discord.gg/nvtZUQ8aVT)
 * [FSHistory](https://s-macke.github.io/FSHistory/) - Jugar al simulador de vuelo clásico
 * [⁠Ride Simulator](https://sims.willby.info/) - Simuladores de control de atracciones de Disney
 * [Hacker Wars](https://hackerwars.io/) - Simuladores de piratería
@@ -1139,7 +1140,7 @@
 * [Guess The Price](https://guesstheprice.net/) o [PricePoint](https://pricepoint.gg/) - Juego de adivinar precios
 * [⁠Memorize Earth](https://memorizeearth.com/) - Prueba de geografía estilo Jeopardy
 * [⁠WildGuesser](https://wildguesser.com/) o [Metazooa](https://metazooa.com/) - Juegos de adivinanzas de animales
-* [Pufferdle](https://pufferdle.com/) - Juego de adivinanzas de peces
+* [Pufferdle](https://pufferdle.com/) - Juego de adivinanzas de peces de Stardew Valley
 * [ChessGuessr](https://www.chessguessr.com/) - Juego de adivinanzas estilo ajedrez
 * [⁠Slopcheck](https://slopcheck.co/) - Juego de adivinanzas de IA versus imágenes reales
 * [⁠Dialed](https://dialed.gg/) - Juego de memoria de colores

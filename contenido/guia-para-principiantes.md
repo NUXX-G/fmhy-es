@@ -60,7 +60,7 @@ Si ve una cadena de texto similar a esta `aHR0cHM6Ly9mbWh5Lm5ldC8`, puedes usar 
 * **Transmisión de deportes: [StreamCorner](https://strmcrnr.st/) / [TimStreams](https://timstreams.st/)**
 * **Transmisión de drama: [GoPlay](https://goplay.su/) / [DramaCool](https://dramacool-l.fun/)**
 * **Seguimiento: [Simkl](https://simkl.com/) / [Letterboxd](https://letterboxd.com/)**
-* **Descubrimiento: [They Shoot Pictures](https://theyshootpictures.com/) / [MDBList](https://mdblist.com/) / [SeriesGraph](https://seriesgraph.com/)**
+* **Descubrimiento: [They Shoot Pictures](https://theyshootpictures.com/) / [MDBList](https://mdblist.com/) / [Series Graph](https://seriesgraph.com/)**
 
 ***
 
@@ -163,7 +163,6 @@ Se recomienda [Port forwarding](https://wispydocs.pages.dev/torrenting/#port-for
 * **[TrollStore](https://github.com/opa334/TrollStore)** - Descarga de apps ilimitada [iOS 14.0-17.0]
 * **[SideStore](https://sidestore.io/)** - App de carga lateral sin jailbreak [iOS 16.0 y superior]
 * **[Sideloadly](https://sideloadly.io/)** - Apps de carga lateral sin jailbreak [iOS 7.0 y superiores]
-* **[Impactor](https://impactor.claration.dev/)** - Descarga lateral sin jailbreak
 
 ***
 
