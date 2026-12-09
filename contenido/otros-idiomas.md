@@ -37,6 +37,7 @@
 * [nghmat](https://songs.nghmat.com/) - Música / MP3
 * [⁠Sama3y - سماعي](https://www.sama3y.net/) - Música / clásico / Foro / Es necesario registrarse
 * [ArabicFonts](https://arabicfonts.net/) o [ARFonts](https://www.arfonts.net/) - Fuentes tipográficas
+* [⁠pspkg](https://pspkg.com/) - PS3, PS4, & PS5 ROMs
 * [Eternal Dream Arabization](https://www.etrdream.com/) - moderno / Oficial / Localización árabe de juegos retro
 
 ## ▷ Torrenting / التورنت

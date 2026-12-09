@@ -995,9 +995,9 @@
 * 🌐 **[AwesomeAnimeResearch](https://github.com/SerialLain3170/AwesomeAnimeResearch)** - Aprendizaje automático de anime
 * ↪️ **[Colecciones de arte digital](educacion.md#-galerías-de-arte--colecciones)**
 * ⭐ **[Art Study Guide](https://drive.google.com/file/d/1cK9q7oeFRE58MVaSgUql662iGqCXC8Ah/)** - Guías de estudio de arte / Consejos
+* ⭐ **[PaintingTube](https://painting.tube)**, [MarcoBucci](https://www.youtube.com/@marcobucci), [Alphonso Dunn](https://www.youtube.com/c/ALPHONSODUNN/videos?view=0&sort=p&flow=grid), [Feng Zhu FZD](https://www.youtube.com/user/FZDSCHOOL/videos), [⁠Ctrl+Paint](https://www.ctrlpaint.com/), [Art Fundamentals](https://www.youtube.com/playlist?list=PLVgLT-e3jXPDgeED0pD0BPq8kY1VAZAGa) o [Circle Line Art](https://www.youtube.com/user/circlelinemedia/videos) - Tutoriales en vídeo de arte
 * ⭐ **[Drawabox](https://drawabox.com/)** / [Discord](https://discord.com/invite/drawabox), [Drawing Starter Pack Playlist](https://www.youtube.com/playlist?list=PL7KO8uN5A9PJsQIJzecnohhKjtMnSuFtR) o [FarsiTuts](https://t.me/farsituts) - Lecciones de dibujo
 * ⭐ **[Proko](https://www.youtube.com/user/ProkoTV/videos)** - Lecciones de dibujo de figuras
-* [MarcoBucci](https://www.youtube.com/@marcobucci), [Alphonso Dunn](https://www.youtube.com/c/ALPHONSODUNN/videos?view=0&sort=p&flow=grid), [Feng Zhu FZD](https://www.youtube.com/user/FZDSCHOOL/videos), [⁠Ctrl+Paint](https://www.ctrlpaint.com/), [Art Fundamentals](https://www.youtube.com/playlist?list=PLVgLT-e3jXPDgeED0pD0BPq8kY1VAZAGa) o [Circle Line Art](https://www.youtube.com/user/circlelinemedia/videos) - Tutoriales en vídeo de arte
 * [Ubu](https://ubuweb.com/) - Artefactos de vanguardia
 * [Online-Courses](https://online-courses.club/) - Arte / Cursos de diseño
 * [TutsPlus](https://tutsplus.com/) - Cursos creativos

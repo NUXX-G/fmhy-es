@@ -814,7 +814,7 @@
 * [Motion](https://motion.dev/) - Biblioteca de animaciones
 * [Medusa](https://medusajs.com) - Herramienta de desarrollo de comercio digital
 * [Can I Use?](https://caniuse.com/) - Tablas de soporte del navegador
-* [Caddy](https://caddyserver.com/) / [GitHub](https://github.com/caddyserver/caddy) o [Nginx](https://nginx.org/) / [GitHub](https://github.com/nginx/nginx) - Servidores Web
+* [Caddy](https://caddyserver.com/) / [GitHub](https://github.com/caddyserver/caddy), [⁠Static Web Server](https://static-web-server.net/) / [Discord](https://discord.com/invite/VWvtZeWAA7) / [GitHub](https://github.com/static-web-server/static-web-server) o [Nginx](https://nginx.org/) / [GitHub](https://github.com/nginx/nginx) - Servidores Web
 * [Directory Lister](https://directorylister.com/) - Listado de directorios basado en web / [GitHub](https://github.com/DirectoryLister/DirectoryLister)
 * [The SSO Wall of Shame](https://sso.tax/) - Proveedores sin SSO integrado
 * [⁠TestLocally](https://testlocal.ly/) - Captura de pantalla del sitio web global / Localización 

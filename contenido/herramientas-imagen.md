@@ -789,7 +789,7 @@
 * [Lap](https://julyx10.github.io/lap/)/Windows, macOS, Linux/[GitHub](https://github.com/julyx10/lap)
 * [HomeGallery](https://home-gallery.org/) / ventana acoplable
 * [LibrePhotos](https://github.com/LibrePhotos/librephotos) / ventana acoplable
-* [Lychee](https://lycheeorg.github.io/) / ventana acoplable
+* [Lychee](https://lycheeorg.dev/) / Docker / [GitHub](https://github.com/LycheeOrg/Lychee)
 * [PhotoPrism](https://github.com/photoprism/photoprism) / ventana acoplable
 * [Photoview](https://github.com/photoview/photoview) / ventana acoplable
 * [Photonix](https://photonix.org/) / ventana acoplable

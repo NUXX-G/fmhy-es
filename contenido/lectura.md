@@ -22,7 +22,7 @@
 * [JustFreeBooks](https://www.justfreebooks.info/), [Reading CSE](https://cse.google.com/cse?cx=006516753008110874046:s9ddesylrm8) / [2](https://cse.google.com/cse?cx=006516753008110874046:rc855wetniu) / [3](https://cse.google.com/cse?cx=e9657e69c76480cb8) / [4](https://cse.google.com/cse?cx=c46414ccb6a943e39) o [Recherche](https://recherche-ebook.fr/en/) - Búsqueda de libros en varios sitios
 * [Internet Archive](https://archive.org/details/texts) - Libros / Audiolibros / Revistas / Periódicos / [Herramientas](almacen.md#herramientas-de-archivo-de-internet)
 * [Open Library](https://openlibrary.org/) - Libros / [GitHub](https://github.com/internetarchive/openlibrary)
-* [WeLib](https://welib.gl/) - Espejo de archivo de Anna / Cuenta requerida para descargas / [Unofficial](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/welib-note.md)
+* [WeLib](https://welib.gl/) - Espejo de archivo de Anna / [Unofficial](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/welib-note.md)
 * [BookSee](https://en.booksee.org/) - Búsqueda de libros / Descarga
 * [BDeBooks](https://bdebooks.com/en/ebooks/) - Libros / Descarga
 * [⁠eBookoz](https://ebookoz.net/) - Libros / Descarga / Foro
@@ -377,10 +377,9 @@
 
 # ► Medios visuales
 
-* ↪️ **[Recursos de novelas visuales](herramientas-videojuegos.md#-herramientas-de-novela-visual)**
-
 ## ▷ Cómics
 
+* ↪️ **[Recursos de novelas visuales](herramientas-videojuegos.md#-herramientas-de-novela-visual)**
 * ⭐ **[BatCave](https://batcave.biz/)** - Puede requerir VPN / [Telegram](https://t.me/+0Fcqxn4BK4Q1NzM1)
 * ⭐ **[GetComics](https://getcomics.org/)** - Descargar Cómics / [Bulk Downloader](https://github.com/moistfella/comic-book-downloader) / [Discord](https://discord.com/invite/G7UwGPZDJ7)
 * ⭐ **[ComicBookPlus](https://comicbookplus.com/)** - Cómics de la Edad de Oro
@@ -555,6 +554,7 @@
 * [Tradepub](https://knowfree.tradepub.com/)
 * [Sala de libros electrónicos](https://t.me/eBookRoom)
 * [BookGoldMine](https://www.bookgoldmine.com/)
+* [⁠Wish4Book](https://wish4book.net/)
 * [⁠muscatnonfiction](https://t.me/muscatnonfiction)
 * [SuperKuh](http://erewhon.superkuh.com/library/)
 * [⁠InfoBooks](https://www.infobooks.org/)
