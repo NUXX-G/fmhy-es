@@ -37,10 +37,11 @@
 * ⭐ **[ExT](https://ext.to/)**, [2](https://search.extto.com/) / [Proxy](https://extranet.torrentbay.st/)
 * ⭐ **[Knaben](https://knaben.org/)**
 * [BT4G](https://bt4gprx.com/)
-* [BTDigg](https://btdig.com/)
 * [FileMood](https://filemood.com/)
+* [BTDigg](https://btdig.com/) - Basado en DHT
 * [DaMagNet](https://damag.net/) - Basado en DHT
 * [TorrentProject](https://torrentproject.cc/) - Basado en DHT
+* [Trove Search](https://trovesearch.org/) - Basado en DHT
 * [TorrentQuest](https://torrentquest.com/)
 * [ExtraTorrent](https://extratorrent.st/)
 * [Cleanbay](https://cleanbay.netlify.app/) / [GitHub](https://github.com/Gr3atWh173/cleanbay#contributing)
@@ -129,7 +130,7 @@
 * ⭐ **[Seedr](https://www.seedr.cc/)** - 2GB / [Telegram Bot](https://t.me/TorrentSeedrBot) / [API Wrapper](https://github.com/AnjanaMadu/SeedrAPI)
 * ⭐ **[webtor](https://webtor.io/)** - Ilimitado / Velocidad de descarga limitada / Sin registro / [SDK](https://github.com/webtor-io/embed-sdk-js) / [Self-Host](https://github.com/webtor-io/self-hosted)
 * [Torrent_To_Google_Drive_Downloader](https://colab.research.google.com/github/FKLC/Torrent-To-Google-Drive-Downloader/blob/master/Torrent_To_Google_Drive_Downloader.ipynb) - colaboración de google / 15GB
-* [TorrentCheap](https://torrentcheap.com/) - Ilimitado
+* [TorrentCheap](https://torrentcheap.com/) - 100GB
 * [⁠SonicBit](https://sonicbit.net/) - 4GB
 
 ***

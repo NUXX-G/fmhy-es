@@ -191,6 +191,7 @@
 * [NetBoot](https://netboot.xyz/) - Arranque de red iPXE
 * [CloverBootloader](https://github.com/CloverHackyColor/CloverBootloader/) - Cargador de arranque de Windows, Mac y Linux / [Config](https://mackie100projects.altervista.org/)
 * [zfsBootMenu](https://docs.zfsbootmenu.org/) - Cargador de arranque ZFS
+* [⁠hop](https://github.com/Arjun-Ingole/hop) - Herramienta de arranque dual
 * [coreboot](https://coreboot.org/), [Heads](https://osresearch.net/) / [GitHub](https://github.com/linuxboot/heads), [⁠Canoeboot](https://canoeboot.org/) o [Libreboot](https://libreboot.org/) - Reemplace el firmware propietario BIOS/UEFI
 * [GParted](https://gparted.org/) - Administrador de particiones
 * [CoreELEC](https://coreelec.org) / [GitHub](https://github.com/CoreELEC/CoreELEC) o [LibreELEC](https://libreelec.tv/) / [GitHub](https://github.com/LibreELEC/LibreELEC.tv) - Sistema operativo basado en Kodi
@@ -360,9 +361,9 @@
 * [Securely Wipe Disk](https://wiki.archlinux.org/title/Securely_wipe_disk) o [SSD Memory Cell Clearing](https://wiki.archlinux.org/title/Solid_state_drive/Memory_cell_clearing) - Guías de limpieza de discos de Linux
 * [Lynis](https://github.com/CISOfy/lynis) - Herramienta de auditoría de seguridad de Linux
 * [OpenSnitch](https://github.com/evilsocket/opensnitch) - Cortafuegos de Linux
-* [Tracee](https://aquasecurity.github.io/tracee/latest) - Seguridad en tiempo de ejecución y análisis forense
+* [Tracee](https://aquasecurity.github.io/tracee/latest) - Seguridad en tiempo de ejecución y análisis forense / [GitHub](https://github.com/aquasecurity/tracee)
 * [vnStat](https://github.com/vergoh/vnstat) - Monitores de red
-* [Howdy](https://github.com/boltgolt/howdy) o [⁠Gaze](https://github.com/GunduLabs/gaze) - Autenticación facial de Linux
+* [Howdy](https://github.com/boltgolt/howdy) o [⁠Gaze](https://gaze.gundulabs.com/) / [GitHub](https://github.com/GunduLabs/gaze) - Autenticación facial de Linux
 * [USBGuard](https://usbguard.github.io/) - Implementar políticas de autorización de dispositivos USB / [GitHub](https://github.com/USBGuard/usbguard)
 * [ShuffleStacks](https://shufflecake.net/) - Crear volúmenes ocultos
 * [Collision](https://flathub.org/apps/dev.geopjr.Collision) - Comprobar hashes de archivos
@@ -429,6 +430,7 @@
 * [Exo](https://github.com/exo-explore/exo/) - Ejecutar clústeres de IA / [Telegram](https://t.me/+Kh-KqHTzFYg3MGNk) / [Discord](https://discord.gg/EUnjGpsmWw)
 * [⁠LXD UI](https://github.com/canonical/lxd-ui) - Contenedor Linux + Administrador de máquinas virtuales
 * [Proxmox](https://www.proxmox.com/) - Herramientas de servidor autohospedado / Entorno Virtual / [Scripts](https://community-scripts.org/)
+* [⁠Bistro](https://bistro.ar0.eu/) - Convierta la PC de repuesto en un servidor doméstico
 * [pyLoad](https://github.com/pyload/pyload) - Gestor de descargas / WebUI de Python sin cabeza
 * [yet another bench script](https://github.com/masonr/yet-another-bench-script) - Script de rendimiento del servidor
 * [Docker-Jackett](https://github.com/linuxserver/docker-jackett) - Contenedor Docker Jackett
@@ -533,6 +535,7 @@
 * [CaribouLite](https://github.com/cariboulabs/cariboulite) - Raspberry Pi Tx/Rx 6GHz SDR
 * [Piper](https://github.com/OHF-Voice/piper1-gpl) - Texto a voz de Raspberry Pi
 * [Pinout](https://pinout.xyz/) - Guía de pines GPIO de Raspberry Pi
+* [⁠Bistro](https://bistro.ar0.eu/) - Convierta Raspberry Pi en un servidor doméstico
 
 ***
 

@@ -41,6 +41,7 @@
 * [⁠Cracked-Games](https://cracked-games.org/) - Descarga / Usa un bloqueador de anuncios / [Discord](https://discord.com/invite/hG4TEBTBjw)
 * [ElEnemigos](https://elenemigos.com/) - Descarga / Contraseña: `elenemigos.com` / Utiliza [Traductor](herramientas-texto.md#-traductores) / [Telegram](https://t.me/ElEnemigos)
 * [⁠Arkona](https://arkona.dev/) - Descarga
+* [⁠Ghost Releases](https://ghostreleases.com/) - Descarga
 * [⁠IceQueens Portables](https://game-box.win/) - Torrent / Descarga / Portátiles
 * [SteamOra](https://steamora.net/) - Descarga / Preinstalado / [Discord](https://discord.gg/2bRYgFS8Rj)
 * [TriahGames](https://triahgames.com/) - Descarga / Contraseña: `www.triahgames.com` / [Discord](https://discord.gg/vRxJNNcJNh)
@@ -435,6 +436,7 @@
 * [AlvRo](https://rentry.co/FMHYB64#alvro) - ROMs / ps2 / Contraseña: `ByAlvRo`
 * [DLPSGame](https://dlpsgame.com/) - ROMs / ps2 / ps3 / PS4 / PS5 / **Evita los juegos de PC**
 * [Super PSX](https://www.superpsx.com/) - ROMs / ps3 / PS4 / PS5 / **Evita los juegos de PC**
+* [⁠pspkg](https://pspkg.com/) - ROMs / ps3 / PS4 / PS5 / Usa un bloqueador de anuncios / **Evita los juegos de PC**
 * [PS Network Database](https://rentry.co/FMHYB64#ps-content) - ROMs / ps3
 * [PKGPS4](https://www.pkgps4.click/) - ROMs / PS4
 * [GFS Catalog](https://catalog.gfs-dlps.workers.dev/) - ROMs / PS5

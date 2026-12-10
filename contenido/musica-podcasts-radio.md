@@ -28,6 +28,7 @@
 * [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Cliente de YouTube Music
 * [⁠Metrolist](https://metrolist.cc/) - Cliente de YouTube Music / Windows, macOS, Linux
 * [⁠Zenith](https://github.com/tonieninja/zenith-player) - Cliente de YouTube Music / Windows, macOS, Linux
+* [⁠ytm-player](https://github.com/peternaame-boop/ytm-player) - YouTube Música TUI
 * [pulse](https://473999.net/pulse), [Kenku FM](https://www.kenku.fm/) / [GitHub](https://github.com/owlbear-rodeo/kenku-fm) o [Beatsync](https://www.beatsync.gg/) / [GitHub](https://github.com/freeman-jiang/beatsync) - Escuchen juntos / Partes de escucha
 * [BetterSoundcloud](https://alirezakj.com/bsc/) - Cliente de nube de sonido / Sin anuncios / [GitHub](https://github.com/AlirezaKJ/BetterSoundCloud)
 * [Nuclear](https://nuclearplayer.com/) - Streaming / [Discord](https://discord.com/invite/JqPjKxE) / [GitHub](https://github.com/nukeop/nuclear)
@@ -45,6 +46,7 @@
 * ⭐ **[Monochrome](https://monochrome.st/)** - Música en el navegador / Sin pérdidas / [Discord](https://monochrome.st/discord) / [GitHub](https://github.com/monochrome-music/monochrome)
 * [Spotify](https://open.spotify.com/) - Reproductor web / [Lyrics](https://github.com/mantou132/Spotify-Lyrics) / [Lyrics Script](https://greasyfork.org/en/scripts/377439)
 * [Deezer](https://www.deezer.com/) - Música en el navegador / Requiere registro / [Availability](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/deezer-availability.md)
+* [⁠am-hook](https://music.ak1ra.de5.net/) - Música en el navegador / [GitHub](https://github.com/itouakirai/am-hook)
 * [Audiomack](https://audiomack.com/) - Música en el navegador
 * [Pandora](https://www.pandora.com/) - Música en el navegador / Solo EE. UU.
 * [⁠pointify](https://pointify.qzz.io/) - Música en el navegador
@@ -198,7 +200,8 @@
 ## ▷ Ambiente / Relajación
 
 * ↪️ **[Android](android-ios.md#-relajación-android)** / **[iOS](android-ios.md#-relajación-ios)** - Apps móviles de ambiente/relajación
-* ⭐ **[Drone Zone](https://somafm.com/player/#/now-playing/dronezone)**, **[NTS Slow Focus](https://www.nts.live/infinite-mixtapes/slow-focus)**, **[Music For Programming](https://musicforprogramming.net/latest/)** o [Ambient Sleeping Pill](https://ambientsleepingpill.com/) - Estaciones de música ambiental / Listas de reproducción
+* ⭐ **[Drone Zone](https://somafm.com/player/#/now-playing/dronezone)** o **[Ambient Sleeping Pill](https://ambientsleepingpill.com/)** - Radio ambiental / Dormir / Relajación
+* ⭐ **[NTS Slow Focus](https://www.nts.live/infinite-mixtapes/slow-focus)** o **[Music For Programming](https://musicforprogramming.net/latest/)** - ambiente / Mezclas de concentración
 * ⭐ **[myNoise](https://mynoise.net/)** - Mezclador de sonidos ambientales personalizable
 * ⭐ **[Moodist](https://moodist.mvze.net/)** - Mezclador de sonidos ambientales personalizable / [GitHub](https://github.com/remvze/moodist)
 * ⭐ **[Rainy Mood](https://www.rainymood.com/)** - Sonido de lluvia
@@ -234,6 +237,7 @@
 
 * 🌐 **[FMSTREAM](https://fmstream.org/)** / [Virtual Radio](https://fmstream.org/setpos.htm), **[Recommended Streams](https://github.com/deroverda/recommended-radio-streams)**, **[Station Index](https://wikipedia.org/wiki/List_of_Internet_radio_stations)**, **[RadioStationWorld](https://radiostationworld.com/)** o **[Radio Browser](https://www.radio-browser.info/users)** - Índices de radio
 * ↪️ **[Android](android-ios.md#-podcastsradios-android) / [iOS](android-ios.md#-podcastsradios-de-ios)** - Apps de podcast/radio
+* ⭐ **[⁠Radiocove](https://xacnio.github.io/radiocove/)** o [QMPlay2](https://github.com/zaps166/QMPlay2) - Clientes de radio de escritorio
 * ⭐ **[BBC Audio](https://www.bbc.com/audio)** - BBC en directo y radio de actualización / Puede requerir VPN del Reino Unido / [Descargador](https://github.com/get-iplayer/get_iplayer)
 * ⭐ **[Drive From Home](https://drivefromhome.com/)** o [Drive & Listen](https://driveandlisten.app/) - Simuladores de conducción por radio
 * [iHeartRadio](https://www.iheart.com/) / [Countries](https://help.iheart.com/hc//articles/228919427), [Mixcloud](https://www.mixcloud.com/), [myTuner](https://mytuner-radio.com/) o [TuneIn](https://tunein.com/) - Podcasts / Radio
@@ -246,7 +250,6 @@
 * [raddio](https://radoxo.com/) - Reproductor de radio sencillo / Directorio
 * [Instant.audio](https://instant.audio/) - Reproductor de radio minimalista
 * [Flicker Radio](https://flicker-mini.pages.dev/radiostations) - Sencillo / Reproductor de radio ligero
-* [⁠Radiocove](https://xacnio.github.io/radiocove/) o [QMPlay2](https://github.com/zaps166/QMPlay2) - Clientes de radio de escritorio
 * [StreamURL](https://streamurl.link/) - Buscador de URL de transmisiones de radio
 * [LiveATC](https://www.liveatc.net/) - Charla de radio de tráfico aéreo
 * [Broadcastify](https://www.broadcastify.com/) - Radio en directo de emergencia, aeronaves y ferrocarriles
@@ -420,6 +423,7 @@
 * [Jumo-DL](https://jumo-dl.pages.dev/) - Qobuz / FLAC / MP3
 * [⁠ARCOD](https://arcod.xyz/) - Qobuz / FLAC / MP3 / [Discord](https://discord.com/invite/hgC6ZegbKD)
 * [Rhythmax TIDAL Downloader](https://tidal.odskyler.com/) - Tidal / FLAC / [Discord](https://discord.gg/PAKgD6Jhfm)
+* [⁠loudl](https://loudl.top/) - Tidal / Campamento de banda / SoundCloud
 * [⁠cyan-dl](https://cyan-dl.pages.dev/) - Descargador de música de Amazon
 * [⁠Rip Anything From Anywhere](https://anything.rip/) - Multisitio / MP3 a 320 kbps
 * [vdwn.cloud](https://vdwn.cloud/), [2](https://vdriv.net), [3](ttps://mp4s.uk), [4](ttps://mp3s.uk) - Multisitio / MP3 a 320 kbps
@@ -447,7 +451,6 @@
 * [⁠Antra](https://github.com/anandprtp/Antra) - Qobuz / Tidal / Música Amazonas / búsqueda de alma / Convierte desde múltiples sitios / [Telegram](https://t.me/antraaverse) / [Discord](https://discord.gg/J4yMnnMjqt)
 * [Votify](https://github.com/GladistonXD/votify-fix) - Spotify / 128 kbps gratis / 256kb premium / AAC / Requiere claves WVD / [Discord](https://discord.gg/aBjMEZ9tnq)
 * [streamrip](https://github.com/nathom/streamrip) - Deezer / Tidal / Qobuz / 128 kbps gratis / FLAC / Utiliza Firehawk52 / [Colab](https://github.com/privateersclub/rip)
-* [⁠loudl](https://loudl.top/) - Tidal / Campamento de banda / SoundCloud
 * [OrpheusDL](https://github.com/OrfiTeam/OrpheusDL) - Deezer / Qobuz / 128 kbps gratis / FLAC / Utiliza Firehawk52 / [Deezer Mod](https://github.com/uhwot/orpheusdl-deezer)
 * [DeemixFix](https://gitlab.com/deeplydrumming/DeemixFix), [Deemix Revival](https://github.com/bambanah/deemix) o [SaturnMusic](https://github.com/SaturnMusic/) - Deezer / FLAC
 * [Murglar](https://murglar.app/) - Deezer / SoundCloud / VK / MP3 a 320 kbps

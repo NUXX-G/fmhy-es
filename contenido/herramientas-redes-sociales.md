@@ -475,7 +475,6 @@
 
 * [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) - App de escritorio
 * [Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved) - Script de mejora del sitio
-* [BilibiliSponsorBlock](https://www.bsbsb.top/) - Saltar anuncios patrocinados de Bilibili / [GitHub](https://github.com/hanydd/BilibiliSponsorBlock)
 * [Quality Script](https://greasyfork.org/en/scripts/467511) - Cambiar calidad sin cuenta
 * [Comments Script](https://greasyfork.org/en/scripts/473498) - Ver comentarios sin cuenta
 * [Sign-Up Block](https://greasyfork.org/en/scripts/467474) - Script de bloqueo de registro

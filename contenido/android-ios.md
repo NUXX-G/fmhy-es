@@ -216,7 +216,7 @@
 * ↪️ **[Comparaciones de teléfonos](miscelanea.md#-móviles--teléfonos)**
 * ⭐ **[XDA](https://xdaforums.com/)** / [Discord](https://discord.com/invite/e4v8qtkcBw) - Foros de discusión de Android
 * ⭐ **[Aya](https://aya.liriliri.io/)**, **[scrcpy](https://github.com/Genymobile/scrcpy)** / [Mobile App](https://github.com/zwc456baby/ScrcpyForAndroid) / [Subreddit](https://www.reddit.com/r/scrcpy), **[PlainApp](https://github.com/plainhub/plain-app)**, [ADB AppControl](https://adbappcontrol.com/en/) / [Setup Guide](https://rentry.co/adb101) / [Cheat Sheet](https://celenity.dev/posts/resources/adb/), [WebADB](https://app.webadb.com/), [⁠Linksy](https://linksy.diary.mg/)  / [GitHub](https://github.com/LinkSy-mg/linksy-desktop) (linux), [QtScrcpy](https://github.com/barry-ran/QtScrcpy), [Octi](https://github.com/d4rken-org/octi) o [ADB-Explorer](https://github.com/Alex4SSB/ADB-Explorer) / [WebUI](https://80bee.com/) / [Telegram](https://t.me/AdbAppControl_En) - Administradores de dispositivos Android / Controladores
-* ⭐ **[Shizuku Fork](https://github.com/thedjchi/Shizuku)**, **[Shizuku](https://shizuku.rikka.app/)** / [GitHub](https://github.com/RikkaApps/Shizuku) o [Dhizuku](https://github.com/iamr0s/Dhizuku) - Permitir que las apps utilicen la API del sistema / [Shizuku Apps](https://github.com/timschneeb/awesome-shizuku)
+* ⭐ **[Shizuku Fork](https://github.com/thedjchi/Shizuku)**, **[Shizuku](https://shizuku.rikka.app/)** / [GitHub](https://github.com/RikkaApps/Shizuku), [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) o [Dhizuku](https://github.com/iamr0s/Dhizuku) - Permitir que las apps utilicen la API del sistema / [Shizuku Apps](https://github.com/timschneeb/awesome-shizuku)
 * [Plexus](https://plexus.techlore.tech/) - Compatibilidad de dispositivos sin Google / [GitHub](https://github.com/techlore/Plexus-app)
 * [GSMHosting](https://forum.gsmhosting.com/vbb/) - Foro de debate GSM
 * [AVNC](https://github.com/gujjwal00/avnc) o [DroidVNC-NG](https://github.com/bk138/droidVNC-NG) - Clientes de escritorio remoto / VNC
@@ -1146,7 +1146,7 @@
 * ↪️ **[Administradores de contraseñas de iOS](herramientas-internet.md)**
 * ↪️ **[Extensiones de Safari](herramientas-internet.md#-extensiones-de-safari)**
 * ↪️ **[Apps de noticias para hackers](miscelanea.md#-herramientas-de-noticias-para-hackers)**
-* ⭐ **[PairVPN Hotspot](https://pairvpn.com/hotspot)** o [⁠Ferry](https://github.com/c12n/ferry) - Crear puntos de acceso móviles
+* ⭐ **[PairVPN Hotspot](https://pairvpn.com/hotspot)**, [Tether](https://github.com/viktor-svirsky/tether) o [⁠Ferry](https://github.com/c12n/ferry) - Crear puntos de acceso móviles
 * ⭐ **[Reincubate Camo](https://camo.com/studio)** o [Iriun](https://iriun.com/) - Utiliza el dispositivo iOS como cámara web
 * [iTorrent](https://github.com/XITRIX/iTorrent) / [AltStore](https://therealfoxster.github.io/altsource-viewer/view/?source=https://xitrix.github.io/iTorrent/AltStore.json) o [PikaTorrent](https://www.pikatorrent.com/) / [GitHub](https://github.com/G-Ray/pikatorrent) - Clientes de torrents
 * [⁠iDescriptor](https://idescriptor.github.io/) - Herramienta de gestión de iDevice (iPhone/iPad) / [GitHub](https://github.com/iDescriptor/iDescriptor)
@@ -1166,7 +1166,8 @@
 * [The National Do Not Call Registry](https://www.donotcall.gov/) - Optar por no recibir llamadas de telemercadeo
 * [touchHLE](https://github.com/touchHLE/touchHLE) - Emulador de escritorio de apps iOS / [Compatibilidad](https://appdb.touchhle.org/)
 * [⁠Swipterm](https://github.com/swipt-automation/Swipterm) - Entorno Linux y terminal basado en Ghostty
-* [⁠Husk](https://github.com/Leviidev/Husk) - Ejecute APK de Android en iOS
+* [⁠Husk](https://github.com/Leviidev/Husk) - Ejecute apps de Android en iOS
+* [⁠Andarium](https://andarium.net/) - Ejecute apps de Android y Linux en iOS / [GitHub](https://github.com/imxieyi/Kernarium)
 * [⁠Madeira](https://github.com/willfaust/Madeira) - Ejecute juegos de PC x86-64 en iOS / [Discord](https://discord.gg/4t5mNjwCn7)
 * [⁠Applesauce](https://github.com/johnny901901901/touchHLE) - Ejecute juegos iOS heredados de 32 bits en iDevices modernos
 * [nxnative](https://github.com/seedds/nxnative) - Ejecutar juegos de Switch en iOS
@@ -1481,6 +1482,7 @@
 * ⭐ **[⁠VyseTV](https://vysetv.cc/)** - Películas / Series / Anime / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)
 * ⭐ **[Kodi](https://kodi.tv/)** - Películas / Series / Anime / [r/Addons4Kodi](https://www.reddit.com/r/Addons4Kodi/) / [Tracker](https://kinkeadtech.com/best-kodi-streaming-addons/) / [Trending](https://kodiapps.com/addons-chart)
 * ⭐ **[Synkplay](https://github.com/yuroyami/syncplay-mobile)** - Sincronización de transmisión de vídeo
+* [⁠Vyla iGo](https://vyla.cc/products/go#how-to-install-on-ios-igo-for-iphone), [2](https://vyla.qzz.io) - Películas / Series / Anime / [Subreddit](https://www.reddit.com/r/Vyla/) / [Discord](http://discord.gg/5eqRhKeywG) / [GitLab](https://gitlab.com/vyla-entertainment/home)
 * [⁠SkyStream](https://skystream.site/) - Películas / Series / Anime / [Discord](https://discord.gg/73XGA8Mxn9) / [GitHub](https://github.com/akashdh11/skystream)
 * [⁠Shirox](https://shiroxapp.github.io/) - Películas / Series / Anime / [TestFlight](https://testflight.apple.com/join/jvGzcXYh) / [Modules](https://library.cufiy.net/library/), [2](https://sora-modules.xdfke.me/#/library) / [Discord](https://discord.gg/6CuZuYYnKc) / [GitHub](https://github.com/xibrox/Shirox)
 * [OutPlayer](https://outplayer.app/), [VLC](https://apps.apple.com/app/id650377962), [FlickJot](https://apps.apple.com/app/id1454098557) o [Infuse](https://github.com/dayanch96/InfusePlus) - Reproductores de vídeo

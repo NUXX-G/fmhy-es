@@ -67,6 +67,7 @@
 * [⁠BrainDeadBackgroundRemover](https://github.com/BizaNator/BrainDeadBackgroundRemover) - Quitar fondos / Windows
 * [⁠OpenScissors](https://github.com/L-at-nnes/OpenScissors) - Quitar fondos / Windows, macOS, Linux
 * [Segment Anything](https://aidemos.meta.com/segment-anything) - Segmentación visual / Web
+* [⁠BEN3](https://github.com/PramaLLC/BEN3) - Quitar fondos 
 
 ***
 
@@ -404,6 +405,17 @@
 
 ***
 
+## ▷ Descargar extensiones
+
+* [Download all Images](https://webextension.org/listing/save-images.html) / [GitHub](https://github.com/belaviyo/save-images/)
+* [Cute Save Button](https://github.com/Dezaimasu/cute-button) / [Changing the Save Icon](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/cute-save-button-icon.md)
+* [exportación svg](https://svgexport.io/)
+* [SVG Gobbler](https://github.com/rossmoody/svg-gobbler)
+* [Image Picka](https://github.com/eight04/image-picka)
+* [⁠Image Downloader](https://github.com/PactInteractive/image-downloader)
+
+***
+
 ## ▷ Motores de búsqueda de imágenes
 
 * ⭐ **[Search by Image](https://github.com/dessant/search-by-image)** - Extensión del navegador
@@ -517,16 +529,6 @@
 * [Cover Century](https://www.covercentury.com/) - Películas / Juegos
 * [FanArt](https://fanart.tv/) - Póster Fanart / [Discord](https://discord.gg/r9VufRk)
 * [r/MoviePosterPorn](https://www.reddit.com/r/MoviePosterPorn/) - Subreddit de carteles de películas
-
-***
-
-## ▷ Descargar extensiones
-
-* [Download all Images](https://webextension.org/listing/save-images.html) / [GitHub](https://github.com/belaviyo/save-images/)
-* [Cute Save Button](https://github.com/Dezaimasu/cute-button) / [Changing the Save Icon](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/cute-save-button-icon.md)
-* [exportación svg](https://svgexport.io/)
-* [SVG Gobbler](https://github.com/rossmoody/svg-gobbler)
-* [Image Picka](https://github.com/eight04/image-picka)
 
 ***
 
@@ -789,7 +791,7 @@
 * [Lap](https://julyx10.github.io/lap/)/Windows, macOS, Linux/[GitHub](https://github.com/julyx10/lap)
 * [HomeGallery](https://home-gallery.org/) / ventana acoplable
 * [LibrePhotos](https://github.com/LibrePhotos/librephotos) / ventana acoplable
-* [Lychee](https://lycheeorg.dev/) / Docker / [GitHub](https://github.com/LycheeOrg/Lychee)
+* [Lychee](https://lycheeorg.dev/) / ventana acoplable / [GitHub](https://github.com/LycheeOrg/Lychee)
 * [PhotoPrism](https://github.com/photoprism/photoprism) / ventana acoplable
 * [Photoview](https://github.com/photoview/photoview) / ventana acoplable
 * [Photonix](https://photonix.org/) / ventana acoplable

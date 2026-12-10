@@ -37,7 +37,6 @@
 * [nghmat](https://songs.nghmat.com/) - Música / MP3
 * [⁠Sama3y - سماعي](https://www.sama3y.net/) - Música / clásico / Foro / Es necesario registrarse
 * [ArabicFonts](https://arabicfonts.net/) o [ARFonts](https://www.arfonts.net/) - Fuentes tipográficas
-* [⁠pspkg](https://pspkg.com/) - PS3, PS4, & PS5 ROMs
 * [Eternal Dream Arabization](https://www.etrdream.com/) - moderno / Oficial / Localización árabe de juegos retro
 
 ## ▷ Torrenting / التورنت
@@ -221,6 +220,9 @@
 * [VmoMusic](https://t.me/VmoMusic) - Audio / FLAC
 * [feiku6](https://www.feiku6.com/) - Libros / Lectura / escuchando
 * [Salty Leo](https://tstrs.me/search) - Libros / Ficción / No ficción / Descargando
+* [⁠PanDownloader](https://pandownloader.com/) - Descargador de archivos / Disco de red Baidu / Unidad de quarks / CSDN
+
+
 
 ## ▷ Torrenting / 下载种子
 
@@ -483,6 +485,7 @@
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Extensiones](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md) / [Discord](https://discord.gg/MadMF7xb5q)
 * [frembed](https://frembed.uno/) - Películas / Series / Anime / Doblado
 * [Movix](https://movix.online/) - Películas / Series / Anime
+* [Miaw](https://miaw.tv/), [2](https://miaw.info/) - Películas / Series / Anime
 * [dulourd](https://www.dulourd.boo/) - Películas / Series / Geobloqueado
 * [⁠Bowd](https://bowdtv.com/) - Películas / Series / TV en directo
 * [Paradise lost.666](https://mfp666.blogspot.com/) - Películas francesas clásicas / Series / Música
@@ -507,6 +510,7 @@
 * [anime-sama](https://anime-sama.to/), [2](https://anime-sama.pw/) - Anime
 * [French Anime](https://french-anime.com/) - Anime / Subtitulado / 1080p
 * [dessinanime](https://dessinanime.cc/) - Dibujos animados / Anime
+* [Miaw Sports](https://miaw.ltd/) - TV en directo / Deportes
 * [FSTV](https://fstv.rest/) - TV en directo
 * [WITV](https://witv.football/) - TV en directo
 * [molotov.tv](https://www.molotov.tv/) - TV en directo
@@ -864,6 +868,7 @@
 * [AnimeSaturn](https://www.animesaturn.net/) - Anime / Subtitulado / Doblado / 1080p / [Espejos](https://www.animesaturn.me/) / [Telegram](https://t.me/AnimeSaturnRedirect)
 * [AnimeUnity](https://www.animeunity.co/) - Anime / Subtitulado / Doblado / 1080p / [Telegram](https://t.me/animeunitytv)
 * [Toonitalia](https://toonitalia.xyz/) - Series / Anime / Subtitulado / Doblado
+* [⁠Calciogratis](https://calciogratis.live/) - TV en directo / Deportes
 * [Arcoiris TV](https://www.arcoiris.tv/) - televisión italiana / 720p
 * [Stream4Me](https://guruhitech.com/kodi-on-demand-e-rinato-ora-si-chiama-stream4me-kodi/) - Transmisión del complemento Kodi
 * [⁠Federica Web Learning](https://federica.eu/) - Cursos

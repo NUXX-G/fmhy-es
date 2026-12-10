@@ -238,8 +238,7 @@
 * [BatteryMode](https://en.bmode.tarasovlabs.com/) - Porcentaje de batería de la bandeja del sistema / Gestores / Windows / [GitHub](https://github.com/tarcode-apps/BatteryMode)
 * [fastfetch](https://github.com/fastfetch-cli/fastfetch) - Información y monitoreo del sistema de línea de comando / Windows, macOS, Linux, Android
 * [⁠btop4win](https://github.com/aristocratos/btop4win) - Información y monitoreo del sistema / Windows
-* [⁠NeoHtop](https://abdenasser.github.io/neohtop/) o [NeoHtop-cli](https://github.com/Abdenasser/neohtop-cli) - Administrador de tareas alternativo / Windows, macOS, Linux
-* [Task Manager DeLuxe](https://www.mitec.cz/wp/tmx/), [⁠AppControl](https://www.appcontrol.com/) / [Discord](https://discord.gg/txdQZtW8AV) o [System Informer](https://systeminformer.io/) / [GitHub](https://github.com/winsiderss/systeminformer/) - Opciones alternativas del Administrador de tareas / Windows
+* [⁠NeoHtop](https://abdenasser.github.io/neohtop/), [NeoHtop-cli](https://github.com/Abdenasser/neohtop-cli), [Argus](https://argustask.com/en/) / [Telegram](https://t.me/argustask) / [GitHub](https://github.com/Ray-lea/Argus), [Task Manager DeLuxe](https://www.mitec.cz/wp/tmx/), [⁠AppControl](https://www.appcontrol.com/) / [Discord](https://discord.gg/txdQZtW8AV) o [System Informer](https://systeminformer.io/) / [GitHub](https://github.com/winsiderss/systeminformer/) - Administrador de tareas
 * [Libre Hardware Monitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) - Bifurcación actualizada de Open Hardware Monitor / Windows
 * [FanControl](https://getfancontrol.com/) / [GitHub](https://github.com/Rem0o/FanControl.Releases) o [FanCtrl](https://github.com/lich426/FanCtrl) - Controladores de ventiladores para PC / Windows
 * [bottom](https://bottom.pages.dev) / [GitHub](https://github.com/ClementTsang/bottom) o [Glances](https://nicolargo.github.io/glances/) / [GitHub](https://github.com/nicolargo/glances) - Monitores de hardware de terminales / Windows, macOS, Linux
@@ -382,6 +381,7 @@
 ## ▷ USB/cargadores de arranque
 
 * ⭐ **[Rufus](https://rufus.ie/)** - Crear unidades USB de arranque / [GitHub](https://github.com/pbatard/rufus)
+* [⁠hop](https://github.com/Arjun-Ingole/hop) - Herramienta de arranque dual
 * [MediaCreationTool](https://github.com/AveYo/MediaCreationTool.bat) - Automatización de implementación de Windows
 * [USBTreeView](https://www.uwe-sieber.de/usbtreeview_e.html) - Visor de árbol de dispositivos USB
 * [CloverBootloader](https://github.com/CloverHackyColor/CloverBootloader/) - Cargadores de arranque / [Config](https://mackie100projects.altervista.org/)

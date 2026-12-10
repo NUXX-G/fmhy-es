@@ -50,7 +50,6 @@
 * [⁠Codepasta](https://codepasta.app/) - Multisintaxis / Compatible con Markdown
 * [lesma](https://lesma.eu/) - Multisintaxis / [GitLab](https://gitlab.com/ogarcia/lesma)
 * [Pastee](https://pastee.dev/) - Multisintaxis / [Discord](https://discord.com/invite/WQJ8z5G)
-* [pst.moe](https://pst.moe/) - Multisintaxis
 * [pastes.dev](https://pastes.dev/) - Multisintaxis / [GitHub](https://github.com/lucko/paste)
 * [NoPaste](https://nopaste.boris.sh/) - Multisintaxis / [GitHub](https://github.com/bokub/nopaste)
 * [⁠Pastefy](https://pastefy.app/) - Multisintaxis / [Discord](https://go.intera.dev/discord) / [GitHub](https://github.com/interaapps/pastefy)
