@@ -398,7 +398,6 @@
 * ⭐ **[Steamless](https://github.com/atom0s/Steamless)**, **[Steam-Auto-Crack](https://steamautocracks.github.io/)** / [GitHub](https://github.com/SteamAutoCracks/Steam-auto-crack/), [RUNEAutoCracker](https://runeautocracker.vercel.app/) o [SteamAutoCracker](https://github.com/BigBoiCJ/SteamAutoCracker) / [GUI](https://github.com/harryeffinpotter/Steam-Autocracker-GUI/) - Eliminación de DRM de vapor / Desbloqueadores de DLC
 * ⭐ **[Goldberg Fork](https://github.com/Detanup01/gbe_fork)** / [Guía](https://rentry.co/goldberg_emulator) o [SmartSteamEmu](https://cs.rin.ru/forum/viewtopic.php?f=29&t=62935&sid=c6b5dadd40d56ac20a8789121bb743c5) - Vapor sin conexión / Emuladores multijugador
 * ⭐ **[Nemirtingas Epic Emulator](https://cs.rin.ru/forum/viewtopic.php?f=29&t=105551)** - Emulador de servicio en línea épico
-* [BetterSteamTools](https://github.com/madoiscool/BetterSteamTools) - Juego Steam + Desbloqueador DLC
 * [Smoke](https://github.com/acidicoala/Smoke) - Desbloqueador de DLC de Steam
 * [CreamInstaller Revival](https://cs.rin.ru/forum/viewtopic.php?f=20&t=154539) - Desbloqueador de DLC de Steam / [GitHub](https://github.com/FroggMaster/CreamInstaller)
 * [Koalageddon](https://gitlab.com/DumbCodeGenerator/koalageddon) - Contenido descargable de vapor / Desbloqueador familiar
@@ -599,7 +598,7 @@
 * ⭐ **[r/SwitchPiratas Wiki](https://www.reddit.com/r/SwitchPirates/wiki/index/)** o **[Switch Hacks Guide](https://switch.hacks.guide/)** (antipiratería) - Guías caseras
 * ⭐ **[Homebrew App Store](https://hb-app.store/)** - Switch / Tienda de apps caseras de Wii U / [BlueSky](https://bsky.app/profile/hb-app.store) / [Discord](https://discord.gg/F2PKpEj) / [GitHub](https://github.com/fortheusers/hb-appstore)
 * [r/SwitchPirates](https://www.reddit.com/r/SwitchPirates/) o [r/SwitchHacks](https://reddit.com/r/SwitchHacks) - Cambiar subreddits caseros
-* [⁠Nextendo Network](https://www.nextendo.network/) / [Discord](https://discord.gg/XPfeCMwnzQ) / [GitHub](https://github.com/NextendoNetwork), [LAN Play Status](http://www.lan-play.com/) o [Switch-LAN-Play](https://github.com/spacemeowx2/switch-lan-play) / [Discord](https://discord.gg/PUEmfV4) - Cambiar servidores multijugador
+* [LAN Play Status](http://www.lan-play.com/) o [Switch-LAN-Play](https://github.com/spacemeowx2/switch-lan-play) / [Discord](https://discord.gg/PUEmfV4) - Cambiar servidores multijugador
 * [FlagBrew](https://github.com/FlagBrew) - Cambiar apps caseras / [Discord](https://discord.com/invite/4Rv8DTzGFa)
 * [NSP Forwarder](https://nsp-forwarder.n8.io/) - Cambiar reenviador NSP
 * [Switch Army Knife](https://www.gamebrew.org/wiki/Switch_Army_Knife) - Cambiar convertidor de archivos
@@ -913,6 +912,7 @@
 * ⭐ **[OP.GG](https://www.op.gg/)** - Estadísticas de jugadores de LoL / Historial de partidos / Clasificaciones
 * ⭐ **[DPM.LOL](https://dpm.lol/)** o **[U.GG](https://u.gg/)** - Construcciones de LoL / Listas de niveles / Estadísticas del campeón
 * ⭐ **[Gol.gg](https://gol.gg/esports/home/)** - Estadísticas de deportes electrónicos de LoL
+* ⭐ **[Rose](https://github.com/Alban1911/Rose)** - Administrador de aspectos de LoL / Desbloqueador / [Dependencies](https://github.com/LeagueToolkit/ltk-manager/releases) / [Discord](https://discord.com/invite/roseskins)
 * [LoL Wiki](https://wiki.leagueoflegends.com/) - Wiki oficial de LoL
 * [LoLalytics](https://lolalytics.com/) / [Discord](https://discord.com/invite/zKyaZ6w) - Construcciones de LoL / Estadísticas avanzadas de campeones
 * [DeepLoL](https://www.deeplol.gg/) - Rendimiento del jugador de LoL / Estadísticas del campeón

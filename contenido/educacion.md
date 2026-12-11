@@ -68,8 +68,7 @@
 
 ***
 
-* 🌐 **[Free-Courses-For-Everyone](https://github.com/MasterBrian99/Free-Courses-For-Everyone)** - Índice del sitio del curso
-* ⭐ **[Course Busters](https://www.cbusters.com/home)** - Acceso a los cazadores de cursos / Telegrama requerido
+=* ⭐ **[Course Busters](https://www.cbusters.com/home)** - Acceso a Course Busters / Se requiere Telegram
 * [Docspedia](https://docspedia.world/) - Sitios de torrents / Utiliza [VPN](privacidad.md#-vpn)
 * [AfraTafreeh](https://afratafreeh.com/) - Cursos
 * [LinkedIn_Learning](https://t.me/linkedin_learning) - Cursos de LinkedIn

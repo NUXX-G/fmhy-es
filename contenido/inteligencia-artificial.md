@@ -58,7 +58,6 @@
 * [Apertus](https://publicai.co/chat), [2](https://chat.publicai.co/) - Apertus 1.5 8B (Sin registro) / Apertus 1.5 70B (Registro)
 * [⁠Sakana Chat](https://chat.sakana.ai/) - Varios modelos
 * [Perplexity](https://www.perplexity.ai/) - Varios modelos / [Mejoras](https://www.cplx.app/) / [Discord](https://discord.com/invite/perplexity-ai)
-* [Arena](https://arena.ai/search/direct) - Varios modelos / Registro / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
 * [⁠Exa](https://exa.ai/search) - Varios modelos
 * [Vane](https://github.com/ItzCrazyKns/Vane) - Varios modelos / Autoalojado / [Discord](https://discord.gg/26aArMy8tT)
 
@@ -173,7 +172,7 @@
 * [Design Arena](https://www.designarena.ai/) - Varios modelos / Edición de vídeo / Modelos aleatorios / Restablecer límites / con correo temporal / [X](https://x.com/designarena) / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
 * [Wan AI](https://create.wan.video/explore/video/generate?model=wan2.7) - Pálido 2.7 / Imagen a vídeo / 10 créditos diarios (basado en crédito rápido, lento ilimitado) / [GitHub](https://github.com/Wan-Video/Wan2.1)
 * [⁠Klipy](https://klipy.com/create/gif-maker/) - veo 3 / Sólo GIF / 4s-5s / 4 diarios / Registro
-* [AIFreeVideo](https://aifreevideo.com/) - Ilimitado / Vídeo minimax-01 / Registro
+* [AIFreeVideo](https://aifreevideo.com/) - Ilimitado / Vídeo minimax-01 / 4 diarios / Registro
 * [ModelScope Video](https://modelscope.ai/civision/video-generation) - Pálido 2.2 14B / 3 diarios / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelscope.md)
 * [PixVerse](https://pixverse.ai/) - 3 diarios / [Discord](https://discord.com/invite/MXHErdJHMg)
 * [FramePack](https://github.com/colinurbs/FramePack-Studio) - App de escritorio / Modelos locales / Requiere GPU NVIDIA
@@ -194,7 +193,7 @@
 * [Bing Create](https://www.bing.com/images/create) - Ilimitado / MAI-Imagen-2.5-Flash / Edición / generando / Registro
 * [Design Arena](https://www.designarena.ai/) - Múltiples generadores / Edición / Registro / Modelos aleatorios / Restablecer límites / con correo temporal / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
 * [Google AI Studio](https://aistudio.google.com/generate-image) - Nano Plátano 2 Lite / Editar+ Generar / Iniciar sesión en Google / [Discord](https://discord.com/invite/gemini)
-* [⁠Ecosia AI](https://www.ecosia.org/ai-chat) - Flujo.2 Desarrollador / Ilimitado
+* [Dreamina ](https://dreamina.capcut.com/ai-tool/home?type=image) - Seedream 5.0 Flash / Seedream 5.0 Lite / 120 créditos por día
 * [Perchance](https://perchance.org/ai-photo-generator) / [2](https://perchance.org/ai-text-to-image-generator) - Basado en croma / Ilimitado / [Recursos](https://perchance.org/perlist) / [Lemmy](https://lemmy.world/u/perchance) / [Subreddit](https://www.reddit.com/r/perchance/) / [Discord](https://discord.gg/43qAQEVV9a)
 * [Qwen](https://chat.qwen.ai/) - 30 por 24 horas / Edición / Registro / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)
 * [Wan AI Image](https://create.wan.video/explore/image/generate?model=wan2.7-pro) - Wan 2.7 Pro / Pálido 2.6 / 10 créditos diarios (basado en crédito rápido, lento ilimitado) / Registro

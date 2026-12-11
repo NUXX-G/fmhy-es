@@ -45,7 +45,7 @@
 * [Varia](https://github.com/giantpinkrobots/varia) - Gestor de descargas / [Firefox](https://addons.mozilla.org/firefox/addon/varia-integrator/) / [Chrome](https://chrome.google.com/webstore/detail/dacakhfljjhgdfdlgjpabkkjhbpcmiff) / [Extensión](https://github.com/BrisklyDev/brisk-browser-extension) / Windows, macOS, Linux
 * [⁠Surge](https://github.com/surge-downloader/surge) - Administrador de descargas TUI / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/surge/) / Windows, macOS, Linux
 * [Cyberdrop-DL](https://pypi.org/project/cyberdrop-dl-patched) - Administrador de descargas TUI / [GitHub](https://github.com/Cyberdrop-DL/cyberdrop-dl) / Windows, macOS, Linux
-* [DownThemAll](https://www.downthemall.org/) - Descargar extensión de gestión / [Firefox](https://addons.mozilla.org/addon/downthemall/) / [Chrome](https://chrome.google.com/webstore/detail/downthemall/nljkibfhlpcnanjgbnlnbjecgicbjkge) / [GitHub](https://github.com/downthemall/downthemall)
+* [DownThemAll](https://github.com/downthemall/downthemall) - Descargar extensión de gestión / [Firefox](https://addons.mozilla.org/addon/downthemall/) / [Chrome](https://chrome.google.com/webstore/detail/downthemall/nljkibfhlpcnanjgbnlnbjecgicbjkge)
 * [HTTP Downloader](https://erickutcher.github.io/) - Administrador de descargas para HTTP / ftp / SFTP / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/http-downloader/) / [Chrome](https://github.com/erickutcher/httpdownloader/releases/download/CE_v1.0.2.8/HTTP_Downloader_Chrome_Extension.crx) / Windows / [GitHub](https://github.com/erickutcher/httpdownloader)
 
 ***
@@ -239,7 +239,7 @@
 ## ▷ Kits de herramientas PDF en línea
 
 * ⭐ **[⁠ihatepdf](https://www.ihatepdf.cv/)** - En el cliente
-* ⭐ **[BentoPDF](https://bentopdf.com/)** o [File PDF](https://filepdf.net/) - En el cliente / [GitHub](https://github.com/alam00000/bentopdf)
+* ⭐ **[BentoPDF](https://bentopdf.com/)** o [File PDF](https://filepdf.net/) - Cliente-Sid / [Discord](https://discord.gg/Bgq3Ay3f2w) / [GitHub](https://github.com/alam00000/bentopdf)
 * [BreezePDF](https://breezepdf.com/) - En el cliente
 * [⁠PDFKing](https://pdfking.app/) - En el cliente
 * [PDFCraft](https://pdfcraft.devtoolcafe.com/) - En el cliente / [GitHub](https://github.com/PDFCraftTool/pdfcraft)
@@ -294,7 +294,7 @@
 * [Google Quick Share](https://www.android.com/quick-share/) - Híbrido / Windows, Android, iOS
 * [Sefirah](https://github.com/shrimqy/Sefirah) - Local / Windows, Android
 * [⁠D-LAN](https://github.com/Ummon/D-LAN) - Local / Windows, macOS, Linux
-* [⁠AlterSend](https://github.com/denislupookov/altersend) - Online / Windows, macOS, Linux, Android, iOS
+* [⁠AlterSend](https://altersend.com/) - Online / Windows, macOS, Linux, Android, iOS / [GitHub](https://github.com/denislupookov/altersend)
 * [QRServ](https://play.google.com/store/apps/details?id=dev.uint.qrserv) - Local / Android / [GitHub](https://github.com/uintdev/qrserv)
 * [Magic Wormhole](https://github.com/magic-wormhole/magic-wormhole) - Online / Windows, macOS, Linux, Android
 * [croc](https://getcroc.com/) - Online / Windows, macOS, Linux, Android / [GUI](https://github.com/howeyc/crocgui) / [GitHub](https://github.com/schollz/croc)
@@ -303,7 +303,7 @@
 * [FilePizza](https://file.pizza/) - Online / Web
 * [Free Transfer](https://transfert.free.fr/upload) - Online / Web
 * [IPFS](https://ipfs.tech/) - Escritorio / Transferencia Móvil / [Discord](https://discord.gg/vj7qWuAyHY)
-* Herramientas IPFS: [Recursos](https://awesome.ipfs.tech/), [2](https://github.com/ipfs/awesome-ipfs) / [Extensión](https://github.com/ipfs/ipfs-companion) / [Escritorio](https://github.com/ipfs/ipfs-desktop) / [IPFS Cluster](https://ipfscluster.io/)
+* Herramientas IPFS: [Recursos](https://awesome.ipfs.tech/), [2](https://github.com/ipfs/awesome-ipfs) / [Extensión](https://github.com/ipfs/ipfs-companion) / [Escritorio](https://github.com/ipfs/ipfs-desktop)
 * [aQRoss](https://aqross.app/) / Web o [qrcp](https://qrcp.sh/) / Compartir archivos mediante códigos QR / Windows, macOS, Linux / [GitHub](https://github.com/claudiodangelis/qrcp)
 * [OnionShare](https://onionshare.org/) - Compartir archivos a través de la red Tor / Windows, macOS, Linux, Android, iOS / [GitHub](https://github.com/onionshare/onionshare)
 * [FileZilla](https://filezilla-project.org/) - Cliente FTP / Windows, macOS, Linux / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/filezilla-critical.md)

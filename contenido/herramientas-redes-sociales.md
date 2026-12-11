@@ -21,7 +21,6 @@
 * ⭐ **[LibRedirect](https://libredirect.manerakai.com/)** / [GitHub](https://github.com/libredirect/browser_extension), [Predirect](https://github.com/libreom/predirect) o [Proxy Redirect](https://openuserjs.org/scripts/sjehuda/Proxy_Redirect) - Extensiones de redireccionamiento frontal
 * [Numblr](https://github.com/heyLu/numblr) - Redirección de interfaz autohospedada
 * [Pinless](https://pinterest.bunk.im/), [2](https://pinterest.fsky.io/) / [Instancias](https://instances.bunk.im/) / [.onion](http://pinvnrvjzyxdglrfcf75bhqyftmr3c4gvt6lwhe6khwv2zy2yo4htlqd.onion/) / [GitHub](https://github.com/bunk-im/pinless), [⁠PinLite](https://pinlite.app/) o [Binternet](https://github.com/Ahwxorg/Binternet) - Interfaces de Pinterest / Visores
-* [⁠Pinterest Power Menu](https://github.com/Angel2mp3/Pinterest-Power-Menu) - Guión de mejora de Pinterest
 * [⁠grapper](https://grapper.gab.net.eu.org/) - Archivo de vídeos de Vine / Nombre de usuario requerido
 * [Social-Searcher](https://www.social-searcher.com/) o [WeVerify](https://cse.google.com/cse?cx=006976128084956795641:ad1xj14zfap) - Motores de búsqueda de redes sociales
 * [Social Media Hacker List](https://github.com/MobileFirstLLC/social-media-hacker-list) - Apps de redes sociales / Herramientas
@@ -364,9 +363,9 @@
 ## ▷ Reproductores / Frontends
 
 * ↪️ **[Android](android-ios.md#-apps-de-youtube-para-android)** / **[iOS](android-ios.md#-apps-de-youtube-para-ios)** - Apps móviles de YouTube
-* ⭐ **[⁠OpenTubeX](https://opentubex.org/)** / [Fluxer](https://fluxer.opentubex.org/) / [GitHub](https://github.com/OpenTubeX/OpenTubeX), **[FreeTube](https://freetubeapp.io/)** / [GitHub](https://github.com/FreeTubeApp/FreeTube) o [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Apps de escritorio de YouTube 
+* ⭐ **[⁠OpenTubeX](https://opentubex.org/)** / [Fluxer](https://fluxer.opentubex.org/) / [GitHub](https://github.com/OpenTubeX/OpenTubeX), [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) o [FreeTube](https://freetubeapp.io/) / [GitHub](https://github.com/FreeTubeApp/FreeTube) - Apps de escritorio de YouTube 
 * ⭐ **[Invidious](https://invidious.io/)** o [Materialious](https://materialio.us/) - Frontend de YouTube / [Instancias](https://api.invidious.io/), [2](https://redirect.invidious.io/) / [TUI](https://github.com/darkhz/invidtui) / [GitHub](https://github.com/iv-org/invidious/)
-* ⭐ **[GrayJay](https://grayjay.app/)** - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
+* ⭐ **[Grayjay](https://grayjay.app/)** - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
 * [YouT-ube](https://www.yout-ube.com/) o [MUI Tube](https://muitube.com/) - Utiliza el reproductor de ventana completa de YouTube / Omitir el retraso de uBO
 * [YTCH](https://ytch.tv/), [Channel Surfer](https://channelsurfer.tv/) o [FreeTVz](https://freetvz.com/) - Estilo de TV aleatorio YouTube / Canales personalizados
 * [YouTube Notes](https://instadeq.com/youtube-notes/) - Interfaz de toma de notas de YouTube
@@ -534,8 +533,8 @@
 ## ▷ Bloqueadores de anuncios de Twitch
 
 * 🌐 **[TwitchAdSolutions](https://github.com/ryanbr/TwitchAdSolutions)** - Soluciones / Scripts para bloquear anuncios de Twitch
-* ⭐ **[AdGuard Extra](https://github.com/AdguardTeam/AdGuardExtra)** - Bloqueador de anuncios de Twitch / Userscript funciona mejor
 * ⭐ **[VAFT Script](https://github.com/ryanbr/TwitchAdSolutions#scripts)** - Bloqueador de anuncios de Twitch
+* ⭐ **[AdGuard Extra](https://github.com/AdguardTeam/AdGuardExtra)** - Bloqueador de anuncios de Twitch / Userscript funciona mejor
 * [TTV LOL PRO](https://github.com/younesaassila/ttv-lol-pro) - Bloqueador de anuncios de Twitch / [Proxies](https://wiki.cdn-perfprod.com/v1/must-read/proxies)
 * [PurpleAdblock](https://github.com/arthurbolsoni/Purple-adblock) - Bloqueador de anuncios de Twitch
 * [luminous-ttv](https://github.com/AlyoshaVasilieva/luminous-ttv) - Bloqueador de anuncios de Twitch
@@ -614,6 +613,7 @@
 
 # ► Herramientas para Facebook
 
+* [⁠Facebook Without Account](https://facebookwithoutaccount.com/) - Visor de Facebook 
 * [FBPurity](https://www.fbpurity.com/) - Extensiones de mejora de Facebook
 * [⁠FB Login Wall Remover](https://greasyfork.org/en/scripts/548145) - Eliminar el muro de inicio de sesión de Facebook
 * [Charcoal Dark Mode](https://chromewebstore.google.com/detail/charcoal-dark-mode-for-me/aaekanoannlhnajolbijaoflfhikcgng) - Modo oscuro de Facebook Messenger
@@ -648,7 +648,7 @@
 
 # ► Herramientas para TikTok
 
-* ⭐ **[EinzzTools](https://einzzcookie.org/)** - Búsqueda/archivo/monitoreo de usuarios de TikTok / Rastreador de enlaces / Descargador de comentarios y vídeos y más / [Telegram](https://t.me/einzztools)
+* ⭐ **[EinzzTools](https://einzzcookie.org/)** - Búsqueda/archivo/monitoreo de usuarios de TikTok / Rastreador de enlaces / Descargador de comentarios y vídeos y más / [Telegram](https://t.me/s/einzztools)
 * [Urlebird](https://urlebird.com/), [⁠tikvib](https://www.tikvib.com/) o [⁠PeekProfile](https://peekprofile.com/) - Interfaz de TikTok / Visores
 * [myfaveTT](https://myfavett.com/), [⁠tikvib](https://www.tikvib.com/), [TokSave](https://toksave.social/), [SSSTik](https://ssstik.io/), [⁠TikWM](https://tikwm.com/originalDownloader.html) o [tiktok-to-ytdlp](https://github.com/Dinoosauro/tiktok-to-ytdlp) - Descargadores de vídeos de TikTok
 * [Herramientas para TikTok](https://omar-thing.site/) - Buscador de usuarios de TikTok / Búsqueda / Visor de historias / Descargador / Rastreador de enlaces y más / [Telegram](https://t.me/tiktokinfosite)

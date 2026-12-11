@@ -360,7 +360,6 @@
 * [URLCleaner](https://urlcleaner.net/) - Limpiar URL / Eliminar elementos de seguimiento de las URL / Puede romper sitios
 * [⁠I didn't set a cookie](https://kuber.studio/cookie/) - Demostración de huellas dactilares sin cookies
 * [BrowserLeaks](https://browserleaks.com/), [Do I leak?](https://www.top10vpn.com/tools/do-i-leak/) o [IPLeak.net](https://ipleak.net) - Pruebas de fugas de IP
-* [JShelter](https://jshelter.org/) / [Código fuente](https://pagure.io/JShelter/webextension) o [Chameleon](https://github.com/00x127/Chameleon) - Prevenir las huellas dactilares / Extensiones / [Aviso](https://github.com/arkenfox/user.js/issues/1729#issuecomment-1739135479)
 * [Locale Switcher](https://chromewebstore.google.com/detail/locale-switcher/kngfjpghaokedippaapkfihdlmmlafcc), [2](https://addons.mozilla.org/en-US/firefox/addon/languageswitch) - Cambiar identificador de idioma / [GitHub](https://github.com/locale-switcher/locale-switcher)
 * [AnonymousRedirect](https://adguardteam.github.io/AnonymousRedirect/) - Anonimizar enlaces
 * [X.com Direct](https://greasyfork.org/en/scripts/404632) - Elimina el seguimiento de t.co de X.com

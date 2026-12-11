@@ -444,7 +444,7 @@
 
 * ↪️ **[Descargadores de audio y vídeo](herramientas-video.md#-descarga-de-vídeos)** / **[YouTube](herramientas-redes-sociales.md#-descargadores-de-youtube)**
 * ⭐ **[Mornye](https://desktop.mornye.com/)** - Música Amazonas / Qobuz / Tidal / Deezer / [Extensión](https://github.com/mornyeapp/Mornye-Extension) / [GitHub](https://github.com/mornyeapp/Mornye-Desktop)
-* ⭐ **[Nicotine+](https://nicotine-plus.org/)** o [Soulseek](https://slsknet.org/) - Redes de intercambio de audio P2P / [Estadísticas](https://github.com/mrusse/Slsk-Upload-Stats-Tracker) / [Server App](https://github.com/slskd/slskd) / [Batch](https://github.com/fiso64/sldl)
+* ⭐ **[Nicotine+](https://nicotine-plus.org/)** / [GitHub](https://github.com/nicotine-plus/nicotine-plus) o [Soulseek](https://slsknet.org/) - Redes de intercambio de audio P2P / [Estadísticas](https://github.com/mrusse/Slsk-Upload-Stats-Tracker) / [Server App](https://github.com/slskd/slskd) / [Batch](https://github.com/fiso64/sldl)
 * ⭐ **[Exact Audio Copy](https://www.exactaudiocopy.de/)** / [Guía](https://docs.google.com/document/d/1b1JJsuZj2TdiXs--XDvuKdhFUdKCdB_1qrmOMGkyveg) o [Whipper](https://github.com/whipper-team/whipper) - CD / Extractor de audio de DVD
 * ⭐ **[Firehawk52](https://rentry.co/FMHYB64#firehawk)** - Deezer / Qobuz / Tidal / Requiere registro / [Telegram](https://t.me/firehawk52official) / [Discord](https://discord.gg/uqfQbzHj6K)
 * [OnTheSpot](https://github.com/justin025/onthespot) - música de manzana / Campamento de banda / Deezer / Qobuz / Spotify / Tidal / [Discord](https://discord.com/invite/hz4mAwSujH)

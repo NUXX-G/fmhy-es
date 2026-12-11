@@ -394,7 +394,7 @@
 * ⭐ **[hShop](https://hshop.erista.me/)** / [Discord](https://discord.gg/dYKm279) o [3DS ROMS](https://3dsroms.org) - ROMs / 3DS
 * ⭐ **[WiiUDownloader](https://github.com/Xpl0itU/WiiUDownloader)**, [WiiUSBHelper](https://github.com/FailedShack/USBHelperInstaller/releases) o [JNUSTool](https://gbatemp.net/threads/jnustool-nusgrabber-and-cdecrypt-combined.413179/) - ROMs / wii-u
 * ⭐ **[NesFiles](https://www.nesfiles.com/)** o [FC Gallery](https://fcpic.nesbbs.com/index_en.html) - ROMs / NES / Famicom
-* [Sakura Shop](https://sakurashop.st/) - ROMs / Switch
+* ⭐ **[Sakura Shop](https://sakurashop.st/)** - ROMs / Switch
 * [Homebrew Hub](https://hh.gbdev.io/) - ROM caseras / NES / chico del juego
 * [64DD.org](https://64dd.org/) - ROMs / 64DD
 * [NSWGame](https://nswgf.com/) - ROMs / DS / 3DS / Switch / wii / wiiu / Evita los juegos de PC
@@ -1141,7 +1141,7 @@
 * [GunGuesser](https://gunguesser.com/) - Adivina de dónde son las armas históricas
 * [Guess The Price](https://guesstheprice.net/) o [PricePoint](https://pricepoint.gg/) - Juego de adivinar precios
 * [⁠Memorize Earth](https://memorizeearth.com/) - Prueba de geografía estilo Jeopardy
-* [⁠WildGuesser](https://wildguesser.com/) o [Metazooa](https://metazooa.com/) - Juegos de adivinanzas de animales
+* [Metazooa](https://metazooa.com/) - Juegos de adivinanzas de animales
 * [Pufferdle](https://pufferdle.com/) - Juego de adivinanzas de peces de Stardew Valley
 * [ChessGuessr](https://www.chessguessr.com/) - Juego de adivinanzas estilo ajedrez
 * [⁠Slopcheck](https://slopcheck.co/) - Juego de adivinanzas de IA versus imágenes reales

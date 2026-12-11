@@ -308,6 +308,7 @@
 * [Meta-Press](https://www.meta-press.es/) - Búsqueda de periódicos
 * [EngNewspapers](https://vk.com/engnewspapers) - Telegram
 * [newspaper_archive](https://t.me/newspaper_archive) - Telegram
+* [⁠English Trunk](https://t.me/trunkietrunk) - Telegram
 * [Chronicling America](https://www.loc.gov/collections/chronicling-america/titles/)
 * [Kiosko](https://en.kiosko.net/)
 * [FultonHistory](https://fultonhistory.com/Fulton.html)

@@ -357,7 +357,7 @@
 * ↪️ **[Herramientas de bloqueo de publicidad](privacidad.md)**
 * ↪️ **[Bloqueo de anuncios DNS](privacidad.md#-bloqueo-de-anuncios-dns)**
 * ⭐ **[Arch Security Wiki](https://wiki.archlinux.org/title/Security)**, [Linux Hardening](https://vez.mrsk.me/linux-hardening) / [2](https://madaidans-insecurities.github.io/guides/linux-hardening.html) o [How to Secure a Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) - Guías de seguridad de Linux
-* ⭐ **[CryptSetup](https://gitlab.com/cryptsetup/cryptsetup)**, [gocryptfs](https://nuetzlich.net/gocryptfs) / [GitHub](https://github.com/rfjakob/gocryptfs) o [Tomb](https://dyne.org/software/tomb/) - Cifrado de archivos
+* ⭐ **[CryptSetup](https://gitlab.com/cryptsetup/cryptsetup)**, [gocryptfs](https://nuetzlich.net/gocryptfs) / [GitHub](https://github.com/rfjakob/gocryptfs) o [Tomb](https://dyne.org/software/tomb/) / [GitHub](https://github.com/dyne/tomb) - Cifrado de archivos
 * [Securely Wipe Disk](https://wiki.archlinux.org/title/Securely_wipe_disk) o [SSD Memory Cell Clearing](https://wiki.archlinux.org/title/Solid_state_drive/Memory_cell_clearing) - Guías de limpieza de discos de Linux
 * [Lynis](https://github.com/CISOfy/lynis) - Herramienta de auditoría de seguridad de Linux
 * [OpenSnitch](https://github.com/evilsocket/opensnitch) - Cortafuegos de Linux
@@ -378,7 +378,7 @@
 
 * ↪️ **[Clientes de torrents de Linux](torrents.md#-clientes-de-torrents)**
 * ↪️ **[Administradores de contraseñas de Linux](herramientas-internet.md#-administradores-de-contraseñas)**
-* ⭐ **[Nicotine+](https://nicotine-plus.org/)** o [Soulseek](https://www.slsknet.org) - App para compartir archivos
+* ⭐ **[Nicotine+](https://nicotine-plus.org/)** / [GitHub](https://github.com/nicotine-plus/nicotine-plus) o [Soulseek](https://www.slsknet.org) - App para compartir archivos
 * ⭐ **[Linux WiFi Hotspot](https://github.com/lakinduakash/linux-wifi-hotspot)** - Crear puntos de acceso WiFi
 * [BTFS](https://github.com/johang/btfs) - Sistema de archivos BitTorrent
 * [ElectronMail](https://github.com/vladimiry/ElectronMail), [Claws Mail](https://www.claws-mail.org/) o [dodo](https://github.com/akissinger/dodo) - Clientes de correo electrónico

@@ -85,7 +85,7 @@ Para ver fácilmente qué sitios son confiables y cuáles no son seguros, prueba
 ### Software/apps
 
 * Descargar (descargador de vídeos) - Crypto miner
-* Nekogram: [registrar números de teléfono de personas](https://thebadinteger.github.io/nekogram-phone-exfiltration/) / [2](https://x.com/sotanews/status/2039652946233688273) quedó atrapado a través de una puerta trasera oculta de uno de sus propios robots
+* Nekogram: [registrar números de teléfono de personas](https://x.com/sotanews/status/2039652946233688273) quedó atrapado a través de una puerta trasera oculta de uno de sus propios robots
 * Nightcord: quedó atrapado [registrando tokens de discordia de personas](https://i.ibb.co/gbG0SYhM/image.png) en versiones anteriores
 * BlueKik / Bluecord (mods de chat) - Historial de [spam](https://redd.it/12h2v6n) / [espiar](https://i.imgur.com/cK9dqQ5.png), [2](https://i.ibb.co/TBzGzFYN/05Bb5eD.png)
 * Kik (app de mensajería): app utilizada por muchos [depredadores / estafadores](https://youtu.be/9sPaJxRmIPc)

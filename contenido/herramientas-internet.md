@@ -272,7 +272,6 @@
 * [Andi](https://andisearch.com/)
 * [Yandex](https://yandex.com/)
 * [Vuhuv](https://vuhuv.com/)
-* [Carrot2](https://search.carrot2.org/#/web)
 * [Yahoo](https://www.yahoo.com/)
 * [AOL](https://search.aol.com/)
 * [eTools.ch](https://www.etools.ch/)
@@ -854,7 +853,6 @@
 * [Remove Bing CK](https://greasyfork.org/en/scripts/483444) - Eliminar redirecciones de Bing CK
 * [DownloadAllContent](https://greasyfork.org/en/scripts/25068) - Descargar contenido de páginas
 * [Microsoft Store Direct Download](https://greasyfork.org/en/scripts/394420-microsoft-store-direct-download) - Descargas directas de la tienda de Microsoft
-* [⁠Pinterest Power Menu](https://github.com/Angel2mp3/Pinterest-Power-Menu) - Guión de mejora de Pinterest
 * [Maximize Video](https://greasyfork.org/en/scripts/4870) - Maximizar la reproducción de vídeos mediante el botón
 * [Pagetual](https://pagetual.hoothin.com/) - Fusionar páginas "siguientes" de sitios
 * [Mouseover Popup Image Viewer](https://greasyfork.org/en/scripts/394820-mouseover-popup-image-viewer) - Muestra imágenes y vídeos detrás de enlaces y miniaturas / [GitHub](https://github.com/tophf/mpiv)

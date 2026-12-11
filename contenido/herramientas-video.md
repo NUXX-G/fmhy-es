@@ -411,7 +411,7 @@
 
 * ⭐ **[r/VideoEditing](https://www.reddit.com/r/VideoEditing/)** - Subreddit de edición de vídeo / [Wiki](https://www.reddit.com/r/VideoEditing/wiki/index/)
 * ⭐ **[Eyecandy](https://eyecannndy.com/)** - Ejemplos de técnicas visuales / [Discord](https://discord.com/invite/WRyrPkWEzT)
-* ⭐ **[Waifu2x GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)**, [⁠TheAnimeScripter](https://github.com/NevermindNilas/TheAnimeScripter), [Video2x](https://github.com/k4yt3x/video2x), [Warlock-Studio](https://github.com/Ivan-Ayub97/Warlock-Studio), [Lossless Scaling](videojuegos.md#-descargar-juegos) (search) or [Dandere2x](https://github.com/akai-katto/dandere2x) - Mejora de vídeo
+* ⭐ **[Waifu2x GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)**, [⁠TheAnimeScripter](https://tas.nevermindnilas.dev/) / [GitHub](https://github.com/NevermindNilas/TheAnimeScripter), [Video2x](https://github.com/k4yt3x/video2x), [Warlock-Studio](https://github.com/Ivan-Ayub97/Warlock-Studio), [Lossless Scaling](videojuegos.md#-descargar-juegos) (search) or [Dandere2x](https://github.com/akai-katto/dandere2x) - Mejora de vídeo
 * [Codecs and Containers](https://www.reddit.com/r/VideoEditing/wiki/codecsandcontainers) - Información sobre códecs y contenedores
 * [VideoHelp Forum](https://forum.videohelp.com/forums/2-Video) - Foros de edición de vídeo
 
