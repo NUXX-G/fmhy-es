@@ -142,7 +142,7 @@
 
 # ► Búlgaro / Български
 
-* [YavkA](https://yavka.net/), [subsunacs](https://subsunacs.net/) o [subs.sab.bz](http://subs.sab.bz/) - Subtítulos
+* [subsunacs](https://subsunacs.net/) o [subs.sab.bz](http://subs.sab.bz/) - Subtítulos
 
 ## ▷ Streaming / Стрийминг
 
@@ -1686,7 +1686,7 @@
 * ⭐ **[AnimeciX](https://animecix.tv/)** - Anime / Bloqueo regional
 * [Dizilla](https://dizilla.la/), [2](https://selcukflix.app/), [3](https://asyawatch.com/) - Películas / Series / Subtitulado / Doblado / 1080p / Bloqueo regional
 * [kultfilmler](https://kultfilmler.net/) - Películas / Series / Anime
-* [Diziyou](https://www.diziyou.one/) - Series / Subtitulado / Doblado / 1080p
+* [Diziyou](https://www.diziyou.love/) - Series / Subtitulado / Doblado / 1080p
 * [Dizibox](https://www.dizibox.live/), [2](https://yabancidizi.news/) - Series / Subtitulado / 1080p
 * [Turkish123](https://turkish123.wtf/) o [Yoturkish](https://yoturkish.to/) - TV turca con subtítulos en inglés
 * [WebDramaTurkey](https://webdramaturkey2.com/) - Dramas asiáticos

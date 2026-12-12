@@ -323,6 +323,7 @@
 * [CryoUtilities](https://github.com/CryoByte33/steam-deck-utilities) - Utilidades de la plataforma Steam
 * [SamRewritten](https://github.com/PaulCombal/SamRewritten) - Administrador de logros de Steam
 * [Steam for Linux](https://github.com/ValveSoftware/steam-for-linux) - Seguimiento de problemas de Steam Linux Beta
+* [⁠Nexus Launcher](https://github.com/domsvoboda/nexus-launcher) - Lanzador de juegos de Microsoft Store / [Compability](https://github.com/domsvoboda/nexus-launcher/wiki/Compatibility) / [Discord](https://discord.gg/uu8ZfxFhm4)
 * [Minigalaxy](https://wijsman.de/minigalaxy/) - Cliente GOG
 * [⁠Online-Fix Linux](https://github.com/ZzEdovec/onlinefix-linux) - Lanzar juegos con parches de corrección en línea
 * [⁠Nightcap](https://coderdayton.github.io/nightcap/) / [Discord](https://discord.com/invite/DbAUG9hBFU) / [GitHub](https://github.com/CoderDayton/nightcap) o [Stud](https://github.com/CatPieLeaf/Stud) - Roblox en Linux / [Vinegar (Studio Only)](https://vinegarhq.org/) 
@@ -578,6 +579,7 @@
 * [mangowm](https://mangowm.github.io/) - Compositor dinámico de mosaicos Wayland / [Discord](https://discord.gg/CPjbDxesh5) / [GitHub](https://github.com/mangowm/mango)
 * [BSPWM](https://github.com/baskerville/bspwm) - Administrador de ventanas de mosaico híbrido
 * [herbstluftwm](https://herbstluftwm.org) - Administrador de ventanas de mosaico manual / [GitHub](https://github.com/herbstluftwm/herbstluftwm)
+* [⁠Kiri](https://github.com/SeniorMatt/kiri) - Administrador de ventanas de mosaico desplazables
 * [river](https://github.com/riverwm/river/) - Compositor Wayland
 * [LabWC](https://github.com/labwc/labwc) - Compositor Wayland
 * [wayfire](https://github.com/WayfireWM/wayfire/) - Compositor Wayland
@@ -826,7 +828,7 @@
 * [Pearcleaner](https://itsalin.com/appInfo/?id=pearcleaner) / [GitHub](https://github.com/alienator88/Pearcleaner) o [⁠MacLean](https://github.com/Hasan72341/maclean) - Limpieza del sistema / Desinstaladores
 * [BetterDisplay](https://github.com/waydabber/BetterDisplay) - Controlador de pantalla / Resoluciones personalizadas / Control HDR
 * [DisplayPlacer](https://github.com/jakehilborn/displayplacer) - Administrador de monitor dual
-* [OpenDisplay](https://opendisplay.app/) - Utiliza un dispositivo iOS como monitor macOS secundario / [GitHub](https://github.com/peetzweg/opendisplay)
+* [OpenDisplay](https://opendisplay.app/) / [GitHub](https://github.com/peetzweg/opendisplay) o [⁠BetterCast](https://bettercast.online/) - Utiliza un dispositivo iOS como monitor macOS secundario
 * [⁠EasyDMG](https://github.com/jeff-schumann/EasyDMG) - Herramienta de instalación automatizada de DMG
 * [KeyPad](https://apps.apple.com/in/app/keypad-bluetooth-keyboard/id1491684442) - Conecte el teclado de Mac a dispositivos móviles
 * [Mos](https://mos.caldis.me/) / [GitHub](https://github.com/Caldis/Mos/blob/master/README.enUS.md), [LinearMouse](https://linearmouse.app/) o [MacMouseFix](https://macmousefix.com/) - Reasignación del ratón / Desplazamiento suave

@@ -1457,12 +1457,10 @@
 * [Framasoft](https://degooglisons-internet.org/) - Texto / Colaboración
 * [10015.io](https://10015.io/) - Texto / Imagen / Código / Colores
 * [⁠ClipZeal](https://clipzeal.com/) - Vídeo / Audio / Imagen / GIF
-* [⁠VidhyaGen](https://vidhyagen.com/) - Imagen / PDF / Texto
 * [ToolBox](https://footrue.com/) - Imagen / Texto / Código / PDF
 * [Private.coffee](https://private.coffee/services.html) - Texto / Código
 * [RandomTools](https://randomtools.io/) - Redes sociales / Texto / Imagen / Código
 * [delphitools](https://delphi.tools/) - Redes sociales / Texto / Imagen
-* [MajorGeeks Tools](https://tools.majorgeeks.com/) - Redes sociales / Texto / Imagen / Código
 * [OmniTools](https://omnitools.app/) - Redes sociales / Texto / Imagen / Código
 * [⁠ToolKnit](https://toolknit.com/) - Imagen / Vídeo / PDF / Audio / Archivo
 * [⁠WebBrowserTools](https://webbrowsertools.com/) - Código / Texto / Imagen
@@ -1664,7 +1662,6 @@
 * [Zoomquilt](https://www.zoomquilt.org/) / [2](https://zoomquilt2.com/), [Infinite Zoom](https://infinitezoom.net/) o [Arkadia](https://arkadia.xyz/) - Pinturas con zoom infinito
 * [Blue Ball Machine 2](https://blueballmachine2.ytmnd.com/) - Imagen de reacción en cadena de página completa
 * [YourNameInLandsat](https://science.nasa.gov/specials/your-name-in-landsat/) - Deletrea cualquier cosa a través de imágenes de satélite
-* [Useless Certifications](https://uselesscertifications.com/) - Certificaciones inútiles
 * [Anime Girls Holding Programming Books](https://cat-milk.github.io/Anime-Girls-Holding-Programming-Books/)
 * [webgbcam](https://maple.pet/webgbcam/) - Cámara Game Boy en el navegador
 * [Terminal Video Player](https://github.com/TheRealOrange/terminalvideoplayer) - Reproductor de vídeo terminal maldito
@@ -1757,7 +1754,7 @@
 * [Jellify](https://sc420.github.io/jellify-ur-website/) - Convierta los sitios web en gelatina / [GitHub](https://github.com/sc420/jellify-ur-website)
 * [Ballooning](https://alexanderperrin.com.au/triangles/ballooning/) - Simulador de globos generado por procedimientos
 * [Tamajoji](https://aericode.itch.io/tamajoji) - Navegador Tamagotchi
-* [Our World of Text](https://ourworldoftext.com/), [TextWall](https://tw.2s4.me/) o [OurWorldOfText](https://www.yourworldoftext.com/) - Cuadrícula de texto de comunidad infinita
+* [Our World of Text](https://ourworldoftext.com/), [TextWall](https://tw.2s4.me/) o [YourWorldOfText](https://www.yourworldoftext.com/) - Cuadrícula de texto de comunidad infinita
 * [This Is Sand](https://thisissand.com/) - hacer arte con arena
 * [Orb.Farm](https://orb.farm/) - Ecosistema Acuático Virtual
 * [3DTuning](https://www.3dtuning.com/) - Construir autos 3D

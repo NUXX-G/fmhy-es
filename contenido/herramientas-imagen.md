@@ -238,6 +238,7 @@
 * [⁠UTDR SoupGen](https://github.com/SoupTaels/UTDR-SoupGen) o [Undertale Textbox Gen](https://www.demirramon.com/generators/undertale_text_box_generator) - ⁠Undertale / Generadores de cuadros de texto Deltarune
 * [⁠OneShot Textbox Generator](https://www.nikodev.xyz/textbox) - Generador de cuadros de texto OneShot
 * [Objection!](https://objection.lol/) - Sala del tribunal del abogado Ace / Generador de objeciones
+* [⁠Madden GIFerator](https://www.teamcrafters.net/gif) - Creador de GIF Madden + CFB
 * [⁠Iceberg Threads](https://icebergthreads.com/) - Generador de gráficos de iceberg
 * [Frinkiac](https://frinkiac.com/) - Generador de memes de los Simpson
 * [Morbotron](https://morbotron.com/) - Generador de memes de Futurama
@@ -396,6 +397,7 @@
 * [PixelJoint](https://pixeljoint.com/) o [Lospec](https://lospec.com/) - Descarga / Compartir arte de píxeles
 * [shot.cafe](https://shot.cafe/), [⁠StillsLab](https://stillslab.com/), [FanCaps](https://fancaps.net/), [Movie Screencaps](https://movie-screencaps.com/), [Animation Screencaps](https://animationscreencaps.com/), or [Film Grab](https://film-grab.com/) - Capturas de pantalla multimedia / Fotogramas
 * [Free Classic Image](https://freeclassicimages.com/) - vendimia / Colección de imágenes retro / Algo de NSFW
+* [GetDeviantArt](https://getdeviantart.com/) - Descargador de DeviantArt
 * [Footyrenders](https://www.footyrenders.com/) - Imágenes Relacionadas con Fútbol
 * [PSDGraphics](https://www.psdgraphics.com/) - Archivos PSD
 * [Placeit](https://placeit.net/) - Plantillas de imágenes
@@ -498,7 +500,7 @@
 * [⁠Artgram](https://www.artgram.co/) - Galería de arte online / Fanart / [Discord](https://discord.com/invite/tB227mBqfk)
 * [Artfol](https://www.artfol.app/) - Galería de arte online / Fanart
 * [Cara](https://cara.app/) - Galería de arte online / Fanart
-* [DeviantArt](https://www.deviantart.com/) - Galería de arte online / Fanart
+* [DeviantArt](https://www.deviantart.com/) - Galería de arte online / Fanart / [Descargador](https://getdeviantart.com/)
 * [InkBlot](https://inkblot.art/) - Galería de arte online / Fanart / Requiere registro
 * [⁠Zerochan](https://www.zerochan.net/?p=1) - Fanart japonés / Algo de NSFW / [Discord](https://discord.gg/HkGgX6Qs3N)
 * [⁠PidgiWiki](https://www.pidgi.net/) - PNG de videojuegos / [Discord](https://discord.gg/Eg9QahqpXf)
@@ -794,11 +796,11 @@
 * [PhotoPrism](https://github.com/photoprism/photoprism) / ventana acoplable
 * [Photoview](https://github.com/photoview/photoview) / ventana acoplable
 * [Photonix](https://photonix.org/) / ventana acoplable
-* [Memories](https://memories.gallery/) - Autoanfitrión
-* [Piwigo](https://piwigo.org/) - Autoanfitrión
+* [Memories](https://memories.gallery/) - Autoanfitrión / [GitHub](https://github.com/pulsejet/memories)
+* [Piwigo](https://piwigo.org/) / ventana acoplable / [GitHub](https://github.com/Piwigo/Piwigo)
 * [PiGallery 2](https://bpatrik.github.io/pigallery2/) / ventana acoplable
 * [Chevereto](https://chevereto.com/) / ventana acoplable
-* [Photofield](https://github.com/SmilyOrg/photofield) - Autoanfitrión
+* [Photofield](https://photofield.dev/) - Autoanfitrión / [GitHub](https://github.com/SmilyOrg/photofield)
 * [⁠Urocissa](https://hsa00000.github.io/urocissa/) - Maneja millones de imágenes / acoplador / [GitHub](https://github.com/hsa00000/urocissa)
 
 ***

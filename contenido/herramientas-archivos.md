@@ -40,6 +40,7 @@
 * [Plexo](https://getplexo.app/) - Conexión múltiple / Windows, macOS, Linux / [GitHub](https://github.com/anmolkapil/plexo)
 * [Hydra](https://hydra.javad.dev/) - Conexión múltiple / Windows, macOS, Linux / [GitHub](https://github.com/ja7ad/hydra)
 * [archivoim](https://imfile.org/)/Windows, macOS, Linux/[GitHub](https://github.com/imfile-io/imfile-desktop)
+* [XDM](https://xtremedownloadmanager.com/)/Windows, macOS, Linux/[GitHub](https://github.com/subhra74/xdm)
 * [⁠Aria2 Next](https://github.com/AnInsomniacy/aria2-next) o [aria2](https://aria2.github.io/) / [GitHub](https://github.com/aria2/aria2) - Administrador de descargas de terminales / [WebUI](https://github.com/ziahamza/webui-aria2), [2](https://ariang.mayswind.net/) / Windows, Mac OS, Android
 * [ArrowDL](https://www.arrow-dl.com/) - Gestor de descargas / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/arrow-dl/) / [Chrome](https://chrome.google.com/webstore/detail/arrow-dl/modofbhnhlagjmejdbalnijgncppjeio) / Windows, macOS, Linux / [GitHub](https://github.com/setvisible/ArrowDL)
 * [Varia](https://github.com/giantpinkrobots/varia) - Gestor de descargas / [Firefox](https://addons.mozilla.org/firefox/addon/varia-integrator/) / [Chrome](https://chrome.google.com/webstore/detail/dacakhfljjhgdfdlgjpabkkjhbpcmiff) / [Extensión](https://github.com/BrisklyDev/brisk-browser-extension) / Windows, macOS, Linux
@@ -423,7 +424,7 @@
 * [Smash](https://fromsmash.com/) - 2GB / 7 días / Requiere correo electrónico
 * [⁠PolyUploader](https://polyuploader.vercel.app/) / [GitHub](https://github.com/spel987/PolyUploader) o [Z-o-o-m](https://z-o-o-m.eu/) - Carga de apps de escritorio desde múltiples hosts
 * [Limited Upload Hosts](https://rentry.org/xc48kg) - Más anfitriones / 1 GB o menos
-* [⁠Pearcrypt](https://pearcrypt.lol/) - Contenedores de enlaces de archivos / [Discord](https://discord.com/invite/QrrryWKA6X)
+* [⁠Creamacrypt](https://creamacrypt.vip/) o [⁠Pearcrypt](https://pearcrypt.lol/) / [Discord](https://discord.com/invite/QrrryWKA6X) - Contenedores de enlaces de archivos
 
 ***
 

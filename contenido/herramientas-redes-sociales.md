@@ -379,6 +379,7 @@
 * [PKGA](https://greasyfork.org/en/scripts/442089) o [YouTube WideScreen](https://greasyfork.org/en/scripts/409893) - Modo teatro de YouTube mejorado
 * [YouTube Cinema](https://greasyfork.org/en/scripts/585902) - Expanda el reproductor de YouTube para llenar la ventana gráfica
 * [YewTube](https://github.com/mps-youtube/yewtube) - Reproductores terminales de YouTube
+* [⁠Holodex](https://holodex.net/) - VTuber Stream Tracker + Reproductor multivista
 * [VacuumTube](https://github.com/shy1132/VacuumTube) - Versión TV de YouTube en PC
 
 ***
@@ -556,7 +557,7 @@
 
 * ⭐ **[Trends24](https://trends24.in/)** o [GetDayTrends](https://getdaytrends.com/) - Rastreadores de hashtags de tendencia
 * ⭐ **[r/Twitter](https://reddit.com/r/Twitter)** - Subreddit de X.com
-* ⭐ **[Nitter](https://tw1tter.com/)** / [Redirector](https://xnotme.com/) / [Instancias](https://codeberg.org/shitter/shitter/wiki/Instances) / [2](https://status.d420.de/) / [.onion](http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/), [⁠Twitee](https://twitee.co/), [⁠sotwe](https://www.sotwe.com/), [twstalker](https://twstalker.com/) o [x⁠TwitterViewer](https://xtwitterviewer.com/) - Interfaces de X.com / Visores
+* ⭐ **[Nitter](https://tw1tter.com/)** / [Redirector](https://xnotme.com/) / [Instancias](https://codeberg.org/shitter/shitter/wiki/Instances) / [2](https://status.d420.de/) / [.onion](http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/), [⁠Fastside](https://fastside.link/shitter/), [⁠Twitee](https://twitee.co/), [⁠sotwe](https://www.sotwe.com/), [twstalker](https://twstalker.com/) o [x⁠TwitterViewer](https://xtwitterviewer.com/) - Interfaces de X.com / Visores
 * [Typefully](https://typefully.com/) - Programar tuits
 * [Chirr App](https://getchirrapp.com/) - Convierta artículos en hilos de X.com / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/chirr-app/)
 * [FollowerWonk](https://followerwonk.com/) - Buscar / analizar / Optimizar seguidores
@@ -613,7 +614,6 @@
 
 # ► Herramientas para Facebook
 
-* [⁠Facebook Without Account](https://facebookwithoutaccount.com/) - Visor de Facebook 
 * [FBPurity](https://www.fbpurity.com/) - Extensiones de mejora de Facebook
 * [⁠FB Login Wall Remover](https://greasyfork.org/en/scripts/548145) - Eliminar el muro de inicio de sesión de Facebook
 * [Charcoal Dark Mode](https://chromewebstore.google.com/detail/charcoal-dark-mode-for-me/aaekanoannlhnajolbijaoflfhikcgng) - Modo oscuro de Facebook Messenger

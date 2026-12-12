@@ -93,7 +93,6 @@
 * ↪️ **[Recursos específicos de género](herramientas-videojuegos.md#-por-género)** / **[Juegos concretos](herramientas-videojuegos.md#-juegos-concretos)**
 * [⁠KRU-ON](https://kruon.net/) - Juegos de terror / [Discord](https://discord.gg/pH6avrdHHC)
 * [Necromanthus](https://necromanthus.com/) - Juegos de ondas de choque 3D
-* [LemmaSoft](https://lemmasoft.renai.us/) - Juegos de novelas visuales / [Discord](https://discord.gg/6ckxWYm)
 * [⁠Adventure Game Studio](https://www.adventuregamestudio.co.uk/#play) - Juegos de apuntar y hacer clic / [Discord](https://discord.gg/BSvN5ZF) / [GitHub](https://github.com/adventuregamestudio/ags)
 * [vgperson](https://vgperson.com/games/) - Juegos japoneses simples
 * [Visual Pinball](https://github.com/vpinball/vpinball) - Editor de mesas de pinball / Simulador / [Tables](https://www.vpforums.org/)

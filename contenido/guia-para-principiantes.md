@@ -12,7 +12,7 @@ Los sitios generalmente contienen anuncios, algunos de los cuales pueden ser da�
 
 Sin embargo, puede resultar difícil diferenciarlos, por lo que recomendamos encarecidamente el uso de **[bloqueador de anuncios](privacidad.md)**. Para navegadores, recomendamos **[Origen de uBloque (uBO)](https://github.com/gorhill/uBlock)**. Ten en cuenta que recomendamos encarecidamente utilizar la versión completa de uBO en lugar de la versión lite. Consulta la sección Navegadores a continuación para conocer los recomendados. También puedes usar **[Redirect Skipper](herramientas-internet.md#-saltador-de-redirecciones)** para saltarte las molestas cuentas regresivas.
 
-Para dispositivos móviles, recomendamos **[AdGuard Premium](android-ios.md#-bloqueo-de-anuncios-de-android)**, que también es compatible con [iOS](https://adguard.com/en/adguard-ios/overview.html), y puedes bloquear anuncios en apps de Android como YouTube y Reddit con **[Morphe](https://morphe.software/)**, que también puedes [ser precompilado](https://wispydocs.pages.dev/morphe-piko-obtainium/). Ten en cuenta que uBO también funciona en navegadores móviles como Firefox.
+Para dispositivos móviles, recomendamos **[AdGuard Premium](android-ios.md#-bloqueo-de-anuncios-de-android)**, que también es compatible con [iOS](https://adguard.com/en/adguard-ios/overview.html), y puedes bloquear anuncios en apps de Android como YouTube y Reddit con **[Morphe](https://morphe.software/)**, que también puedes [ser precompilado](https://wispydocs.pages.dev/morphe-obtainium/). Ten en cuenta que uBO también funciona en navegadores móviles como Firefox.
 
 > **Nota:** El uso de varios bloqueadores de anuncios, como uBO, AdGuard o bloqueadores de anuncios de nivel DNS, al mismo tiempo puede [arruinar las cosas](https://x.com/gorhill/status/1033706103782170625). Esto sólo sucede con los bloqueadores de anuncios de uso general, por lo que está perfectamente bien usar uBO junto con algo como SponsorBlock.
 
@@ -78,7 +78,7 @@ Si ve una cadena de texto similar a esta `aHR0cHM6Ly9mbWh5Lm5ldC8`, puedes usar 
 
 * **Transmisión: [SpotX](https://github.com/SpotX-Official/SpotX) / [Monochrome](https://monochrome.st/)**
 * **Descargando: [lúcida](https://lucida.to/) / [Nicotine+](https://nicotine-plus.org/)**
-* **Android: [Morphe](https://wispydocs.pages.dev/morphe-piko-obtainium/) (parche YTM) / [⁠ArchiveTune](https://archivetune.miuka.moe/) / [Mornye](https://mornye.com/)**
+* **Android: [Morphe](https://wispydocs.pages.dev/morphe-obtainium/) (parche YTM) / [⁠ArchiveTune](https://archivetune.miuka.moe/) / [Mornye](https://mornye.com/)**
 * **iOS: [⁠8SPINE](https://apps.apple.com/app/8spine-the-music-app/id6755934415) / [Modules](https://8spine-modules.pages.dev/) / [EeveeSpotifyReincarnated](https://t.me/eeveespotify_hazel)**
 * **Seguimiento: [RateYourMusic](https://rateyourmusic.com/) / [Last.fm](https://www.last.fm/)**
 * **Descubrimiento: [RYM Charts](https://rateyourmusic.com/charts/) / [AnyDecentMusic](https://www.anydecentmusic.com/) / [NTS Radio](https://www.nts.live/)**

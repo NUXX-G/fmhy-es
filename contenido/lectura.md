@@ -62,7 +62,6 @@
 * [Loyal Books](https://www.loyalbooks.com/)
 * [⁠By the Fireplace](https://bythefireplace.com/) - Clásicos
 * [DigiLibraries](https://digilibraries.com/) - Clásicos
-* [⁠eLibrary](https://elibrary.dev/) - Clásicos
 * [ExClassics](https://www.exclassics.com/) - Libros oscuros
 * [The H.P. Lovecraft Archive](https://www.hplovecraft.com/) - Completa H.P. Archivo de escritos de Lovecraft
 * [sherlock-holm.es](https://sherlock-holm.es/) - Canon completo de Sherlock Holmes
@@ -221,18 +220,18 @@
 * 🌐 **[EverythingMoe](https://everythingmoe.com/section/novel)** - Índice de sitios de novelas ligeras / [Subreddit](https://www.reddit.com/r/everythingmoe/) / [Discord](https://discord.gg/GuueaDgKdS)
 * 🌐 **[The Index](https://theindex.moe/library/novels)** - Índice de sitios de novelas ligeras / [Discord](https://discord.gg/Snackbox) / [Wiki](https://thewiki.moe/)
 * ⭐ **[NovelCool](https://www.novelcool.com/)** - Lectura online
-* ⭐ **[WuxiaClick](https://wuxia.click/)** - Lectura online
-* ⭐ **[⁠NovelFire](https://novelfire.net/)** o [NovelPhoenix](https://novelphoenix.com/) - Lectura online
+* ⭐ **[WuxiaClick](https://wuxia.click/)** - Lectura online / [Discord](https://discord.gg/GjQjZvpTNF)
+* ⭐ **[NovelPhoenix](https://novelphoenix.com/)** - Lectura online
 * [LNORI](https://lnori.com/) - Lectura online / Descargas
 * [Wuxiabox](https://www.wuxiabox.com/) - Lectura online
-* [⁠Cyrisia](https://cyrisia.com/) - Lectura online
+* [⁠Cyrisia](https://cyrisia.com/) - Lectura online / [Discord](https://discord.gg/D658v592RV)
 * [WuxiaSpot](https://www.wuxiaspot.com/) - Lectura online
 * [⁠ReChapters](https://www.rechapters.com/) - Lectura online
 * [WTR-LAB](https://wtr-lab.com/) - Lectura online / Requiere registro para traducciones AI
 * [Translated Light Novels](https://rentry.co/FMHYB64#translated-light-novels) - Descargas
 * [⁠jnovels](https://jnovels.com/) - Descargas
 * [MP4DIRECTS](https://mp4directs.com/) - Descargas
-* [Wuxia World](https://wuxiaworld.site/) - Lectura online
+* [Wuxia World](https://wuxiaworld.site/) - Lectura online / [Discord](https://discord.gg/kAg83YMJYN)
 * [Ranobes](https://ranobes.top/) - Lectura online
 * [NovelBuddy](https://novelbuddy.me/) - Lectura online
 * [ReadNovelFull](https://readnovelfull.com) - Lectura online
@@ -242,7 +241,7 @@
 * [Armaell's Library](https://armaell-library.net/) - Descargas
 * [Baka-Tsuki](https://www.baka-tsuki.org) - Lectura online
 * [NovelArchive](https://novelarchive.cc/) - Lectura online / Descargas
-* [WuxiaWorld.com](https://www.wuxiaworld.com/) - Lectura online
+* [WuxiaWorld.com](https://www.wuxiaworld.com/) - Lectura online / [Discord](https://discord.gg/wuxiaworld)
 * [⁠WuxiaDreams](https://wuxiadreams.com/) - Lectura online
 * [AsianHobbyist](https://www.asianhobbyist.com/) - Lectura online
 * [Ocean of EPUB](https://oceanofepub.net/) - Descargas
@@ -304,11 +303,11 @@
 * ↪️ **[Sitios de noticias mundiales](miscelanea.md#-noticias)**
 * ⭐ **[Mobilism Newspapers](https://forum.mobilism.org/viewforum.php?f=123)** / [Rangos de usuario](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mobilism-ranks.md)
 * ⭐ **[Google Newspaper Search](https://news.google.com/newspapers)**
+* ⭐ **[⁠English Trunk](https://t.me/trunkietrunk)** - Telegram
 * [SoftArchive](https://softarchive.download/newspapers)
 * [Meta-Press](https://www.meta-press.es/) - Búsqueda de periódicos
 * [EngNewspapers](https://vk.com/engnewspapers) - Telegram
 * [newspaper_archive](https://t.me/newspaper_archive) - Telegram
-* [⁠English Trunk](https://t.me/trunkietrunk) - Telegram
 * [Chronicling America](https://www.loc.gov/collections/chronicling-america/titles/)
 * [Kiosko](https://en.kiosko.net/)
 * [FultonHistory](https://fultonhistory.com/Fulton.html)
@@ -353,7 +352,7 @@
 
 * ⭐ **[NEPU Audiobooks](https://nepu.io/ebooks)**, [2](https://nepu.io/ebooks), [3](https://nepu.app/ebooks), [4](https://nepu.is/ebooks) / [Estado](https://rar.to/) / [Discord](https://discord.gg/nepu)
 * [FullLengthAudiobooks](https://fulllengthaudiobooks.com/)
-* [Mapple](https://mapple.fun/audiobooks)
+* [Mapple](https://mapple.fun/audiobooks) / [Telegram](https://t.me/mapple_tv)
 * [HotAudioBooks](https://hotaudiobooks.com/)
 * [Parable](https://252537486.xyz/), [2](https://430117728.xyz/), [3](https://028426552.xyz/), [4](https://006947976.xyz/)
 * [BookAudiobook](https://bookaudiobooks.com/)
@@ -429,7 +428,7 @@
 * 🌐 **[⁠JustIndex](https://justindex.cc/)** - Índice de sitios de manga / [Espejos](https://projectjust.xyz/) / [Subreddit](https://www.reddit.com/r/ProjectJust) / [Discord](https://discord.gg/P3yqksmGun)
 * 🌐 **[Rawmangaz](https://clarasguide.valeena.workers.dev/Guides/rawmangaz/)** - Lista de sitios de manga sin formato
 * ⭐ **[Kagane](https://kagane.org/)**
-* ⭐ **[MangaDot](https://mangadot.net/)**, [2](https://manga.st/), [3](https://mangadot.st/), [4](https://mangadot.to/) / [Matrix](https://fuckdm.ca/)
+* ⭐ **[MangaDot](https://mangadot.net/)**, [2](https://mangadot.to/) / [Matrix](https://fuckdm.ca/)
 * ⭐ **[Weeb Central](https://weebcentral.com/)**
 * ⭐ **[Atsumaru](https://atsu.moe/)** / [Discord](https://discord.gg/Tj4QmEF4uV)
 * ⭐ **[Toonkotsu](https://toonkotsu.com/)**

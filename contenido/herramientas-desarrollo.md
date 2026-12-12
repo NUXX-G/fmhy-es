@@ -219,7 +219,7 @@
 * [GithubReleasesBot](https://telegram.me/GithubReleasesBot) - Feeds de cambios del repositorio
 * [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended) - Estadísticas Léame de GitHub generadas dinámicamente
 * [Skill Icons](https://skillicons.dev/) o [⁠Badges 4 README](https://github.com/alexandresanlim/Badges4-README.md-Profile) - Insignias de habilidad para el archivo Léame de GitHub / CV
-* [For the Badge](https://forthebadge.com/) o [⁠Fancy Badges](https://jmcrafter26.github.io/badges/) / [GitHub](https://github.com/JMcrafter26/badges) - Insignias personalizadas de GitHub
+* [⁠Fancy Badges](https://jmcrafter26.github.io/badges/) - Insignias personalizadas de GitHub / [GitHub](https://github.com/JMcrafter26/badges)
 * [⁠Profile Readme Generator](https://github.com/maurodesouza/profile-readme-generator) - Generador de perfiles de GitHub / Editor
 * [GitHub Spray](https://annihil.github.io/github-spray-generator) - Dibujar en la página de contribución de GitHub / [GitHub](https://github.com/Annihil/github-spray)
 * [GitHub Snake](https://dev.to/mishmanners/how-to-enable-github-actions-on-your-profile-readme-for-a-contribution-graph-4l66) - Habilite el juego Snake en el archivo Léame de GitHub
@@ -288,7 +288,7 @@
 * [Meilisearch](https://www.meilisearch.com/) - Motor de búsqueda de sitios de código abierto / [GitHub](https://github.com/meilisearch/meilisearch)
 * [Secrets To AI](https://discord.com/invite/mMyN7dYdCJ) - Puerta de enlace API de IA
 * [⁠OmniRoute](https://omniroute.online/) / [GitHub](https://github.com/diegosouzapw/OmniRoute) - Proxy para desarrolladores
-* [Wyzie Subs](https://sub.wyzie.io/) - API de extracción de subtítulos / [Setup](https://quiz.wyzie.io/) / [Plugins](https://store.wyzie.io/plugins) / [NPM Package](https://www.npmjs.com/package/wyzie-lib) / [Documentación](https://docs.wyzie.io/)
+* [Wyzie Subs](https://sub.wyzie.io/) - API de extracción de subtítulos / [Setup](https://quiz.wyzie.io/) / [Plugins](https://sub.wyzie.io/plugins) / [NPM Package](https://www.npmjs.com/package/wyzie-lib) / [Documentación](https://docs.wyzie.io/)
 * [HTTPie](https://httpie.io/) - Prueba las API REST, GraphQL y HTTP
 * [Rest Test Test](https://resttesttest.com/) - Prueba DESCANSO / Servicios CORS
 * [Beeceptor](https://beeceptor.com/) - API REST simuladas
@@ -318,6 +318,7 @@
 * ↪️ **[Aprenda el desarrollo de juegos](educacion.md#-desarrollo-de-juegos)**
 * [⁠GameDev Torch](https://gamedevtorch.com/) - Motor de búsqueda para desarrolladores de juegos multisitio
 * [HiddenPalace](https://hiddenpalace.org/) - Archivo de medios de desarrollo de juegos
+* [LemmaSoft](https://lemmasoft.renai.us/) - Desarrollo de juegos de novelas visuales / [Discord](https://discord.gg/6ckxWYm)
 * [⁠Interface In Game](https://interfaceingame.com/) - Inspiración para el diseño de la interfaz del juego
 * [Tommti Systems](https://www.tommti-systems.de/go.html?http://www.tommti-systems.de/main-Dateien/files.html) - Herramientas de referencia 3D
 * [Tracy Profiler](https://github.com/wolfpld/tracy) - Perfilador de marco
@@ -570,7 +571,7 @@
 ***
 
 * [Arena](https://arena.ai/code) - Varios modelos / Regístrate (modo directo) / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
-* [Design Arena](https://www.designarena.ai/) - Varios modelos / Sin modo directo / Restablecer límites / w Correo temporal / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
+* [Intelligence](https://intelligence.ai/) - Varios modelos / Sin modo directo / Restablecer límites / w Correo temporal / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
 * [⁠Z.ai](https://chat.z.ai/) - GLM-5.3 (Registro) / GLM-5.3-Flash (sin registro) / [Discord](https://discord.gg/QR7SARHRxK)
 * [Kimi](https://www.kimi.ai/agent), [2](https://www.kimi.com/agent) - Kimi K3.1 Pro / kimi k3 / Vista previa de Kimi K2.8 / Se requiere inicio de sesión de Google o número de teléfono / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)
 * [Google AI Studio](https://aistudio.google.com/app/apps) - Géminis 4 Hidrógeno / Géminis 3.5 Flash-Lite / Registro de Google / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
@@ -863,7 +864,7 @@
 * [Straw.Page](https://straw.page/) - Creador de webs
 * [Feather Wiki](https://feather.wiki/) - Generador de sitios web extensible
 * [SouPalt](https://soupault.net/) - Generador de sitios web estáticos con árbol de elementos HTML
-* [Vvveb](https://www.vvveb.com/), [Universe](https://onuniverse.com/), [Google Sites](https://sites.google.com/) o [Odoo](https://www.odoo.com/app/website) - Arrastrar y soltar creadores de sitios web
+* [Vvveb](https://www.vvveb.com/), [Google Sites](https://sites.google.com/) o [Odoo](https://www.odoo.com/app/website) - Arrastrar y soltar creadores de sitios web
 * [Tails](https://devdojo.com/tails) - Creador de sitios web CSS Tailwind
 * [Anvil](https://anvil.works/) o [Lowdefy](https://lowdefy.com/) - Creadores de apps web
 
@@ -1022,7 +1023,7 @@
 * ↪️ **[Bloqueo de anuncios DNS](privacidad.md#-bloqueo-de-anuncios-dns)** - Proveedores de DNS y bloqueo de publicidad
 * ↪️ **[Wiki alternativo autohospedado](almacen.md#wiki-alternativo-autohospedado)**
 * ⭐ **[TLDES](https://tldes.com/)**, [TLDHub](https://tldhub.com/), [TLD-List](https://tld-list.com/) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/tld-list-note.md) o [SitePrice](https://www.siteprice.org/) - Comparaciones de precios de dominio
-* ⭐ **[censys](https://platform.censys.io/home)**, [⁠ICANN Lookup](https://lookup.icann.org/), [wtfis](https://github.com/pirxthepilot/wtfis), [whois_](https://whois.b1s4.xyz/) / [GitHub](https://github.com/b1s4/whois), [RDAP](https://client.rdap.org/), [digger.tools](https://digger.tools/), [LinkScope](https://accentusoft.com/), [DNSlytics](https://dnslytics.com/), [WhoisRequest](https://whoisrequest.com/), [⁠W.is](https://w.is/) o [Whois Lookup](https://whois.domaintools.com/) - Información del dominio / Búsqueda Whois
+* ⭐ **[censys](https://platform.censys.io/home)**, [⁠ICANN Lookup](https://lookup.icann.org/), [wtfis](https://github.com/pirxthepilot/wtfis), [whois_](https://whois.b1s4.xyz/) / [GitHub](https://github.com/b1s4/whois), [RDAP](https://client.rdap.org/), [digger.tools](https://digger.tools/) / [GitHub](https://github.com/wotschofsky/domain-digger), [LinkScope](https://accentusoft.com/), [DNSlytics](https://dnslytics.com/), [WhoisRequest](https://whoisrequest.com/), [⁠W.is](https://w.is/) o [Whois Lookup](https://whois.domaintools.com/) - Información del dominio / Búsqueda Whois
 * ⭐ **[Check-Host](https://check-host.net/)** o [Uptime](https://betterstack.com/uptime) - Monitores de tiempo de actividad basados en web
 * [Secure Backend Guide](https://rentry.co/FMHYB64#backend-guide) - Guía de backend seguro
 * [Oracle Cloud](https://www.oracle.com/cloud/free/) - VPS gratis / Requiere información real / [Guide (Important)](https://guides.viren070.me/selfhosting/oracle)
@@ -1035,7 +1036,6 @@
 * [GetDeploying](https://getdeploying.com/) - Comparar proveedores de nube
 * [srvrlss](https://srvrlss.io/) - Búsqueda / Comparar plataformas sin servidor
 * [⁠Instances (Vantage)](https://instances.vantage.sh/) - Compare instancias de AWS, Azure y GCP / [GitHub](https://github.com/vantage-sh/ec2instances.info)
-* [⁠Val Town](https://www.val.town/) - Scripting y uso compartido sin servidor
 * [GoodBadISPs](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/GoodBadISPs) - Los mejores ISP para alojamiento Tor
 * [Sandstorm](https://sandstorm.org/) / [GitHub](https://github.com/sandstorm-io/sandstorm), [Cosmos](https://cosmos-cloud.io/) / [GitHub](https://github.com/azukaar/cosmos-server) o [Cloudron](https://www.cloudron.io/) - Anfitriones de apps web
 * [overscript](https://overscript.net/) - Alojamiento de tableros de imágenes / [GitHub](https://github.com/tanami/overscript)
@@ -1217,7 +1217,7 @@
 * [SupaBase](https://supabase.com/), [PocketBase](https://pocketbase.io/) / [Código fuente](https://ganigeorgiev.com/pocketbase/pocketbase), [⁠Convex](https://www.convex.dev/) / [GitHub](https://github.com/convex) o [Neon](https://neon.com/) / [GitHub](https://github.com/neondatabase/neon) - Plataformas backend de código abierto
 * [WebAuthn](https://webauthn.guide/) - API de autenticación web: [Demo](https://webauthn.io/)
 * [Hydra](https://github.com/ory/hydra), [Pocket ID](https://pocket-id.org/) / [GitHub](https://github.com/pocket-id/pocket-id), [⁠Tinyauth](https://tinyauth.app/) / [GitHub](https://github.com/tinyauthapp/tinyauth) o [⁠Keycloak](https://www.keycloak.org/) - Servidores OAuth 2.0 / Proveedores de conexión OpenID
-* [SuperTokens](https://supertokens.com/), [⁠Better Auth](https://better-auth.com/) o [Lucia](https://lucia-auth.com/) - Autenticación de usuario
+* [SuperTokens](https://supertokens.com/) o [⁠Better Auth](https://better-auth.com/) - Autenticación de usuario
 * [⁠crt.name](https://crt.name/) - Índice de subdominio pasivo / Búsqueda
 * [SubDomainizer](https://github.com/nsonaniya2010/SubDomainizer), [Google Console](https://search.google.com/search-console/), [MerkleMap](https://www.merklemap.com/) o [SD Finder](https://subdomainfinder.c99.nl/) - Encuentra subdominios ocultos
 * [⁠GNUnet](https://www.gnunet.org/en/) - Marco P2P descentralizado

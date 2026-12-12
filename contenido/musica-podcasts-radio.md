@@ -46,14 +46,13 @@
 * ⭐ **[Monochrome](https://monochrome.st/)** - Música en el navegador / Sin pérdidas / [Discord](https://monochrome.st/discord) / [GitHub](https://github.com/monochrome-music/monochrome)
 * [Spotify](https://open.spotify.com/) - Reproductor web / [Lyrics](https://github.com/mantou132/Spotify-Lyrics) / [Lyrics Script](https://greasyfork.org/en/scripts/377439)
 * [Deezer](https://www.deezer.com/) - Música en el navegador / Requiere registro / [Availability](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/deezer-availability.md)
-* [⁠am-hook](https://music.ak1ra.de5.net/) - Música en el navegador / [GitHub](https://github.com/itouakirai/am-hook)
+* [⁠am-hook](https://music.ak1ra.de5.net/) - Música en el navegador / música de manzana / ALAC / atmósfera / [Telegram](https://t.me/apple_music_alac) / [GitHub](https://github.com/itouakirai/am-hook)
 * [Audiomack](https://audiomack.com/) - Música en el navegador
 * [Pandora](https://www.pandora.com/) - Música en el navegador / Solo EE. UU.
 * [⁠pointify](https://pointify.qzz.io/) - Música en el navegador
 * [Jango](https://jango.com/) - Música en el navegador
 * [SoundClick](https://www.soundclick.com/default.cfm) - Música en el navegador
 * [⁠Arcod](https://player.arcod.xyz/) - Música en el navegador
-* [⁠PFlix Music](https://pflix.net/music) - Música en el navegador
 * [Mixupload](https://mixupload.com/) - Música en el navegador
 * [Tancpol](https://tancpol.net/) - musica rusa / Utiliza [Traductor](herramientas-texto.md#-traductores)
 * [JioSaavn](https://www.jiosaavn.com/) o [Hayasaka](https://hayasaka.8man.in/) - Música en el navegador / [API](https://cyberboysumanjay.github.io/JioSaavnAPI/)
@@ -1034,7 +1033,7 @@
 
 * ⭐ **[Tenacity](https://tenacityaudio.org/)** / [Código fuente](https://codeberg.org/tenacityteam/tenacity)
 * ⭐ **[FL Studio](torrents.md#-webs-de-torrents)** (búsqueda) / [Guía](https://www.image-line.com/learn) / [2](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual) / [3](https://support.image-line.com/action/knowledgebase)
-* ⭐ **[Reaper](https://www.reaper.fm/)** / [Consejos](https://www.reapertips.com/) / [Recursos](https://www.realinks.net/) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/reaper-note.md)**
+* ⭐ **[Reaper](https://www.reaper.fm/)** / [Consejos](https://www.reapertips.com/) / [Recursos](https://www.realinks.net/) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/reaper-note.md)
 * ⭐ **[OpenMPT](https://openmpt.org/)** / [Código fuente](https://source.openmpt.org/) / [GitHub](https://github.com/OpenMPT/openmpt/), [Schism Tracker](https://schismtracker.org/) / [GitHub](https://github.com/schismtracker/schismtracker), [Furnace](https://tildearrow.org/furnace/) / [Discord](https://discord.gg/QhA26dXD23) / [GitHub](https://github.com/tildearrow/furnace), [16-Bits](https://16-bits.org/) / [GitHub](https://github.com/8bitbubsy?tab=repositories) o [MilkyTracker](https://milkytracker.org/) / [GitHub](https://github.com/milkytracker/MilkyTracker) - Rastreadores de música
 * [Audacity](https://www.audacityteam.org/) / [Discord](https://discord.com/invite/audacity) / [GitHub](https://github.com/audacity/audacity)
 * [ocenaudio](https://www.ocenaudio.com/)

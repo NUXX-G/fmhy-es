@@ -432,7 +432,8 @@
 * Temas con estilo: [Anime](https://winmoes.com/) / [Modern Style](https://www.vinstartheme.com/) / [Estilo MacOS](https://redd.it/pd5ha6) / [Old School Style](https://winclassic.boards.net/), [2](https://forum.spacehey.com/topic?id=94545)
 * [VirtualCustoms](https://virtualcustoms.net/), [⁠WinClassic](https://winclassic.net/) o [winthemers](https://discord.com/invite/8FFWAqdtc4) - Comunidades de personalización
 * [Desktops](https://deskto.ps/) - Vitrinas de personalización
-* [⁠ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) - App de personalización de estilo Win 10 para Win 11
+* [⁠ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) - App de personalización de estilo Win 10 para Windows 11
+* [⁠WacOS](https://gitlab.com/renzyx/WacOS) - Carcasa de macOS para Windows 11
 * [SecureUxTheme](https://github.com/namazso/SecureUxTheme) o [UltraUXThemePatcher](https://mhoefs.eu/software_uxtheme.php?ref=syssel&lang=en) - Parcheador de UX
 * [MechvibesDX](https://github.com/hainguyents13/mechvibes-dx) o [MechaKeys](https://mechakeys.robolab.io/) - Efectos de sonido del teclado
 * [ElectricSheep](https://electricsheep.org/) o [After Dark CSS](https://www.bryanbraun.com/after-dark-css/) - Salvapantallas

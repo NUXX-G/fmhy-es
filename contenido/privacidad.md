@@ -139,7 +139,7 @@
 
 ## ▷ Escáneres en línea
 
-* ⭐ **[VirusTotal](https://www.virustotal.com/)** - Escáner de archivos online / [Scan Results Guide](https://clarasguide.valeena.workers.dev/Guides/vtguide/) / [CLI](https://github.com/VirusTotal/vt-cli) / [Uploader](https://github.com/SamuelTulach/VirusTotalUploader) / [Lite Version](https://www.virustotal.com/old-browsers/)
+* ⭐ **[VirusTotal](https://www.virustotal.com/)** - Escáner de archivos online / [Scan Results Guide](https://clarasguide.valeena.workers.dev/Guides/vtguide/) / [CLI](https://github.com/VirusTotal/vt-cli) / [Uploader](https://github.com/SamuelTulach/VirusTotalUploader)
 * [Hybrid Analysis](https://hybrid-analysis.com/) - Escáner de archivos online
 * [Jotti](https://virusscan.jotti.org/en) - Escáner de archivos online
 * [Kaspersky OpenTIP](https://opentip.kaspersky.com/) - Escáner de archivos online
@@ -183,7 +183,7 @@
 
 ## ▷ Guías/índices de privacidad
 
-* ⭐ **[Privacy Guides](https://www.privacyguides.org/)**, [2](https://privacyguides.github.io/privacyguides.org/), [3](https://privacyguides-org-production.b-cdn.net/en/) - Guía educativa / [Discuss](https://discuss.privacyguides.net/) / [.onion](http://www.xoe4vn5uwdztif6goazfbmogh6wh5jc4up35bqdflu6bkdc5cas5vjqd.onion/) / [Matrix](https://matrix.to/#/#privacyguides:matrix.org) / [GitHub](https://github.com/privacyguides/privacyguides.org)
+* ⭐ **[Privacy Guides](https://www.privacyguides.org/)**, [2](https://privacyguides.github.io/privacyguides.org/), [3](https://privacyguides-org-production.b-cdn.net/en/) - Guía educativa / [Discuss](https://discuss.privacyguides.net/) / [.onion](http://www.xoe4vn5uwdztif6goazfbmogh6wh5jc4up35bqdflu6bkdc5cas5vjqd.onion/) / [Fluxer](https://fluxer.gg/nSyB3nG9) / [Matrix](https://matrix.to/#/#privacyguides:matrix.org) / [GitHub](https://github.com/privacyguides/privacyguides.org)
 * ⭐ **[The Hitchhiker’s Guide](https://anonymousplanet.net/)** - Guía de anonimato en línea / [GitHub](https://github.com/Anon-Planet/thgtoa)
 * ⭐ **[The OPSEC Bible](http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/)** (.onion), [2](https://www.privacydefence.org/opsec/bibleprivacy/opsec/index.html) - Guía de anonimato en línea
 * ⭐ **[The New Oil](https://thenewoil.org/)** - Guía educativa / [GitHub](https://github.com/tnonate/thenewoil)
@@ -262,7 +262,6 @@
 * [⁠Phoenix](https://codeberg.org/celenity/Phoenix) - Ajuste de privacidad de Firefox / [GitHub](https://github.com/celenityy/Phoenix) / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/general-tweak-critical.md)
 * [arkenfox](https://github.com/arkenfox/user.js) - Ajuste de privacidad de Firefox / [Vídeo](https://youtu.be/F7-bW2y6lcI) / [GUI](https://arkenfox.github.io/gui/) / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/general-tweak-critical.md)
 * [Encrypted SNI](https://www.cloudflare.com/ssl/encrypted-sni/) - Comprobación del navegador Cloudflare
-* [⁠Disable JavaScript](https://disable-javascript.org/) - Guía de desactivación de JavaScript / Puede romper sitios / Lista blanca requerida
 
 ***
 
@@ -353,16 +352,18 @@
 
 ## ▷ Huellas Dactilares/Seguimiento
 
-* ⭐ **[CreepJS](https://abrahamjuliot.github.io/creepjs)**, [webkay](https://webkay.robinlinus.com/), [browserrecon](https://www.computec.ch/projekte/browserrecon/?s=scan), [TZP](https://arkenfox.github.io/TZP/tzp.html), [Cover Your Tracks](https://coveryourtracks.eff.org/), [⁠DeviceInfo](https://www.deviceinfo.me/) o [⁠BrowserScan](https://www.browserscan.net/) - Seguimiento / Pruebas de huellas dactilares
+* ⭐ **[CreepJS](https://abrahamjuliot.github.io/creepjs)**, [TZP](https://arkenfox.github.io/TZP/tzp.html), [Cover Your Tracks](https://coveryourtracks.eff.org/), [⁠DeviceInfo](https://www.deviceinfo.me/) o - Pruebas de seguimiento/huellas dactilares
 * [Webbkoll](https://webbkoll.5july.net/) o [Blacklight](https://themarkup.org/blacklight) - Información de seguimiento del sitio
 * [Data Removal Guide](https://inteltechniques.com/workbook) - Eliminar datos en línea
 * [GameIndustry](https://gameindustry.eu/en/) - Bloquear rastreadores en el escritorio / Juegos Móviles
 * [URLCleaner](https://urlcleaner.net/) - Limpiar URL / Eliminar elementos de seguimiento de las URL / Puede romper sitios
 * [⁠I didn't set a cookie](https://kuber.studio/cookie/) - Demostración de huellas dactilares sin cookies
-* [BrowserLeaks](https://browserleaks.com/), [Do I leak?](https://www.top10vpn.com/tools/do-i-leak/) o [IPLeak.net](https://ipleak.net) - Pruebas de fugas de IP
+* [⁠BrowserScan](https://www.browserscan.net/) o [BrowserLeaks](https://browserleaks.com/) - Pruebas de privacidad del navegador
+* [Do I leak?](https://www.top10vpn.com/tools/do-i-leak/) o [IPLeak.net](https://ipleak.net) - Pruebas de fugas de IP
 * [Locale Switcher](https://chromewebstore.google.com/detail/locale-switcher/kngfjpghaokedippaapkfihdlmmlafcc), [2](https://addons.mozilla.org/en-US/firefox/addon/languageswitch) - Cambiar identificador de idioma / [GitHub](https://github.com/locale-switcher/locale-switcher)
 * [AnonymousRedirect](https://adguardteam.github.io/AnonymousRedirect/) - Anonimizar enlaces
 * [X.com Direct](https://greasyfork.org/en/scripts/404632) - Elimina el seguimiento de t.co de X.com
+* [⁠Disable JavaScript](https://disable-javascript.org/) - Guía de desactivación de JavaScript / Puede romper sitios / Lista blanca requerida
 
 ***
 
@@ -396,7 +397,7 @@
 * ⭐ **[AirVPN](https://airvpn.org/)** - De pago / [.onion](https://airvpn3epnw2fnsbx5x2ppzjs6vxtdarldas7wjyqvhscj7x43fxylqd.onion/) / [GitHub](https://github.com/AirVPN) / [GitLab](https://gitlab.com/AirVPN)
 * ⭐ **[Mullvad VPN](https://mullvad.net/)** - De pago / [No-Log](https://mullvad.net/en/blog/2023/4/20/mullvad-vpn-was-subject-to-a-search-warrant-customer-data-not-compromised/) / [No Port Forwarding](https://mullvad.net/en/blog/removing-the-support-for-forwarded-ports) / [.onion](https://ao54hon2e2vj6c7m3aqqu6uyece65by3vgoxxhlqlsvkmacw6a7m7kiad.onion) / [GitHub](https://github.com/mullvad)
 * ⭐ **[IVPN](https://www.ivpn.net/)** - De pago / [No-Log](https://www.ivpn.net/knowledgebase/privacy/how-do-we-react-when-requested-by-an-authority-for-information-relating-to-a-customer/) / [No Port Forwarding](https://www.ivpn.net/blog/gradual-removal-of-port-forwarding/) / [Subreddit](https://www.reddit.com/r/IVPN/) / [GitHub](https://github.com/ivpn)
-* [Firefox VPN](https://support.mozilla.org/en-US/kb/built-in-vpn) - Gratis / 50 GB mensuales
+* [Firefox VPN](https://support.mozilla.org/en-US/kb/built-in-vpn) - Gratis / 50 GB mensuales / [Android](https://github.com/Vauth/FoxyVPN)
 * [Nym](https://nym.com/) - De pago / [5-Hop Mixnet](https://nym.com/mixnet) / [Subreddit](https://www.reddit.com/r/nym/) / [GitHub](https://github.com/nymtech/nym)
 * [RiseupVPN](https://riseup.net/en/vpn) / [GitHub](https://github.com/riseupnet), [Calyx VPN](https://f-droid.org/packages/org.calyxinstitute.vpn/) (android) or [Bitmask](https://bitmask.net/) / [Android](https://0xacab.org/leap/bitmask_android) / [GitLab](https://0xacab.org/leap/bitmask-vpn) - Gratis / Ilimitado / Sin reenvío de puertos
 * [PrivadoVPN](https://privadovpn.com/freevpn) - Gratis / 10 GB mensuales / Cuentas ilimitadas a través de [Temp Mail](herramientas-internet.md#-correo-temporal)

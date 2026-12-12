@@ -24,12 +24,11 @@
 * ⭐ **[RockMods](https://www.rockmods.net/)** / [Telegram](https://t.me/RBMods) / [Discord](https://discord.gg/b8vbYBarm4)
 * ⭐ **[PlatinMods](https://platinmods.com/)** / Requiere registro
 * ⭐ **[PDALife](https://pdalife.com/)**, [2](https://pdalife.ru/) / [App](https://pdalife.com/pdalife-app-android-a40597.html) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)
+* ⭐ **[ApkVision](https://apkvision.org/)** / [Request](https://apkvision.org/request/) / [Telegram](https://t.me/apkvision) o [APKBomb](https://www.apkbomb.com/)
 * ⭐ **[AN1](https://an1.com/)** / [Telegram](https://t.me/android1com)
 * [Virgil APK Search](https://virgil.samidy.com/?engine=android#gsc.tab=0) / [2](https://virgil-search.pages.dev/?engine=android), [Android APK CSE](https://cse.google.com/cse?cx=e0d1769ccf74236e8) / [2](https://cse.google.com/cse?cx=73948689c2c206528) / [3](https://cse.google.com/cse?cx=a805854b6a196d6a6) o [Apps & Games Search](https://cse.google.com/cse?cx=066a762d5699f4d91) - Motores de búsqueda de APK
-* [APKVision](https://apkvision.org/) / [Request](https://apkvision.org/request/) / [Telegram](https://t.me/apkvision) o [APKBomb](https://www.apkbomb.com/)
 * [LiteAPKs](https://liteapks.com/) / [App](https://liteapks.com/app.html) / [Telegram](https://t.me/liteapks) / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/liteapk-modyolo-critical.md)
 * [Modyolo](https://modyolo.com/) / [Telegram](https://t.me/modyolo_official) / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/liteapk-modyolo-critical.md)
-* [⁠LeeAPK](https://leeapk.com/)
 * [Nsane Forums](https://nsaneforums.com/)
 * [Sbenny](https://sbenny.com/) / [Subreddit](https://www.reddit.com/r/SbennyOfficial/)
 * [APKSum](https://www.apksum.com/)
@@ -703,7 +702,7 @@
 * [Folksable](https://folksable.com/) - Rastreador de hábitos sociales
 * [HabitBuilder](https://github.com/ofalvai/HabitBuilder) - Control de hábitos
 * [⁠Zenith](https://github.com/1372Slash/Zenith) - Control de hábitos / Bloqueador de apps
-* [Beeswax](https://beeswax.getflourish.org/) - Bloqueador de apps / [GitHub](https://github.com/flourish-today/beeswax)
+* [Beeswax](https://beeswax.getflourish.org/) - Bloqueador de apps / [Código fuente](https://code.getflourish.org/) / [GitHub](https://github.com/flourish-today/beeswax)
 * [Grit](https://github.com/shub39/Grit) - Control de hábitos
 * [moreDays](https://gitlab.com/wuapps/moredays) - Control de hábitos
 * [TheFor](https://thefor.xyz/) - Control de hábitos
@@ -806,6 +805,7 @@
 * [Nura](https://nura.eco/) - Basado en los Alpes
 * [Ubuntu Touch](https://devices.ubuntu-touch.io/) - Basado en Ubuntu
 * [Mobian](https://mobian-project.org/) - Basado en Debian
+* [⁠Tessera](https://github.com/daryan044/tessera-linux) - Basado en Debian
 * [⁠Linux Deploy](https://github.com/meefik/linuxdeploy) - Instalar y ejecutar GNU/Linux en Android + TV Box
 
 ***
@@ -839,6 +839,7 @@
 * ⭐ **[Voice](https://voice.woitaschek.de/)** - Reproductor de audiolibros / [GitHub](https://github.com/PaulWoitaschek/Voice/)
 * ⭐ **[Smart Audiobook Player](https://play.google.com/store/apps/details?id=ak.alizandro.smartaudiobookplayer)** - Reproductor de audiolibros
 * ⭐ **[Mobilism](https://forum.mobilism.org/viewforum.php?f=398)**, [2](https://forum.mobilism.me/viewforum.php?f=398) o [Mobilism Material](https://github.com/LosLonelyDevs/Mobilism-Material) - Requiere registro / [Rangos de usuario](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mobilism-ranks.md)
+* [MJ PDF](https://github.com/mudlej/mj_pdf) - Lector de PDF
 * [ElevenReader](https://elevenreader.io/) o [ReadWise](https://readwise.io/read) (restablecer prueba) - Conversores de libros a audiolibros
 * [Sirin](https://play.google.com/store/apps/details?id=com.sirin.android) - Reproductor de audiolibros
 * [PlayBook](https://github.com/Goodwy/PlayBook) - Reproductor de audiolibros
@@ -853,7 +854,6 @@
 * [Anx Reader](https://anx.anxcye.com/) - Lector de ebooks / [GitHub](https://github.com/anxcye/anx-reader)
 * [eBoox](https://eboox.app/) - Lector de ebooks
 * [Sav PDF Viewer Pro](https://github.com/Sav22999/sav-pdf-viewer-pro) - Lector de PDF
-* [MJ PDF](https://github.com/mudlej/mj_pdf) - Lector de PDF
 * [Fable](https://fable.co/) - Unirse / Crear clubes de lectura
 * [Myne](https://github.com/Pool-Of-Tears/Myne) - Lea libros electrónicos del Proyecto Gutenberg
 * [⁠Serial Reader](https://www.serialreader.org/) - Libros clásicos en porciones pequeñas
@@ -912,12 +912,12 @@
 * ⭐ **[VLC for Android](https://www.videolan.org/vlc/download-android.html)**
 * ⭐ **[Foobar2000](https://www.foobar2000.org/android)**
 * ⭐ **[tempus](https://github.com/eddyizm/tempus)** o [Ultrasonic](https://gitlab.com/ultrasonic/ultrasonic) - Clientes subsónicos / [Audio Servers](musica-podcasts-radio.md#-servidores-de-audio)
+* [Rhythm](https://rhythmweb.vercel.app/) / [GitHub](https://github.com/cromaguy/Rhythm)
 * [AIMP](https://www.aimp.ru/?do=download&os=android)
 * [Gramophone](https://github.com/AkaneTan/Gramophone)
 * [⁠Eclipse](https://eclipsemusic.app/) / [Discord](https://discord.gg/sNG37F27eY)
 * [PixelPlayer](https://github.com/PixelPlayerHQ/PixelPlayerOSS)
 * [Oto Music](https://play.google.com/store/apps/details?id=com.piyush.music)
-* [Rhythm](https://rhythmweb.vercel.app/) / [GitHub](https://github.com/cromaguy/Rhythm)
 * [Auxio](https://github.com/OxygenCobalt/Auxio/)
 * [Retro Music Player](https://retromusic.app/) / [GitHub](https://github.com/RetroMusicPlayer/RetroMusicPlayer)
 * [Nyx Music Player](https://play.google.com/store/apps/details?id=com.awedea.nyx)
@@ -1038,7 +1038,6 @@
 * ⭐ **[Kodi](https://kodi.tv/)** - [r/Addons4Kodi](https://www.reddit.com/r/Addons4Kodi/) / [Tracker](https://kinkeadtech.com/best-kodi-streaming-addons/) / [Trending](https://kodiapps.com/addons-chart)
 * ⭐ **[BubblesUPNP](https://play.google.com/store/apps/details?id=com.bubblesoft.android.bubbleupnp)** o [Macast](https://xfangfang.github.io/Macast/) - Servidores multimedia
 * [⁠SkyStream](https://skystream.site/) - Películas / Series / Anime / [Discord](https://discord.gg/73XGA8Mxn9) / [GitHub](https://github.com/akashdh11/skystream)
-* [CineHD](https://cinehd.dev/) - Películas / Series / Anime / Drama / TV en directo
 * [VivaTV](android-ios.md#-apk-modificados) (buscar) - Películas/TV/Requiere TPlayer
 * [⁠FlixQuest](https://flix.quest/) - Películas / Series / TV en directo / [Telegram](https://t.me/flixquestapp)
 * [Movie HD](android-ios.md#-apk-modificados) (búsqueda) - Películas/TV/Requiere AMPlayer
@@ -1379,6 +1378,7 @@
 * [IPA Dark](https://t.me/ipa_dark) - Juegos
 * [Scholars Lounge](https://t.me/thescholarslounge) - Apps modificadas
 * [iOSAppsFree](https://t.me/iOSAppsFree) - Apps modificadas
+* [⁠Rifty IPA Library](https://t.me/riftysipalibrary) - Apps modificadas
 * [MelonsIPAs](https://t.me/melonipas) - Apps modificadas
 * [⁠Cie's IPAs](https://t.me/ciesIPAs) - Apps modificadas
 * [⁠Sa1y0miii](https://t.me/Sa1y0miii) - Apps modificadas

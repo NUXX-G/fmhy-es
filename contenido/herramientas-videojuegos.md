@@ -38,7 +38,7 @@
 * [Challonge](https://challonge.com/), [Easy Bracket](https://lvup.gg/en/easy) o [Lorenzi's Game Boards](https://gb.hlorenzi.com/) - Creadores de torneos / Gestores
 * [Keystrokes](https://www.deviantart.com/jaxoriginals/art/Keystrokes-v1-3-889349339) - Superposición de pulsaciones de teclas
 * [PSNProfiles](https://psnprofiles.com/) - Guía de trofeos / Visor de perfiles de PSN
-* [Wiki.gg](https://wiki.gg/wikis/) - Wikis de juegos / [Redirector](https://support.wiki.gg/wiki/Redirect_to_wiki.gg)
+* [Wiki.gg](https://wiki.gg/wikis/) / [Redirector](https://support.wiki.gg/wiki/Redirect_to_wiki.gg) o [⁠Check The Wiki](https://checkthe.wiki/) - Wikis de juegos
 * [⁠Interpreter](https://github.com/bquenin/interpreter) o [⁠Translumo](https://github.com/ramjke/Translumo) - Traductores en directo de juegos
 * [nyrna](https://nyrna.merritt.codes) - Suspender apps / Juegos
 * [ConceptArt](https://vk.com/conceptart) - Arte conceptual de videojuegos
@@ -446,7 +446,6 @@
 # ► Herramientas multijugador
 
 * ⭐ **[Nucleus Co-op](https://github.com/SplitScreen-Me/splitscreenme-nucleus)** - Multijugador local para PC con pantalla dividida / [Subreddit](https://www.reddit.com/r/nucleuscoop/) / [Discord](https://discord.com/invite/distro-nucleusco-op-142649962839277568)
-* [Fightcade](https://www.fightcade.com/) - Herramienta de emparejamiento de juegos multijugador retro / [Automation Guide](https://rentry.co/FMHYB64#fightcade) / [Discord](https://discord.gg/EyERRSg)
 * [⁠GameDate](https://www.gamedate.org/) / [Subreddit](https://www.reddit.com/r/GameDate/) o [Broop](https://broop.id/) - Programación de sesiones de juego / Buscadores de grupos
 * [⁠start.gg](https://www.start.gg/) - organizar / Seguimiento de torneos de deportes electrónicos
 * [⁠bo3.gg](https://bo3.gg/) - Seguimiento de partidos, puntuaciones y transmisiones de deportes electrónicos
@@ -508,6 +507,7 @@
 * ⭐ **[Pelican](https://pelican.dev/)** / [GitHub](https://github.com/pelican/panel), [Calagopus](https://calagopus.com/) / [Discord](https://discord.gg/uSM8tvTxBV) / [GitHub](https://github.com/calagopus/panel) o [Pterodactyl](https://pterodactyl.io/) / [Discord](https://discord.gg/pterodactyl) / [GitHub](https://github.com/pterodactyl/panel) - Paneles de gestión del servidor de juegos
 * ⭐ **[Playit.gg](https://playit.gg/)** - Proxy global / Requiere registro / [Discord](https://discord.gg/AXAbujx)
 * [Server.pro](https://server.pro/) - Alojamiento de servidor de juegos
+* [Fightcade](https://www.fightcade.com/) - Herramienta de emparejamiento de juegos multijugador retro / [Automation Guide](https://rentry.co/FMHYB64#fightcade) / [Discord](https://discord.gg/EyERRSg)
 * [Home Headquarters](https://homeheadquarters.net/) o [Destination Home](https://destinationhome.online/) - Proyectos de reactivación de PlayStation Home
 * [Impostor](https://impostor.github.io/Impostor/) - Entre nosotros servidor privado / [Discord](https://discord.com/invite/Mk3w6Tb)
 * [VRCList](https://vrclist.com/) - Encuentra mundos VRChat / Requiere registro
@@ -765,7 +765,7 @@
 * ⭐ **[PineconeMC](https://pineconemc.ru/)**, [2](https://elyprismlauncher.github.io/) / [Discord](https://discord.gg/5kcBCvnbTp) / [GitHub](https://github.com/ElyPrismLauncher/Launcher), **[Freesm Launcher](https://freesmlauncher.org/)** / [Theme Creator](https://new.freesmlauncher.org/themes) / [Telegram](https://t.me/freesmteam) / [Discord](https://discord.com/invite/6jjw4gjy4w) / [GitHub](https://github.com/FreesmTeam/FreesmLauncher) o [ShatteredPrism](https://github.com/LunaisLazier/ShatteredPrism) - Prism Launcher Forks con soporte para servidor Alt Auth / Windows, macOS, Linux
 * ⭐ **[Zalith Launcher](https://www.zalithlauncher.cn/)** / [Sin conexión](https://rentry.co/FMHYB64#zalith) / [Discord](https://discord.gg/yDDkTHp4cJ) / [GitHub](https://github.com/ZalithLauncher/ZalithLauncher2), [Mojolauncher](https://github.com/mojolauncher/mojolauncher) / [Discord](https://discord.com/invite/VHdwQFsaGX) o [FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher) / [Discord](https://discord.com/invite/ffhvuXTwyV) - Edición Java para dispositivos móviles / Android
 * [HMCL](https://hmcl.huangyuhui.net/) / [GitHub](https://github.com/HMCL-dev/HMCL), [SKlauncher](https://skmedix.pl/) / [Ad Bypass](https://greasyfork.org/en/scripts/563188), [X Minecraft Launcher](https://xmcl.app/) / [Discord](https://discord.com/invite/W5XVwYY7GQ), [Quantum Launcher](https://mrmayman.github.io/quantumlauncher/) / [Discord](https://discord.com/invite/bWqRaSXar5) / [GitHub](https://github.com/Mrmayman/quantum-launcher/), [Legacy Launcher](https://llaun.ch/en), [⁠OneForAllLauncher](https://github.com/liwwyy/OneForAllLauncher) o [PrismLauncher-Cracked](https://github.com/Diegiwg/PrismLauncher-Cracked) - Lanzadores multiplataforma
-* [LeviLauncher](https://docs.levimc.org/LeviLauncher/) / [Mods](https://discord.gg/v5R5P4vRZk), [2](https://discord.gg/VqQaC8vWz8) / [GitHub](https://github.com/LiteLDev/LeviLauncher) o [Bedrock Launcher](https://bedrocklauncher.github.io/) / [GitHub](https://github.com/BedrockLauncher/BedrockLauncher) - Lanzadores de lecho de roca / [Guías](https://mcdoc.site/) / Windows
+* [LeviLauncher](https://levimc.org/LeviLauncher/) / [Mods](https://discord.gg/v5R5P4vRZk), [2](https://discord.gg/VqQaC8vWz8) / [GitHub](https://github.com/LiteLDev/LeviLauncher) o [Bedrock Launcher](https://bedrocklauncher.github.io/) / [GitHub](https://github.com/BedrockLauncher/BedrockLauncher) - Lanzadores de lecho de roca / [Guías](https://mcdoc.site/) / Windows
 * [LeviLaunchroidUnlocked](https://github.com/0Sombra666/LeviLaunchroidUnlocked) - Lanzador de lecho de roca (1.21.80+) / Android / [Mods](https://discord.gg/v5R5P4vRZk), [2](https://discord.gg/VqQaC8vWz8)
 * [Betacraft Launcher](https://betacraft.uk/) / [2](https://betacraft.ee/) / [3](https://betacraft.ovh/) / [LegacyFix](https://github.com/betacraftuk/legacyfix) o [Minecraft Legacy](https://rentry.co/FMHYB64#mc-legacy) - Lanzadores de ediciones heredadas y de consola
 
@@ -912,7 +912,7 @@
 * ⭐ **[OP.GG](https://www.op.gg/)** - Estadísticas de jugadores de LoL / Historial de partidos / Clasificaciones
 * ⭐ **[DPM.LOL](https://dpm.lol/)** o **[U.GG](https://u.gg/)** - Construcciones de LoL / Listas de niveles / Estadísticas del campeón
 * ⭐ **[Gol.gg](https://gol.gg/esports/home/)** - Estadísticas de deportes electrónicos de LoL
-* ⭐ **[Rose](https://github.com/Alban1911/Rose)** - Administrador de aspectos de LoL / Desbloqueador / [Dependencies](https://github.com/LeagueToolkit/ltk-manager/releases) / [Discord](https://discord.com/invite/roseskins)
+* ⭐ **[Rose](https://github.com/Alban1911/Rose)** - Administrador de aspectos de LoL / Desbloqueador / [Discord](https://discord.com/invite/roseskins)
 * [LoL Wiki](https://wiki.leagueoflegends.com/) - Wiki oficial de LoL
 * [LoLalytics](https://lolalytics.com/) / [Discord](https://discord.com/invite/zKyaZ6w) - Construcciones de LoL / Estadísticas avanzadas de campeones
 * [DeepLoL](https://www.deeplol.gg/) - Rendimiento del jugador de LoL / Estadísticas del campeón
@@ -1258,6 +1258,7 @@
 * [RBXServers](https://rbxservers.xyz/) - Servidores VIP de Roblox
 * [RobloxDen](https://robloxden.com/) o [Rocodes](https://rocodes.gg/) - Seguimiento de códigos promocionales de Roblox
 * [Roblox Tools](https://thecsdev.com/tool/roblox-tools/) - Descargador de activos de Roblox
+* [⁠RoAvatar](https://roavatar.net/) - Editor de avatares de Roblox
 * [Dripzels](https://dripzels.com/) - Vista previa de la ropa de Avatar
 * [⁠Fleasion](https://github.com/fleasion/Fleasion) - Reemplazo de activos del juego Roblox en tiempo real / [Discord](https://discord.gg/fleasion)
 * [Roblox Web APIs](https://github.com/matthewdean/roblox-web-apis) - API de Roblox

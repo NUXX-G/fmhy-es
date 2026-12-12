@@ -90,7 +90,7 @@
 * [Translator++](https://dreamsavior.net/) o [Renpy Translator](https://github.com/anonymousException/renpy-translator) - GATO para juegos
 * [⁠Translumo](https://github.com/ramjke/Translumo) - Herramienta de traducción en tiempo real
 * [Poedit](https://poedit.com/) - Traducción de software / [GitHub](https://github.com/vslavik/poedit)
-* [Morsecode World](https://morsecode.world/) o [The Morse Lab](https://themorselab.com/) - Herramientas de traducción de código Morse
+* [Morsecode World](https://morsecode.world/), [⁠Morse Code Translator](http://translatorcodemorse.com/) o [The Morse Lab](https://themorselab.com/) - Traductores de código Morse
 * [Sign Translate](https://rylo.com/sign/translate/) - Traductor de vídeo de texto a lengua de signos
 * [Text to Sign](https://wecapable.com/tools/text-to-sign-language-converter/) - Traductor de lengua de signos
 * [⁠Braille Translator](https://wecapable.com/braille-translator/) - Traductor Braille
@@ -119,7 +119,7 @@
 * ⭐ **[CyberChef](https://gchq.github.io/CyberChef/)** / Web / [GitHub](https://github.com/gchq/CyberChef)
 * ⭐ **[Base64 Decode](https://www.base64decode.org/)** o [base64.run](https://base64.run/) - Base64 específico / Web
 * ⭐ **[Auto Decoder](https://greasyfork.org/en/scripts/485772-fmhy-base64-auto-decoder)** - Enlaces B64 de decodificación automática en Pastebins
-* [Ciphey](https://github.com/Ciphey/Ciphey) - Herramienta de descifrado automatizada / Windows, macOS, Linux
+* [Ciphey](https://github.com/bee-san/Ciphey) - Herramienta de descifrado automatizada / Windows, macOS, Linux
 * [Online Tools](https://emn178.github.io/online-tools/index.html)/Web
 * [criptoii](https://cryptii.com/) o [DenCode](https://dencode.com/)/Web
 * [quipqiup](https://www.quipqiup.com/) o [dCode](https://www.dcode.fr/en) - Solucionadores de criptogramas / Web
@@ -307,6 +307,7 @@
 * [NotesOnline](https://notesonline.org/) - Partidas guardadas en local
 * [PasteePad](https://pasteepad.com/) - Partidas guardadas en local / [GitHub](https://github.com/glauberramos/pastee)
 * [Shrib](https://shrib.com/) - Local / Partidas guardadas en la nube
+* [⁠Textria](https://textria.ru/en/app/) - Local / Partidas guardadas en la nube
 * [MemOnNotepad](https://www.memonotepad.com/) - Local / Partidas guardadas en la nube
 * [Write Box](https://write-box.appspot.com/) - Local / Partidas guardadas en la nube
 * [dDocs](https://docs.fileverse.io/) - Partidas guardadas en la nube / [GitHub](https://github.com/fileverse/fileverse-ddocs)
@@ -574,6 +575,7 @@
 * [DFonts](https://www.dfonts.org/)
 * [⁠FontYukle](https://www.fontyukle.net/)
 * [⁠Font.Download](https://font.download/)
+* [⁠Unblast](https://unblast.com/fonts/)
 * [Free Font Download](https://www.freefontdownload.org/)
 * [Font Spring](https://www.fontspring.com/free)
 * [⁠FontBolt](https://www.fontbolt.com/)

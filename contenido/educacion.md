@@ -68,7 +68,8 @@
 
 ***
 
-=* ⭐ **[Course Busters](https://www.cbusters.com/home)** - Acceso a Course Busters / Se requiere Telegram
+* ↪️ **[Sitios generales de torrents](torrents.md)**
+* ⭐ **[Course Busters](https://www.cbusters.com/home)** - Acceso a los cazadores de cursos / Telegrama requerido
 * [Docspedia](https://docspedia.world/) - Sitios de torrents / Utiliza [VPN](privacidad.md#-vpn)
 * [AfraTafreeh](https://afratafreeh.com/) - Cursos
 * [LinkedIn_Learning](https://t.me/linkedin_learning) - Cursos de LinkedIn
@@ -428,6 +429,7 @@
 * [MDCalc](https://www.mdcalc.com/), [MSD Manuals](https://www.msdmanuals.com/) o [Epocrates](https://www.epocrates.com/) - Sitios de referencia médica / Herramientas
 * [Geeky Medics](https://geekymedics.com/), [UC San Diego CG](https://sites.ucsd.edu/clinicalmedguide/) o [Easy Auscultation](https://www.easyauscultation.com/) - Guías clínicas
 * [LibreTexts Med](https://med.libretexts.org/Bookshelves) - Aprendizaje médico / Guías
+* [⁠NextGenU](https://nextgenu.org/) - Cursos de Ciencias de la Salud
 * [Get Body Smart](https://www.getbodysmart.com/), [Kenhub](https://www.kenhub.com/) o [University of Michigan Anatomy](https://sites.google.com/a/umich.edu/bluelink/curricula) - Guías de anatomía
 * [AnatomyLearning](https://anatomylearning.com/), [⁠Clara Atlas](https://claraseg.com/), [VOKA](https://catalog.voka.io/en/) o [BioDigital](https://human.biodigital.com/index.html) - Modelos anatómicos humanos 3D
 * [NIH Print](https://3d.nih.gov/) - Ciencia Biomédica Modelos de 3D

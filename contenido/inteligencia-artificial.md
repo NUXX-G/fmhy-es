@@ -169,10 +169,10 @@
 * ⭐ **[Google Flow](https://flow.google.com/)** - Veo 3.1 / Veo 3.1 Lite / flash omnidireccional / 50 créditos diarios / Registro de Google / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs)
 * [Vibes](https://vibes.ai/) - Ilimitado / Meta registro
 * [Arena](https://arena.ai/video) - 2 diarios / Registro / Modelos aleatorios / Marca de agua final / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
-* [Design Arena](https://www.designarena.ai/) - Varios modelos / Edición de vídeo / Modelos aleatorios / Restablecer límites / con correo temporal / [X](https://x.com/designarena) / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
+* [Intelligence](https://intelligence.ai/) - Varios modelos / Edición de vídeo / Modelos aleatorios / Restablecer límites / con correo temporal / [X](https://x.com/designarena) / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
 * [Wan AI](https://create.wan.video/explore/video/generate?model=wan2.7) - Pálido 2.7 / Imagen a vídeo / 10 créditos diarios (basado en crédito rápido, lento ilimitado) / [GitHub](https://github.com/Wan-Video/Wan2.1)
 * [⁠Klipy](https://klipy.com/create/gif-maker/) - veo 3 / Sólo GIF / 4s-5s / 4 diarios / Registro
-* [AIFreeVideo](https://aifreevideo.com/) - Ilimitado / Vídeo minimax-01 / 4 diarios / Registro
+* [AIFreeVideo](https://aifreevideo.com/) - Vídeo minimax-01 / 4 diarios / Registro
 * [ModelScope Video](https://modelscope.ai/civision/video-generation) - Pálido 2.2 14B / 3 diarios / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelscope.md)
 * [PixVerse](https://pixverse.ai/) - 3 diarios / [Discord](https://discord.com/invite/MXHErdJHMg)
 * [FramePack](https://github.com/colinurbs/FramePack-Studio) - App de escritorio / Modelos locales / Requiere GPU NVIDIA
@@ -191,7 +191,7 @@
 * ⭐ **[Gemini](https://gemini.google.com/)** - nanoplátano 3 / 20+ por día / Iniciar sesión en Google / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574) / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Discord](https://discord.com/invite/gemini)
 * [Meta AI](https://www.meta.ai/) - Imagen de musa / Generando + Editando / Ilimitado / Meta registro
 * [Bing Create](https://www.bing.com/images/create) - Ilimitado / MAI-Imagen-2.5-Flash / Edición / generando / Registro
-* [Design Arena](https://www.designarena.ai/) - Múltiples generadores / Edición / Registro / Modelos aleatorios / Restablecer límites / con correo temporal / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
+* [Intelligence](https://intelligence.ai/) - Múltiples generadores / Edición / Registro / Modelos aleatorios / Restablecer límites / con correo temporal / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
 * [Google AI Studio](https://aistudio.google.com/generate-image) - Nano Plátano 2 Lite / Editar+ Generar / Iniciar sesión en Google / [Discord](https://discord.com/invite/gemini)
 * [Dreamina ](https://dreamina.capcut.com/ai-tool/home?type=image) - Seedream 5.0 Flash / Seedream 5.0 Lite / 120 créditos por día
 * [Perchance](https://perchance.org/ai-photo-generator) / [2](https://perchance.org/ai-text-to-image-generator) - Basado en croma / Ilimitado / [Recursos](https://perchance.org/perlist) / [Lemmy](https://lemmy.world/u/perchance) / [Subreddit](https://www.reddit.com/r/perchance/) / [Discord](https://discord.gg/43qAQEVV9a)
@@ -234,6 +234,7 @@
 * [Radiata](https://ddpn08.github.io/Radiata/en/)
 * [SD WebUI Forge](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)
 * [ComfyUI-Zluda](https://github.com/patientx/ComfyUI-Zluda)
+* [⁠MooshieUI](https://mooshieui.com/)
 * [⁠Pinokio](https://pinokio.co/) - Basado en complementos / Autoalojado / Se requiere NVIDIA
 
 ***
