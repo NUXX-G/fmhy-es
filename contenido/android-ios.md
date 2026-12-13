@@ -457,7 +457,7 @@
 * [⁠SU_IMD](https://github.com/soul-99/SU_IMD) o [Geto](https://github.com/JackEblan/Geto) - Configuración de apps personalizadas + administradores de servicios / Requiere Shizuku
 * [ClassicPowerMenu](https://github.com/KieronQuinn/ClassicPowerMenu) - Reemplazo del menú de energía de Android / raíz
 * [LSPatch](https://github.com/JingMatrix/LSPatch) - Marco Xposed no raíz / [Modules](https://modules.lsposed.org/)
-* [FMHY Android](https://github.com/omeg4-dev/fmhy-android) - App FMHY para Android
+* [FMHY Android](https://omeg4-dev.github.io/fmhy-android/) - App FMHY para Android / [GitHub](https://github.com/omeg4-dev/fmhy-android)
 * [Catima](https://catima.app/) - Administradores de tarjetas de fidelización
 * [Shortcut Maker](https://play.google.com/store/apps/details?id=rk.android.app.shortcutmaker) o [Quikshort](https://play.google.com/store/apps/details?id=com.atolphadev.quikshort) - Crear accesos directos a apps
 * [Touch The Notch](https://play.google.com/store/apps/details?id=com.notch.touch) o [Action Notch](https://play.google.com/store/apps/details?id=com.androxus.touchthenotch) - Usar la muesca de la cámara como botón
@@ -702,7 +702,7 @@
 * [Folksable](https://folksable.com/) - Rastreador de hábitos sociales
 * [HabitBuilder](https://github.com/ofalvai/HabitBuilder) - Control de hábitos
 * [⁠Zenith](https://github.com/1372Slash/Zenith) - Control de hábitos / Bloqueador de apps
-* [Beeswax](https://beeswax.getflourish.org/) - Bloqueador de apps / [Código fuente](https://code.getflourish.org/) / [GitHub](https://github.com/flourish-today/beeswax)
+* [Beeswax](https://beeswax.getflourish.org/) - Bloqueador de apps / [Código fuente](https://code.getflourish.org/)
 * [Grit](https://github.com/shub39/Grit) - Control de hábitos
 * [moreDays](https://gitlab.com/wuapps/moredays) - Control de hábitos
 * [TheFor](https://thefor.xyz/) - Control de hábitos
@@ -888,7 +888,6 @@
 * ⭐ **[AudioRelay](android-ios.md#-apk-modificados)** (search) or [Audio Share](https://github.com/mkckr0/audio-share) - Transmitir audio entre dispositivos
 * ⭐ **[Pano Scrobbler](https://kawaiidango.github.io/pano-scrobbler/)** - Scrobbler de Android / [GitHub](https://github.com/kawaiiDango/pano-scrobbler)
 * ⭐ **[CApod](https://github.com/d4rken-org/capod)**, [OpenPods](https://github.com/adolfintel/OpenPods) o [MaterialPods](https://play.google.com/store/apps/details?id=com.pryshedko.materialpods) - Monitores AirPod / Rastreadores de batería
-* Herramientas de Spotify: [Friend Activity](https://spotivity.me/) / [Mute Ads](https://play.google.com/store/apps/details?id=live.teekamsuthar.mutify), [2](https://github.com/aghontpi/ad-silence) / [Estadísticas](https://stats.fm/) / [Improved Lyrics](https://github.com/WXRIW/Lyricify-App)
 * [⁠LibrePods](https://github.com/kavishdevar/librepods) - Agregue funciones de AirPod a Android / [Root Requirements](https://github.com/kavishdevar/librepods#root-requirement)
 * [FastLyrics](https://github.com/TecCheck/FastLyrics) o [Rush](https://github.com/shub39/Rush) - Apps de letras en directo
 * [ListenBrainz](https://github.com/metabrainz/listenbrainz-android) o [MusicSearch](https://github.com/lydavid/MusicSearch) - Seguimiento de música / Calificación
@@ -935,7 +934,8 @@
 * [NewPipe](https://newpipe.net/) - Streaming multiplataforma / [Backup Convert/Merge](https://kraxen72.github.io/npconv/) / [GitHub](https://github.com/TeamNewPipe/NewPipe/)
 * [Redomi](https://github.com/acszo/Redomi/) - Streaming multiplataforma
 * [Echo](https://echomusicdocs.vercel.app/) - Streaming multiplataforma / [Discord](https://discord.com/invite/J3WvbBUU8Z) / [GitHub](https://github.com/brahmkshatriya/echo)
-* [Spotify (official)](https://play.google.com/store/apps/details?id=com.spotify.music) - App Spotify / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/android-spotify-note.md)
+* [Encore](https://rentry.co/FMHYB64#encore) o [Spotify (official)](https://play.google.com/store/apps/details?id=com.spotify.music) - App Spotify
+* Herramientas de Spotify: [Friend Activity](https://spotivity.me/) / [Mute Ads](https://play.google.com/store/apps/details?id=live.teekamsuthar.mutify), [2](https://github.com/aghontpi/ad-silence) / [Estadísticas](https://stats.fm/) / [Improved Lyrics](https://github.com/WXRIW/Lyricify-App)
 * [⁠Revera](https://github.com/caruno-git/Revera) - Streaming multiplataforma / Basado en complementos
 * [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Streaming multiplataforma / [Discord](https://discord.gg/85jnfZGfV5) / [GitHub](https://github.com/TheVolecitor/BeatBoss)
 * [⁠Eclipse](https://eclipsemusic.app/) - Streaming multiplataforma / [Discord](https://discord.gg/sNG37F27eY)
@@ -960,11 +960,11 @@
 * ⭐ **[⁠Flow](https://flow-tube.org/)** - Reproductor de YouTube Music / Motor de recomendación / Algoritmo local / [GitHub](https://github.com/Flow-Tube/Flow)
 * [⁠Limusic](https://limusic.app/#android) - Reproductor de YouTube Music / [Discord](https://discord.gg/jWWydPV3FF) / [GitHub](https://github.com/SimoHypers/limusic-android)
 * [BitChord](https://bitchord.kushagrasingh.in) - Reproductor de YouTube Music / [Discord](https://discord.gg/pSafNTyKZx) / [GitHub](https://github.com/kushagrasinghx/BitChord)
+* [⁠ViWaves](https://github.com/heyjumanji/ViWave) - Reproductor de YouTube Music / [Discord](https://discord.gg/YJez4tpVk2)
 * [Musify](https://gokadzev.github.io/Musify/) - Reproductor de YouTube Music / [GitHub](https://github.com/gokadzev/Musify)
 * [BloomeeTunes](https://github.com/HemantKArya/BloomeeTunes) - Reproductor de YouTube Music
 * [LastWave](https://lastwave.clashprojects.in/) - Reproductor de YouTube Music / [Telegram](https://t.me/clashprojects) / [Discord](https://discord.gg/DmyM2p2fMe) / [GitHub](https://github.com/Clash-Projects/LastWave-native)
 * [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Reproductor de YouTube Music / [Discord](https://discord.gg/85jnfZGfV5) / [GitHub](https://github.com/TheVolecitor/BeatBoss)
-* [⁠ViWaves](https://github.com/heyjumanji/ViWave) - Reproductor de YouTube Music / [Discord](https://discord.gg/YJez4tpVk2)
 * [⁠Meld](https://github.com/FrancescoGrazioso/Meld) - Reproductor de YouTube Music / Integración de Spotify
 * [Namida](https://github.com/namidaco/namida) - Reproductor de YouTube Music / [Telegram](https://t.me/namida_official) / [Discord](https://discord.gg/WeY7DTVChT)
 * [Gyawun](https://github.com/jhelumcorp/gyawun) - Reproductor de YouTube Music
@@ -1509,7 +1509,7 @@
 * [Manatan](https://manatan.com/) / [GitHub](https://github.com/KolbyML/Manatan)
 * [⁠Tatakai](https://tatakai.app/) - Basado en extensión / [Discord](https://discord.com/invite/TWmbr7NYAW) / [GitHub](https://github.com/snozxyx/tatakai)
 * [AnymeX](https://anymex.vercel.app/) / [Extension Guide](https://wotaku.wiki/ext/mangayomi) / [GitHub](https://github.com/RyanYuuki/AnymeX)
-* [MyAnimeList Client](https://apps.apple.com/app/id1469330778) o [Kitsune](https://apps.apple.com/app/id6466716447) - Clientes de MyAnimeList
+* [MyAnimeList Client](https://apps.apple.com/app/id1469330778) - Clientes de MyAnimeList
 * [Otraku](https://github.com/lotusprey/otraku), [MyAnilist](https://apps.apple.com/us/app/myanilist/id741257899), [Ryuusei](https://ryuusei.moe/) o [AniHyou](https://axiel7.github.io/anihyou) / [GitHub](https://github.com/axiel7/AniHyou-android) - Apps AniList
 
 ***

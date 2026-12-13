@@ -263,6 +263,7 @@
 * ⭐ **[SomaFM](https://somafm.com/)** - Radio en línea / Usuario apoyado / [Discovery Guide](https://rentry.co/musicdiscovery/#somafm)
 * ⭐ **[AccuRadio](https://www.accuradio.com/)** - Directorio de radios online / [Añade funciones](https://greasyfork.org/scripts/591641)
 * ⭐ **[RadioParadise](https://radioparadise.com/)** - Radio en línea / Oyente compatible
+* ⭐ **[⁠Worldwide FM](https://www.worldwidefm.net/)** - Radio por Internet independiente
 * [⁠WFMU](https://wfmu.org/) - Radio por Internet independiente
 * [Radiolise](https://radiolise.com/) - Reproductor de radio en línea / Directorio
 * [Audiophile](https://audiophile.fm/) - Directorio de radios online
@@ -279,7 +280,6 @@
 * [ShoutCast](https://directory.shoutcast.com/), [Zeno.fm](https://zeno.fm/) o [Live365](https://live365.com/) - Estaciones de usuario
 * [Internet-Radio](https://internet-radio.com/) - Directorio de estaciones
 * [⁠The Lot Radio](https://www.thelotradio.com/) - Radio por Internet independiente
-* [⁠Worldwide FM](https://www.worldwidefm.net/) - Radio por Internet independiente
 * [deepcut.fm](https://deepcut.live/) - Cortes profundos
 * [⁠ROVR](https://www.rovr.live/) - Radio curada por la comunidad
 * [Tilderadio](https://tilderadio.org/) - Radio comunitaria

@@ -425,7 +425,7 @@
 * ⭐ **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** / [Commands](https://github.com/TheFrenchGhosty/TheFrenchGhostys-Ultimate-YouTube-DL-Scripts-Collection) / [Discord](https://discord.gg/H5MNcFW63r) o [YTDL-PATCHED](https://github.com/ytdl-patched/ytdl-patched) - CLI de YT-DL / TUI
 * ⭐ **[YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader)** - App de descarga de YouTube
 * [Stacher](https://stacher.io/), [Cube YouTube Downloader](https://github.com/database64128/youtube-dl-wpf) o [Open Video Downloader](https://github.com/jely2002/youtube-dl-gui) - GUI de YT-DL
-* [⁠YT1s](https://yt1s.com.co/) o [CNVMP3](https://cnvmp3.com/) / [Subreddit](https://www.reddit.com/r/cnvmp3) - Descargadores YT-DL en línea
+* [⁠YT1s](https://yt1s.com.co/) - Descargador YT-DL en línea
 * [⁠Wayback YouTube](https://www.waybackyt.download/) - Descargar vídeos de YouTube eliminados a través de Wayback Machine
 * [Pinchflat](https://github.com/kieraneglin/pinchflat), [MeTube](https://github.com/alexta69/metube), [Downtify](https://github.com/henriquesebastiao/downtify) o [YoutubeDL-Material](https://github.com/Tzahi12345/YoutubeDL-Material) - YT-DLP autohospedado
 * [Tube All Images](https://imageyoutube.com/) - Descargar imágenes de YouTube

@@ -615,6 +615,7 @@
 
 ## ▷ Drones
 
+* 🌐 **[Awesome Flying FPV](https://github.com/Matthias84/awesome-flying-fpv)** - Helicóptero remoto / Recursos de avión
 * [⁠UAVs FYI](https://www.uavs.fyi/) - Información, recursos, hardware y análisis de la cadena de suministro de drones / [X](https://x.com/osoraku_1997)
 * [⁠OscarLiang.com](https://oscarliang.com/) - Tutoriales de drones FPV / Reseñas / [X](https://x.com/OscarLiang1)
 * [RCPlanes Online](https://rcplanes.online/) - Aerodinámica del avión RC / Guías
@@ -951,7 +952,7 @@
 
 * 🌐 **[Awesome Music Theory](https://rawl.rocks/)** - Recursos de teoría musical / [GitHub](https://github.com/vpavlenko/study-music)
 * ↪️ **[Partitura / Notación](musica-podcasts-radio.md#-partitura--notación)**
-* ⭐ **[Muted](https://muted.io/)**, **[Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)** / [2](https://openmusictheory.github.io/), [Chromatone](https://chromatone.center/), [Teoria](https://www.teoria.com/index.php), [SimplifyingTheory](https://www.simplifyingtheory.com/), [⁠Teoria](https://www.teoria.com/), [LightNote](https://www.lightnote.co/) o [Music Theory](https://www.musictheory.net/) - Aprendizaje de teoría musical
+* ⭐ **[Muted](https://muted.io/)**, **[Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)** / [2](https://openmusictheory.github.io/), [Chromatone](https://chromatone.center/), [SimplifyingTheory](https://www.simplifyingtheory.com/), [⁠Teoria](https://www.teoria.com/), [LightNote](https://www.lightnote.co/) o [Music Theory](https://www.musictheory.net/) - Aprendizaje de teoría musical
 * [LibreTexts Music](https://human.libretexts.org/Bookshelves/Music) - Aprendizaje musical
 * [⁠Z-Tonnetz](https://ztonnetz.com/) - Herramienta de visualización de música
 * [AudioZ](https://audioz.download/tutorials/) - Cursos de audio / [Foro](https://audiosex.pro/)
@@ -1920,7 +1921,7 @@
 * [Inciteful](https://incitefulmed.com/academic/) - Encuentre literatura conectada a través de citas
 * [Publish or Perish](https://harzing.com/resources/publish-or-perish) - Analizador de citas
 * [⁠Citation Tree](https://citationtree.org/) - Árboles de citas en papel
-* [MyBib](https://www.mybib.com/), [CiteMaker](https://www.citemaker.com/), [Formatically](https://formatically.com/), [ZoteroBib](https://zbib.org/), [CitationMachine](https://citationmachine.net/), [⁠BibGuru](https://www.bibguru.com/), [Scribbr](https://www.scribbr.com/citation/generator/), [CiteFast](https://www.citefast.com) o [Cite This For Me](https://www.citethisforme.com/) - Generadores de citas / [Chrome](https://chromewebstore.google.com/detail/cite-this-for-me-web-cite/nnnmhgkokpalnmbeighfomegjfkklkle)
+* [CiteMaker](https://www.citemaker.com/), [Formatically](https://formatically.com/), [ZoteroBib](https://zbib.org/), [CitationMachine](https://citationmachine.net/), [⁠BibGuru](https://www.bibguru.com/), [Scribbr](https://www.scribbr.com/citation/generator/), [CiteFast](https://www.citefast.com) o [Cite This For Me](https://www.citethisforme.com/) - Generadores de citas / [Chrome](https://chromewebstore.google.com/detail/cite-this-for-me-web-cite/nnnmhgkokpalnmbeighfomegjfkklkle)
 * [PlagiarismDetector](https://plagiarismdetector.net/) o [Duplichecker](https://www.duplichecker.com/) - Comprobadores de plagio
 
 ***

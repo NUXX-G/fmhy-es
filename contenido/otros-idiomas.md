@@ -1369,7 +1369,7 @@
 * ⭐ **[CyberLeninka](https://cyberleninka.ru/)** - Artículos / Educativo / Científico / Legales
 * ⭐ **[Lib.ru](http://lib.ru/)** - Libros
 * ⭐ **[Flibusta](https://flibusta.is/)** - Libros / [.onion](http://flibustaongezhld6dibs2dps6vm4nvqg2kp7vgowbu76tzopgnhazqd.onion/) / [.i2p](http://flibusta.i2p/), [2](http://zmw2cyw2vj7f6obx3msmdvdepdhnw2ctc4okza2zjxlukkdfckhq.b32.i2p/)
-* [Knowledge Base](https://dontaz.com/knowledge-base), [2](https://dontaz.github.io/), [3](https://dontaz.pages.dev/), [4](https://dontaz.vercel.app/) - Recomendaciones educativas
+* [Knowledge Base](https://dontaz.com/knowledge-base), [2](https://dontaz.github.io/knowledge-base), [3](https://dontaz.pages.dev/knowledge-base) - Recomendaciones educativas
 * [VK Book DL Pages](https://redd.it/kne0ba)
 * [Twirpx](https://www.twirpx.com/) - Libros / Educativo
 * [alleng](https://www.alleng.org/) - Libros de texto

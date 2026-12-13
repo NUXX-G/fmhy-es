@@ -447,6 +447,7 @@
 
 * ⭐ **[Nucleus Co-op](https://github.com/SplitScreen-Me/splitscreenme-nucleus)** - Multijugador local para PC con pantalla dividida / [Subreddit](https://www.reddit.com/r/nucleuscoop/) / [Discord](https://discord.com/invite/distro-nucleusco-op-142649962839277568)
 * [⁠GameDate](https://www.gamedate.org/) / [Subreddit](https://www.reddit.com/r/GameDate/) o [Broop](https://broop.id/) - Programación de sesiones de juego / Buscadores de grupos
+* [⁠Soda Arcade](https://soda-arcade.com/) - Transmisión de juegos multijugador / Emparejamiento / Torneos / Requiere registro
 * [⁠start.gg](https://www.start.gg/) - organizar / Seguimiento de torneos de deportes electrónicos
 * [⁠bo3.gg](https://bo3.gg/) - Seguimiento de partidos, puntuaciones y transmisiones de deportes electrónicos
 * [Liquipedia](https://liquipedia.net/) - Juegos competitivos / Wiki de deportes electrónicos / [Discord](https://discord.com/invite/liquipedia)

@@ -47,7 +47,6 @@
 * [⁠Surge](https://github.com/surge-downloader/surge) - Administrador de descargas TUI / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/surge/) / Windows, macOS, Linux
 * [Cyberdrop-DL](https://pypi.org/project/cyberdrop-dl-patched) - Administrador de descargas TUI / [GitHub](https://github.com/Cyberdrop-DL/cyberdrop-dl) / Windows, macOS, Linux
 * [DownThemAll](https://github.com/downthemall/downthemall) - Descargar extensión de gestión / [Firefox](https://addons.mozilla.org/addon/downthemall/) / [Chrome](https://chrome.google.com/webstore/detail/downthemall/nljkibfhlpcnanjgbnlnbjecgicbjkge)
-* [HTTP Downloader](https://erickutcher.github.io/) - Administrador de descargas para HTTP / ftp / SFTP / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/http-downloader/) / [Chrome](https://github.com/erickutcher/httpdownloader/releases/download/CE_v1.0.2.8/HTTP_Downloader_Chrome_Extension.crx) / Windows / [GitHub](https://github.com/erickutcher/httpdownloader)
 
 ***
 
@@ -353,6 +352,7 @@
 * [Litterbox](https://litterbox.catbox.moe/) - 1GB / 3 días
 * [Catbox](https://catbox.moe/) - 200MB / Para siempre (con cuenta) / 2 años (archivos inactivos sin cuenta) / [Proxy](https://fatbox.moe/)
 * [Transfer.it](https://transfer.it/) - Ilimitado / 90 días / Propiedad de MEGA.nz
+* [⁠filedrop](https://r7zxn.cc/filedrop/) - 10GB / 30 días / [Código fuente](https://codeberg.org/r7zxn/filedrop)
 * [MediaFire](https://www.mediafire.com/) - 4GB / Para siempre
 * [⁠CryptFiles](https://cryptfiles.cloud/) - 10GB / Hasta 30 GB (activo) / 1 año (inactivo)
 * [⁠pone](https://pone.rs/) - 1GB / Para siempre
@@ -369,7 +369,6 @@
 * [⁠Origrid](https://origrid.io/) - 100GB / 25GB / 7 días después de la última descarga (30 con cuenta, nunca con Plus)
 * [Imagenetz](https://www.imagenetz.de/?setLang=en) - 15GB / 30 días después de la última descarga
 * [⁠DropMeFiles (ua)](https://dropmefiles.com.ua/) - 100GB / 14 días
-* [⁠filedrop](https://r7zxn.cc/filedrop/) - 10GB / 30 días / [Código fuente](https://codeberg.org/r7zxn/filedrop)
 * [hostb](https://hostb.org/) - Ilimitado / 30 días después de la última descarga / [Código fuente](https://r-w-x.org/r/hostb.git)
 * [MixDrop](https://mixdrop.ag/) - Ilimitado / 60 días / Requiere registro
 * [1fichier.com](https://1fichier.com/) - 300GB / 15 días (30 días con cuenta)

@@ -583,7 +583,7 @@
 * [FaceMaker](http://facemaker.uvrg.org/) - Cara 3D / Generador de avatares
 * [Recursivity](https://gregtatum.com/poems/recursive/5/) - Creador de árboles 3D
 * [ModelViewer](https://modelviewer.dev/), [3DViewer](https://3dviewer.net/) o [F3D](https://f3d.app/) - Visores de modelos 3D
-* [⁠BumpMesh](https://bumpmesh.com/) - Editor de texturas de modelos 3D
+* [⁠BumpMesh](https://bumpmesh.com/) - Editor de texturas de modelos 3D / [GitHub](https://github.com/CNCKitchen/stlTexturizer)
 * [Armorpaint](https://armorpaint.org/) - Pintura 3D / [GitHub](https://github.com/armory3d/armorpaint)
 * [SculptGL](https://stephaneginier.com/sculptgl/) - Escultura 3D
 * [MagicaVoxel](https://ephtracy.github.io/) o [Goxel](https://goxel.xyz/) - Editor de arte vóxel / Renderizador de seguimiento de ruta interactivo

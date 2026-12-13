@@ -40,7 +40,6 @@
 * [FileMood](https://filemood.com/)
 * [BTDigg](https://btdig.com/) - Basado en DHT
 * [DaMagNet](https://damag.net/) - Basado en DHT
-* [TorrentProject](https://torrentproject.cc/) - Basado en DHT
 * [Trove Search](https://trovesearch.org/) - Basado en DHT
 * [TorrentQuest](https://torrentquest.com/)
 * [ExtraTorrent](https://extratorrent.st/)
