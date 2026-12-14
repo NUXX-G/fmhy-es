@@ -90,7 +90,7 @@
 * [Translator++](https://dreamsavior.net/) o [Renpy Translator](https://github.com/anonymousException/renpy-translator) - GATO para juegos
 * [⁠Translumo](https://github.com/ramjke/Translumo) - Herramienta de traducción en tiempo real
 * [Poedit](https://poedit.com/) - Traducción de software / [GitHub](https://github.com/vslavik/poedit)
-* [Morsecode World](https://morsecode.world/), [⁠Morse Code Translator](http://translatorcodemorse.com/) o [The Morse Lab](https://themorselab.com/) - Traductores de código Morse
+* [Morsecode World](https://morsecode.world/), [⁠Morse Code Translator](https://translatorcodemorse.com/) o [The Morse Lab](https://themorselab.com/) - Traductores de código Morse
 * [Sign Translate](https://rylo.com/sign/translate/) - Traductor de vídeo de texto a lengua de signos
 * [Text to Sign](https://wecapable.com/tools/text-to-sign-language-converter/) - Traductor de lengua de signos
 * [⁠Braille Translator](https://wecapable.com/braille-translator/) - Traductor Braille

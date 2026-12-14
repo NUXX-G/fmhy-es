@@ -167,7 +167,7 @@
 
 * 🌐 **[VBench](https://huggingface.co/spaces/Vchitect/VBench_Leaderboard)** - Tabla de clasificación del modelo de generación de vídeo
 * ⭐ **[Google Flow](https://flow.google.com/)** - Veo 3.1 / Veo 3.1 Lite / flash omnidireccional / 50 créditos diarios / Registro de Google / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs)
-* [Vibes](https://vibes.ai/) - Ilimitado / Meta registro
+* ⭐ **[Vibes](https://vibes.ai/)** - Ilimitado / Meta registro
 * [Arena](https://arena.ai/video) - 2 diarios / Registro / Modelos aleatorios / Marca de agua final / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
 * [Intelligence](https://intelligence.ai/) - Varios modelos / Edición de vídeo / Modelos aleatorios / Restablecer límites / con correo temporal / [X](https://x.com/designarena) / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
 * [Wan AI](https://create.wan.video/explore/video/generate?model=wan2.7) - Pálido 2.7 / Imagen a vídeo / 10 créditos diarios (basado en crédito rápido, lento ilimitado) / [GitHub](https://github.com/Wan-Video/Wan2.1)
