@@ -576,6 +576,7 @@
 * [Kimi](https://www.kimi.ai/agent), [2](https://www.kimi.com/agent) - Kimi K3.1 Pro / kimi k3 / Vista previa de Kimi K2.8 / Se requiere inicio de sesión de Google o número de teléfono / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)
 * [Google AI Studio](https://aistudio.google.com/app/apps) - Géminis 4 Hidrógeno / Géminis 3.5 Flash-Lite / Registro de Google / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
 * [Qwen](https://chat.qwen.ai/) - Vista previa de Qwen4-Max / Qwen3.8-Max / Qwen3.7-Plus / Sin registro / Ilimitado / [Subreddit](https://www.reddit.com/r/Qwen_AI/) / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)
+* [⁠freecode](https://freecode.sh/) - Búsqueda profunda 4.1 / Géminis 4 Neón / Registro
 * [MiniMax AI](https://agent.minimax.io/) - MiniMax M3.1-Flash (Máx.) / MiniMax M3 (Pensando) / Registro / [GitHub](https://github.com/MiniMax-AI/)
 * [⁠Cloud CLI](https://github.com/siteboon/claudecodeui) - Administrador web del agente de codificación AI
 * [Perchance](https://perchance.org/minimal#edit) / [Subreddit](https://www.reddit.com/r/perchance/) / [Discord](https://discord.gg/43qAQEVV9a), [Websim](https://websim.com/) / [Subreddit](https://www.reddit.com/r/websim) / [X](https://x.com/websim_ai), [⁠AnyCoder](https://huggingface.co/spaces/akhaliq/anycoder), or [Llama Coder](https://llamacoder.together.ai/) / [GitHub](https://github.com/Nutlope/llamacoder) - Creadores de apps
@@ -1019,7 +1020,7 @@
 
 * 🌐 **[FreeHosts](https://freehosts.eu/)** o **[Awesome-Web-Hosting](https://nuhmanpk.github.io/Awesome-Web-Hosting/)** / [GitHub](https://github.com/nuhmanpk/Awesome-Web-Hosting) - Índices de proveedores de hosting gratuitos
 * 🌐 **[Awesome Cloudflare](https://github.com/irazasyed/awesome-cloudflare)** - Índice de recursos de Cloudflare
-* 🌐 **[VPS Comparison Chart](https://vpsfilter.com/)**, [VPS Rentals](https://vps.rentals/), [⁠servers.fyi](https://www.servers.fyi/), [⁠VPS Price Tracker](https://vpspricetracker.com/) o [Bitcoin VPS](https://bitcoin-vps.com/) - Comparaciones de VPS
+* 🌐 **[VPS Comparison Chart](https://vpsfilter.com/)**, [⁠servers.fyi](https://www.servers.fyi/), [⁠VPS Price Tracker](https://vpspricetracker.com/) o [Bitcoin VPS](https://bitcoin-vps.com/) - Comparaciones de VPS
 * ↪️ **[Bloqueo de anuncios DNS](privacidad.md#-bloqueo-de-anuncios-dns)** - Proveedores de DNS y bloqueo de publicidad
 * ↪️ **[Wiki alternativo autohospedado](almacen.md#wiki-alternativo-autohospedado)**
 * ⭐ **[TLDES](https://tldes.com/)**, [TLDHub](https://tldhub.com/), [TLD-List](https://tld-list.com/) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/tld-list-note.md) o [SitePrice](https://www.siteprice.org/) - Comparaciones de precios de dominio
@@ -1197,6 +1198,7 @@
 
 * ↪️ **[Proveedores de DNS](privacidad.md#-proveedores-de-dns)** - Proveedores centrados en el público y la privacidad
 * ⭐ **[mess with dns](https://messwithdns.net/)** - Experimente con DNS / [GitHub](https://github.com/jvns/mess-with-dns)
+* [⁠doggo](https://github.com/mr-karan/doggo) - Cliente DNS de línea de comandos
 * [DNS over HTTPS](https://github.com/curl/curl/wiki/DNS-over-HTTPS) - Proveedores y recursos de DNS cifrados / [Public Servers](https://github.com/curl/curl/wiki/DNS-over-HTTPS#publicly-available-servers) / [iOS + macOS Configs](https://github.com/paulmillr/encrypted-dns)
 * [DNSPerf](https://www.dnsperf.com/dns-providers-list/) - Clasificaciones de proveedores de DNS / [Speed Benchmark](https://www.dnsperf.com/dns-speed-benchmark/)
 * [DNS Speed Test](https://dnsspeedtest.online/) / [GitHub](https://github.com/BrainicHQ/DoHSpeedTest) - Pruebas de velocidad de DNS

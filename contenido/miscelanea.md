@@ -138,7 +138,7 @@
 
 * ⭐ **[IsThereAnyDeal](https://isthereanydeal.com/giveaways/)** - Juegos / [Extensión](https://augmentedsteam.com/) / [Discord](https://discord.com/invite/C3K4bBh)
 * [FreeToGame](https://www.freetogame.com/games) o [Acid Play](https://acid-play.com/) - Juegos F2P / [Trackers](miscelanea.md#-cosas-gratis)
-* [Free Games Claimer](https://github.com/vogler/free-games-claimer) o [epicgames-freegames-node](https://github.com/claabs/epicgames-freegames-node) - Reclamación automática de juegos gratuitos de Epic, Amazon y GOG
+* [free-games-claimer](https://github.com/vogler/free-games-claimer), [Free Game Claimer](https://github.com/spin311/epic-free-games-claim) o [epicgames-freegames-node](https://github.com/claabs/epicgames-freegames-node) - Juegos gratuitos de reclamación automática
 * [Free250](https://steam250.com/price/free), [r/FreeGamesOnSteam](https://reddit.com/r/FreeGamesOnSteam) o [SteamDB](https://steamdb.info/upcoming/free/) - Juegos de vapor
 * [SteamGifts](https://www.steamgifts.com/), [SteamDrops](https://steamdrops.net/) o [Key Hub](https://key-hub.eu/) - Sorteos de claves de Steam / [Discord](https://discord.gg/RbWahNY)
 * [IndieGala](https://freebies.indiegala.com/) - Juegos
@@ -1724,6 +1724,7 @@
 * [Just Type Stuff](https://justtypestuff.com/) - Escribe las cosas para que existan
 * [⁠HammyHome](https://hammyhome.com/) - Hámsters virtuales interactivos para mascotas
 * [Nicky Case](https://ncase.me/) - Simulaciones sociales interactivas / Puzles
+* [⁠OnlyHumans](https://a90.com/onlyhumans) - Juego Captcha Interactivo
 * [Cafe and Diner](https://www.cafeanddiner.com/) - Juego de misterio del navegador
 * [Pokémon Fossil Museum](https://my.matterport.com/show/?m=P9WCbyCBGBM) - Explora el Museo de Fósiles Pokémon
 * [New Campaign Trail](https://www.newcampaigntrail.com/) - Juego de campaña presidencial
@@ -1893,7 +1894,7 @@
 * [Project ⁠Alveus Sanctuary](https://www.alveussanctuary.org/) - Transmisiones educativas en directo sobre vida silvestre las 24 horas, los 7 días de la semana / Proyecto de conservación
 * [Monterey Bay Aquarium](https://www.montereybayaquarium.org/cams-videos/live-cams) o [AquariumOfPacific](https://www.aquariumofpacific.org/exhibits/webcams) - Cámaras web para acuarios
 * [⁠CCTV-World](https://www.cctv-world.kr/) - Cámaras en directo de Corea del Sur
-* [meow.camera](https://meow.camera/) - Cámaras de gatos chinos / [Android](https://play.google.com/store/apps/details?id=com.hello.purr) / [iOS](https://apps.apple.com/app/id6475722361) / [Discord](https://discord.com/invite/QmHWpZF9cP)
+* [meow.camera](https://meow.camera/) / [Discord](https://discord.com/invite/QmHWpZF9cP) o [⁠Cat Hotel](https://www.cathotel.lu/webcams_en/) - Cámaras en directo de gatos
 * [The Fish Doorbell](https://visdeurbel.nl/en/) - Ayuda a los peces a migrar
 * [r/cámaras web controlables](https://reddit.com/r/controllablewebcams) / [Discord](https://discord.gg/wdjtevG)
 * [snoweye](https://www.snoweye.com/) - Estaciones de esquí

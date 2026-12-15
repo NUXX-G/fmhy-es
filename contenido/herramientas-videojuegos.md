@@ -96,7 +96,7 @@
 * [DLSS Swapper](https://github.com/beeradmoore/dlss-swapper) - Descargar, administrar e intercambiar DLSS / Windows
 * [⁠RTX Features Update](https://forums.guru3d.com/threads/rtx-features-total-update-package-v4-and-dlss-4-5-discussion.459016/) - Último DLSS sin la app NVIDIA
 * [⁠dxvk-gplasync](https://gitlab.com/Ph42oN/dxvk-gplasync/) - Horquilla DXVK con asíncrono / Direct3D basado en Vulkan / Reducción de tartamudez / Windows, Linux
-* [ReShade](https://reshade.me/) - Inyector genérico de posprocesamiento / [Easy Installer](https://github.com/OopyDoopy/ReShade-Centralized) / [Shaders](https://github.com/BlueSkyDefender/Depth3D) / [HDR](https://github.com/clshortfuse/renodx) / [DX11 Improvement](https://github.com/Filoppi/Luma-Framework) / [Discord](https://discord.com/invite/PrwndfH) / [GitHub](https://github.com/crosire/reshade) / Windows, Linux
+* [ReShade](https://reshade.me/) - Inyector genérico de posprocesamiento / [Easy Installer](https://github.com/OopyDoopy/ReShade-Centralized) / [Shaders](https://github.com/BlueSkyDefender/Depth3D) / [HDR](https://github.com/clshortfuse/renodx) / [HDR Installer](https://github.com/RankFTW/RHI) / [DX11 Improvement](https://github.com/Filoppi/Luma-Framework) / [Discord](https://discord.com/invite/PrwndfH) / [GitHub](https://github.com/crosire/reshade) / Windows, Linux
 * [Scanlines for Windows](https://sineptic-software.itch.io/scanlines-for-windows) - Agregar líneas de exploración a los juegos / Windows / [Discord](https://discord.gg/MqxMj8MT55)
 * [DLSSG to FSR3](https://github.com/Nukem9/dlssg-to-fsr3) - Generación de cuadros AMD FSR3 para NVIDIA / Windows
 
@@ -312,6 +312,7 @@
 * ⭐ **[MiniReview](https://minireview.io/)** - Reseñas seleccionadas de juegos móviles / Filtros de género y características / [Discord](https://discord.gg/TJq6EXfm7f)
 * [Steam 250](https://steam250.com/) - Juegos de Steam mejor valorados / Clasificaciones de género / [Hidden Gems](https://steam250.com/hidden_gems)
 * [itchdb](https://itchdb.info/hot?window=7d) - Juegos de itch.io más populares / Gráficos de calificaciones
+* [⁠Video Game Graph](https://videogamegraph.com/) - Calificaciones de capítulos del juego / Gráficos interactivos / Clasificaciones de la comunidad 
 * [TasteDive](https://tastedive.com/games) o [r/ifyoulikeblank](https://www.reddit.com/r/ifyoulikeblank/) - Juego similar / Recomendaciones de la comunidad
 * [Nodal](https://nodal.gg/) - Recomendaciones de juegos / Descubrimiento de juegos similares
 * [MoreGamesLike](https://www.moregameslike.com/) o [Games Like Finder](https://gameslikefinder.com/) - Encuentra juegos similares a tus favoritos
@@ -447,7 +448,8 @@
 
 * ⭐ **[Nucleus Co-op](https://github.com/SplitScreen-Me/splitscreenme-nucleus)** - Multijugador local para PC con pantalla dividida / [Subreddit](https://www.reddit.com/r/nucleuscoop/) / [Discord](https://discord.com/invite/distro-nucleusco-op-142649962839277568)
 * [⁠GameDate](https://www.gamedate.org/) / [Subreddit](https://www.reddit.com/r/GameDate/) o [Broop](https://broop.id/) - Programación de sesiones de juego / Buscadores de grupos
-* [⁠Soda Arcade](https://soda-arcade.com/) - Transmisión de juegos multijugador / Emparejamiento / Torneos / Requiere registro
+* [⁠Soda Arcade](https://soda-arcade.com/) - Transmisión de juegos multijugador / Emparejamiento / Torneos / Requiere registro / [Discord](https://discord.com/invite/DsR9NubWYk)
+* [⁠Nearcade](http://nearcade.cutefame.net/) - Juego remoto autohospedado / [Discord](https://discord.gg/Yz3NeEBdPQ) / [GitHub](https://github.com/TheRealFame/Nearcade)
 * [⁠start.gg](https://www.start.gg/) - organizar / Seguimiento de torneos de deportes electrónicos
 * [⁠bo3.gg](https://bo3.gg/) - Seguimiento de partidos, puntuaciones y transmisiones de deportes electrónicos
 * [Liquipedia](https://liquipedia.net/) - Juegos competitivos / Wiki de deportes electrónicos / [Discord](https://discord.com/invite/liquipedia)
@@ -1118,6 +1120,7 @@
 * ⭐ **[PokeMMO](https://pokemmo.com/)** - Pokémon MMO Mod
 * [⁠PokéMaps](https://pokemaps.net/) - Mapas interactivos de Pokémon y lugares de captura
 * [PokeCommunity](https://www.pokecommunity.com/) - Comunidad Pokémon
+* [⁠PokeDaisy](https://pokedaisy.com/) - Complemento, funciones de calidad de vida y pantalla ancha / Multiplataforma / Multisistema / [Discord](https://discord.com/invite/vcmyKZZV5q) / [GitLab](https://gitlab.com/pokedaisy/pokedaisy)
 * [Project Pokémon](https://projectpokemon.org/) - Herramientas Pokémon, guardados, etc.
 * [Pokémon Damage Calculator](https://www.kinglercalc.com/) - Calculadora de daños de serie completa
 * [⁠Smogon](https://www.smogon.com/) - Guías competitivas de Pokémon / [Discord](https://discord.gg/smogon)

@@ -21,12 +21,12 @@
 * ⭐ **[Google AI Mode](https://google.com/aimode)** - Géminis 4 Hidrógeno (Sin registro)
 * ⭐ **[Google AI Studio](https://aistudio.google.com/app/prompts/new_chat)** - Géminis 4 Hidrógeno / Registro de Google / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
 * ⭐ **[Gemini](https://gemini.google.com/)** - Géminis 4 Hidrógeno / Registro de Google / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Límites](https://support.google.com/gemini/answer/16275805) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
-* ⭐ **[DeepSeek](https://chat.deepseek.com/)** - DeepSeek V4.1 Flash 1017 / Registro / [Subreddit](https://www.reddit.com/r/DeepSeek/) / [Discord](https://discord.com/invite/Tc7c45Zzu5) / [GitHub](https://github.com/deepseek-ai)
+* ⭐ **[Meta AI](https://www.meta.ai/)** - Musa chispa 1.3 / Muse Glimmer 30B / Puede requerir metacuenta / Ilimitado
+* ⭐ **[DeepSeek](https://chat.deepseek.com/)** - Búsqueda profunda 4.1-Flash-1214 / Registro / [Subreddit](https://www.reddit.com/r/DeepSeek/) / [Discord](https://discord.com/invite/Tc7c45Zzu5) / [GitHub](https://github.com/deepseek-ai)
 * ⭐ **[Qwen Studio](https://chat.qwen.ai/)** - Qwen4 máximo / Qwen3.8-Max / Agente / Registro / [Subreddit](https://www.reddit.com/r/Qwen_AI/) / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)
 * ⭐ **[Tencent AI Studio](https://aistudio.tencent.ai/)** - hy4 / Ilimitado / Registro
 * ⭐ **[⁠Ask Brave](https://search.brave.com/ask)** - valiente león
 * [⁠Z.ai](https://chat.z.ai/) - Flash GLM 5.3 / Agente / Diapositivas / Registro / [Discord](https://discord.gg/QR7SARHRxK) / [GitHub](https://github.com/zai-org)
-* [Meta AI](https://www.meta.ai/) - Musa chispa 1.3 / Muse Glimmer 30B / Puede requerir registro / Ilimitado
 * [ChatGPT](https://chatgpt.com/) - GPT-5.6 Luna / [Ilimitado](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq#how-do-rate-limits-work-on-the-free-tier) / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [r/OpenAI](https://www.reddit.com/r/OpenAI/) / [r/ChatGPT](https://www.reddit.com/r/ChatGPT/) / [Discord](https://discord.com/invite/openai)
 * [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Kimi K2.6 / Diapositivas / Se requiere inicio de sesión de Google o número de teléfono / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)
 * [⁠LongCat](https://longcat.ai/chat/) - Gato largo 2.5 / Registro / Ilimitado / [X](https://x.com/Meituan_LongCat)
@@ -173,6 +173,7 @@
 * [Wan AI](https://create.wan.video/explore/video/generate?model=wan2.7) - Pálido 2.7 / Imagen a vídeo / 10 créditos diarios (basado en crédito rápido, lento ilimitado) / [GitHub](https://github.com/Wan-Video/Wan2.1)
 * [⁠Klipy](https://klipy.com/create/gif-maker/) - veo 3 / Sólo GIF / 4s-5s / 4 diarios / Registro
 * [AIFreeVideo](https://aifreevideo.com/) - Vídeo minimax-01 / 4 diarios / Registro
+* [⁠Longcat AI Video](https://longcat.ai/chat/) - 10 diarios / Registro
 * [ModelScope Video](https://modelscope.ai/civision/video-generation) - Pálido 2.2 14B / 3 diarios / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelscope.md)
 * [PixVerse](https://pixverse.ai/) - 3 diarios / [Discord](https://discord.com/invite/MXHErdJHMg)
 * [FramePack](https://github.com/colinurbs/FramePack-Studio) - App de escritorio / Modelos locales / Requiere GPU NVIDIA
@@ -189,7 +190,7 @@
 * ⭐ **[Google Flow](https://flow.google.com/)** - nanoplátano 3 / 20+ por día (varía) / Nanoplátano 2.1 / Nano Plátano 2 Lite / Ilimitado / Iniciar sesión en Google / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs) / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574)
 * ⭐ **[Google AI Mode](https://google.com/aimode)** - nanoplátano 3 / 30 por día / Editar+ Generar / Iniciar sesión en Google / [Discord](https://discord.com/invite/googlelabs)
 * ⭐ **[Gemini](https://gemini.google.com/)** - nanoplátano 3 / 20+ por día / Iniciar sesión en Google / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574) / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Discord](https://discord.com/invite/gemini)
-* [Meta AI](https://www.meta.ai/) - Imagen de musa / Generando + Editando / Ilimitado / Meta registro
+* ⭐ **[Meta AI](https://www.meta.ai/)** - Imagen de musa / Generando + Editando / Ilimitado / Meta registro
 * [Bing Create](https://www.bing.com/images/create) - Ilimitado / MAI-Imagen-2.5-Flash / Edición / generando / Registro
 * [Intelligence](https://intelligence.ai/) - Múltiples generadores / Edición / Registro / Modelos aleatorios / Restablecer límites / con correo temporal / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
 * [Google AI Studio](https://aistudio.google.com/generate-image) - Nano Plátano 2 Lite / Editar+ Generar / Iniciar sesión en Google / [Discord](https://discord.com/invite/gemini)
@@ -275,7 +276,6 @@
 * [Boomy](https://boomy.com/) / [Discord](https://discord.gg/DNHQXeJegp)
 * [⁠MusicGPT](https://musicgpt.com/)
 * [AI Jukebox](https://huggingface.co/spaces/enzostvs/ai-jukebox) / Sin registro / [Límites](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/hugging-face-warning.md)
-* [Eapy](https://home.eapy.io/) - Generador de muestras MIDI
 * [MMAudio](https://hkchengrex.com/MMAudio/) - Generar audio para vídeos silenciosos / [Demo](https://huggingface.co/spaces/hkchengrex/MMAudio) / [GitHub](https://github.com/hkchengrex/MMAudio)
 
 ***
@@ -398,9 +398,9 @@
 
 ***
 
-## ▷ Avisos de IA
+## ▷ Avisos de IA/Jailbreak
 
-* **Nota** - Eludir las salvaguardias de los chatbots (también conocido como jailbreak) va en contra de los TOS de la mayoría de los servicios de IA, así que úsalos bajo tu propia responsabilidad.
+* **Nota** - Eludir las salvaguardias del chatbot (también conocido como jailbreak/abliteración) va en contra de los TOS de la mayoría de los servicios de IA, así que utilícelos bajo tu propia responsabilidad.
 
 ***
 
@@ -409,10 +409,11 @@
 * [⁠system-prompts](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) - Directorio rápido
 * [⁠AgentCraft](https://agentcraft.dev/en/prompts/) - Directorio rápido
 * [The Big Prompt Library](https://github.com/0xeb/TheBigPromptLibrary) - Directorio rápido
-* [Jailbreak Listings](https://rentry.org/jb-listing) - Directorios rápidos / Jailbreaks
+* [Jailbreak Listings](https://rentry.org/jb-listing) - Directorios rápidos / Abliteración
 * [⁠System Prompts Leaks](https://github.com/asgeirtj/system_prompts_leaks) - Indicaciones del sistema de IA
-* [InjectPrompt Companion](https://companion.injectprompt.com/) - Asistente de aviso de jailbreak AI
-* [⁠Heretic](https://github.com/Vinay-Umrethe/heretic) - Jailbreak de IA / Herramienta anticensura / [Discord](https://discord.gg/gdXc48gSyT)
+* [InjectPrompt Companion](https://companion.injectprompt.com/) - Asistente de aviso de aliteración
+* [⁠Heretic](https://github.com/Vinay-Umrethe/heretic) - Kit de herramientas de aliteración / [Discord](https://discord.gg/gdXc48gSyT)
+* [⁠Lucid Toolkit](https://lucid-toolkit.org/) - Kit de herramientas de aliteración ⁠/ [GitHub](https://github.com/fakerybakery/lucid)
 * [promptfoo](https://www.promptfoo.dev/) - Patios de juegos rápidos / [Discord](https://discord.gg/gHPS9jjfbs) / [GitHub](https://github.com/promptfoo/promptfoo)
 * [Gandalf](https://gandalf.lakera.ai/) / [GitHub](https://github.com/lakeraai) - Juegos de habilidad para incitar
 * [Gobble Bot](https://gobble.bot/) - Generar archivos de texto para chatbots

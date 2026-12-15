@@ -570,7 +570,7 @@
 
 # ► Ingeniería aeroespacial
 
-* 🌐 **[⁠Star Rocketry](https://starrocketry.github.io/archive/AE4L/)** o **[Awesome Aerospace Engineering](https://github.com/mahran-sayed/awesome-aerospace-engineering/)** - Recursos de aprendizaje de ingeniería aeroespacial
+* 🌐 **[Awesome Aerospace Engineering](https://github.com/mahran-sayed/awesome-aerospace-engineering/)** - Recursos de aprendizaje de ingeniería aeroespacial
 * 🌐 **[Awesome Flying FPV](https://github.com/Matthias84/awesome-flying-fpv)** - Helicóptero remoto / Recursos de avión
 * ↪️ **[Recursos de naves espaciales](educacion.md#-nave-espacial)**
 * ↪️ **[Recursos de vuelo](miscelanea.md#-vuelos)**
@@ -616,6 +616,7 @@
 ## ▷ Drones
 
 * 🌐 **[Awesome Flying FPV](https://github.com/Matthias84/awesome-flying-fpv)** - Helicóptero remoto / Recursos de avión
+* [⁠WebFPV](https://webfpv.org/) - Simulador de drones FPV / Firmware real
 * [⁠UAVs FYI](https://www.uavs.fyi/) - Información, recursos, hardware y análisis de la cadena de suministro de drones / [X](https://x.com/osoraku_1997)
 * [⁠OscarLiang.com](https://oscarliang.com/) - Tutoriales de drones FPV / Reseñas / [X](https://x.com/OscarLiang1)
 * [RCPlanes Online](https://rcplanes.online/) - Aerodinámica del avión RC / Guías
@@ -1949,7 +1950,7 @@
 * ⭐ **[Omni Calculator](https://www.omnicalculator.com/)** - Calculadoras
 * ⭐ **[OpenCalc](https://github.com/clementwzk/OpenCalc)**, [NerdCalci](https://github.com/vishaltelangre/NerdCalci), [yetCalc](https://github.com/Yet-Zio/yetCalc) o [microMathematics](https://github.com/mkulesh/microMathematics) - Calculadoras Android
 * ⭐ **[GeoGebra](https://www.geogebra.org/)** o [Desmos](https://www.desmos.com/) - Calculadoras gráficas
-* ⭐ **[Rink](https://rinkcalc.app/)**, [Converter Pro](https://f-droid.org/packages/com.ferrarid.converterpro/), [⁠OnlineConversion](https://onlineconversion.com/), [Frink](https://frinklang.org/fsp/frink.fsp) o [ConvertAll](https://convertall.bellz.org/) - Convertidores de unidades / Calculadoras
+* ⭐ **[Rink](https://rinkcalc.app/)**, [Converter Pro](https://f-droid.org/packages/com.ferrarid.converterpro/), [⁠OnlineConversion](https://onlineconversion.com/) o [ConvertAll](https://convertall.bellz.org/) - Convertidores de unidades / Calculadoras
 * [CEmu](https://github.com/CE-Programming/CEmu) o [TI 84 Calculator](https://ti84calc.com/) - Calculadoras TI-84
 * [⁠CalcPlex](https://calcplex.com/) - Guías de calculadora gráfica
 * [TICalc](https://www.ticalc.org/pub/) - Archivos de calculadora gráfica TI
@@ -2037,5 +2038,4 @@
 * [WikiNearby](https://wikinearby.toolforge.org/) - Búsqueda de ubicación
 * [⁠Cite Unseen](https://meta.wikimedia.org/wiki/Cite_Unseen) - Agrega símbolos de confiabilidad a las fuentes / Cuenta requerida
 * [EntiTree](https://www.entitree.com/) - Herramienta de visualización de WikiData / [GitHub](https://github.com/codeledge/entitree)
-* [Wiki Timeline](https://wiki-timeline.com/) - Crear líneas de tiempo a partir de artículos Wiki
 * [The ⁠Museum of All Things](https://may.as/moat/) / [GitHub](https://github.com/m4ym4y/museum-of-all-things) o [⁠The Endless Museum](https://theendlessmuseum.com/)- Museos virtuales de Wikipedia en 3D

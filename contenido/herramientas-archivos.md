@@ -31,18 +31,15 @@
 
 * ⭐ **[AB Download Manager](https://abdownloadmanager.com/)** - Gestor de descargas / Windows, macOS, Linux, Android / [Firefox](https://addons.mozilla.org/firefox/addon/ab-download-manager/) / [Chrome](https://chromewebstore.google.com/detail/ab-download-manager-brows/bbobopahenonfdgjgaleledndnnfhooj) / [Telegram](https://t.me/abdownloadmanager_discussion) / [GitHub](https://github.com/amir1376/ab-download-manager)
 * ⭐ **[Rayburst](https://rayburst.pages.dev/)** - Gestor de descargas / [Extensiones](https://rayburst.pages.dev/#connect) / [GitHub](https://github.com/AnInsomniacy/rayburst)
-* ⭐ **[JDownloader](https://jdownloader.org/)** - Gestor de descargas / Windows, macOS, Linux
-* ⭐ **Herramientas JDownloader** - [Apps](https://my.jdownloader.org/apps/) / [Dark Theme](https://github.com/moktavizen/material-darker-jdownloader), [2](https://redd.it/q3xrgj) / [Dracula Theme](https://draculatheme.com/jdownloader2) / [Debloat Guide](https://clarasguide.valeena.workers.dev/Guides/jdownloader2/)
+* ⭐ **[JDownloader](https://jdownloader.org/)** - Gestor de descargas / Windows, macOS, Linux / [Debloat Guide](https://clarasguide.valeena.workers.dev/Guides/jdownloader2/) / [Apps](https://my.jdownloader.org/apps/) / [Dark Themes](https://support.jdownloader.org/knowledgebase/article/dark-mode-theme)
 * ⭐ **[IDM](https://rentry.co/FMHYB64#idm)**, [2](descargas.md#-webs-de-software), [3](videojuegos.md#-descargar-juegos) (búsqueda) - Administrador de descargas / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/tonec-idm-integration-module/) / [Chrome](https://chromewebstore.google.com/detail/idm-integration-module/ngpampappnmepgilojfohadhhmbhlaek) / Windows
 * [Go Speed](https://gopeed.com/) - Gestor de descargas / Todas las plataformas / [Extensión](https://github.com/GopeedLab/browser-extension) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [GitHub](https://github.com/GopeedLab/gopeed)
 * [FDM](https://www.freedownloadmanager.org/) - Gestor de descargas / [YTDL Addon](https://github.com/meowcateatrat/elephant) / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/free-download-manager-addon/) / [Chrome](https://chrome.google.com/webstore/detail/free-download-manager-chr/ahmpjcflkgiildlgicmcieglgoilbfdp/RK%3D2/RS%3DfQzscgKGm9aMezJJ7Gf2Fcc.JSo-) / Windows, macOS, Linux, Android
 * [Brisk](https://github.com/BrisklyDev/brisk/)/Windows, macOS, Linux
 * [Plexo](https://getplexo.app/) - Conexión múltiple / Windows, macOS, Linux / [GitHub](https://github.com/anmolkapil/plexo)
-* [Hydra](https://hydra.javad.dev/) - Conexión múltiple / Windows, macOS, Linux / [GitHub](https://github.com/ja7ad/hydra)
-* [archivoim](https://imfile.org/)/Windows, macOS, Linux/[GitHub](https://github.com/imfile-io/imfile-desktop)
+* [Motrix](https://github.com/agalwood/motrix)/Windows, macOS, Linux
 * [XDM](https://xtremedownloadmanager.com/)/Windows, macOS, Linux/[GitHub](https://github.com/subhra74/xdm)
 * [⁠Aria2 Next](https://github.com/AnInsomniacy/aria2-next) o [aria2](https://aria2.github.io/) / [GitHub](https://github.com/aria2/aria2) - Administrador de descargas de terminales / [WebUI](https://github.com/ziahamza/webui-aria2), [2](https://ariang.mayswind.net/) / Windows, Mac OS, Android
-* [ArrowDL](https://www.arrow-dl.com/) - Gestor de descargas / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/arrow-dl/) / [Chrome](https://chrome.google.com/webstore/detail/arrow-dl/modofbhnhlagjmejdbalnijgncppjeio) / Windows, macOS, Linux / [GitHub](https://github.com/setvisible/ArrowDL)
 * [Varia](https://github.com/giantpinkrobots/varia) - Gestor de descargas / [Firefox](https://addons.mozilla.org/firefox/addon/varia-integrator/) / [Chrome](https://chrome.google.com/webstore/detail/dacakhfljjhgdfdlgjpabkkjhbpcmiff) / [Extensión](https://github.com/BrisklyDev/brisk-browser-extension) / Windows, macOS, Linux
 * [⁠Surge](https://github.com/surge-downloader/surge) - Administrador de descargas TUI / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/surge/) / Windows, macOS, Linux
 * [Cyberdrop-DL](https://pypi.org/project/cyberdrop-dl-patched) - Administrador de descargas TUI / [GitHub](https://github.com/Cyberdrop-DL/cyberdrop-dl) / Windows, macOS, Linux
@@ -103,6 +100,8 @@
 * [FreeCommander](https://freecommander.com/) - Gestor de archivos
 * [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) - Gestor de archivos
 * [Q-Dir](https://www.softwareok.com/?seite=Freeware/Q-Dir) - Gestor de archivos
+* [Explorer Tab Utility](https://github.com/w4po/ExplorerTabUtility) - Gestor de archivos
+* [⁠Arke](https://github.com/Koimsurai/Arke) - Gestor de archivos
 * [Files](https://files.community/) - Administrador de archivos personalizable / Utiliza el instalador clásico / [Discord](https://discord.gg/files) / [GitHub](https://github.com/files-community/Files)
 * [Explorer++](https://explorerplusplus.com/) - Administrador de archivos ligero de Windows / [GitHub](https://github.com/derceg/explorerplusplus)
 * [Far Manager](https://www.farmanager.com/) - Archivo / Administrador de archivos / [GitHub](https://github.com/FarGroup/FarManager)
@@ -117,8 +116,12 @@
 ## ▷ Búsqueda de archivos
 
 * ⭐ **[Everything](https://voidtools.com/)** - Motor de búsqueda de archivos / [Date Searching](https://rentry.co/etfd) / [Taskbar Integration](https://github.com/srwi/EverythingToolbar)
-* [Recoll](https://www.recoll.org/) / [Addon](https://addons.mozilla.org/en-US/firefox/addon/recoll-we/), [DocFetcher](https://docfetcher.sourceforge.io/) o [Orange](https://0-range.github.io/) - Motores de búsqueda multiplataforma
-* [AnyTXT](https://anytxt.net/) o [WizFile](https://antibody-software.com/wizfile/) - Motores de búsqueda de Windows
+* [Recoll](https://www.recoll.org/) - Motor de búsqueda de archivos / [Addon](https://addons.mozilla.org/en-US/firefox/addon/recoll-we/)
+* [DocFetcher](https://docfetcher.sourceforge.io/) - Motor de búsqueda de archivos
+* [Orange](https://0-range.github.io/) - Motor de búsqueda de archivos
+* [AnyTXT](https://anytxt.net/) - Motor de búsqueda de archivos
+* [⁠Lertaro](https://github.com/Lertaro/Lertaro) - Motor de búsqueda de archivos
+* [WizFile](https://antibody-software.com/wizfile/) - Motor de búsqueda de archivos
 * [AstroGrep](https://sourceforge.net/projects/astrogrep/), [grepWin](https://github.com/stefankueng/grepWin) o [dnGrep](https://dngrep.github.io/) - Utilidades Grep de la GUI de Windows
 * [fselect](https://github.com/jhspetersson/fselect) - Motor de búsqueda tipo SQL
 * [fd](https://github.com/sharkdp/fd) - Alternativa "buscar" fácil de usar
@@ -239,7 +242,7 @@
 ## ▷ Kits de herramientas PDF en línea
 
 * ⭐ **[⁠ihatepdf](https://www.ihatepdf.cv/)** - En el cliente
-* ⭐ **[BentoPDF](https://bentopdf.com/)** o [File PDF](https://filepdf.net/) - Cliente-Sid / [Discord](https://discord.gg/Bgq3Ay3f2w) / [GitHub](https://github.com/alam00000/bentopdf)
+* ⭐ **[BentoPDF](https://bentopdf.com/)** o [File PDF](https://filepdf.net/) - En el cliente / [Discord](https://discord.gg/Bgq3Ay3f2w) / [GitHub](https://github.com/alam00000/bentopdf)
 * [BreezePDF](https://breezepdf.com/) - En el cliente
 * [⁠PDFKing](https://pdfking.app/) - En el cliente
 * [PDFCraft](https://pdfcraft.devtoolcafe.com/) - En el cliente / [GitHub](https://github.com/PDFCraftTool/pdfcraft)
@@ -311,6 +314,7 @@
 * [termscp](https://termscp.rs/) - Transferencia de archivos TUI / [GitHub](https://github.com/veeso/termscp)
 * [WinSCP](https://winscp.net/eng/index.php) - Cliente FTP / Windows
 * [⁠robocopy](https://learn.microsoft.com/windows-server/administration/windows-commands/robocopy) - Guía de transferencia de archivos integrada de Windows / [WebUI](https://ar-puuk.github.io/robocopy-gui/)
+* [⁠dufs](https://github.com/sigoden/dufs) - Servidor de archivos 
 
 ***
 
@@ -372,7 +376,7 @@
 * [MixDrop](https://mixdrop.ag/) - Ilimitado / 60 días / Requiere registro
 * [1fichier.com](https://1fichier.com/) - 300GB / 15 días (30 días con cuenta)
 * [Filebin](https://filebin.net/) - Ilimitado / 6 dias / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/filebin-critical.md)
-* [file.kiwi](https://file.kiwi/) - Ilimitado / 90 horas / [File Expiry](https://file.kiwi/price)
+* [file.kiwi](https://file.kiwi/), [2](https://filekiwi.live/) - Ilimitado / 90 horas / [File Expiry](https://file.kiwi/price)
 * [FileFast](https://file.fast/) - 5GB / Ilimitado / [Discord](https://discord.com/invite/PnHjVGfjQa)
 * [⁠UpZur](https://upzur.com/) - 5GB / 1,95 TB / 120 días después de la última descarga / Requiere registro
 * [Upload.bg](https://upload.bg/) - 10GB / 30 días

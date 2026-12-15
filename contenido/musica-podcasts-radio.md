@@ -128,6 +128,7 @@
 * [TheTradersDen](http://www.thetradersden.org/) - Grabaciones de conciertos / Torrents
 * [Lossless Legs](https://www.shnflac.net/) - Grabaciones de conciertos / Torrents
 * [etreedb](https://etreedb.org/) - Grabaciones de conciertos / Torrents
+* [ARTE Concert](https://www.arte.tv/en/arte-concert/) - Conciertos completos / festivales / ópera / Restricciones regionales y horarias
 * [MuseBootlegs](https://www.musebootlegs.com/) - Grabaciones de conciertos piratas / Torrents
 * [LiveBootlegConcert](https://livebootlegconcert.blogspot.com/) - Grabaciones de conciertos piratas / Torrents
 * [Volume](https://volume.com/) - Conciertos con cámara en directo
@@ -153,6 +154,7 @@
 * ⭐ **[⁠The Cat Rave](https://thecatrave.com/selector)** - Conjuntos de DJ aleatorios / Filtros de género y canal / YouTube
 * ⭐ **[BBC Radio 1 Essential Mix](https://rentry.co/musicdiscovery/#bbc-radio-1-essential-mix)** - BBC Radio 1 Essential Mix Archivo + Guía / [Descargador](https://rentry.co/bbcemdl)
 * ⭐ **[MiroPPB](https://miroppb.com/)** - Un archivo en estado de trance / Sesiones de DJ / [Descargador](https://rentry.co/asotdl)
+* ⭐ **[⁠Worldwide FM](https://www.worldwidefm.net/)** - Programas de radio de DJ
 * [TopDJMixes](https://topdjmixes.com/) - Sesiones de DJ / Sesiones en directo
 * [⁠HD Mixtapes](https://hdmixtapes.org/) - Sesiones de DJ / Sesiones en directo
 * [⁠The Listening Room](https://thelisteningroom.net/) - Sesiones de DJ / compilaciones
@@ -199,7 +201,7 @@
 ## ▷ Ambiente / Relajación
 
 * ↪️ **[Android](android-ios.md#-relajación-android)** / **[iOS](android-ios.md#-relajación-ios)** - Apps móviles de ambiente/relajación
-* ⭐ **[Drone Zone](https://somafm.com/player/#/now-playing/dronezone)** o **[Ambient Sleeping Pill](https://ambientsleepingpill.com/)** - Radio ambiental / Dormir / Relajación
+* ⭐ **[Drone Zone](https://somafm.com/player/#/now-playing/dronezone)** o **[Ambient Sleeping Pill](https://ambientsleepingpill.com/stream-links)** - Radio ambiental / Dormir / Relajación
 * ⭐ **[NTS Slow Focus](https://www.nts.live/infinite-mixtapes/slow-focus)** o **[Music For Programming](https://musicforprogramming.net/latest/)** - ambiente / Mezclas de concentración
 * ⭐ **[myNoise](https://mynoise.net/)** - Mezclador de sonidos ambientales personalizable
 * ⭐ **[Moodist](https://moodist.mvze.net/)** - Mezclador de sonidos ambientales personalizable / [GitHub](https://github.com/remvze/moodist)
@@ -219,6 +221,7 @@
 * [Relaxing Sounds](https://unifycosmos.com/relaxing-sounds/), [Calmsound](https://www.calmsound.com/), [Click Relax](https://click-relax.com/) o [NoisyLoop](https://noisyloop.com/) - Paisajes sonoros ambientales
 * [lofi-player](https://magenta.tensorflow.org/lofi-player), [2](https://magenta.github.io/lofi-player/) - Crear habitación / Jugador Lofi
 * [Wisdom Tree](https://github.com/HACKER097/wisdom-tree/) - App de concentración TUI
+* [Ambient Modern](https://ambientmodern.com/) o [a.m. Ambient](https://amambient.com/) - Contemporáneo / Radio ambiental edificante
 * [Generative.fm](https://generative.fm/) - Música ambiental generativa
 * [NTS Field Recordings](https://www.nts.live/infinite-mixtapes/field-recordings), [Earth.fm](https://earth.fm/), [tree.fm](https://www.tree.fm/) o [Sounds of Maine](https://soundsofmaine.life/) - Grabaciones de campo
 * [HaloMe](https://halome.nu/) - Pantallas de menú de Halo
@@ -263,7 +266,6 @@
 * ⭐ **[SomaFM](https://somafm.com/)** - Radio en línea / Usuario apoyado / [Discovery Guide](https://rentry.co/musicdiscovery/#somafm)
 * ⭐ **[AccuRadio](https://www.accuradio.com/)** - Directorio de radios online / [Añade funciones](https://greasyfork.org/scripts/591641)
 * ⭐ **[RadioParadise](https://radioparadise.com/)** - Radio en línea / Oyente compatible
-* ⭐ **[⁠Worldwide FM](https://www.worldwidefm.net/)** - Radio por Internet independiente
 * [⁠WFMU](https://wfmu.org/) - Radio por Internet independiente
 * [Radiolise](https://radiolise.com/) - Reproductor de radio en línea / Directorio
 * [Audiophile](https://audiophile.fm/) - Directorio de radios online
@@ -416,14 +418,14 @@
 ## ▷ Sitios de extracción de audio
 
 * ⭐ **[lucida](https://lucida.to/)** - Música Amazonas / nube de sonido / FLAC / AAC / MP3 / [Estado](https://status.lucida.to/status/lmbr) / [Telegram](https://t.me/lucidahasmusic) / [Discord](https://discord.com/invite/dXEGRWqEbS)
-* ⭐ **[Monochrome](https://monochrome.st/)** - Multisitio / FLAC / AAC / MP3 / E-AC3 / AC-4 / [Discord](https://monochrome.st/discord) / [GitHub](https://github.com/monochrome-music/monochrome)
+* ⭐ **[Monochrome](https://monochrome.st/)** - Multisitio / FLAC / AAC / MP3 / [Discord](https://monochrome.st/discord) / [GitHub](https://github.com/monochrome-music/monochrome)
 * ⭐ **[Antra Web](https://antra.hoshi.cfd/)** - Multisitio / FLAC / AAC / MP3 / Requiere registro / [Telegram](https://t.me/antraaverse) / [Discord](https://discord.gg/J4yMnnMjqt)
 * ⭐ **[DoubleDouble](https://doubledouble.top/)** - Música Amazonas / nube de sonido / FLAC / [Telegram](https://t.me/lucidahasmusic)
 * [Jumo-DL](https://jumo-dl.pages.dev/) - Qobuz / FLAC / MP3
 * [⁠ARCOD](https://arcod.xyz/) - Qobuz / FLAC / MP3 / [Discord](https://discord.com/invite/hgC6ZegbKD)
 * [Rhythmax TIDAL Downloader](https://tidal.odskyler.com/) - Tidal / FLAC / [Discord](https://discord.gg/PAKgD6Jhfm)
 * [⁠loudl](https://loudl.top/) - Tidal / Campamento de banda / SoundCloud
-* [⁠cyan-dl](https://cyan-dl.pages.dev/) - Descargador de música de Amazon
+* [⁠cyan-dl](https://cyan-dl.pages.dev/) - Música Amazonas / FLAC / atmósfera / 360RA
 * [⁠Rip Anything From Anywhere](https://anything.rip/) - Multisitio / MP3 a 320 kbps
 * [vdwn.cloud](https://vdwn.cloud/), [2](https://vdriv.net), [3](ttps://mp4s.uk), [4](ttps://mp3s.uk) - Multisitio / MP3 a 320 kbps
 * [⁠CYBROX](https://cybrox.pro/) - Multisitio / MP3 a 320 kbps
@@ -449,6 +451,7 @@
 * [OnTheSpot](https://github.com/justin025/onthespot) - música de manzana / Campamento de banda / Deezer / Qobuz / Spotify / Tidal / [Discord](https://discord.com/invite/hz4mAwSujH)
 * [⁠Antra](https://github.com/anandprtp/Antra) - Qobuz / Tidal / Música Amazonas / búsqueda de alma / Convierte desde múltiples sitios / [Telegram](https://t.me/antraaverse) / [Discord](https://discord.gg/J4yMnnMjqt)
 * [Votify](https://github.com/GladistonXD/votify-fix) - Spotify / 128 kbps gratis / 256kb premium / AAC / Requiere claves WVD / [Discord](https://discord.gg/aBjMEZ9tnq)
+* [⁠Flacora](https://github.com/spotbye/Flacora) - Deezer / Qobuz / Tidal / Música Amazonas / FLAC
 * [streamrip](https://github.com/nathom/streamrip) - Deezer / Tidal / Qobuz / 128 kbps gratis / FLAC / Utiliza Firehawk52 / [Colab](https://github.com/privateersclub/rip)
 * [OrpheusDL](https://github.com/OrfiTeam/OrpheusDL) - Deezer / Qobuz / 128 kbps gratis / FLAC / Utiliza Firehawk52 / [Deezer Mod](https://github.com/uhwot/orpheusdl-deezer)
 * [DeemixFix](https://gitlab.com/deeplydrumming/DeemixFix), [Deemix Revival](https://github.com/bambanah/deemix) o [SaturnMusic](https://github.com/SaturnMusic/) - Deezer / FLAC
@@ -1106,6 +1109,7 @@
 * [VCV Rack 2](https://vcvrack.com/Rack) o [Cardinal](https://cardinal.kx.studio/) - Simuladores Eurorack
 * [IEM Plug-in Suite](https://plugins.iem.at/), [ModularSamples](https://github.com/publicsamples), [Igorski](https://www.igorski.nl/download) / [GitHub](https://github.com/igorski?utf8=✓&tab=repositories&q=vst), [SPARTA](https://leomccormack.github.io/sparta-site/) o [Chowdhury DSP](https://chowdsp.com/products.html) - Complementos de código abierto
 * [Plugins4Free](https://plugins4free.com/), [looperman](https://www.looperman.com/free-music-software), [⁠Kilohearts Essentials](https://kilohearts.com/products/kilohearts_essentials), [⁠drumkits](https://drumkits.site/), [⁠blepfx](https://fx.amee.ee/), [Calf Studio Gear](https://calf-studio-gear.org/) o [AirWindows](https://www.airwindows.com/) / [Consolidated](https://www.airwindows.com/consolidated/) - Plugins / Usar bloqueador de anuncios
+* [⁠Carla](https://kx.studio/Applications:Carla) - Host de complemento de audio modular / [GitHub](https://github.com/falkTX/Carla/)
 * [⁠osci-render](https://osci-render.com/) - Complemento de creación de música audiovisual / [GitHub](https://github.com/jameshball/osci-render)
 * [Krush](https://www.tritik.com/product/krush/) - Complemento BitCrusher
 * [samplv1](https://samplv1.sourceforge.io/) - Sampler polifónico

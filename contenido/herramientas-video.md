@@ -41,7 +41,7 @@
 * [UHD Drives Flashing Guide](https://forum.makemkv.com/forum/viewtopic.php?f=16&t=19634)/Web
 * [Redump](https://redump.info/) - Proyecto de información sobre preservación del disco / Web
 * [VHS Decode](https://github.com/oyvindln/vhs-decode) - Decodificador VHS / Windows, macOS, Linux
-* [⁠Disc Image Studio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/blob/main/README.en.md) - Grabar imágenes visibles en discos ópticos
+* [⁠Disc Image Studio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/blob/main/docs/README.en.md) - Grabar imágenes visibles en discos ópticos
 
 ***
 
@@ -377,6 +377,7 @@
 * ↪️ **[Gestores de descargas](herramientas-archivos.md#-gestores-de-descargas)**
 * ⭐ **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** o [YTDL-PATCHED](https://github.com/ytdl-patched/ytdl-patched) - Multisitio / [Commands](https://github.com/TheFrenchGhosty/TheFrenchGhostys-Ultimate-YouTube-DL-Scripts-Collection) / Windows, macOS, Linux / [Discord](https://discord.gg/H5MNcFW63r)
 * ⭐ **[cobalt](https://cobalt.directory/)**, [2](https://cobalt.tools/) - Multisitio / Online / [X](https://x.com/justusecobalt) / [Discord](https://discord.com/invite/pQPt8HBUPu) / [GitHub](https://github.com/imputnet/cobalt)
+* ⭐ **[yoink.tools](https://yoink.tools/)** - Multisitio / Online
 * ⭐ **[⁠lostnode](https://dl.lostnode.lol/)** - Multisitio / Online
 * ⭐ **[Cybrox](https://cybrox.pro/)** - Multisitio / Online
 * ⭐ **[9xbuddy](https://9xbuddy.com/)**, [2](https://9xbuddy.site/), [3](https://9xbuddy.in/) - Multisitio / Online
@@ -390,7 +391,6 @@
 * [⁠Rip Anything From Anywhere](https://anything.rip/) - Multisitio / Online
 * [vdwn.cloud](https://vdwn.cloud/) - Multisitio / Online
 * [Parabolic](https://github.com/NickvisionApps/Parabolic) - Multisitio / Windows, macOS, Linux
-* [yoink.tools](https://yoink.tools/) - Multisitio / Online
 * [AMP4](https://amp4.cc/) - Multisitio / Online
 * [AudioFetcher (MP4)](https://audiofetcher.com/) - Multisitio / Online / [Discord](https://discord.gg/DFZaejcJfg)
 * [VideoFK](https://www.videofk.com/) - Multisitio / Online

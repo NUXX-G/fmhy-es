@@ -129,6 +129,7 @@
 * 🌐 **[PuccaNoodles' Sheet](https://docs.google.com/spreadsheets/d/1-8OKuEvRR038Uno--Vi9tQRe4eFCSfQTPov7nXgiJ3w/)** - Recursos de creación de imágenes
 * ↪️ **[Generadores de imágenes de IA](inteligencia-artificial.md#-generación-de-imágenes)**
 * ↪️ **[Educación Artística](educacion.md#-arte--edición)**
+* [⁠The Brainmade Mark](https://brainmade.org/) - Logotipo hecho por humanos
 
 ***
 
@@ -790,16 +791,16 @@
 * ⭐ **[Immich](https://immich.app/)** / [Recursos](https://awesome.immich.app/) / [Storage Server](https://pixelunion.eu/) / [Bulk Uploader](https://github.com/simulot/immich-go) / [Power Tools](https://github.com/varun-raj/immich-power-tools) / Docker / [Discord](https://discord.com/invite/immich) / [GitHub](https://github.com/immich-app/immich)
 * [Damselfly](https://github.com/Webreaper/Damselfly) / ventana acoplable
 * [Lap](https://julyx10.github.io/lap/)/Windows, macOS, Linux/[GitHub](https://github.com/julyx10/lap)
-* [HomeGallery](https://home-gallery.org/) / ventana acoplable
-* [LibrePhotos](https://github.com/LibrePhotos/librephotos) / ventana acoplable
+* [HomeGallery](https://home-gallery.org/) / ventana acoplable / [Discord](https://discord.gg/kbvmvadCwe) / [GitHub](https://github.com/xemle/home-gallery)
+* [LibrePhotos](https://docs.librephotos.com/) / ventana acoplable / [GitHub](https://github.com/LibrePhotos/librephotos)
 * [Lychee](https://lycheeorg.dev/) / ventana acoplable / [GitHub](https://github.com/LycheeOrg/Lychee)
 * [PhotoPrism](https://github.com/photoprism/photoprism) / ventana acoplable
-* [Photoview](https://github.com/photoview/photoview) / ventana acoplable
-* [Photonix](https://photonix.org/) / ventana acoplable
+* [Photoview](https://photoview.github.io/) / ventana acoplable / [Discord](https://discord.com/invite/jQ392948u9) / [GitHub](https://github.com/photoview/photoview)
+* [Photonix](https://photonix.org/) / ventana acoplable / [GitHub](https://github.com/photonixapp/photonix)
 * [Memories](https://memories.gallery/) - Autoanfitrión / [GitHub](https://github.com/pulsejet/memories)
 * [Piwigo](https://piwigo.org/) / ventana acoplable / [GitHub](https://github.com/Piwigo/Piwigo)
-* [PiGallery 2](https://bpatrik.github.io/pigallery2/) / ventana acoplable
-* [Chevereto](https://chevereto.com/) / ventana acoplable
+* [PiGallery 2](https://bpatrik.github.io/pigallery2/) / ventana acoplable / [GitHub](https://github.com/bpatrik/pigallery2)
+* [Chevereto](https://chevereto.com/) / ventana acoplable / [GitHub](https://github.com/chevereto/chevereto)
 * [Photofield](https://photofield.dev/) - Autoanfitrión / [GitHub](https://github.com/SmilyOrg/photofield)
 * [⁠Urocissa](https://hsa00000.github.io/urocissa/) - Maneja millones de imágenes / acoplador / [GitHub](https://github.com/hsa00000/urocissa)
 
@@ -911,7 +912,7 @@
 * [PixelPeeper](https://pixelpeeper.com/) - Extraer ediciones de Lightroom / Configuración
 * [⁠Photons to Photos](https://www.photonstophotos.net/) - Datos de rendimiento del sensor fotográfico
 * [PhotoEphemeris](https://photoephemeris.com/) - Calculadora de luz solar para fotografía
-* [⁠DOF Simulator](https://dofsimulator.net/) - Simulador interactivo de profundidad de campo y bokeh
+* [⁠DOF Simulator](https://dofsimulator.net/) o [Depth of Field](https://jherr.github.io/depth-of-field/) - Simuladores interactivos de profundidad de campo y bokeh
 * [MagicLantern](https://www.magiclantern.fm/) - Firmware personalizado de Canon EOS / [Unsupported](https://magiclantern.fandom.com/wiki/Other_dslr) / [Subreddit](https://www.reddit.com/r/MagicLantern/) / [Discord](https://discord.gg/uaY8akC)
 * [CHDK](https://chdk.fandom.com/wiki/CHDK) - Firmware personalizado de Canon PowerShot
 * [fSpy](https://fspy.io/) - Coincidencia de cámara de imagen fija

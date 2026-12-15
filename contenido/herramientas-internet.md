@@ -114,7 +114,6 @@
 * ↪️ **[Clientes/Recursos de IRC](descargas.md#-herramientas-de-irc)**
 * ↪️ **[⁠XMPP Clientes / Recursos](https://xmpp.org/getting-started/)**
 * ⭐ **[⁠Fluxer](https://fluxer.app/)** - Plataforma de comunicación / Discordia alternativa / Todas las plataformas / [Servers](https://fluxerservers.com/) / [Bots](https://fluxbase.dev/) / [Servers / Bots](https://fluxerlist.com/) / [Tools / Resources](https://awesome-fluxer.com/), [2](https://github.com/awesome-fluxer/awesome-fluxer/) / Windows, macOS, Linux, Web / [GitHub](https://github.com/fluxerapp/fluxer)
-* ⭐ **[Mumble](https://www.mumble.info/)** - Chat de voz / Windows, macOS / [GitHub](https://github.com/mumble-voip/mumble)
 * ⭐ **[Hack.chat](https://hack.chat/)**, [gobrooms](https://gobrooms.app/), [LeapChat](https://www.leapchat.org/), [otr.to](https://otr.to/) / [GitHub](https://github.com/jermainee/otr.to) o [Chitchatter](https://chitchatter.im/) / [GitHub](https://github.com/jeremyckahn/chitchatter) - Chats mínimos que funcionan sin registrarse / Web
 * ⭐ **[Gajim](https://gajim.org/)** - XMPP Client / Windows, macOS, Linux / [GitLab](https://gitlab.com/gajim/gajim)
 * [Pidgin](https://www.pidgin.im/) / [Repo](https://keep.imfreedom.org/pidgin/pidgin/) o [Ferdium](https://ferdium.org/) / [GitHub](https://github.com/ferdium/ferdium-app) - Combinar apps web / Servicios de chat / Windows, macOS, Linux
@@ -124,27 +123,33 @@
 * [Stoat](https://stoat.chat/) - Plataforma de comunicación / Discordia alternativa / Todas las plataformas / [Bots](https://rvlt.gg/discover/bots) / [Recursos](https://github.com/stoatchat/awesome-stoat)
 * [WeeChat](https://weechat.org/) - App de chat / Mac OS, Linux
 * [Spacebar](https://github.com/spacebarchat/spacebarchat) - Plataforma de chat autohospedada / Infraestructura del servidor
-* [Jam](https://jam.systems/) - Chat de voz / Web
-* [TeaSpeak](https://teaspeak.de/gb/) - Chat de voz / Windows, Linux, Web
-* [TeamSpeak](https://www.teamspeak.com/) - Chat de voz / Windows, macOS, Linux / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/teamspeak-critical.md)
 * [Twist](https://twist.com/) - Administrador de chat de colaboración / Todas las plataformas
 * [Altus](https://github.com/amanharwara/altus) o [⁠ZapFast](https://zapfast.rocks/) - Clientes WhatsApp / Windows, macOS, Linux
 * [WhatsApp-Chat-Exporter](https://github.com/KnugiHK/WhatsApp-Chat-Exporter), [2](https://wts.knugi.dev/) - Exportador de chat HTML de WhatsApp / Requiere raíz / Windows, macOS, Linux
 * [WAIncognito](https://chromewebstore.google.com/detail/waincognito/alhmbbnlcggfcjjfihglopfopcbigmil) - Deshabilite los recibos de lectura y las actualizaciones de presencia de WhatsApp / Web / [GitHub](https://github.com/tomer8007/whatsapp-web-incognito)
-* [Guildbit](https://guildbit.com/) - Servidores de chat de voz / Web
-* [⁠Proton Meet](https://proton.me/meet) - Videollamadas / Todas las plataformas
-* [MiroTalk](https://p2p.mirotalk.com/) / [2](https://mirotalk.up.railway.app/) o [MiroTalk SFU](https://sfu.mirotalk.com/) - Videollamadas / Web / [GitHub](https://github.com/miroslavpejic85/mirotalk)
-* [Videolink2me](https://videolink2me.com/) - Videollamadas / Web
-* [Jitsi](https://jitsi.org/) - Videollamadas / [App web](https://meet.jit.si/) / Android, iOS / [GitHub](https://github.com/jitsi/jitsi-meet)
-* [Briefing](https://brie.fi/ng) - Videollamadas / Web
-* [GoTeam](https://goteam.video/) - Videollamadas / Web
-* [⁠Linkello](https://call.linkello.com/) - Videollamadas / Web
 * [⁠Google Messages (Web)](https://messages.google.com/web/) - Interfaz web de mensajes de Google (SMS/RCS)
 * [CoyIM](https://coy.im/) - XMPP Client / Windows, macOS, Linux
 * [⁠Prose](https://prose.org/) - XMPP Client / Windows, macOS, Web
 * [⁠Fluux](https://github.com/processone/fluux-messenger/) - XMPP Client / Windows, macOS, Linux, Web
 * [Profanity](https://profanity-im.github.io/) - XMPP Client / Windows, macOS, Linux, Android / [GitHub](https://github.com/profanity-im/profanity)
 * [Chat Analytics](https://github.com/mlomb/chat-analytics) - Generar análisis de chat / Web
+
+***
+
+## ▷ Chat de vídeo/voz
+
+* ⭐ **[Mumble](https://www.mumble.info/)** - Chat de voz / Windows, macOS / [GitHub](https://github.com/mumble-voip/mumble)
+* [⁠Proton Meet](https://proton.me/meet) - Videollamadas / Todas las plataformas
+* [TeaSpeak](https://teaspeak.de/gb/) - Chat de voz / Windows, Linux, Web
+* [TeamSpeak](https://www.teamspeak.com/) - Chat de voz / Windows, macOS, Linux / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/teamspeak-critical.md)
+* [Guildbit](https://guildbit.com/) - Servidores de chat de voz / Web
+* [MiroTalk](https://p2p.mirotalk.com/) / [2](https://mirotalk.up.railway.app/) o [MiroTalk SFU](https://sfu.mirotalk.com/) - Videollamadas / Web / [GitHub](https://github.com/miroslavpejic85/mirotalk)
+* [Videolink2me](https://videolink2me.com/) - Videollamadas / Web
+* [Jitsi](https://jitsi.org/) - Videollamadas / [App web](https://meet.jit.si/) / Android, iOS / [GitHub](https://github.com/jitsi/jitsi-meet)
+* [Briefing](https://brie.fi/ng) - Videollamadas / Web
+* [GoTeam](https://goteam.video/) - Videollamadas / Web
+* [⁠Linkello](https://call.linkello.com/) - Videollamadas / Web
+* [Jam](https://jam.systems/) - Chat de voz / Web
 
 ***
 
@@ -170,7 +175,7 @@
 
 # ► Herramientas RSS
 
-* 🌐 **[All about RSS](https://rss.tips/)** / [Telegram](https://t.me/s/aboutrss) / [GitHub](https://github.com/AboutRSS/ALL-about-RSS), [RSSTango](https://rentry.org/rrstango) o [RSS](https://gist.github.com/thefranke/63853a6f8c499dc97bc17838f6cedcc2) - Fuente RSS / Índices de herramientas
+* 🌐 **[All about RSS](https://rss.tips/)** / [Telegram](https://t.me/s/aboutrss) / [GitHub](https://github.com/AboutRSS/ALL-about-RSS), [The RSS Universe](https://toolbox.rss.here.now/) / [GitHub](https://github.com/jcrabapple/rss-universe), [RSSTango](https://rentry.org/rrstango) o [RSS](https://gist.github.com/thefranke/63853a6f8c499dc97bc17838f6cedcc2) - Herramientas RSS / Recursos
 * [FeedButler](https://feedbutler.app/en) - RSS al correo electrónico
 * [siftrss](https://siftrss.com/) - Filtros de fuentes RSS
 * [Want My RSS](https://github.com/Reeywhaar/want-my-rss) - Restaura las funciones RSS de Firefox

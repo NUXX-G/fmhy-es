@@ -614,6 +614,7 @@
 
 # ► Herramientas para Facebook
 
+* [⁠PeekVoya](https://peekvoya.com/) - Visor de Facebook
 * [FBPurity](https://www.fbpurity.com/) - Extensiones de mejora de Facebook
 * [⁠FB Login Wall Remover](https://greasyfork.org/en/scripts/548145) - Eliminar el muro de inicio de sesión de Facebook
 * [Charcoal Dark Mode](https://chromewebstore.google.com/detail/charcoal-dark-mode-for-me/aaekanoannlhnajolbijaoflfhikcgng) - Modo oscuro de Facebook Messenger

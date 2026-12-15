@@ -215,7 +215,7 @@
 * ↪️ **[Comparaciones de teléfonos](miscelanea.md#-móviles--teléfonos)**
 * ⭐ **[XDA](https://xdaforums.com/)** / [Discord](https://discord.com/invite/e4v8qtkcBw) - Foros de discusión de Android
 * ⭐ **[Aya](https://aya.liriliri.io/)**, **[scrcpy](https://github.com/Genymobile/scrcpy)** / [Mobile App](https://github.com/zwc456baby/ScrcpyForAndroid) / [Subreddit](https://www.reddit.com/r/scrcpy), **[PlainApp](https://github.com/plainhub/plain-app)**, [ADB AppControl](https://adbappcontrol.com/en/) / [Setup Guide](https://rentry.co/adb101) / [Cheat Sheet](https://celenity.dev/posts/resources/adb/), [WebADB](https://app.webadb.com/), [⁠Linksy](https://linksy.diary.mg/)  / [GitHub](https://github.com/LinkSy-mg/linksy-desktop) (linux), [QtScrcpy](https://github.com/barry-ran/QtScrcpy), [Octi](https://github.com/d4rken-org/octi) o [ADB-Explorer](https://github.com/Alex4SSB/ADB-Explorer) / [WebUI](https://80bee.com/) / [Telegram](https://t.me/AdbAppControl_En) - Administradores de dispositivos Android / Controladores
-* ⭐ **[Shizuku Fork](https://github.com/thedjchi/Shizuku)**, **[Shizuku](https://shizuku.rikka.app/)** / [GitHub](https://github.com/RikkaApps/Shizuku), [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) o [Dhizuku](https://github.com/iamr0s/Dhizuku) - Permitir que las apps utilicen la API del sistema / [Shizuku Apps](https://github.com/timschneeb/awesome-shizuku)
+* ⭐ **[Shizuku Fork](https://github.com/thedjchi/Shizuku)**, [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next), [Dhizuku](https://github.com/iamr0s/Dhizuku) o [Shizuku](https://shizuku.rikka.app/)/[GitHub](https://github.com/RikkaApps/Shizuku): permitir que las apps utilicen la API del sistema/[Shizuku Apps](https://github.com/timschneeb/awesome-shizuku)
 * [Plexus](https://plexus.techlore.tech/) - Compatibilidad de dispositivos sin Google / [GitHub](https://github.com/techlore/Plexus-app)
 * [GSMHosting](https://forum.gsmhosting.com/vbb/) - Foro de debate GSM
 * [AVNC](https://github.com/gujjwal00/avnc) o [DroidVNC-NG](https://github.com/bk138/droidVNC-NG) - Clientes de escritorio remoto / VNC
@@ -546,7 +546,7 @@
 * ↪️ **[Apps de noticias para hackers](miscelanea.md#-herramientas-de-noticias-para-hackers)**
 * ⭐ **[Thunderbird](https://www.thunderbird.net/en-US/mobile/)** / [GitHub](https://github.com/thunderbird/thunderbird-android) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/thunderbird.md), [Monocles](https://f-droid.org/packages/de.monocles.mail/) o [FairEmail](https://email.faircode.eu/) - Clientes de correo electrónico
 * ⭐ **[Network Survey](https://www.networksurvey.app/)**, [PCAPdroid](https://github.com/emanuele-f/PCAPdroid) o [keepitup](https://github.com/ibbaa/keepitup/) - Monitores de red
-* [PairVPN Hotspot](https://pairvpn.com/hotspot), [Tetherfi](https://github.com/pyamsoft/tetherfi) o [NetShare](https://netshare.app/) - Crear puntos de acceso Wi-Fi
+* [⁠Shizzi](https://github.com/carlelieser/shizzi), [PairVPN Hotspot](https://pairvpn.com/hotspot), [Tetherfi](https://github.com/pyamsoft/tetherfi) o [NetShare](https://netshare.app/) - Crear puntos de acceso Wi-Fi
 * [Wolfram Alpha](android-ios.md#-apk-modificados) (búsqueda) - Base de conocimientos con capacidad de búsqueda
 * [Glasswire](https://play.google.com/store/apps/details?id=com.glasswire.android), [⁠Traffic Light](https://github.com/leekleak/traffic-light/) o [DataMonitor](https://github.com/itsdrnoob/DataMonitor) - Monitores de uso de datos
 * [PINCredible](https://github.com/cyb3rko/pincredible) - Administrador de PIN
@@ -601,7 +601,7 @@
 ## ▷ Herramientas de archivos de Android
 
 * ↪️ **[Transferencia móvil/escritorio](herramientas-archivos.md#-transferencia-de-archivos)**
-* ⭐ **[1DM](https://play.google.com/store/apps/details?id=idm.internet.download.manager)** / [Features](android-ios.md#-apk-modificados) (search), [Go Speed](https://gopeed.com/) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [GitHub](https://github.com/GopeedLab/gopeed), [AB Download Manager](https://abdownloadmanager.com/) / [Telegram](https://t.me/abdownloadmanager_discussion) / [GitHub](https://github.com/amir1376/ab-download-manager), [ADM](android-ios.md#-apk-modificados) (search) or [FDM](https://play.google.com/store/apps/details?id=org.freedownloadmanager.fdm) - Gestores de descargas
+* ⭐ **[1DM](https://play.google.com/store/apps/details?id=idm.internet.download.manager)** / [Features](android-ios.md#-apk-modificados) (search), [Go Speed](https://gopeed.com/) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [GitHub](https://github.com/GopeedLab/gopeed), [AB Download Manager](https://abdownloadmanager.com/) / [Telegram](https://t.me/abdownloadmanager_discussion) / [GitHub](https://github.com/amir1376/ab-download-manager), [ADM](android-ios.md#-apk-modificados) (search), [⁠Maglev](https://github.com/Kaos599/Maglev) o [FDM](https://play.google.com/store/apps/details?id=org.freedownloadmanager.fdm) - Gestores de descargas
 * ⭐ **[SD Maid SE](https://github.com/d4rken-org/sdmaid-se)** - Gestor de archivos / limpiador / [Discord](https://discord.com/invite/8Fjy6PTfXu) / [Unlock Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/sd-maid.md)
 * ⭐ **[MiXplorer](https://mixplorer.com/beta/)**, [2](https://mixplorer.com/), [3](https://xdaforums.com/t/app-2-2-mixplorer-v6-x-released-fully-featured-file-manager.1523691/) o [MT Manager](https://mt2.cn/) - Explorador de archivos raíz avanzado / Gestor / [Temas](https://play.google.com/store/apps/details?id=de.dertyp7214.mixplorerthemecreator)
 * ⭐ **[Material Files](https://github.com/zhanghai/MaterialFiles)** - Gestor de archivos
@@ -862,7 +862,7 @@
 * [Wikipedia](https://play.google.com/store/apps/details?id=org.wikipedia) - App Wikipedia / [Beta](https://play.google.com/store/apps/details?id=org.wikipedia.beta) / [F-Droid](https://f-droid.org/packages/org.wikipedia/)
 * [WikWok](https://github.com/terrakok/Wikwok) - Visor de artículos wiki aleatorio
 * [ComicScreen](https://play.google.com/store/apps/details?id=com.viewer.comicscreen) o [Bubble2](https://github.com/edeso/bubble2) - Lectores de cómics
-* [LNReader](https://github.com/LNReader/lnreader) / [Discord](https://discord.com/invite/QdcWN4MD63), [Futon](https://landing-futon.pages.dev) / [Discord](https://discord.gg/9sqBHXhwzz) / [GitHub](https://github.com/AppFuton/Futon/), [QuickNovel](https://github.com/LagradOst/QuickNovel), [Ranobe](https://github.com/ranobe-org/ranobe), [⁠Zangetsu](https://zangetsu.online/) / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu), [⁠Bunori](https://github.com/bunoriapp/bunori) / [Discord](https://discord.gg/WzpTJuS4JT) o [IReader](https://ireaderorg.netlify.app/) - Novelas ligeras
+* [LNReader](https://github.com/LNReader/lnreader) / [Discord](https://discord.com/invite/QdcWN4MD63), [Futon](https://landing-futon.pages.dev) / [Discord](https://discord.gg/9sqBHXhwzz) / [GitHub](https://github.com/AppFuton/Futon/), [QuickNovel](https://github.com/LagradOst/QuickNovel), [Ranobe](https://github.com/ranobe-org/ranobe), [⁠Zangetsu](https://zangetsu.online/) / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu), [⁠Bunori](https://github.com/bunoriapp/bunori) / [Discord](https://discord.gg/WzpTJuS4JT), [⁠Kotatsu-Redo](https://github.com/Kotatsu-Redo/Kotatsu-Redo) / [Discord](https://discord.com/invite/sfPJSQNxfW) o [IReader](https://ireaderorg.netlify.app/) - Novelas ligeras
 * [SoftGoods](https://softgoods.app/) - Fanfiction
 * [Bionic Reading](https://play.google.com/store/apps/details?id=com.bionic_reading_app) - Puntos de fijación de lectura
 
@@ -934,7 +934,7 @@
 * [NewPipe](https://newpipe.net/) - Streaming multiplataforma / [Backup Convert/Merge](https://kraxen72.github.io/npconv/) / [GitHub](https://github.com/TeamNewPipe/NewPipe/)
 * [Redomi](https://github.com/acszo/Redomi/) - Streaming multiplataforma
 * [Echo](https://echomusicdocs.vercel.app/) - Streaming multiplataforma / [Discord](https://discord.com/invite/J3WvbBUU8Z) / [GitHub](https://github.com/brahmkshatriya/echo)
-* [Encore](https://rentry.co/FMHYB64#encore) o [Spotify (official)](https://play.google.com/store/apps/details?id=com.spotify.music) - App Spotify
+* [⁠Quackify](https://github.com/23fpsz/Quackify), [Encore](https://rentry.co/FMHYB64#encore) o [Spotify (official)](https://play.google.com/store/apps/details?id=com.spotify.music) - Apps de Spotify
 * Herramientas de Spotify: [Friend Activity](https://spotivity.me/) / [Mute Ads](https://play.google.com/store/apps/details?id=live.teekamsuthar.mutify), [2](https://github.com/aghontpi/ad-silence) / [Estadísticas](https://stats.fm/) / [Improved Lyrics](https://github.com/WXRIW/Lyricify-App)
 * [⁠Revera](https://github.com/caruno-git/Revera) - Streaming multiplataforma / Basado en complementos
 * [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Streaming multiplataforma / [Discord](https://discord.gg/85jnfZGfV5) / [GitHub](https://github.com/TheVolecitor/BeatBoss)
@@ -1046,7 +1046,7 @@
 * [⁠KinoHD](https://kinohd.app/) - Películas / Series / Anime / [Discord](https://discord.gg/C58M47R6he)
 * [Atlantic](https://atlantic.bz/android) - Películas / Series / Anime
 * [⁠Cinephile](https://cinephile.gregoryam.com/) - Películas / Series / Anime
-* [⁠Zangetsu](https://zangetsu.online/) - Películas / Series / Anime / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu)
+* [⁠Zangetsu](https://zangetsu.online/) - Películas / Series / Anime / Complementos de Stremio / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu)
 * [OnStream](android-ios.md#-apk-modificados) (buscar) - Películas/TV/Requiere SPlayer
 * [FilmPlus](android-ios.md#-apk-modificados) (buscar) - Películas/TV/Requiere BPlayer
 * [Syncler](https://syncler.net/) o [Syncler Beta](https://beta.syncler.net/) - Películas / Series / [Providers](https://www.reddit.com/r/providers4syncler/)
@@ -1092,7 +1092,7 @@
 * 🌐 **[EverythingMoe](https://everythingmoe.com/section/apps)** - Índice de apps de anime / [Discord](https://discord.gg/GuueaDgKdS)
 * ⭐ **[DailyAL](https://dailyanimelist.web.app/)** / [GitHub](https://github.com/JICA98/DailyAL), [AL-chan](https://zend10.github.io/AL-chan/), [Nekome](https://github.com/Chesire/Nekome), [Moelist](https://axiel7.github.io/moelist/) / [GitHub](https://github.com/axiel7/moelistkmp), [Kitsune](https://github.com/Drumber/Kitsune) o [AniTrend](https://anitrend.co/) / [GitHub](https://github.com/AniTrend/anitrend-app) - Rastreadores de anime
 * ⭐ **[Anikku](https://anikku-app.github.io/)** / [Extension Guide](https://wotaku.wiki/ext/aniyomi) / [Discord](https://discord.com/invite/85jB7V5AJR) / [GitHub](https://github.com/komikku-app/anikku)
-* [AnymeX](https://anymex.vercel.app/) / [Extension Guide](https://wotaku.wiki/ext/mangayomi) / [GitHub](https://github.com/RyanYuuki/AnymeX)
+* [AnymeX](https://anymex.vercel.app/) / [GitHub](https://github.com/RyanYuuki/AnymeX)
 * [Dantotsu](https://discord.com/invite/4HPZ5nAWwM) / [Extension Guide](https://wotaku.wiki/ext/mihon) / [Telegram](https://t.me/+gzBCQExtLQo1YTNh) / [Código fuente](https://git.rebelonion.dev/rebelonion/Dantotsu/)
 * [⁠Xangetsu](https://projectjust.xyz/xangetsu)
 * [⁠Tatakai](https://tatakai.app/) - Basado en extensión / [Discord](https://discord.com/invite/TWmbr7NYAW) / [GitHub](https://github.com/snozxyx/tatakai)
@@ -1300,7 +1300,7 @@
 * ⭐ **[LiveContainer](https://github.com/LiveContainer/LiveContainer)**, [2](https://github.com/LiveContainerMirror/LiveContainer/) - Lanzador de contenedores de apps iOS / [Discord](https://discord.gg/qNMUaC3JA6) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/livecontainer.md)
 * ⭐ **[Sideloadly](https://sideloadly.io/)** - Descarga lateral de WiFi (actualización semanal) (iOS 7.0 y superior)
 * [⁠NexSideloading](https://sideloading.net/) - Herramientas de descarga de iOS
-* [ios.cfw.guide](https://ios.cfw.guide/sideloading-apps/) - Guías de carga lateral
+* [Sideloading Guide](https://rentry.co/sideloading-guide) o [ios.cfw.guide](https://ios.cfw.guide/sideloading-apps/) - Guías de carga lateral
 * [⁠spanani Store](https://github.com/spananide/spanani-store) - Descarga lateral de WiFi (actualización semanal) / iOS I 17.0 y superior
 * [AltStore Classic](https://altstore.io/) - Descarga lateral de WiFi (actualización semanal) / iOS 14.0 y superior / [Repo Viewer](https://therealfoxster.github.io/altsource-viewer/), [2](https://altsource.by.lao.sb/browse/) / [AltServer](https://github.com/NyaMisty/AltServer-Linux) / [Guía](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows)
 * [r/Sideloaded](https://reddit.com/r/sideloaded) - Subreddit de descarga lateral
@@ -1490,6 +1490,7 @@
 * [⁠Web Video Cast](https://apps.apple.com/app/web-video-cast-browser-to-tv/id1400866497) - App de transmisión de vídeo a TV del navegador
 * [Streamyfin](https://github.com/streamyfin/streamyfin) o [Swiftfin](https://apps.apple.com/app/id1604098728) - Cliente Jellyfin
 * [Pluto](https://apps.apple.com/app/id751712884) - Películas / Series
+* [⁠Zangetsu](https://zangetsu.online/) - Películas / Series / Anime / Complementos de Stremio / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu)
 * [⁠Fly Stream](https://flystream.net/apps) - Películas / Series / Anime / [Discord](https://discord.gg/flystream)
 * [Tubi](https://apps.apple.com/app/id886445756) - Películas / Series
 * [⁠Uriel](https://uriel-app.vercel.app/) - Películas / Series / Anime / [Discord](https://discord.gg/dM2RUMdSZV)
@@ -1508,7 +1509,7 @@
 * [Ketsu](https://ketsu.app/download.html) / [Discord](https://discord.gg/gjcy6MQ)
 * [Manatan](https://manatan.com/) / [GitHub](https://github.com/KolbyML/Manatan)
 * [⁠Tatakai](https://tatakai.app/) - Basado en extensión / [Discord](https://discord.com/invite/TWmbr7NYAW) / [GitHub](https://github.com/snozxyx/tatakai)
-* [AnymeX](https://anymex.vercel.app/) / [Extension Guide](https://wotaku.wiki/ext/mangayomi) / [GitHub](https://github.com/RyanYuuki/AnymeX)
+* [AnymeX](https://anymex.vercel.app/) / [GitHub](https://github.com/RyanYuuki/AnymeX)
 * [MyAnimeList Client](https://apps.apple.com/app/id1469330778) - Clientes de MyAnimeList
 * [Otraku](https://github.com/lotusprey/otraku), [MyAnilist](https://apps.apple.com/us/app/myanilist/id741257899), [Ryuusei](https://ryuusei.moe/) o [AniHyou](https://axiel7.github.io/anihyou) / [GitHub](https://github.com/axiel7/AniHyou-android) - Apps AniList
 

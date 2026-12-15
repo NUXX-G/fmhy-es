@@ -467,6 +467,7 @@
 * [Dolphin](https://userbase.kde.org/Dolphin) / [Código fuente](https://invent.kde.org/system/dolphin), [Strata](https://stratafiles.io/) / [GitHub](https://github.com/lgse/strata) o [SpaceFM](https://ignorantguru.github.io/spacefm/) - Administradores de archivos
 * [PeaZip](https://peazip.github.io/) / [GitHub](https://github.com/peazip/PeaZip/), [pigz](https://zlib.net/pigz/) / [GitHub](https://github.com/madler/pigz), [p7zip](https://p7zip.sourceforge.net/) o [GNU Gzip](https://www.gnu.org/software/gzip/) - Archivadores de archivos / Descremalleras / Compresión
 * [Collector](https://mijorus.it/projects/collector/) - Arrastrar y soltar archivos
+* [FlyingCarpet](https://github.com/spieglt/FlyingCarpet) / [Guía](https://redd.it/vthltc) o [⁠Owly](https://github.com/t4t5/owly) - Apple AirDrop para Linux
 * [Zoxide](https://github.com/ajeetdsouza/zoxide) - Comando CD mejorado
 * [lnav](https://lnav.org/) - Visor de archivos de registro / analizador / [Discord](https://discord.gg/erBPnKwz7R) / [GitHub](https://github.com/tstack/lnav)
 * [Pika Backup](https://gitlab.gnome.org/World/pika-backup/) o [RecoverPy](https://github.com/PabloLec/RecoverPy) - Copia de seguridad de archivos / Herramientas de recuperación
@@ -890,7 +891,6 @@
 * [Progressive Downloader](https://macpsd.net/) - Administrador de descarga de archivos
 * [Transnomino](https://www.transnomino.com/) - Archivo masivo / Cambio de nombre de carpeta
 * [fzf](https://github.com/junegunn/fzf), [⁠Television](https://github.com/alexpasmantier/television) o [skim](https://github.com/skim-rs/skim) - Buscadores difusos
-* [FlyingCarpet](https://github.com/spieglt/FlyingCarpet) / [Guía](https://redd.it/vthltc) o [⁠Owly](https://github.com/t4t5/owly) - Apple AirDrop para Linux
 
 ***
 

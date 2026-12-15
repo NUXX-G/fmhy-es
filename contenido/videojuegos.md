@@ -23,19 +23,19 @@
 * ⭐ **Herramientas CS.RIN** - [Estado](https://csrinstaff.writeas.com/) / [Mejoras](https://github.com/SubZeroPL/cs-rin-ru-enhanced-mod) / [Steam Buttons](https://github.com/Altansar69/CS.RIN.RU-Enhanced-external) / [Cover Hover + Grid View](https://greasyfork.org/scripts/560361) / [Steam Hover](https://greasyfork.org/scripts/580613) / [Search Guide](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/csrin-search.md)
 * ⭐ **[AnkerGames](https://ankergames.net/)** - Descarga / Torrent (registro, 7 meses) / Preinstalado / [Lanzador](https://ankergames.net/launcher) / [Fluxer](https://chat.ankergames.net/invite/03pHdqbK) / [Subreddit](https://www.reddit.com/r/Anker_Games_/) / [Discord](https://discord.gg/XcXf7kzZD)
 * ⭐ **[SteamRIP](https://steamrip.com/)** - Descarga / Preinstalado / Contraseña: `steamrip.com` / [Subreddit](https://www.reddit.com/r/SteamRip/) / [Discord](https://discord.gg/NBVFJsmy9y)
-* ⭐ **[AstralGames](https://astralgames.net/)** - Descarga / Preinstalado / Logros / [Subreddit](https://www.reddit.com/r/AstralGames/)
+* ⭐ **[AstralGames](https://astralgames.net/)** - Descarga / Preinstalado / Logros / [Subreddit](https://www.reddit.com/r/AstralGames/) / [Discord](https://discord.com/invite/tCK2F5R7Bx)
 * ⭐ **[GameBounty](https://gamebounty.st/)** - Descarga / Preinstalado / Logros / [Discord](https://discord.gg/y2U6Qkm96X)
 * ⭐ **[⁠Kryoto](https://kryo.to/)** - Descarga / Preinstalado / [Lanzador](https://kryo.to/desktop) / [Subreddit](https://www.reddit.com/r/kryoto/) / [Discord](https://discord.com/invite/Q2S8hRzrep)
 * ⭐ **[SteamUnderground](https://steamunderground.net/)** - Descarga / Preinstalado / [Discord](https://discord.gg/hxdv7eJ5Yt)
 * ⭐ **[⁠GOG Revived](https://gog-rev.com/)** - Descarga / Torrent / Solo juegos de GOG / [Discord](https://discord.gg/pH6avrdHHC)
 * ⭐ **[Online Fix](https://online-fix.me/)** - Descarga / Torrent / Multijugador / Contraseña: `online-fix.me` / Utiliza [Traductor](herramientas-texto.md#-traductores) / [Telegram](https://t.me/onlinefix) / [Discord](https://discord.gg/yExgFYncMD)
-* ⭐ **[ZeiGames](https://zeigames.com/)** - Descarga / Preinstalado / Multijugador / [Discord](https://discord.gg/R7QyypRn8B)
+* ⭐ **[ZeiGames](https://zeigames.com/)** o [RexaGames](https://rexagames.com/) - Descarga / Preinstalado / Multijugador / [Discord](https://discord.gg/R7QyypRn8B)
 * ⭐ **[Torrminatorr](https://forum.torrminatorr.com/)** - Descarga / Foro / Requiere registro
 * ⭐ **[⁠HizSearch](https://hizsearch.pages.dev/)** / [Steam Button](https://github.com/hiz0147/HizSteamButton) / [Discord](https://discord.gg/QFnktdhedT), **[Virgil Game Search](https://virgil.samidy.com/?engine=games)**, [2](https://virgil-search.pages.dev/?engine=games) / [GitHub](https://github.com/SamidyFR/Virgil), [Game Download CSE](https://cse.google.com/cse?cx=006516753008110874046:cbjowp5sdqg), [Game Torrent CSE](https://cse.google.com/cse?cx=006516753008110874046:pobnsujblyx) o [r/PiratedGames CSE](https://cse.google.com/cse?cx=20c2a3e5f702049aa) - Motores de búsqueda multisitio
+* [⁠The Dark Games](https://the-dark-games.com/) - Descarga / Preinstalado / [Subreddit](https://www.reddit.com/r/WorldofPCGamess/)
 * [g4u](https://g4u.to/) - Descarga / Contraseña: `404`
 * [scene cat](https://rentry.co/FMHYB64#scenec) o [warez-chan](https://rentry.co/FMHYB64#warez-chan) - Descargas de lanzamiento de escenas
 * [GLoad](https://gload.to/) - Descarga / Utiliza [Traductor](herramientas-texto.md#-traductores)
-* [⁠The Dark Games](https://the-dark-games.com/) - Descarga / Preinstalado / [Subreddit](https://www.reddit.com/r/WorldofPCGamess/)
 * [SteamGG](https://steamgg.net/) - Descarga / Preinstalado / [Subreddit](https://www.reddit.com/r/NotSteamGG/) / [Discord](https://discord.com/invite/Rw6AT3hZZE)
 * [appnetica](https://appnetica.com/) - Descarga / Torrent / Preinstalado / Juegos GOG / Utiliza [Traductor](herramientas-texto.md#-traductores) / [Telegram](https://t.me/+MoOJzMf3MJgyMzZi)
 * [⁠Cracked-Games](https://cracked-games.org/) - Descarga / Usa un bloqueador de anuncios / [Discord](https://discord.com/invite/hG4TEBTBjw)
@@ -128,8 +128,7 @@
 
 * 🌐 **[Indie Rentry](https://rentry.org/hhtxv7ud)** - Lista de juegos independientes
 * ↪️ **[Juegos de navegador independientes](videojuegos.md#-juegos-de-navegador-independientes)**
-* ⭐ **[itch.io](https://itch.io/games/new-and-popular/featured/free)** - Juegos indie / [Discord](https://discord.gg/qDaYeXPsRK)
-* ⭐ **Herramientas de itch.io** - [Descargador](https://github.com/Emersont1/itchio) / [Escritorio](https://github.com/itchio/itch) / [Móvil](https://sr.ht/~gardenapple/mitch/) / [Auto-Claim](https://github.com/Smart123s/ItchClaim)
+* ⭐ **[itch.io](https://itch.io/games/new-and-popular/featured/free)** - Juegos indie / [Descargador](https://github.com/Emersont1/itchio) / [Escritorio](https://github.com/itchio/itch) / [Móvil](https://sr.ht/~gardenapple/mitch/) / [Auto-Claim](https://github.com/Smart123s/ItchClaim) / [Discord](https://discord.gg/qDaYeXPsRK)
 * [Killed By A Pixel](https://frankforce.com/all-games/) - Juegos indie
 * [Gamdie](https://gamdie.com/) - Juegos indie / [Discord](https://discord.gg/cDKH3R4nR2)
 * [DigiPen](https://games.digipen.edu/) - Juegos indie
@@ -366,7 +365,6 @@
 * [Emuparadise](https://www.emuparadise.me/) - ROMs / [Foro](https://www.epforums.org/) / [Fix Downloads](https://gist.github.com/infval/c69b479ff0bd590f2dd7e1975fe2fcad/raw/8be1b17f03837939c8baab3b2247eb60a22fa89a/emuparadise.download.user.js)
 * [ROM-Collections](https://rentry.co/FMHYB64#rom-collections) - ROMs
 * [Romspedia](https://www.romspedia.com/) - ROMs
-* [RPGOnly](https://rpgonly.com) - ROMs
 * [ROMSPack](https://www.romspack.com/) - ROMs
 * [NGR](https://www.nextgenroms.com/) - ROMs / [Discord](https://discord.gg/BQPzkwj)
 * [FantasyAnime](https://fantasyanime.com/) - ROMs
@@ -800,6 +798,7 @@
 * [Kevin Games](https://kevin.games/) - Agregador de juegos de navegador
 * [TheBestarcade](https://html5.thebestarcadescript.com/) - Agregador de juegos de navegador
 * [AlbinoBlackSheep](https://www.albinoblacksheep.com/games/) - Agregador de juegos de navegador
+* [⁠Sploder](https://www.sploder.net/) - Juegos de navegador / Creador
 * [r/WebGames](https://reddit.com/r/WebGames) - Subreddit de juegos de navegador
 * [⁠Playlin](https://playlin.io/) o [⁠Listdle](https://listdle.com/) - Agregadores de juegos diarios
 * [Spatial](https://www.spatial.io/) - Juegos de navegador 3D

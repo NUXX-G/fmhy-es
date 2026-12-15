@@ -57,9 +57,9 @@
 * [Wox](https://github.com/Wox-launcher/Wox), [Vicinae](https://www.vicinae.com/) / [GitHub](https://github.com/vicinaehq/vicinae), [Listary](https://www.listary.com/), [Raycast](https://www.raycast.com/) / [FMHY Search](https://www.raycast.com/akshit_mehta/fmhy-search), [Flow Launcher](https://www.flowlauncher.com/) / [FMHY Search](https://github.com/iamshamit/fmhy-search-flow-launcher), [Asyar](https://asyar.org/) / [GitHub](https://github.com/Xoshbin/asyar), [Ueli](https://ueli.app/) / [GitHub](https://github.com/oliverschwendener/ueli) - Pulsación de tecla / Lanzadores de apps
 * [Kando](https://kando.menu/) - Lanzador de apps / Menú de tarta / [Discord](https://discord.gg/hZwbVSDkhy) / [GitHub](https://github.com/kando-menu/kando)
 * [Cerebro App](https://cerebroapp.com/) - Navegación del sistema modificada / [GitHub](https://github.com/cerebroapp/cerebro)
+* [⁠Windows Dynamic Island](https://gitlab.com/alwaysmesmerizingyou/Windows-Dynamic-Island/) - Widget de isla dinámica para Windows
 * [SmartSystemMenu](https://github.com/AlexanderPro/SmartSystemMenu) - Menú del sistema modificado
 * [Shell](https://nilesoft.org/) / [GitHub](https://github.com/moudey/shell) o [RCWM](https://github.com/GChuf/RCWM) - modificado / Menús contextuales personalizados
-* [Explorer Tab Utility](https://github.com/w4po/ExplorerTabUtility) - Mejorado / Exploradores de archivos modificados
 * [Spencer](https://www.the-sz.com/products/spencer/) - Menú de inicio clásico
 * [yasb](https://yasb.dev/) - Barra de tareas modificada / [GitHub](https://github.com/amnweb/yasb)
 * [Taskbar Tweaker](https://ramensoftware.com/7-taskbar-tweaker) - Funciones avanzadas de la barra de tareas / Gana 10 / [GitHub](https://github.com/m417z/7-Taskbar-Tweaker)

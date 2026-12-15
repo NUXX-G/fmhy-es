@@ -631,7 +631,7 @@
 * [An1me](https://an1me.to/) - Anime / Subtitulado / Doblado / 1080p / [Discord](https://discord.com/invite/qPcUxRH)
 * [GRecoTM Builds](https://grecotm.club/) - Construcciones Kodi / [Guía](<https://web.archive.org/web/20210925022803/https://en.iguru.gr/odigos-egkatastasis-ellinikou-build-sto-kodi/>) / [Discord](https://discord.com/invite/zVVfbDY)
 * [GreekTV](https://greektv.app/) - IPTV
-* [stokourbeti](https://stokourbeti.online/) - Deportes en directo
+* [stokourbeti](https://stokourbeti.top/) - Deportes en directo
 * [greekdocumentaries2](https://greekdocumentaries2.blogspot.com/) - Documentales
 * [Live24](https://live24.gr/) o [e-Radio](https://www.e-radio.gr/) - Radio
 * [Subs4series](https://www.subs4series.com/), [greeksubs](https://greeksubs.net) o [subs4free](https://www.subs4free.club/) - Subtítulos griegos
@@ -725,6 +725,7 @@
 * [DesireMovies](https://desiremovies.my/) - Películas / Series / Subtitulado / Doblado / 1080p
 * [⁠CloudMoviez](https://new.cloudmoviez.shop/) - Películas / Series / Anime / 1080p / [Telegram](https://t.me/+yUWixySD57wyYThl)
 * [Anime Dub Hindi](https://www.animedubhindi.link/) - Anime / Doblado / 1080p
+* [⁠MyAnimeRoll](https://myanimeroll.in/) -  Anime / Doblado / 1080p
 * [Toonhub4u](https://toonhub4u.co/) - Anime / dibujos animados / Doblado / 1080p / Geobloqueado / [Telegram](https://telegram.me/joinchat/oHRgJ6SMZ6c3OTI1)
 * [Indian Flac Songs](https://t.me/indianflacsongs) - Música / FLAC
 * [Malayalam Film Songs](https://t.me/cc_NewMalayalamMp3) - Música
@@ -894,7 +895,6 @@
 * [Jimaku](https://jimaku.cc/) - Subtítulos de anime
 * [⁠Free Japanese Fonts](https://www.freejapanesefont.com/) - Fuentes tipográficas
 * [Japan Reference](https://jref.com/) - Foro de cultura japonesa
-* [fuseji](https://fuseji.net/) - Búsqueda de personajes ocultos
 * [Yahoo Japan](https://search.yahoo.co.jp/) - Búsqueda
 * [megalodon](https://megalodon.jp/) o [gyo.tc](https://gyo.tc/) - Herramienta de archivo web JP
 * [Pixiv Guides](https://www.pixiv.net/howto) / [Ideas](https://www.pixiv.net/idea/) - Guías de dibujo / Inspiración
@@ -1682,6 +1682,7 @@
 * ⭐ **[Dizi Film Botu](https://t.me/Difix9Bot)** - Películas / Series / Anime / Subtitulado / Doblado / 4K / 2K / 1080p / Documentales
 * ⭐ **[Hdfilmcehennemi](https://www.hdfilmcehennemi.nl/)** - Películas / Series / Subtitulado / Doblado / 1080p / Bloqueo regional
 * ⭐ **[FullHDFilmizlesene](https://www.fullhdfilmizlesene.now/)** - Películas / Subtitulado / Doblado / 1080p
+* ⭐ **[⁠AniHub](https://anihub.com.tr/)** - Anime / 1080p / 4K / Subtitulado / Doblado / Bloqueo regional
 * ⭐ **[OpenAnime](https://openani.me/)** - Anime / Bloqueo regional
 * ⭐ **[AnimeciX](https://animecix.tv/)** - Anime / Bloqueo regional
 * [Dizilla](https://dizilla.la/), [2](https://selcukflix.app/), [3](https://asyawatch.com/) - Películas / Series / Subtitulado / Doblado / 1080p / Bloqueo regional
@@ -1690,9 +1691,8 @@
 * [Dizibox](https://www.dizibox.live/), [2](https://yabancidizi.news/) - Series / Subtitulado / 1080p
 * [Turkish123](https://turkish123.wtf/) o [Yoturkish](https://yoturkish.to/) - TV turca con subtítulos en inglés
 * [WebDramaTurkey](https://webdramaturkey2.com/) - Dramas asiáticos
-* [⁠AniHub](https://anihub.com.tr/) - Anime / Bloqueo regional
 * [AsyaAnimeleri](https://asyaanimeleri.top/) - Anime
-* [⁠Animpow](https://animpow.com/) - Anime
+* [⁠Animpow](https://animpow.com/) - Anime / Requiere registro
 * [cizgimax](https://cizgimax.online/) - Dibujos animados
 * [belgeselx](https://belgeselx.com/) - Documentales
 * [Canlı TV](https://www.canlitv.me/) - TV en directo / Requiere VPN
