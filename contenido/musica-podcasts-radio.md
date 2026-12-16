@@ -425,7 +425,7 @@
 * [⁠ARCOD](https://arcod.xyz/) - Qobuz / FLAC / MP3 / [Discord](https://discord.com/invite/hgC6ZegbKD)
 * [Rhythmax TIDAL Downloader](https://tidal.odskyler.com/) - Tidal / FLAC / [Discord](https://discord.gg/PAKgD6Jhfm)
 * [⁠loudl](https://loudl.top/) - Tidal / Campamento de banda / SoundCloud
-* [⁠cyan-dl](https://cyan-dl.pages.dev/) - Música Amazonas / FLAC / atmósfera / 360RA
+* [⁠cyan-dl](https://cyan-dl.pages.dev/) - Música Amazonas / FLAC / atmósfera / 360RA / OPUS
 * [⁠Rip Anything From Anywhere](https://anything.rip/) - Multisitio / MP3 a 320 kbps
 * [vdwn.cloud](https://vdwn.cloud/), [2](https://vdriv.net), [3](ttps://mp4s.uk), [4](ttps://mp3s.uk) - Multisitio / MP3 a 320 kbps
 * [⁠CYBROX](https://cybrox.pro/) - Multisitio / MP3 a 320 kbps

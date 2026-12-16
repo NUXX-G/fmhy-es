@@ -464,7 +464,7 @@
 * ⭐ **[ZeroTier](https://www.zerotier.com/)** - Arreglo para multijugador LAN / [LAN Fix](https://github.com/gomaaz/Zerotier_Gaming_Fix)
 * [Radmin](https://www.radmin-vpn.com/) - Servidores Dedicados / Arreglo para multijugador LAN / [Discord](https://discord.com/invite/8MapDM7m96)
 * [Hamachi](https://vpn.net/) - Servidores Dedicados / Arreglo para multijugador LAN
-* [⁠Porthole](https://store.steampowered.com/app/4963920/Porthole__Local_Port_Sharing/) - Arreglo para multijugador LAN
+* [⁠Porthole](https://github.com/SeStudio/porthole) - Arreglo para multijugador LAN
 * [⁠Lanemu](https://gitlab.com/Monsterovich/lanemu/) - Arreglo para multijugador LAN
 * [OpenSpy](https://openspy.net/) - Arreglo para multijugador LAN / [Discord](https://discord.com/invite/sMaWdbt) / [GitHub](https://github.com/openspy/openspy-core)
 * [Team XLink](https://www.teamxlink.co.uk/) - Arreglo para multijugador LAN / [Discord](https://discord.com/invite/XUS9n73KSP)
@@ -729,7 +729,7 @@
 * [MC Utils](https://mcutils.com/) / [Discord](https://discord.com/invite/HvPARrr55x) - Kits de herramientas de Minecraft basados en la web
 * [DigMinecraft](https://www.digminecraft.com/) o [Birdflop](https://www.birdflop.com/resources/) / [GitHub](https://github.com/birdflop/web) - Guías y soporte de Minecraft
 * [The Minecraft Archive Project](https://map.crummy.com/) o [Omniarchive](https://omniarchive.net/) / [Discord](https://discord.com/invite/udX5PRKayw) - Archivos de historia y versión de Minecraft
-* [Minemev](https://minemev.com/) o [MCBuild](https://mcbuild.org/) - Granja Minecraft / Esquemas de construcción
+* [TMC Catalogue](https://tmcc.dev/) / [Discord](https://discord.gg/tmcc), [Minemev](https://minemev.com/) o [MCBuild](https://mcbuild.org/) - Granja Minecraft / Esquemas de construcción
 * [Block Palettes](https://www.blockpalettes.com/), [Block Colors](https://blockcolors.app/) / [Discord](https://discord.com/invite/hJDxqWnXnZ) o [HueBlocks](https://1280px.github.io/hueblocks/) / [GitHub](https://github.com/1280px/hueblocks) - Bloquear paletas de colores y degradados
 * [Blockmatic](https://blockmatic.trafficlunar.net/) / [GitHub](https://github.com/trafficlunar/blockmatic), [MinecraftArt](https://minecraftart.org/), [MC Pixel Art Generator](https://minecraftpixelartgenerator.com/) o [Minecraft Pixel Art](https://minecraft-pixel-art.com/) - Editores de Pixel Art e importadores de imágenes
 * [Textcraft](https://textcraft.net/) o [MC Icons](https://ccvaults.com/) - Generadores de texto e iconos
@@ -915,7 +915,6 @@
 * ⭐ **[OP.GG](https://www.op.gg/)** - Estadísticas de jugadores de LoL / Historial de partidos / Clasificaciones
 * ⭐ **[DPM.LOL](https://dpm.lol/)** o **[U.GG](https://u.gg/)** - Construcciones de LoL / Listas de niveles / Estadísticas del campeón
 * ⭐ **[Gol.gg](https://gol.gg/esports/home/)** - Estadísticas de deportes electrónicos de LoL
-* ⭐ **[Rose](https://github.com/Alban1911/Rose)** - Administrador de aspectos de LoL / Desbloqueador / [Discord](https://discord.com/invite/roseskins)
 * [LoL Wiki](https://wiki.leagueoflegends.com/) - Wiki oficial de LoL
 * [LoLalytics](https://lolalytics.com/) / [Discord](https://discord.com/invite/zKyaZ6w) - Construcciones de LoL / Estadísticas avanzadas de campeones
 * [DeepLoL](https://www.deeplol.gg/) - Rendimiento del jugador de LoL / Estadísticas del campeón

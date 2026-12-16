@@ -474,6 +474,7 @@
 * [⁠Mopria Scan](https://play.google.com/store/apps/details?id=org.mopria.scan.application) - Conexión automática de Android a escáneres / Impresoras
 * [TouchDroid](https://github.com/SKRInternationals/TouchDroid), [Mousedroid](https://github.com/darusc/Mousedroid) o [USB HID Client](https://github.com/Arian04/android-hid-client) (root): usar el dispositivo como ratón o teclado de PC
 * [⁠TMPAD](https://play.google.com/store/apps/details?id=pro.themed.perappdownscale) - Ejecute juegos de Android a resoluciones más bajas
+* [⁠Armbat](https://github.com/dima-xd/armbat) - Ejecute apps de 32 bits en dispositivos de solo 64 bits
 * [Google Slides](https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.slides) - Hacer presentaciones
 * [Listy](https://listy.is/) o [HypeList](https://hypelist.com/) - Crea listas de cualquier cosa
 * [⁠Gameye](https://www.gameye.app/) - Colección de juegos de seguimiento / Precios
@@ -885,7 +886,7 @@
 * ↪️ **[Apps de identificación de canciones](musica-podcasts-radio.md#-identificación-de-canciones)**
 * ⭐ **[Poweramp Equalizer](android-ios.md#-apk-modificados)** (search) / [Foro](https://forum.powerampapp.com/), **[RootlessJamesDSP](https://github.com/timschneeb/RootlessJamesDSP)** / [Guía](https://rentry.co/rootlessjamesdsp-guide), [FlowEQ](https://play.google.com/store/apps/details?id=com.floweq.equalizer), [⁠Echo Equalizer](https://play.google.com/store/apps/details?id=com.hapibits.soundlift), [Wavelet](https://play.google.com/store/apps/details?id=com.pittvandewitt.wavelet) o [Flat Equalizer](https://play.google.com/store/apps/details?id=com.jazibkhan.equalizer) - Ecualizadores de audio
 * ⭐ **[AutomaTag](http://automatag.com/)** - Organizador de metadatos
-* ⭐ **[AudioRelay](android-ios.md#-apk-modificados)** (search) or [Audio Share](https://github.com/mkckr0/audio-share) - Transmitir audio entre dispositivos
+* ⭐ **[AudioRelay](android-ios.md#-apk-modificados)** (search), [⁠Litz Audio](https://arturoatomplay.github.io/litz-audio/) / [GitHub](https://github.com/ArturoAtomplay/litz-audio) o [Audio Share](https://github.com/mkckr0/audio-share) - Transmitir audio entre dispositivos
 * ⭐ **[Pano Scrobbler](https://kawaiidango.github.io/pano-scrobbler/)** - Scrobbler de Android / [GitHub](https://github.com/kawaiiDango/pano-scrobbler)
 * ⭐ **[CApod](https://github.com/d4rken-org/capod)**, [OpenPods](https://github.com/adolfintel/OpenPods) o [MaterialPods](https://play.google.com/store/apps/details?id=com.pryshedko.materialpods) - Monitores AirPod / Rastreadores de batería
 * [⁠LibrePods](https://github.com/kavishdevar/librepods) - Agregue funciones de AirPod a Android / [Root Requirements](https://github.com/kavishdevar/librepods#root-requirement)
@@ -1030,7 +1031,7 @@
 * ↪️ **[Android TV/Firestick](peliculas-series-anime.md#-android-tvfirestick)**
 * ↪️ **[Gratis con transmisión de anuncios](peliculas-series-anime.md#-gratis-con-anuncios)**
 * ⭐ **[Nuvio](https://github.com/NuvioMedia/NuvioMobile)**, [2](https://nuvio.tv/) o [⁠Nuvio Enhanced](https://github.com/luqmanfadlli/NuvioMobile-Enhanced) - Películas / Series / [Herramientas](peliculas-series-anime.md#-herramientas-stremionuvio) / [Plugins](https://nuvio-plugin-library.vercel.app/) / [Wiki / Guides](https://nuvio.wiki/) / [Discord](https://discord.gg/KVgDTjhA4H)
-* ⭐ **[Stremio](https://www.stremio.com/)** - Transmisión de torrents / [Herramientas](peliculas-series-anime.md#-herramientas-stremionuvio)
+* ⭐ **[Stremio](https://www.stremio.com/)** o [Stremio Origin](https://stremioorigin.com/) / [GitHub](https://github.com/stremio-origin) - Transmisión de torrents / [Herramientas](peliculas-series-anime.md#-herramientas-stremionuvio)
 * ⭐ **[CloudStream](https://github.com/recloudstream/cloudstream)** - Películas / Series / Anime
 * ⭐ **Recursos de CloudStream** - [Documentación](https://cloudstream.miraheze.org/wiki/Main_Page), [2](https://recloudstream.github.io/csdocs/) / [Plugins](https://discord.com/invite/wpX5Rfcx87), [2](https://rentry.org/cs3-repos), [3](https://cloudstream.miraheze.org/wiki/List_of_extensions) / [Discord](https://discord.com/invite/5Hus6fM)
 * ⭐ **[⁠VyseTV](https://vysetv.cc/)** - Películas / Series / Anime / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)
@@ -1477,12 +1478,12 @@
 # ► Streaming en iOS
 
 * ↪️ **[Gratis con transmisión de anuncios](peliculas-series-anime.md#-gratis-con-anuncios)**
-* ⭐ **[⁠Nuvio](https://github.com/NuvioMedia/NuvioMobile)** o [⁠Nuvio Enhanced](https://github.com/luqmanfadlli/NuvioMobile-Enhanced) / [Plugins](https://nuvio-plugin-library.vercel.app/) / [Wiki / Guides](https://nuvio.wiki/) / [Discord](https://discord.gg/KVgDTjhA4H) o [Stremio](https://www.stremio.com/) / [2](https://repo.omix4.one/) - Películas / Series / Anime / [Herramientas](peliculas-series-anime.md#-herramientas-stremionuvio)
+* ⭐ **[⁠Nuvio](https://github.com/NuvioMedia/NuvioMobile)** o [⁠Nuvio Enhanced](https://github.com/luqmanfadlli/NuvioMobile-Enhanced) / [Plugins](https://nuvio-plugin-library.vercel.app/) / [Wiki / Guides](https://nuvio.wiki/) / [Discord](https://discord.gg/KVgDTjhA4H), [Stremio](https://www.stremio.com/) / [2](https://repo.omix4.one/) o [Stremio Origin](https://stremioorigin.com/) / [GitHub](https://github.com/stremio-origin) - Películas / Series / Anime / [Herramientas](peliculas-series-anime.md#-herramientas-stremionuvio)
 * ⭐ **[Shiopa Mobile](https://help.shiopa.com/docs/)** - Películas / Series / Anime / [Telegram](https://t.me/poprink) / [Discord](https://discord.gg/PExYdyjCK4)
 * ⭐ **[⁠VyseTV](https://vysetv.cc/)** - Películas / Series / Anime / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)
+* ⭐ **[⁠Vyla iGo](https://vyla.cc/products/go#how-to-install-on-ios-igo-for-iphone)**, [2](https://vyla.qzz.io) - Películas / Series / Anime / [Subreddit](https://www.reddit.com/r/Vyla/) / [Discord](http://discord.gg/5eqRhKeywG) / [GitLab](https://gitlab.com/vyla-entertainment/home)
 * ⭐ **[Kodi](https://kodi.tv/)** - Películas / Series / Anime / [r/Addons4Kodi](https://www.reddit.com/r/Addons4Kodi/) / [Tracker](https://kinkeadtech.com/best-kodi-streaming-addons/) / [Trending](https://kodiapps.com/addons-chart)
 * ⭐ **[Synkplay](https://github.com/yuroyami/syncplay-mobile)** - Sincronización de transmisión de vídeo
-* [⁠Vyla iGo](https://vyla.cc/products/go#how-to-install-on-ios-igo-for-iphone), [2](https://vyla.qzz.io) - Películas / Series / Anime / [Subreddit](https://www.reddit.com/r/Vyla/) / [Discord](http://discord.gg/5eqRhKeywG) / [GitLab](https://gitlab.com/vyla-entertainment/home)
 * [⁠SkyStream](https://skystream.site/) - Películas / Series / Anime / [Discord](https://discord.gg/73XGA8Mxn9) / [GitHub](https://github.com/akashdh11/skystream)
 * [⁠Shirox](https://shiroxapp.github.io/) - Películas / Series / Anime / [TestFlight](https://testflight.apple.com/join/jvGzcXYh) / [Modules](https://library.cufiy.net/library/), [2](https://sora-modules.xdfke.me/#/library) / [Discord](https://discord.gg/6CuZuYYnKc) / [GitHub](https://github.com/xibrox/Shirox)
 * [OutPlayer](https://outplayer.app/), [VLC](https://apps.apple.com/app/id650377962), [FlickJot](https://apps.apple.com/app/id1454098557) o [Infuse](https://github.com/dayanch96/InfusePlus) - Reproductores de vídeo

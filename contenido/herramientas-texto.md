@@ -17,7 +17,7 @@
 * ↪️ **[Presentación / Slideshare](almacen.md#herramientas-de-presentación)**
 * ↪️ **[Herramientas de investigación](educacion.md#-herramientas-de-investigación)**
 * ↪️ **[Visualización de datos](almacen.md#herramientas-de-visualización-de-datos)**
-* ⭐ **[TextFixer](https://www.textfixer.com/)**, **[SortMyList](https://sortmylist.com/)**, [OnlineTextTools](https://onlinetexttools.com/), [Convert Case](https://convertcase.net/) o [The Alphabetizer](https://alphabetizer.flap.tv/) - organizar / Dar formato al texto
+* ⭐ **[TextFixer](https://www.textfixer.com/)**, **[SortMyList](https://sortmylist.com/)**, [Case Converters](https://caseconverters.net/text-tools/), [OnlineTextTools](https://onlinetexttools.com/), [Convert Case](https://convertcase.net/) o [The Alphabetizer](https://alphabetizer.flap.tv/) - Multiherramientas de texto / Web
 * ⭐ **[Paperless-ngx](https://docs.paperless-ngx.com)** / [Doc Analyzer](https://github.com/clusterzx/paperless-ai/) / [GitHub](https://github.com/paperless-ngx/paperless-ngx), [OpenPaper](https://openpaper.work/en/), [papis](https://github.com/papis/papis), [⁠Docspell](https://docspell.org/) / [GitHub](https://github.com/eikek/docspell), [⁠Papra](https://papra.app/en/) / [GitHub](https://github.com/papra-hq/papra) o [DataShare](https://datashare.icij.org/) - Gestores de documentos
 * [Diffr](https://loilo.github.io/diffr/) / [GitHub](https://github.com/loilo/diffr), [TextCompare](https://www.textcompare.org/), [OnlineTextCompare](https://onlinetextcompare.com/) o [CompareText](https://www.comparetext.io/) - Comparar texto
 * [Count Duplicates](https://www.somacon.com/p568.php) o [DuplicateWord](https://duplicateword.com/) - contar / Eliminar duplicados en una lista

@@ -500,6 +500,7 @@
 * [⁠TempTom](https://www.temptom.com/) - Gmail / Para siempre / 1 día / 15 dominios
 * [CF Temp Mail](https://mail.awsl.uk/en) - Para siempre / Para siempre / 5 dominios / [GitHub](https://github.com/dreamhunter2333/cloudflare_temp_email/blob/main/README_EN.md)
 * [TemporaryMail.com](https://temporarymail.com/) - Para siempre (usar una vez cada 14 días) / 7 dominios
+* [MailPorary](https://mailporary.com/) - Para siempre / 1 día / 3 dominios / perspectiva / hotmail
 * [TempEmail](https://www.tempemail.cc/) - Para siempre / Para siempre / 1 dominio
 * [Reusable.email](https://reusable.email/) - Para siempre / Para siempre / 1 dominio / [Telegram](https://t.me/reusable)
 * [⁠AltAddress](https://altaddress.org/) - Para siempre / 3 días / 14 dominios
@@ -513,7 +514,6 @@
 * [Temporary-Mail](https://temporary-mail.net/) - Para siempre / 11 dominios
 * [48hr.email](https://48hr.email/) - Para siempre / 2 dias / 7 dominios
 * [⁠MeowMail](https://meowmail.in/) - 1 hora / 1 hora / 4 dominios
-* [NiceMail](https://mailporary.com/) - Para siempre / 1 día / 3 dominios
 * [⁠Temporary Mail](https://mail.sunls.de/) - 10 dias / 3 dominios / [GitHub](https://github.com/sunls24/tmail/blob/main/README-en.md)
 * [Mailnesia](https://mailnesia.com/) - Para siempre / 2 dias / 1 dominio
 * [⁠DropMail](https://dropmail.me/) - 17 dominios

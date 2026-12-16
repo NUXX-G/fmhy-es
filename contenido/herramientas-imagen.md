@@ -23,11 +23,11 @@
 * ⭐ **[ImageMagick](https://imagemagick.org/)** / Windows, macOS, Linux, iOS / [Scripts](https://www.fmwconcepts.com/imagemagick/index.php) / [GitHub](https://github.com/imagemagick/imagemagick)
 * [⁠PaintFE](https://paintfe.com/)/Windows, macOS, Linux/[GitHub](https://github.com/kylejckson/PaintFE)
 * [Photon](https://tenzen.studio/photon/)/Windows, macOS, Linux
+* [Paint.NET](https://paint.net/index.html)/Windows/[Linux / macOS](https://github.com/LabyStudio/paintdotjs)/[GitHub](https://github.com/paintdotnet)
 * [LazPaint](https://lazpaint.github.io/)/Windows, macOS, Linux/[GitHub](https://github.com/bgrabitmap/lazpaint/)
 * [⁠Schist](https://schist.app/) / Windows, macOS, Linux, Android, iOS / [GitHub](https://github.com/Infrawrench/schist)
 * [PhotoDemon](https://photodemon.org/)/Windows/[GitHub](https://github.com/tannerhelland/PhotoDemon)
 * [⁠RapidRAW](https://www.getrapidraw.com/) / Windows, macOS, Linux / [Discord](https://discord.com/invite/cvFugZ2Hw8) / [GitHub](https://github.com/CyberTimon/RapidRAW)
-* [Paint.net](https://paint.net/index.html)/Windows/[GitHub](https://github.com/paintdotnet)
 * [Hugin](https://hugin.sourceforge.io/) - Generador de imágenes panorámicas / Windows, macOS, Linux
 * [Scribus](https://www.scribus.net/) o [Quarkdown](https://quarkdown.com/) / [GitHub](https://github.com/iamgio/quarkdown) - Programas de diseño de página y composición tipográfica / Windows, macOS, Linux
 * [Darkroom](https://apps.apple.com/us/app/darkroom-photo-video-editor/id953286746)/macOS
@@ -41,6 +41,7 @@
 * ⭐ **[Pixlr](https://pixlr.com/)** - Editor sencillo / [Hide Premium](https://greasyfork.org/en/scripts/425737) / [Unlimited Saves](https://greasyfork.org/en/scripts/490940)
 * ⭐ **[Lunapic](https://lunapic.com/)** - Multiherramienta
 * ⭐ **[Photopea](https://www.photopea.com/)** - Con todas las funciones
+* [⁠paint.js](https://paintjs.net/) - Con todas las funciones / Puerto Paint.NET
 * [BitMappery](https://www.igorski.nl/application/bitmappery/) - Con todas las funciones
 * [⁠Schist](https://try.schist.app/) - Con todas las funciones / [GitHub](https://github.com/Infrawrench/schist)
 * [⁠PaintFE (Web)](https://www.paintfe.com/online/) - Con todas las funciones

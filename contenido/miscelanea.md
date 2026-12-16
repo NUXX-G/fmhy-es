@@ -416,6 +416,7 @@
 * ⭐ **[ADS-B Exchange](https://globe.adsbexchange.com/)**, [Airplanes.live](https://globe.airplanes.live/) / [Móvil](https://github.com/d4rken-org/airplanes-live-app), [⁠Flight Viz](https://flight-viz.com/), [FlightAware](https://www.flightaware.com/), [FlightRadar24](https://www.flightradar24.com/), [PlaneFinder](https://planefinder.net/) o [Radarbox](https://www.airnavradar.com/) - Rastreadores de vuelos en directo
 * [VisaIndex](https://visaindex.com/) - Guías mundiales de visas de viaje
 * [Google Flights](https://www.google.com/travel/flights) o [⁠SkyScanner](https://skyscanner.net/) - Comparar / Reservar vuelos
+* [⁠Fli](https://github.com/punitarani/fli) - Búsqueda de vuelos de Google / CLI de comparaciones
 * [⁠AeroLOPA](https://www.aerolopa.com/) o [⁠SeatMaps](https://seatmaps.com/) - Mapas de asientos de vuelo / Características / Reseñas
 * [Matrix](https://matrix.itasoftware.com/) - Búsqueda de pasajes aéreos
 * [SkyVector](https://skyvector.com/) - Planificador de vuelos
@@ -1796,7 +1797,6 @@
 * ↪️ **[Sitios de aprendizaje y recorridos virtuales](educacion.md#-webs-de-aprendizaje)**
 * ⭐ **[The Pudding](https://pudding.cool/)** - Explica ideas con ensayos visuales
 * ⭐ **[Ranker](https://www.ranker.com/)**, [Rank Engine](https://www.pubmeeple.com/ranking-engine), [Topsters](https://topsters.org/), [Listography](https://listography.com/), [TheTopsTens](https://www.thetoptens.com/) o [ListVerse](https://listverse.com/) - Crear / Explorar listas clasificadas
-* ⭐ **[TierMaker](https://tiermaker.com/)**, [GOATY](https://goaty.gg/) o [OpenTierBoy](https://www.opentierboy.com/) / [GitHub](https://github.com/infinia-yzl/opentierboy) - Crear / Explorar listas de niveles
 * [Wiki List of Lists of Lists](https://en.wikipedia.org/wiki/List_of_lists_of_lists) - Índice de listas Wiki
 * [Iceberg Charts](https://www.reddit.com/r/IcebergCharts/) o [⁠Iceberg Threads](https://icebergthreads.com/) - Explora temas oscuros
 * [DamnInteresting](https://www.damninteresting.com/) - Historias interesantes
@@ -1907,6 +1907,7 @@
 
 * ↪️ **[Sitios aleatorios/Descubrimiento](miscelanea.md#-sitios-aleatoriosdescubrimiento)**
 * ⭐ **[TheOnion](https://theonion.com/)** - Artículos de noticias satíricas
+* ⭐ **[TierMaker](https://tiermaker.com/)**, [GOATY](https://goaty.gg/), [⁠Dynamic Tier List](https://cryptizism.github.io/dynamic-tier-list/) / [GitHub](https://github.com/Cryptizism/dynamic-tier-list) o [OpenTierBoy](https://www.opentierboy.com/) / [GitHub](https://github.com/infinia-yzl/opentierboy) - Crear / Explorar listas de niveles
 * ⭐ **[Copypasta Text](https://copypastatext.com/)** - Bases de datos Copypasta
 * ⭐ **[CreepyPasta](https://www.creepypasta.com/)** - Base de datos Creepypasta
 * ⭐ **[⁠Trollpasta Wiki](https://trollpasta.com/wiki/Trollpasta_Wiki)** - Base de datos Trollpasta / Wiki

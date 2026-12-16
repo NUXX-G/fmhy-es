@@ -387,7 +387,7 @@
 * [KGet](https://apps.kde.org/kget/), [⁠Surge](https://github.com/SurgeDM/Surge) o [GabutDM](https://github.com/gabutakut/gabutdm) - Gestores de descargas
 * [GDown](https://github.com/wkentaro/gdown) - Descargador de Google Drive
 * [google-drive-ocamlfuse](https://github.com/astrada/google-drive-ocamlfuse) - Montar Google Drive
-* [aMule](https://www.amule.org/) - Cliente P2P tipo eMule
+* [aMule](https://www.amule.org/) - Cliente P2P tipo eMule / [GitHub](https://github.com/amule-org/amule)
 * [⁠OpenWRT](https://openwrt.org/), [DD-WRT](https://wiki.dd-wrt.com/) o [FreshTomato](https://www.freshtomato.org/) - Firmware del enrutador Linux
 * [⁠dae](https://github.com/daeuniverse/dae) - App Proxy de rendimiento del enrutador Linux / [WebUI](https://github.com/daeuniverse/daed)
 * [Linux Router](https://github.com/garywill/linux-router) - Configurar Linux como enrutador
@@ -397,7 +397,7 @@
 * [sttr](https://github.com/abhimanyu003/sttr) - Cifrado Base64 / TUI de descifrado
 * [Teams for Linux](https://github.com/IsmaelMartinez/teams-for-linux) - Plataforma de colaboración
 * [⁠Brave Origin](https://brave.com/origin/) - Versión más ligera de Brave
-* [Luakit](https://luakit.github.io/) - Navegador Linux ligero
+* [Luakit](https://luakit.github.io/) - Navegador Linux ligero / [GitHub](https://github.com/luakit/luakit)
 * [browsh](https://www.brow.sh/) - Navegador basado en texto
 * [mx moment](https://mx-moment.xyz/) - Cliente de chat cifrado
 * [Polari](https://apps.gnome.org/Polari/) / [GitLab](https://gitlab.gnome.org/GNOME/polari), [Irssi](https://irssi.org/) / [GitHub](https://github.com/irssi/irssi) o [Weechat](https://weechat.org/) - Clientes IRC

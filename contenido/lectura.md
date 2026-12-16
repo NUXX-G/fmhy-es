@@ -446,6 +446,7 @@
 * [MangaK](https://mangak.io/)
 * [MangaBall](https://mangaball.net/)
 * [Mangapill](https://mangapill.com/)/[GitHub](https://github.com/real-zephex/MangaThingy) (proxy)
+* [chikari](https://chikari.moe/)
 * [⁠MangaTaro](https://mangataro.org/) / [Discord](https://discord.gg/FKd8XVneCw)
 * [MangaHere](https://www.mangahere.cc/) o [MangaFox](https://fanfox.net/)
 * [⁠Mangastash](https://mangastash.org/)
@@ -700,7 +701,7 @@
 * ⭐ **Herramientas arXiv** - [Chatbot](https://www.alphaxiv.org/) / [Buscador](https://arxivxplorer.com/), [2](https://searchthearxiv.com/) / [3D Viewer](https://soarxiv.org/) / [Móvil](https://github.com/dagmawibabi/ScholArxiv)
 * ⭐ **[Google Scholar](https://scholar.google.com/)** - Buscador de artículos académicos
 * ⭐ **[Citrus Search](https://citrus-search.com/)** - Encuentre artículos de investigación similares
-* ⭐ **[ResearchGate](https://www.researchgate.net/)** - Artículos científicos / Publicaciones
+* ⭐ **[ResearchGate](https://www.researchgate.net/search)** - Artículos científicos / Publicaciones
 * ⭐ **[SciLit](https://www.scilit.com/)** - Artículos científicos / Publicaciones
 * [ScholarKey](https://addons.mozilla.org/firefox/addon/scholarkey/) / [Script](https://greasyfork.org/scripts/582149) / [GitHub](https://github.com/ezraiiiiiiiiiiii/ScholarKey/) o [Scientific Doc Bypass](https://greasyfork.org/en/scripts/35521) - Agregue enlaces de acceso abierto a sitios de artículos académicos
 * [Chunkr](https://www.chunkr.ai/) o [Sophon](https://sophon.at/papers) - Búsqueda de artículos de investigación sobre IA

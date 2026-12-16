@@ -90,7 +90,7 @@
 * ⭐ **[r/explainlikeimfive](https://www.reddit.com/r/explainlikeimfive/)** - Tenga todo explicado de manera muy simple
 * ⭐ **[The Punctuation Guide](https://www.thepunctuationguide.com/)** - Guía de puntuación
 * [⁠Project Lumen](https://www.projectlumen.app/), [Cognito](https://cognito.org/) o [Academo](https://academo.org/) - Lecciones interactivas
-* [⁠Basic Knowledge 101](https://www.basicknowledge101.com/) - Base de conocimientos / Aprendizaje del tema
+* [⁠Bluelearn](https://app.bluelearn.org/) / [Discord](https://discord.gg/sZYWpepppF) / [GitHub](https://github.com/bluelearn-org/bluelearn) o [⁠Basic Knowledge 101](https://www.basicknowledge101.com/) - Base de conocimientos / Aprendizaje del tema
 * [media.ccc.de](https://media.ccc.de/) - Presentaciones educativas
 * [Stack Exchange](https://stackexchange.com/) - Comunidades de preguntas y respuestas
 * [Explorabl.es](https://explorabl.es/), [MinuteLabs](https://minutelabs.io/) o [Wikiversity](https://www.wikiversity.org/) - cuestionarios / Guías / Juegos
@@ -1810,7 +1810,8 @@
 * [r/CATpreparation](https://www.reddit.com/r/CATpreparation/) - Preparación para el examen CAT / [Discord](https://discord.gg/CAvHUZY6rH)
 * [Revisely](https://www.revisely.com/) - Ayuda para el examen GCSE
 * [⁠free-clep-prep](https://free-clep-prep.com/) o [ModernStates](https://modernstates.org/) - CLEP gratis / Preparación para el examen DSST
-* [nzqa.toasting](https://nzqa.toasting.me/) - Descargar artículos anteriores de NZQA
+* [⁠Past Year Questions](https://www.afterboards.in/past-year-question) - Artículos anteriores de IPMAT y CUET / Preguntas de práctica
+* [nzqa.toasting](https://nzqa.toasting.me/) - Artículos anteriores de NZQA / Preguntas de práctica
 * [CatchaScience](https://catchascience.wordpress.com/), [IGCSEResources](https://sites.google.com/view/igcseresources/home), [r/IGCSE](https://www.reddit.com/r/igcse/) o [ZNotes](https://znotes.org/) - Notas de estudio del IGCSE / Recursos
 * [IGCSE Papers](https://igcse.net/igcse-past-papers-download/), [⁠exam-mate](https://www.exam-mate.com/pastpapers), [⁠Study Hatch](https://studyhatch.com/), [RevisionScience](https://revisionscience.com/) o [Physics & Maths Tutor](https://www.physicsandmathstutor.com/) - Descargar GCSE anterior / Documentos IGCSE
 * [⁠ISC.exe](https://class-12-isc.vercel.app/) - Recursos para los exámenes de certificado escolar indio (ISC) / Material de estudio
