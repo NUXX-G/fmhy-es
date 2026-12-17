@@ -72,7 +72,7 @@
 * 🌐 **[DNS Providers](https://adguard-dns.io/kb/general/dns-providers/)** - Índice de proveedores de DNS
 * 🌐 **[Public DNS indexes](https://www.publicdns.xyz/)** / [2](https://acavalin.com/p/free_dns) / [3](https://publicdnsserver.com/) / [4](https://public-dns.info/)
 * ⭐ **[Cloudflare 1.1.1.1](https://developers.cloudflare.com/1.1.1.1/ip-addresses/)** / [DNS](https://www.cloudflare.com/products/dns/)
-* ⭐ **[Quad9](https://quad9.net/)** - Protección DNS contra malware, phishing, spyware y botnets / [GitHub](https://github.com/quad9dns)
+* ⭐ **[Quad9](https://quad9.net/)** - Protección DNS contra malware, phishing, spyware y botnets / [Setup Guide](https://docs.quad9.net/) / [GitHub](https://github.com/quad9dns)
 * [Artemis](https://dns.fuzzing.uk/) - Resolución de DNS de sitios de piratería / Servidores de EE. UU. / [GitHub](https://github.com/PUT-Request/Artemis/)
 * [AdGuard Public DNS](https://adguard-dns.io/en/public-dns.html) - Proveedor de DNS / [X](https://x.com/adguard) / [Subreddit](https://reddit.com/r/Adguard) / [Telegram](https://t.me/adguarden) / [GitHub](https://github.com/AdguardTeam/AdguardSDNSFilter)
 * [DNSBunker](https://dnsbunker.org/) - Resolvedor de DNS cifrado con bloqueo de publicidad, rastreadores, phishing y malware / Servidores alemanes
@@ -360,7 +360,6 @@
 * [⁠I didn't set a cookie](https://kuber.studio/cookie/) - Demostración de huellas dactilares sin cookies
 * [⁠BrowserScan](https://www.browserscan.net/) o [BrowserLeaks](https://browserleaks.com/) - Pruebas de privacidad del navegador
 * [Do I leak?](https://www.top10vpn.com/tools/do-i-leak/) o [IPLeak.net](https://ipleak.net) - Pruebas de fugas de IP
-* [Locale Switcher](https://chromewebstore.google.com/detail/locale-switcher/kngfjpghaokedippaapkfihdlmmlafcc), [2](https://addons.mozilla.org/en-US/firefox/addon/languageswitch) - Cambiar identificador de idioma / [GitHub](https://github.com/locale-switcher/locale-switcher)
 * [AnonymousRedirect](https://adguardteam.github.io/AnonymousRedirect/) - Anonimizar enlaces
 * [X.com Direct](https://greasyfork.org/en/scripts/404632) - Elimina el seguimiento de t.co de X.com
 * [⁠Disable JavaScript](https://disable-javascript.org/) - Guía de desactivación de JavaScript / Puede romper sitios / Lista blanca requerida

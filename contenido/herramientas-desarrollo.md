@@ -510,7 +510,7 @@
 
 ## ▷ Herramientas de código VS
 
-* 🌐 **[Awesome VSC Extensions](https://hl2guide.github.io/Awesome-Visual-Studio-Code-Extensions/)**, [VS Studio Marketplace](https://marketplace.visualstudio.com/) / [⁠VSIX Downloader](https://vsix.2i.gs/) o [vsixhub](https://www.vsixhub.com/)
+* 🌐 **[Awesome VSC Extensions](https://hl2guide.github.io/Awesome-Visual-Studio-Code-Extensions/)**, [VS Studio Marketplace](https://marketplace.visualstudio.com/vscode) / [⁠VSIX Downloader](https://vsix.2i.gs/) o [vsixhub](https://www.vsixhub.com/)
 * [VSCodium Guide](https://rentry.co/vscodiumguide) - Instalar extensiones de Microsoft Marketplace
 * [VSCode Web](https://code.visualstudio.com/docs/setup/vscode-web) - Versión web de VSCode / Guía
 * [⁠VSCode Neovim](https://github.com/vscode-neovim/vscode-neovim) - Modo Vim para VSCode
@@ -549,7 +549,7 @@
 * [⁠Google Antigravity](https://antigravity.google/) - IA para programar / Géminis 3 / Restablecimiento de límites semanal / [VSCode Marketplace](https://gist.github.com/tejainece/85408c51ff5e3555ebc4b5b4417a9b6b) / [Add Skills](https://github.com/sickn33/antigravity-awesome-skills) / [Usage Tracker](https://open-vsx.org/extension/crsx/ag-usage)
 * [AI SDK](https://ai-sdk.dev/) - IA para programar / [GitHub](https://github.com/vercel/ai)
 * [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) - Intérprete de código local / Sin registro / [Discord](https://discord.gg/Hvz9Axh84z)
-* [⁠T3 Code](https://t3.codes/) - Cliente de agente multiplataforma / [GitHub](https://github.com/pingdotgg/t3code)
+* [⁠T3 Code](https://t3.codes/) - Cliente de agente multiplataforma / [Discord](https://discord.gg/jn4EGJjrvv) / [GitHub](https://github.com/pingdotgg/t3code)
 * [Code Web Chat](https://github.com/robertpiosik/CodeWebChat) - IA para programar / Sin registro / [Discord](https://discord.com/invite/KJySXsrSX5)
 * [Supermaven](https://supermaven.com/) - Codificación de finalización de pestañas AI / Sin registro / [Discord](https://discord.com/invite/QQpqBmQH3w)
 * [Qodo](https://www.qodo.ai/) - IA para programar
@@ -575,7 +575,7 @@
 * [⁠Z.ai](https://chat.z.ai/) - GLM-5.3 (Registro) / GLM-5.3-Flash (sin registro) / [Discord](https://discord.gg/QR7SARHRxK)
 * [Kimi](https://www.kimi.ai/agent), [2](https://www.kimi.com/agent) - Kimi K3.1 Pro / kimi k3 / Vista previa de Kimi K2.8 / Se requiere inicio de sesión de Google o número de teléfono / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)
 * [Google AI Studio](https://aistudio.google.com/app/apps) - Géminis 4 Hidrógeno / Géminis 3.5 Flash-Lite / Registro de Google / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
-* [Qwen](https://chat.qwen.ai/) - Vista previa de Qwen4-Max / Qwen3.8-Max / Qwen3.7-Plus / Sin registro / Ilimitado / [Subreddit](https://www.reddit.com/r/Qwen_AI/) / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)
+* [Qwen](https://chat.qwen.ai/) - Vista previa de Qwen4-Max / Qwen3.8-Max / Qwen3.7-Plus / [Subreddit](https://www.reddit.com/r/Qwen_AI/) / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)
 * [⁠freecode](https://freecode.sh/) - Búsqueda profunda 4.1 / Géminis 4 Neón / Registro
 * [MiniMax AI](https://agent.minimax.io/) - MiniMax M3.1-Flash (Máx.) / MiniMax M3 (Pensando) / Registro / [GitHub](https://github.com/MiniMax-AI/)
 * [⁠Cloud CLI](https://github.com/siteboon/claudecodeui) - Administrador web del agente de codificación AI

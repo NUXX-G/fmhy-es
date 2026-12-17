@@ -132,7 +132,6 @@
 
 ## Herramientas de archivo de Internet
 
-* [⁠Internet Archival Bot](https://internet-archival.xyz/) - Bot de archivo de Internet de Discord / [Discord](https://discord.gg/gzdhhZSmhm) / [GitHub](https://github.com/Pendonym/Internet-Archival-Bot)
 * [Archive.org-Downloader](https://github.com/MiniGlome/Archive.org-Downloader) - Descargar Libros en Formato PDF
 * [IA Book Ripper](https://bookripper.neocities.org/) o [IA Downloader](https://github.com/elementdavv/internet_archive_downloader) - Descargar libros prestados
 * [internetarchive](https://github.com/jjjake/internetarchive) - Herramienta CLI

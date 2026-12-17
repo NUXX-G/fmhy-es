@@ -23,7 +23,7 @@
 * ⭐ **Herramientas CS.RIN** - [Estado](https://csrinstaff.writeas.com/) / [Mejoras](https://github.com/SubZeroPL/cs-rin-ru-enhanced-mod) / [Steam Buttons](https://github.com/Altansar69/CS.RIN.RU-Enhanced-external) / [Cover Hover + Grid View](https://greasyfork.org/scripts/560361) / [Steam Hover](https://greasyfork.org/scripts/580613) / [Search Guide](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/csrin-search.md)
 * ⭐ **[AnkerGames](https://ankergames.net/)** - Descarga / Torrent (registro, 7 meses) / Preinstalado / [Lanzador](https://ankergames.net/launcher) / [Fluxer](https://chat.ankergames.net/invite/03pHdqbK) / [Subreddit](https://www.reddit.com/r/Anker_Games_/) / [Discord](https://discord.gg/XcXf7kzZD)
 * ⭐ **[SteamRIP](https://steamrip.com/)** - Descarga / Preinstalado / Contraseña: `steamrip.com` / [Subreddit](https://www.reddit.com/r/SteamRip/) / [Discord](https://discord.gg/NBVFJsmy9y)
-* ⭐ **[AstralGames](https://astralgames.net/)** - Descarga / Preinstalado / Logros / [Subreddit](https://www.reddit.com/r/AstralGames/) / [Discord](https://discord.com/invite/tCK2F5R7Bx)
+* ⭐ **[AstralGames](https://astralgames.net/)** - Descarga / Preinstalado / Logros / [Subreddit](https://www.reddit.com/r/AstralGames/) / [Fluxer](https://fluxer.gg/quNAEuZ5) / [Discord](https://discord.com/invite/tCK2F5R7Bx)
 * ⭐ **[GameBounty](https://gamebounty.st/)** - Descarga / Preinstalado / Logros / [Discord](https://discord.gg/y2U6Qkm96X)
 * ⭐ **[⁠Kryoto](https://kryo.to/)** - Descarga / Preinstalado / [Lanzador](https://kryo.to/desktop) / [Subreddit](https://www.reddit.com/r/kryoto/) / [Discord](https://discord.com/invite/Q2S8hRzrep)
 * ⭐ **[SteamUnderground](https://steamunderground.net/)** - Descarga / Preinstalado / [Discord](https://discord.gg/hxdv7eJ5Yt)
@@ -453,11 +453,11 @@
 * ⭐ **[Retro Online](https://retroonline.net/)** - Emulador de navegador de PC retro / [Discord](https://discord.gg/5CBvdysSnZ) / [Telegram](https://t.me/RetroOnlineNet)
 * ⭐ **[DOS Zone](https://dos.zone/)** - Emulador de navegador de PC retro / [Discord](https://discord.com/invite/hMVYEbG)
 * ⭐ **[Telemelt](https://telemelt.com/)** - Emulador de navegador multijugador
-* ⭐ **[RetroArch Web](https://web.libretro.com/)** - Multiconsola
 * ⭐ **[CommodoreGames](https://www.commodoregames.net/)** o [C64Online](https://c64online.com/) - comodoro / Emuladores de navegador C64
-* ⭐ **[EmulatorJS](https://demo.emulatorjs.org/)** - Multiconsola / [Supported Systems](https://emulatorjs.org/docs/systems) / [Discord](https://discord.gg/6akryGkETU) / [GitHub](https://github.com/EmulatorJS/EmulatorJS)
-* ⭐ **[Eclipse](https://eclipseemu.me/play/)** - Multiconsola / [Discord](https://discord.gg/dTCnM2r5e5)
 * ⭐ **[RetroFab](https://itizso.itch.io/retrofab)** - Emuladores de juegos LCD retro
+* [RetroArch Web](https://web.libretro.com/) - Emulador de ROM del navegador
+* [EmulatorJS](https://demo.emulatorjs.org/) - Emulador de ROM del navegador / [Supported Systems](https://emulatorjs.org/docs/systems) / [Discord](https://discord.gg/6akryGkETU) / [GitHub](https://github.com/EmulatorJS/EmulatorJS)
+* [Eclipse](https://eclipseemu.me/play/) - Emulador de ROM del navegador / [Discord](https://discord.gg/dTCnM2r5e5)
 * [⁠ArcadeSpace](https://www.arcadespace.org/) - Consolas retro / Varios emuladores / Es necesario registrarse
 * [⁠FreebieGames](https://freebie.games/) - Consolas retro / Varios emuladores
 * [AfterPlay](https://afterplay.io/play/recently-played) - Multiconsola / [Discord](https://discord.gg/PtgKse35q7)
@@ -760,7 +760,6 @@
 * ⭐ **[Kongregate](https://www.kongregate.com/)** - Agregador de juegos de navegador
 * ⭐ **[Flash Museum](https://flashmuseum.net/)** - Agregador de juegos de navegador
 * ⭐ **[Flashpoint](https://flashpointarchive.org/)** - App Flash Game Archive / [Play Online](https://ooooooooo.ooo/browse) / [Discord](https://discord.gg/Z4gGtJvvn8)
-* ⭐ **[⁠GamesFrog](https://gamesfrog.com/)** - Agregador de juegos de navegador
 * ⭐ **Herramientas Flash** - [Flash Emulator](https://ruffle.rs/) / [Clean Builds](https://github.com/darktohka/clean-flash-builds/) / [Móvil](https://github.com/ruffle-rs/ruffle-android)
 * [Flash Arch](https://flasharch.com/en) - Agregador de juegos de navegador / [Discord](https://discord.com/invite/guQ9Afn)
 * [⁠wasm.rip](https://wasm.rip/) - Puertos de juegos de PC del navegador / [Discord](https://discord.gg/uubyGYPHQw)
@@ -768,6 +767,7 @@
 * [⁠Lemon Web Games](https://www.lemon-web.net/applications/lemon-web-games) - Puertos de juegos de PC del navegador
 * [⁠Fancade](https://play.fancade.com/) - Mundo de juegos de navegador / Creador
 * [Andkon](https://andkon.com/arcade/) - Agregador de juegos de navegador
+* [⁠GamesFrog](https://gamesfrog.com/) - Agregador de juegos de navegador
 * [Addicting Games](https://www.addictinggames.com/) - Agregador de juegos de navegador
 * [Game-Game](https://game-game.com/) - Agregador de juegos de navegador
 * [Flash Library](https://rentry.co/FMHYB64#software-library-flash) - Agregador de juegos de navegador

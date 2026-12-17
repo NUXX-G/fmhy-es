@@ -133,7 +133,6 @@
 * [⁠Wispbyte](https://wispbyte.com/) - Alojamiento gratuito del servidor Discord Bot / 512 MB de RAM / Disco de 1GB / Ancho de banda ilimitado
 * [Red Discordbot](https://github.com/Cog-Creators/Red-DiscordBot) o [Discord-Bot](https://github.com/CorwinDev/Discord-Bot) - Bots de moderación de discordia autohospedables
 * [Wickbot](https://wickbot.com/) - Bot de seguridad de discordia
-* [⁠Internet Archival Bot](https://internet-archival.xyz/) - Bot de archivo de Internet de Discord / [Discord](https://discord.gg/gzdhhZSmhm) / [GitHub](https://github.com/Pendonym/Internet-Archival-Bot)
 * [⁠HoneyBot](https://eas.lol/honeybot) - Seguridad / Antispam / Bot de discordia antiestafa
 * [⁠Honeypot](https://discord.com/discovery/applications/1450060292716494940) - Prohibición automática de spam bots mediante canal dedicado
 * [Automod Config](https://docs.google.com/spreadsheets/d/1pUGVAARMBadmNqQW6cPKhSaT-uYDgQlRBnlQ9TMDXTI/edit#gid=730346323) - Configuración de robot de modificación automática
@@ -643,7 +642,7 @@
 * ⭐ **[Instaloader](https://instaloader.github.io/)** - Descargador CLI / [GitHub](https://github.com/instaloader/instaloader)
 * [KittyGram](https://kittygram.irelephant.net/), [2](https://kg.meowing.de) / [.onion](http://instab6cpzrbczpkrvjj3gutly5qx3o2xzpyhlmtwthtzjmjw4tppvad.onion/) / [Código fuente](https://codeberg.org/irelephant/kittygram), [Dumpor](https://dumpor.io/), [anonyig](https://anonyig.com/) o [Imginn](https://imginn.com) - Interfaces de Instagram / Visores
 * [⁠ReelSave](https://reelsave.app/), [FastDL](https://fastdl.app/en2) o [SaveFromWeb](https://www.savefromweb.com/) - Vídeo de Instagram / Descargadores de audio
-* [IG Helper](https://greasyfork.org/en/scripts/404535) / [GitHub](https://github.com/SN-Koarashi/ig-helper/) o [IG Download Button](https://greasyfork.org/en/scripts/406535-instagram-download-button) - Descargadores de scripts de usuario
+* [IG Helper](https://greasyfork.org/en/scripts/404535) - Descargador de scripts de usuario / [GitHub](https://github.com/SN-Koarashi/ig-helper/)
 
 ***
 

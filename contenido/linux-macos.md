@@ -884,7 +884,7 @@
 * [OpenMTP](https://openmtp.ganeshrvel.com/) - macOS / Transferencia de archivos de Android / [GitHub](https://github.com/ganeshrvel/openmtp)
 * [Progress](https://github.com/Xfennec/progress) - Mostrar el progreso de los datos copiados
 * [Bruji](https://www.bruji.com/) - Paquete de software de catalogación de medios
-* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) o [superarchivo](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile)- Administradores de archivos
+* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) o [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - Administradores de archivos
 * [macFUSE](https://macfuse.github.io/) - Integración de archivos Mac / [GitHub](https://github.com/macfuse/macfuse)
 * [JDownloader](https://jdownloader.org/) - Administrador de descarga de archivos / [Debloat](https://clarasguide.valeena.workers.dev/Guides/jdownloader2/) / [Dark Theme](https://redd.it/q3xrgj), [2](https://github.com/moktavizen/material-darker-jdownloader/) / [Dracula Theme](https://draculatheme.com/jdownloader2)
 * [Go Speed](https://gopeed.com/) - Administrador de descarga de archivos / [Extensión](https://github.com/GopeedLab/browser-extension) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [GitHub](https://github.com/GopeedLab/gopeed)

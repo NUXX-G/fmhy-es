@@ -154,8 +154,8 @@
 * 🌐 **[Reseam Patch Index](https://reseam.app/patches/)** - Índice de parches de costura
 * ⭐ **[Morphe / Piko Obtainium Guide](https://wispydocs.pages.dev/morphe-piko-obtainium/)** - APK actualizables prediseñados
 * ⭐ **[Morphe](https://morphe.software/)** - Parcheador de apps de Android / [X](https://x.com/MorpheApp) / [Escritorio](https://github.com/MorpheApp/morphe-desktop) / [Recursos](https://xdaforums.com/t/app-guides-unofficial-morphe-megathread.4774994/) / [Subreddit](https://reddit.com/r/MorpheApp) / [GitHub](https://github.com/MorpheApp/morphe-manager)
+* ⭐ **[⁠Reseam](https://reseam.app/)** - Parcheador y modificador de apps / [X](https://x.com/reseamapp) / [Subreddit](https://www.reddit.com/r/reseamapp/) / [Telegram](https://t.me/reseamapp) / [Discord](https://discord.com/invite/R6R6FF6K6x) / [Código fuente](https://git.reseam.app/reseam/) / [GitHub](https://github.com/orgs/Reseam/)
 * ⭐ **[Lucky Patcher](android-ios.md#-apk-modificados)** (búsqueda): emular compras dentro de la app / [Guía](https://flixbox.github.io/lp-compat/docs/intro) / [Compatibilidad](https://flixbox.github.io/lp-compat/) / [Subreddit](https://www.reddit.com/r/luckypatcher/) / [Discord](https://discord.com/invite/RS5ddYf7mw)
-* [⁠Reseam](https://reseam.app/) - Parcheador y modificador de apps / [X](https://x.com/reseamapp) / [Subreddit](https://www.reddit.com/r/reseamapp/) / [Telegram](https://t.me/reseamapp) / [Discord](https://discord.com/invite/R6R6FF6K6x) / [Código fuente](https://git.reseam.app/reseam/) / [GitHub](https://github.com/orgs/Reseam/)
 * [Universal Patch Manager](https://github.com/Jman-Github/Universal-Patch-Manager) - Parcheador de apps de Android
 * [NullStore](https://nullcpy.github.io/) / [GitHub](https://github.com/nullcpy/rvb) o [FiorenMas Pre-Built](https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root) / [Telegram](https://t.me/fiorenmas) - Últimas apps parcheadas / Morphe, ReVanced y Revanced-Extendido
 * [ReVanced Magisk Module](https://github.com/j-hc/revanced-magisk-module) - Constructor de morfes / [Telegram](https://t.me/rvc_magisk)
@@ -876,6 +876,7 @@
 * [Futon](https://landing-futon.pages.dev) / [Discord](https://discord.gg/9sqBHXhwzz) / [GitHub](https://github.com/AppFuton/Futon/), [⁠Usagi](https://yumemi.moe/) / [Plugins](https://github.com/InvalidDavid/UMA) / [GitHub](https://github.com/UsagiApp/Usagi) o [⁠Kotatsu-Redo](https://github.com/Kotatsu-Redo/Kotatsu-Redo) / [Discord](https://discord.com/invite/sfPJSQNxfW) - Lectores de manga / Horquillas Kotatsu
 * [⁠Zangetsu](https://zangetsu.online/) - Lector de manga / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu)
 * [⁠Xangetsu](https://projectjust.xyz/xangetsu) - Lector de manga
+* [Kuroha](https://xrnix.pages.dev/) - Lector de manga / [GitHub](https://github.com/xrnix/Kuroha)
 * [Perfect Viewer](android-ios.md#-apk-modificados) (búsqueda) - Visor de archivos Manga
 * [Kitsune](https://github.com/Drumber/Kitsune) - Rastreador de manga
 
@@ -1045,7 +1046,7 @@
 * [⁠Vyla Go](https://vyla.cc/products/go), [2](https://vyla.qzz.io) - Películas / Series / Anime / [Subreddit](https://www.reddit.com/r/Vyla/) / [Discord](http://discord.gg/5eqRhKeywG) / [GitLab](https://gitlab.com/vyla-entertainment/home)
 * [⁠P-Stream (cfd)](https://github.com/pennythiefuk/P-Stream-Releases) - Películas / Series / Anime
 * [⁠KinoHD](https://kinohd.app/) - Películas / Series / Anime / [Discord](https://discord.gg/C58M47R6he)
-* [Atlantic](https://atlantic.bz/android) - Películas / Series / Anime
+* [Atlantic](https://atlantic.st/android) - Películas / Series / Anime
 * [⁠Cinephile](https://cinephile.gregoryam.com/) - Películas / Series / Anime
 * [⁠Zangetsu](https://zangetsu.online/) - Películas / Series / Anime / Complementos de Stremio / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu)
 * [OnStream](android-ios.md#-apk-modificados) (buscar) - Películas/TV/Requiere SPlayer
@@ -1154,7 +1155,7 @@
 * [⁠Bark](https://github.com/finb/bark) - Notificaciones push personalizadas
 * [Mobile Walls](android-ios.md#-personalización), [FreshWalls](https://apps.apple.com/app/id1627085956) o [iOS Wallpapers](https://goo.gl/photos/ZVpabTtcezd35XBa9/) - Fondos de pantalla de iOS
 * [⁠CAPlayground](https://github.com/CAPlayground/CAPlayground) - Crear y descargar fondos de pantalla animados personalizados / Requiere Nugget (o similar)
-* [ChatGPT](https://apps.apple.com/app/id6448311069), [Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729), [DeepSeek](https://apps.apple.com/us/app/deepseek-ai-assistant/id6737597349), [Mollama](https://apps.apple.com/app/mollama/id6736948278), [Locally AI](https://apps.apple.com/app/id6741426692), [Oscilla](https://apps.apple.com/app/id6759628356), [Chatbox](https://chatboxai.app/) / [GitHub](https://github.com/chatboxai/chatbox), [Minis](https://apps.apple.com/app/id6759188481) o [PocketPal AI](https://pocketpal.dev/) / [GitHub](https://github.com/a-ghorbani/pocketpal-ai) - Chatbots de IA
+* [ChatGPT](https://apps.apple.com/app/id6448311069), [Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729), [DeepSeek](https://apps.apple.com/us/app/deepseek-ai-assistant/id6737597349), [Mollama](https://apps.apple.com/app/mollama/id6736948278), [Locally AI](https://apps.apple.com/app/id6741426692), [Oscilla](https://apps.apple.com/app/id6759628356), [Chatbox](https://chatboxai.app/) / [GitHub](https://github.com/chatboxai/chatbox), [Minis](https://openminis.app/) / [GitHub](https://github.com/OpenMinis/OpenMinis) o [PocketPal AI](https://pocketpal.dev/) / [GitHub](https://github.com/a-ghorbani/pocketpal-ai) - Chatbots de IA
 * [Keka](android-ios.md#-ipas-para-ios) (búsqueda) - Archivador de archivos
 * [Santander](https://github.com/NSAntoine/Santander) o [Documentos](https://apps.apple.com/app/documents-file-manager-docs/id364901807) - Administradores de archivos
 * [⁠WQFiles](https://github.com/kolbicz/WQFiles) - Administrador de datos + Limpiador de caché / iOS 26 y 27
@@ -1508,7 +1509,7 @@
 ## ▷ animes para iOS
 
 * [Ketsu](https://ketsu.app/download.html) / [Discord](https://discord.gg/gjcy6MQ)
-* [Manatan](https://manatan.com/) / [GitHub](https://github.com/KolbyML/Manatan)
+* [Manatan](https://manatan.com/) / [Extensiones](https://yuzono.github.io/) / [GitHub](https://github.com/KolbyML/Manatan)
 * [⁠Tatakai](https://tatakai.app/) - Basado en extensión / [Discord](https://discord.com/invite/TWmbr7NYAW) / [GitHub](https://github.com/snozxyx/tatakai)
 * [AnymeX](https://anymex.vercel.app/) / [GitHub](https://github.com/RyanYuuki/AnymeX)
 * [MyAnimeList Client](https://apps.apple.com/app/id1469330778) - Clientes de MyAnimeList
@@ -1534,10 +1535,10 @@
 
 * ↪️ **[Lectores multiplataforma](lectura.md#-lectores-de-libros-electrónicos)** - Índice de lectores de libros electrónicos
 * ⭐ **[Paperback](https://paperback.moe/)** - Lector de manga / [Extensiones](https://inkdex.github.io/) / [Discord](https://discord.paperback.moe/)
-* ⭐ **[Aidoku](https://aidoku.app/)** - Lector de manga / [Extensiones](https://github.com/Nyora-Manga/nyora-aidoku) / [GitHub](https://github.com/Aidoku/Aidoku)
-* ⭐ **[Tachimanga](https://tachimanga.app/)** - Lector de manga / Freemium / [Discord](https://discord.gg/8aMcdYdaBz)
+* ⭐ **[Aidoku](https://aidoku.app/)** - Lector de manga / [Extensiones](https://aidoku-community.github.io/sources/) / [GitHub](https://github.com/Aidoku/Aidoku)
+* ⭐ **[Tachimanga](https://tachimanga.app/)** - Lector de manga / Freemium / [Extensiones](https://keiyoushi.github.io/add-repo) / [Discord](https://discord.gg/8aMcdYdaBz)
 * ⭐ **[Readera](https://readera.org/)** - Lector de ebooks
-* [Suwatte](https://github.com/suwatte) - Lector de cómics / [Discord](https://discord.gg/8wmkXsT6h5)
+* [Suwatte](https://github.com/suwatte) - Lector de cómics / [Extensiones](https://bergelmir.mantton.com/) / [Discord](https://discord.gg/8wmkXsT6h5)
 * [Prologue](https://prologue.audio/) - Audiolibros para Plex
 * [JellyBook](https://github.com/JellyBookOrg/JellyBook) - Lector de ebooks
 * [Anx Reader](https://anx.anxcye.com/) - Lector de ebooks / [GitHub](https://github.com/anxcye/anx-reader)
@@ -1549,8 +1550,8 @@
 * [SideBooks](https://apps.apple.com/app/id409777225) - Lector de PDF
 * [BookPlayer](https://github.com/TortugaPower/BookPlayer) - Reproductor de audiolibros / [Discord](https://discord.gg/MjCUXgU)
 * [Panels](https://apps.apple.com/app/id1236567663) - Lector de cómics
-* [Manatan](https://manatan.com/) - Lector de manga / [GitHub](https://github.com/KolbyML/Manatan)
-* [⁠nemu](https://apps.apple.com/ro/app/nemu-manga-reader/id6808391831) - Lector de manga / [GitHub](https://github.com/nemu-pm/nemu)
+* [Manatan](https://manatan.com/) - Lector de manga / [Extensiones](https://keiyoushi.github.io/add-repo) / [GitHub](https://github.com/KolbyML/Manatan)
+* [⁠nemu](https://apps.apple.com/ro/app/nemu-manga-reader/id6808391831) - Lector de manga / [Extensiones](https://aidoku-community.github.io/sources/) / [GitHub](https://github.com/nemu-pm/nemu)
 * [ZETSU](https://apps.apple.com/app/id1510161371) - Lector de manga / [Discord](https://discord.com/invite/NzJtsSf7t3)
 * [⁠MangaPin](https://apps.apple.com/us/app/mangapin/id6466486279) - Lector de manga
 * [Libby](https://apps.apple.com/app/id1076402606) - Libros de la biblioteca digital / Ampliar el tiempo mediante el modo sin conexión o avión
