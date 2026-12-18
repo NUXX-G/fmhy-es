@@ -420,12 +420,12 @@
 * ⭐ **[lucida](https://lucida.to/)** - Música Amazonas / nube de sonido / FLAC / AAC / MP3 / [Estado](https://status.lucida.to/status/lmbr) / [Telegram](https://t.me/lucidahasmusic) / [Discord](https://discord.com/invite/dXEGRWqEbS)
 * ⭐ **[Monochrome](https://monochrome.st/)** - Multisitio / FLAC / AAC / MP3 / [Discord](https://monochrome.st/discord) / [GitHub](https://github.com/monochrome-music/monochrome)
 * ⭐ **[Antra Web](https://antra.hoshi.cfd/)** - Multisitio / FLAC / AAC / MP3 / Requiere registro / [Telegram](https://t.me/antraaverse) / [Discord](https://discord.gg/J4yMnnMjqt)
+* ⭐ **[⁠cyan-dl](https://cyan-dl.pages.dev/)** - Música Amazonas / FLAC / atmósfera / 360RA / OPUS
 * ⭐ **[DoubleDouble](https://doubledouble.top/)** - Música Amazonas / nube de sonido / FLAC / [Telegram](https://t.me/lucidahasmusic)
 * [Jumo-DL](https://jumo-dl.pages.dev/) - Qobuz / FLAC / MP3
 * [⁠ARCOD](https://arcod.xyz/) - Qobuz / FLAC / MP3 / [Discord](https://discord.com/invite/hgC6ZegbKD)
 * [Rhythmax TIDAL Downloader](https://tidal.odskyler.com/) - Tidal / FLAC / [Discord](https://discord.gg/PAKgD6Jhfm)
 * [⁠loudl](https://loudl.top/) - Tidal / Campamento de banda / SoundCloud
-* [⁠cyan-dl](https://cyan-dl.pages.dev/) - Música Amazonas / FLAC / atmósfera / 360RA / OPUS
 * [⁠Rip Anything From Anywhere](https://anything.rip/) - Multisitio / MP3 a 320 kbps
 * [vdwn.cloud](https://vdwn.cloud/), [2](https://vdriv.net), [3](ttps://mp4s.uk), [4](ttps://mp3s.uk) - Multisitio / MP3 a 320 kbps
 * [⁠CYBROX](https://cybrox.pro/) - Multisitio / MP3 a 320 kbps
@@ -610,14 +610,14 @@
 
 * ↪️ **[Sitios generales de torrents](torrents.md)**
 * ⭐ **[Redacted](https://redacted.sh/)** - MP3 / FLAC / Requiere registro / [Interviews](https://interviewfor.red/), [2](https://clarasguide.valeena.workers.dev/Guides/private-trackers/#introducing-red)
-* ⭐ **[New-Team](https://new-team.org/)** - MP3 / FLAC
+* ⭐ **[New-Team](https://new-team.org/)** - MP3 / FLAC / Requiere registro
 * ⭐ **[Orpheus](https://orpheus.network/)** - MP3 / FLAC / Requiere registro / [Interviews](https://interview.orpheus.network/)
 * ⭐ **[Lidarr](https://lidarr.audio/)** / [GitHub](https://github.com/Lidarr/Lidarr) o [Headphones](https://github.com/rembo10/headphones) - Descarga automática de torrents de audio
 * ⭐ **[Audio Torrent CSE](https://cse.google.com/cse?cx=006516753008110874046:v75cyb4ci55)** - Búsqueda en varias webs
 * [TPB Music](https://thepiratebay.org/search.php?q=top100:100) - MP3 / FLAC / **Evitar software / Juegos**
 * [TheMixingBowl](https://themixingbowl.org/) - Foro / Mezclas / MP3 / Requiere registro
 * [Metal Tracker](https://en.metal-tracker.com/) - Metal / MP3 320kb / FLAC
-* [BlackTorrent](https://blacktorrent.ru/) o [iPlayMetal](https://metal.iplay.ro/) - Metal / MP3 / FLAC
+* [BlackTorrent](https://blacktorrent.ru/) o [iPlayMetal](https://metal.iplay.ro/) - Metal / MP3 / FLAC / Requiere registro
 * [MixtapeTorrent](http://www.mixtapetorrent.com/) - mixtapes / MP3 / Varias tasas de bits
 * [TribalMixes](https://www.tribalmixes.com/) - Foro / Sesiones de DJ / MP3
 * [the /kpg/ torrent](https://rentry.co/FMHYB64#kpop-torrent) - k-pop / MP3 320kb / FLAC

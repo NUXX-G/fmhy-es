@@ -67,7 +67,7 @@
 * [Devhints](https://devhints.io/) - Hojas de trucos para desarrolladores
 * [Student Developer Pack](https://education.github.com/pack) - Herramientas de desarrollo gratuitas para estudiantes
 * [choose-a-license](https://writefreesoftware.org/learn/participate/choose-a-license/), [tl;drLegal](https://www.tldrlegal.com/), [SPDX License List](https://spdx.org/licenses/) o [ChooseALicense](https://choosealicense.com/) - Guías de recogida de licencias / Listas
-* [Eternal Terminal](https://eternalterminal.dev/) o [Termius](https://termius.com/) - Clientes SSH / Servidores
+* [Eternal Terminal](https://eternalterminal.dev/), [⁠ZeeTerm](https://zeeterm.app/) o [Termius](https://termius.com/) - Clientes SSH / Servidores
 * [Beszel](https://beszel.dev/) - Panel de datos de desarrollo / [iOS App](https://github.com/Loriage/Beszel-Swift-App)
 * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - Cliente SSH y Telnet
 * [Webhook.site](https://webhook.site/) - Herramientas de webhook
@@ -537,7 +537,7 @@
 
 * 🌐 **[⁠Free Coding Agents](https://docs.google.com/spreadsheets/d/1j0v2102Xznu06JJoscHZS2C0zdIQqWdA/)**
 * ↪️ **[Agentes de IA](inteligencia-artificial.md#-agentes-de-ia)**
-* ⭐ **[OpenCode](https://opencode.ai/)** - IA para programar / Flash DeepSeek V4.1 / GLM-5.3-Flash / MiMo-V2.6-Flash / [Config Manager](https://opencode-studio.micr.dev/) / [Discord](https://discord.com/invite/opencode) / [GitHub](https://github.com/anomalyco/opencode)
+* ⭐ **[OpenCode](https://opencode.ai/)** - IA para programar / V4.1 Flash 1214 Gratis / GLM-5.3-Flash / MiMo-V2.6-Flash / [Config Manager](https://opencode-studio.micr.dev/) / [Discord](https://discord.com/invite/opencode) / [GitHub](https://github.com/anomalyco/opencode)
 * ⭐ **[⁠Pi](https://pi.dev/)** - Agente de codificación de terminales / [GUI](https://pi-docs.aiuo.net/) / [GitHub](https://github.com/earendil-works/pi)
 * ⭐ **[OpenChamber](https://openchamber.dev/)** - Cliente de codificación de IA / [GitHub](https://github.com/openchamber/openchamber)
 * [Cline](https://cline.bot/) / [Discord](https://discord.gg/cline) / [GitHub](https://github.com/cline/cline) o [⁠Zoo Code](https://github.com/Zoo-Code-Org/Zoo-Code/) / [Subreddit](https://www.reddit.com/r/ZooCode/) - Agentes autónomos de código VS

@@ -234,7 +234,7 @@
 ## ▷ audio de linux
 
 * 🌐 **[Awesome Linux Audio](https://gitlab.com/nodiscc/awesome-linuxaudio)** - Recursos de audio en directo
-* ↪️ **[Editores de audio de Linux](musica-podcasts-radio.md)**
+* ↪️ **[Editores de audio de Linux](musica-podcasts-radio.md#-editores-de-audio--daw)**
 * ⭐ **[SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash)** o [spotify-adblock](https://github.com/abba23/spotify-adblock) - Bloqueadores de anuncios de Spotify
 * ⭐ **[Spicetify](https://spicetify.app/)** - Temas y complementos de Spotify / [Improved Lyrics](https://spicylyrics.org/) / [Discord](https://discord.gg/VnevqPp2Rr) / [GitHub](https://github.com/spicetify/cli) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/spicetify-note.md)
 * ⭐ **[Shortwave](https://flathub.org/en/apps/de.haeckerfelix.Shortwave)** / [GitLab](https://gitlab.gnome.org/World/Shortwave) o [QMPlay2](https://github.com/zaps166/QMPlay2) - Reproductores de radio
@@ -383,8 +383,8 @@
 * ⭐ **[Linux WiFi Hotspot](https://github.com/lakinduakash/linux-wifi-hotspot)** - Crear puntos de acceso WiFi
 * [BTFS](https://github.com/johang/btfs) - Sistema de archivos BitTorrent
 * [ElectronMail](https://github.com/vladimiry/ElectronMail), [Claws Mail](https://www.claws-mail.org/) o [dodo](https://github.com/akissinger/dodo) - Clientes de correo electrónico
-* [Akregator](https://apps.kde.org/akregator/), [NewsBoat](https://newsboat.org/), [NewsFlash](https://gitlab.com/news-flash/news_flash_gtk), [Photon](https://git.sr.ht/~ghost08/photon) o [gorss](https://github.com/Lallassu/gorss) - Lectores RSS
-* [KGet](https://apps.kde.org/kget/), [⁠Surge](https://github.com/SurgeDM/Surge) o [GabutDM](https://github.com/gabutakut/gabutdm) - Gestores de descargas
+* [Akregator](https://apps.kde.org/akregator/), [NewsBoat](https://newsboat.org/) / [GitHub](https://github.com/newsboat/newsboat), [NewsFlash](https://gitlab.com/news-flash/news_flash_gtk), [Photon](https://git.sr.ht/~ghost08/photon) o [gorss](https://github.com/Lallassu/gorss) - Lectores RSS
+* [KGet](https://apps.kde.org/kget/), [⁠Surge](https://surgedm.github.io/) / [GitHub](https://github.com/SurgeDM/Surge) o [GabutDM](https://github.com/gabutakut/gabutdm) - Gestores de descargas
 * [GDown](https://github.com/wkentaro/gdown) - Descargador de Google Drive
 * [google-drive-ocamlfuse](https://github.com/astrada/google-drive-ocamlfuse) - Montar Google Drive
 * [aMule](https://www.amule.org/) - Cliente P2P tipo eMule / [GitHub](https://github.com/amule-org/amule)
@@ -398,8 +398,8 @@
 * [Teams for Linux](https://github.com/IsmaelMartinez/teams-for-linux) - Plataforma de colaboración
 * [⁠Brave Origin](https://brave.com/origin/) - Versión más ligera de Brave
 * [Luakit](https://luakit.github.io/) - Navegador Linux ligero / [GitHub](https://github.com/luakit/luakit)
-* [browsh](https://www.brow.sh/) - Navegador basado en texto
-* [mx moment](https://mx-moment.xyz/) - Cliente de chat cifrado
+* [browsh](https://www.brow.sh/) - Navegador basado en texto / [GitHub](https://github.com/browsh-org/browsh)
+* [mx moment](https://mx-moment.xyz/) - Cliente de chat cifrado / [GitLab](https://gitlab.com/mx-moment/moment)
 * [Polari](https://apps.gnome.org/Polari/) / [GitLab](https://gitlab.gnome.org/GNOME/polari), [Irssi](https://irssi.org/) / [GitHub](https://github.com/irssi/irssi) o [Weechat](https://weechat.org/) - Clientes IRC
 * [Dino](https://dino.im/) - XMPP Client / [GitHub](https://github.com/dino/dino)
 * [gurk-rs](https://github.com/boxdot/gurk-rs) - Cliente de señal
@@ -646,7 +646,6 @@
 * [MacBing](https://goodsnooze.gumroad.com/l/macbing), [LlamaChat](https://www.llamachat.app/), [Oscilla](https://apps.apple.com/app/id6759628356), [Osaurus](https://osaurus.ai/) / [GitHub](https://github.com/osaurus-ai/osaurus), [⁠Atomic Chat](https://atomic.chat/) o [Mollama](https://apps.apple.com/app/mollama/id6736948278) - Chatbots de IA
 * [CodexBar](https://codexbar.app/) - Rastreador de límites de IA de la barra de menú / [GitHub](https://github.com/steipete/CodexBar)
 * [NetNewsWire](https://netnewswire.com/) o [ViennaRSS](https://www.vienna-rss.com/) - Lector RSS
-* [Dialect](https://github.com/dialect-app/dialect) - Traductor
 * [Drafts](https://getdrafts.com/), [CotEditor](https://coteditor.com/), [Nebo](https://apps.apple.com/us/app/nebo-notes-pdf-annotations/id1119601770), [Strflow](https://strflow.app/), [⁠NotesPlus](https://www.notesplus.com/), [Voodoopad](https://www.voodoopad.com/), [Kyun](https://github.com/lennart-finke/kyun) o [Notenik](https://notenik.app/) - Editores de texto / Notas
 * [Clearly](https://clearly.md/) - Editor de rebajas / [GitHub](https://github.com/Shpigford/clearly)
 * [⁠TypeWhisper](https://www.typewhisper.com/en/) - Texto a voz / [Discord](https://discord.gg/pUFR4a65SD) / [GitHub](https://github.com/TypeWhisper)
@@ -710,7 +709,7 @@
 
 ## ▷ audio mac
 
-* ↪️ **[Editores de audio para Mac](musica-podcasts-radio.md)**
+* ↪️ **[Editores de audio para Mac](musica-podcasts-radio.md#-editores-de-audio--daw)**
 * ⭐ **[SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash)** - Bloqueadores de anuncios de Spotify
 * ⭐ **[Spicetify](https://spicetify.app/)** - Temas y complementos de Spotify / [Improved Lyrics](https://spicylyrics.org/) / [Discord](https://discord.gg/VnevqPp2Rr) / [GitHub](https://github.com/spicetify/cli) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/spicetify-note.md)
 * [foobar2000](https://www.foobar2000.org/mac) o [VOX Mac Music Player](https://vox.rocks/mac-music-player) - Reproductores de audio

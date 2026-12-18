@@ -1501,7 +1501,6 @@
 
 ## ▷ Streaming
 
-* ⭐ **[HDFull](https://dominioshdfull.com/)** - Películas / Series / Anime / 1080p / Requiere registro / Castellano / Latino
 * ⭐ **[PelisForte](https://pelisforte.se/)** - Películas / Series / [Telegram](https://t.me/+AoDIyo4alws1OGMx)
 * ⭐ **[Cinubo](https://cinubo.com/)** - Películas / Series / Anime / Requiere registro / [Estado](https://enlaces.ly/) / [Telegram](https://t.me/seriesly) / [Discord](https://discord.com/invite/pmDQYHxjnA)
 * ⭐ **[AnimeAV1](https://animeav1.com/)** - Anime
@@ -1563,7 +1562,6 @@
 * [veranimes](https://wwv.veranimes.net/) - Anime
 * [mundodonghua](https://www.mundodonghua.com/) - Anime / Subtitulado
 * [estrenosanime](https://estrenosanime.net/) - Anime
-* [animeonline](https://ww3.animeonline.ninja/) - Anime / Subtitulado
 * [LACartoons](https://www.lacartoons.com/) - Dibujos animados
 * [LatinLucha](https://latinlucha.es/) - wwe / Repeticiones de MMA / Latino
 * [EventosHQ](https://www.eventoshq.me/) - wwe / Repeticiones de MMA / Latino

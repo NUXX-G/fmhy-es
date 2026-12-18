@@ -50,7 +50,7 @@
 * ⭐ **[⁠Together.ai](https://chat.together.ai/)** - DeepSeek V4.1 Flash 1017 / Kimi K3.1 Pro / GLM 5.3 / Registro / Hasta 110 diarios / [Discord](https://discord.gg/9Rk6sSeWEG)
 * [NVIDIA NIM](https://build.nvidia.com/models) - Kimi K3.1 Pro / DeepSeek V4.1 Flash 1017 / Ilimitado / Sin registro
 * [Sarvam](https://dashboard.sarvam.ai/chat) - GLM 5.3 / DeepSeek V4.1 Flash 1017 / Registro
-* [⁠Lumo](https://lumo.proton.me/) - GLM 5.3 (máximo, 20 diarios) / Qwen3.5 122B A10B (Lite, 100 diarios) / Registro / [Reasoning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/better-reasoning.md)
+* [⁠Lumo](https://lumo.proton.me/) - GLM 5.3 Flash (20 diarios) / Apertus 1.5 70B / Registro / [Reasoning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/better-reasoning.md)
 * [⁠ISH](https://ish.chat/) - DeepSeek V4 Flash 0731 / Flash GLM 5.3 / 50.000 tokens diarios / [Subreddit](https://www.reddit.com/r/Ishchat/) / [Discord](https://discord.gg/cwDTVKyKJz)
 * [Arena](https://arena.ai/text/direct) - Varios modelos / Agente / Registro / [Límites](https://help.arena.ai/articles/5476762589-credit-sytem) / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
 * [⁠Ecosia AI](https://www.ecosia.org/ai-chat) - Mistral Pequeño 4 / Mistral Pequeño 3.2 / Ilimitado
@@ -119,7 +119,6 @@
 * ⭐ **[Sonar](https://sonar.dphn.ai/)** - Ofrezca LLM a escala con las API de Kobold y OpenAI / [Colab](https://colab.research.google.com/github/AlpinDale/misc-scripts/blob/main/Aphrodite.ipynb) / [GitHub](https://github.com/dphnAI/sonar)
 * [Leon](https://getleon.ai/) - Autoalojado / [Discord](https://discord.gg/MNQqqKg) / [GitHub](https://github.com/leon-ai/leon)
 * [Ollama](https://ollama.com/) - Autoalojado / [Discord](https://discord.com/invite/ollama) / [GitHub](https://github.com/ollama/ollama)
-* [GPT4All](https://www.nomic.ai/gpt4all) - Autoalojado / [Discord](https://discord.com/invite/myY5YDR8z8) / [GitHub](https://github.com/nomic-ai/gpt4all)
 * [llamafile](https://github.com/Mozilla-Ocho/llamafile) - Ejecute LLM con archivos individuales / [Discord](https://discord.gg/YuMNeuKStr)
 * [LLM-API-Key-Proxy](https://github.com/Mirrowel/LLM-API-Key-Proxy) - Proxy de clave API de LLM
 * [⁠Can I Run AI Locally](https://www.canirun.ai/), [⁠Can I Run This LLM?](https://llmrun.dev/) o [What Models?](https://whatmodelscanirun.com/) - Determine qué modelos de IA puede ejecutar localmente
@@ -168,7 +167,6 @@
 * 🌐 **[VBench](https://huggingface.co/spaces/Vchitect/VBench_Leaderboard)** - Tabla de clasificación del modelo de generación de vídeo
 * ⭐ **[Google Flow](https://flow.google.com/)** - Veo 3.1 / Veo 3.1 Lite / flash omnidireccional / 50 créditos diarios / Registro de Google / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs)
 * ⭐ **[Vibes](https://vibes.ai/)** - Ilimitado / Meta registro
-* [Arena](https://arena.ai/video) - 2 diarios / Registro / Modelos aleatorios / Marca de agua final / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
 * [Intelligence](https://intelligence.ai/) - Varios modelos / Edición de vídeo / Modelos aleatorios / Restablecer límites / con correo temporal / [X](https://x.com/designarena) / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
 * [Wan AI](https://create.wan.video/explore/video/generate?model=wan2.7) - Pálido 2.7 / Imagen a vídeo / 10 créditos diarios (basado en crédito rápido, lento ilimitado) / [GitHub](https://github.com/Wan-Video/Wan2.1)
 * [⁠Klipy](https://klipy.com/create/gif-maker/) - veo 3 / Sólo GIF / 4s-5s / 4 diarios / Registro

@@ -60,7 +60,7 @@
 * ⭐ **[Heroic Games Launcher](https://heroicgameslauncher.com/)** - Lanzador de juegos / Windows, macOS, Linux / [Discord](https://discord.com/invite/rHJ2uqdquK) / [GitHub](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher)
 * ⭐ **[⁠Faugus Launcher](https://github.com/Faugus/faugus-launcher)** - Lanzador de juegos / Linux
 * ⭐ **[Lutris](https://lutris.net/)** - Lanzador de juegos / Linux / [Discord](https://discord.com/invite/Pnt5CuY) / [GitHub](https://github.com/lutris)
-* [⁠Kryoto Desktop](https://kryo.to/desktop) - Lanzador de juegos / Descargador / Logros / Windows, Linux / [Subreddit](https://www.reddit.com/r/kryoto/) / [Discord](https://discord.com/invite/Q2S8hRzrep) / [GitHub](https://github.com/kyrotooooo/kryoto-desktop)
+* [⁠Kryoto Desktop](https://kryo.to/desktop) - Lanzador de juegos / Descargador / Logros / Windows, Linux / [Fluxer](https://fluxer.gg/vTuvmq9o) / [Subreddit](https://www.reddit.com/r/kryoto/) / [GitHub](https://github.com/kyrotooooo/kryoto-desktop)
 * [⁠AnkerGames Launcher](https://ankergames.net/launcher) - Lanzador de juegos / Descargador / Apoyo al logro / Windows, Linux / [Fluxer](https://chat.ankergames.net/invite/03pHdqbK) / [Discord](https://discord.gg/XcXf7kzZD)
 * [Fit Launcher](https://github.com/CarrotRub/Fit-Launcher/) - Lanzador de juegos no oficial / Cliente de torrents / Descargador / Windows, Linux / [Discord](https://discord.gg/cXaBWdcUSF)
 * [Orbit](https://github.com/MarchTheDev/Orbit) - Lanzador de juegos / Windows, Linux
@@ -362,7 +362,6 @@
 * [SteamHunters](https://steamhunters.com/) / [Discord](https://discord.com/invite/SeJ25Xv) o [TrueSteamAchievements](https://truesteamachievements.com/) - Seguimiento de logros de Steam / Rankings / Perfiles
 * [⁠VSThemes Steam](https://vsthemes.org/en/steam/) - Perfiles de Steam personalizados
 * [LuaTools](https://lua.tools/) - Multiherramienta de vapor / Herramienta de manifiesto / [Discord](https://discord.gg/luatools) / [GitHub](https://github.com/madoiscool/LuaTools)
-* [openlua.cloud](https://openlua.cloud/) - Multiherramienta de vapor
 * [SteamID](https://steamid.io/) / [2](https://steamid.uk/), [SteamDetective](https://steamdetective.com/) o [SteamFinder](https://steamidfinder.com/) - Búsqueda de ID de Steam
 * [SteamGuard](https://github.com/dyc3/steamguard-cli) - Generar códigos Steam 2FA
 * [Super Steam Packer](https://cs.rin.ru/forum/viewtopic.php?f=29&t=131328) - Empaca y comparte tus juegos de Steam
@@ -404,7 +403,6 @@
 * [Koalageddon](https://gitlab.com/DumbCodeGenerator/koalageddon) - Contenido descargable de vapor / Desbloqueador familiar
 * [DreamAPI](https://cs.rin.ru/forum/viewtopic.php?f=10&t=111520) - Desbloqueador de DLC para Origin y EA
 * [LuaTools](https://lua.tools/) - Desbloqueador de juegos Steam con multiherramienta, desbloqueadores de DLC + corrección automática en línea / [GitHub](https://github.com/madoiscool/LuaTools)
-* [openlua.cloud](https://openlua.cloud/) - Desbloqueador de juegos Steam con multiherramienta + desbloqueador de DLC
 * [⁠Pub's Lounge](https://discord.gg/pubslounge), [⁠Anti Denuvo Sanctuary](https://rentry.denuvosanctuary.com/discordinvite) / [Subreddit](https://www.reddit.com/r/Denuvosanctuary/) / [GitHub](https://github.com/denuvosanctuary) o [The Dark Tides](https://discord.gg/thedarktides) - Omisión de DRM / Servidores de activación
 * [Anadius](https://rentry.co/FMHYB64#anadius) - Desbloqueador de contenido descargable de EA
 * [ScreamAPI](https://cs.rin.ru/forum/viewtopic.php?p=3559996#p3559996) - Desbloqueador de DLC épico

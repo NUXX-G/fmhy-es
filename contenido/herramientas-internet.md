@@ -727,7 +727,7 @@
 * [⁠LinkHints](https://lydell.github.io/LinkHints/) - Agrega la posibilidad de hacer clic en enlaces mediante el teclado
 * [Magnifying Glass](https://mybrowseraddon.com/magnifying-glass.html) - Ampliar páginas web
 * Print Edit WE - [Firefox](https://addons.mozilla.org/en-US/firefox/addon/print-edit-we/) / [Chrome](https://chrome.google.com/webstore/detail/print-edit-we/olnblpmehglpcallpnbgmikjblmkopia) - Edite páginas para hacerlas imprimibles
-* [Read Aloud](https://readaloud.app/) - Texto a voz / [Discord](https://readaloudai.com/discord) / [GitHub](https://github.com/ken107/read-aloud)
+* [Read Aloud](https://readaloud.app/) - Texto a voz / [Discord](https://readaloudai.com/discord) / [GitHub](https://github.com/Read-Aloud/read-aloud)
 * [PageZipper](https://www.printwhatyoulike.com/pagezipper), [Infy Scroll](https://addons.mozilla.org/en-US/firefox/addon/infy-scroll/) o [AutoPagerize](http://autopagerize.net/) - Fusiona las páginas "siguientes" de un sitio
 * [Turn Off the Lights](https://www.turnoffthelights.com/) o [Theater Mode](https://mybrowseraddon.com/theater-mode.html) - Reproducir vídeos en modo teatro
 * [GlobalSpeed](https://github.com/polywock/globalSpeed) o [Video Speed Controller](https://github.com/igrigorik/videospeed) - Controlar la velocidad de los vídeos

@@ -25,7 +25,7 @@
 * ⭐ **[SteamRIP](https://steamrip.com/)** - Descarga / Preinstalado / Contraseña: `steamrip.com` / [Subreddit](https://www.reddit.com/r/SteamRip/) / [Discord](https://discord.gg/NBVFJsmy9y)
 * ⭐ **[AstralGames](https://astralgames.net/)** - Descarga / Preinstalado / Logros / [Subreddit](https://www.reddit.com/r/AstralGames/) / [Fluxer](https://fluxer.gg/quNAEuZ5) / [Discord](https://discord.com/invite/tCK2F5R7Bx)
 * ⭐ **[GameBounty](https://gamebounty.st/)** - Descarga / Preinstalado / Logros / [Discord](https://discord.gg/y2U6Qkm96X)
-* ⭐ **[⁠Kryoto](https://kryo.to/)** - Descarga / Preinstalado / [Lanzador](https://kryo.to/desktop) / [Subreddit](https://www.reddit.com/r/kryoto/) / [Discord](https://discord.com/invite/Q2S8hRzrep)
+* ⭐ **[⁠Kryoto](https://kryo.to/)** - Descarga / Preinstalado / [Lanzador](https://kryo.to/desktop) / [Fluxer](https://fluxer.gg/vTuvmq9o) / [Subreddit](https://www.reddit.com/r/kryoto/)
 * ⭐ **[SteamUnderground](https://steamunderground.net/)** - Descarga / Preinstalado / [Discord](https://discord.gg/hxdv7eJ5Yt)
 * ⭐ **[⁠GOG Revived](https://gog-rev.com/)** - Descarga / Torrent / Solo juegos de GOG / [Discord](https://discord.gg/pH6avrdHHC)
 * ⭐ **[Online Fix](https://online-fix.me/)** - Descarga / Torrent / Multijugador / Contraseña: `online-fix.me` / Utiliza [Traductor](herramientas-texto.md#-traductores) / [Telegram](https://t.me/onlinefix) / [Discord](https://discord.gg/yExgFYncMD)
@@ -801,6 +801,7 @@
 * [⁠Sploder](https://www.sploder.net/) - Juegos de navegador / Creador
 * [r/WebGames](https://reddit.com/r/WebGames) - Subreddit de juegos de navegador
 * [⁠Playlin](https://playlin.io/) o [⁠Listdle](https://listdle.com/) - Agregadores de juegos diarios
+* [Three.js Examples](https://threejs.cc/en/) - Biblioteca de juegos Three.js
 * [Spatial](https://www.spatial.io/) - Juegos de navegador 3D
 * [Curated PICO-8](https://nerdyteachers.com/PICO-8/Games/) - Juegos de navegador PICO-8
 * [TIC-80 Games](https://tic80.com/play/games/top) - Juegos de navegador TIC-80

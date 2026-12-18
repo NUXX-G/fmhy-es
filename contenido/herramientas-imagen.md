@@ -80,6 +80,7 @@
 * ⭐ **[image-upscaling](https://image-upscaling.net/)** - Escalado de imágenes / Web
 * [⁠bigger.pics](https://bigger.pics/) - Escalado de imágenes / Web
 * [chaiNNer](https://chainner.app/) - Escalado de imágenes / Windows, macOS, Linux / [GitHub](https://github.com/chaiNNer-org/chaiNNer)
+* [⁠LocalSR](https://localsr.com/) - Escalado de imágenes / Todas las plataformas / [GitHub](https://github.com/HerRei/local-upscale)
 * [InColor](https://www.myheritage.com/incolor) - Colorización de imágenes en blanco y negro / Web / Requiere registro
 * [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) - Algoritmos de restauración de imágenes / Windows, macOS, Linux
 * [Face Restoration](https://github.com/TencentARC/GFPGAN) o [CodeFormer](https://github.com/sczhou/CodeFormer) - Algoritmos de restauración facial / Windows, macOS, Linux
@@ -795,7 +796,7 @@
 * [HomeGallery](https://home-gallery.org/) / ventana acoplable / [Discord](https://discord.gg/kbvmvadCwe) / [GitHub](https://github.com/xemle/home-gallery)
 * [LibrePhotos](https://docs.librephotos.com/) / ventana acoplable / [GitHub](https://github.com/LibrePhotos/librephotos)
 * [Lychee](https://lycheeorg.dev/) / ventana acoplable / [GitHub](https://github.com/LycheeOrg/Lychee)
-* [PhotoPrism](https://github.com/photoprism/photoprism) / ventana acoplable
+* [PhotoPrism](https://www.photoprism.app/) / ventana acoplable / [GitHub](https://github.com/photoprism/photoprism)
 * [Photoview](https://photoview.github.io/) / ventana acoplable / [Discord](https://discord.com/invite/jQ392948u9) / [GitHub](https://github.com/photoview/photoview)
 * [Photonix](https://photonix.org/) / ventana acoplable / [GitHub](https://github.com/photonixapp/photonix)
 * [Memories](https://memories.gallery/) - Autoanfitrión / [GitHub](https://github.com/pulsejet/memories)

@@ -233,6 +233,7 @@
 * [Wuxia World](https://wuxiaworld.site/) - Lectura online / [Discord](https://discord.gg/kAg83YMJYN)
 * [Ranobes](https://ranobes.top/) - Lectura online
 * [NovelBuddy](https://novelbuddy.me/) - Lectura online
+* [NovelRaven](https://novelraven.com/) - Lectura online
 * [ReadNovelFull](https://readnovelfull.com) - Lectura online
 * [Just Light Novels](https://www.justlightnovels.com/) - Descargas
 * [LightNovelHeaven](https://lightnovelheaven.com), [AllNovel](https://novelfull.com/), [NovelFull](https://novelfull.com/) o [NOVGO](https://novgo.net/) - Lectura online

@@ -3,7 +3,7 @@
 # Contenido en español
 
 > Todas las webs con contenido en español que recoge FMHY, traducidas y ordenadas, más las que añades tú en `extras.json`.
-> Última actualización: **17 de diciembre de 2026 a las 22:44** (hora de España).
+> Última actualización: **18 de diciembre de 2026 a las 22:31** (hora de España).
 
 **Leyenda:** ⭐ recomendado por FMHY · **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos
 
@@ -35,7 +35,6 @@
 
 ### ▷ Streaming
 
-* ⭐ **[HDFull](https://dominioshdfull.com/)** - Películas / Series / Anime / 1080p / Requiere registro / Castellano / Latino
 * ⭐ **[LaQuay TDT Channels](https://www.tdtchannels.com/)** - TV en directo / Radio en directo / IPTV / Castellano / [GitHub](https://github.com/LaQuay/TDTChannels)
 
 ## Latino
@@ -66,7 +65,6 @@
 
 ### ▷ Streaming
 
-* ⭐ **[HDFull](https://dominioshdfull.com/)** - Películas / Series / Anime / 1080p / Requiere registro / Castellano / Latino
 * [Zonaleros](https://www.zona-leros.com/peliculas-hd-online-lat) - Películas / Series / 1080p / Latino
 * [Solo Latino](https://sololatino.net/) - Películas / Series / Anime / 1080p / Latino
 * [PelisPedia](https://pelispedia.mov/) - Películas / Series / Latino
@@ -183,7 +181,6 @@
 * [veranimes](https://wwv.veranimes.net/) - Anime
 * [mundodonghua](https://www.mundodonghua.com/) - Anime / Subtitulado
 * [estrenosanime](https://estrenosanime.net/) - Anime
-* [animeonline](https://ww3.animeonline.ninja/) - Anime / Subtitulado
 * [LACartoons](https://www.lacartoons.com/) - Dibujos animados
 * [Tangos78rpm](https://www.tangos78rpm.com/) - Registros clásicos
 

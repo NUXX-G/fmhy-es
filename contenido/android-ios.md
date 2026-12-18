@@ -850,6 +850,7 @@
 * [⁠Book Story](https://github.com/Acclorite/book-story) - Lector de ebooks
 * [⁠Fireside](https://firesidereader.com/) - Lector de ebooks
 * [⁠Episteme Reader](https://github.com/Aryan-Raj3112/episteme) - Lector de ebooks
+* [ReadWise](https://play.google.com/store/apps/details?id=com.bookwise)- Lector de libros electrónicos
 * [JellyBook](https://github.com/JellyBookOrg/JellyBook) - Lector de ebooks
 * [Chaka](https://github.com/elementdavv/chaka) - Lector de ebooks
 * [Anx Reader](https://anx.anxcye.com/) - Lector de ebooks / [GitHub](https://github.com/anxcye/anx-reader)
@@ -1036,6 +1037,7 @@
 * ⭐ **[CloudStream](https://github.com/recloudstream/cloudstream)** - Películas / Series / Anime
 * ⭐ **Recursos de CloudStream** - [Documentación](https://cloudstream.miraheze.org/wiki/Main_Page), [2](https://recloudstream.github.io/csdocs/) / [Plugins](https://discord.com/invite/wpX5Rfcx87), [2](https://rentry.org/cs3-repos), [3](https://cloudstream.miraheze.org/wiki/List_of_extensions) / [Discord](https://discord.com/invite/5Hus6fM)
 * ⭐ **[⁠VyseTV](https://vysetv.cc/)** - Películas / Series / Anime / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)
+* ⭐ **[⁠Vyla Go](https://vyla.cc/products/go)**, [2](https://vyla.qzz.io) - Películas / Series / Anime / [Subreddit](https://www.reddit.com/r/Vyla/) / [Discord](http://discord.gg/5eqRhKeywG) / [GitLab](https://gitlab.com/vyla-entertainment/home)
 * ⭐ **[Shiopa Mobile](https://help.shiopa.com/docs/)** - Películas / Series / Anime / [Telegram](https://t.me/poprink) / [Discord](https://discord.gg/PExYdyjCK4)
 * ⭐ **[Kodi](https://kodi.tv/)** - [r/Addons4Kodi](https://www.reddit.com/r/Addons4Kodi/) / [Tracker](https://kinkeadtech.com/best-kodi-streaming-addons/) / [Trending](https://kodiapps.com/addons-chart)
 * ⭐ **[BubblesUPNP](https://play.google.com/store/apps/details?id=com.bubblesoft.android.bubbleupnp)** o [Macast](https://xfangfang.github.io/Macast/) - Servidores multimedia
@@ -1043,7 +1045,6 @@
 * [VivaTV](android-ios.md#-apk-modificados) (buscar) - Películas/TV/Requiere TPlayer
 * [⁠FlixQuest](https://flix.quest/) - Películas / Series / TV en directo / [Telegram](https://t.me/flixquestapp)
 * [Movie HD](android-ios.md#-apk-modificados) (búsqueda) - Películas/TV/Requiere AMPlayer
-* [⁠Vyla Go](https://vyla.cc/products/go), [2](https://vyla.qzz.io) - Películas / Series / Anime / [Subreddit](https://www.reddit.com/r/Vyla/) / [Discord](http://discord.gg/5eqRhKeywG) / [GitLab](https://gitlab.com/vyla-entertainment/home)
 * [⁠P-Stream (cfd)](https://github.com/pennythiefuk/P-Stream-Releases) - Películas / Series / Anime
 * [⁠KinoHD](https://kinohd.app/) - Películas / Series / Anime / [Discord](https://discord.gg/C58M47R6he)
 * [Atlantic](https://atlantic.st/android) - Películas / Series / Anime
@@ -1301,7 +1302,7 @@
 * ⭐ **[SideStore](https://sidestore.io/)** o [⁠SideInstaller](https://sideinstaller.net/)/[GitHub](https://github.com/FrizzleM/SideInstaller) (iOS 27): carga lateral de WiFi (actualización semanal)/iOS 14.0 y superiores/instalación con [⁠iloader](https://iloader.app/)/[Discord](https://discord.gg/sQ5Y8vbYJS)/[GitHub](https://github.com/nab138/iloader/)/[Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/limit-bypass-note.md)
 * ⭐ **[LiveContainer](https://github.com/LiveContainer/LiveContainer)**, [2](https://github.com/LiveContainerMirror/LiveContainer/) - Lanzador de contenedores de apps iOS / [Discord](https://discord.gg/qNMUaC3JA6) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/livecontainer.md)
 * ⭐ **[Sideloadly](https://sideloadly.io/)** - Descarga lateral de WiFi (actualización semanal) (iOS 7.0 y superior)
-* [⁠NexSideloading](https://sideloading.net/) - Herramientas de descarga de iOS
+* [⁠NexSideloading](https://sideloading.net/guides/nexstore-free-cert/) - Herramientas de descarga de iOS / [Web + Free Cert](https://sideloading.net/guides/web-free-cert/)
 * [Sideloading Guide](https://rentry.co/sideloading-guide) o [ios.cfw.guide](https://ios.cfw.guide/sideloading-apps/) - Guías de carga lateral
 * [⁠spanani Store](https://github.com/spananide/spanani-store) - Descarga lateral de WiFi (actualización semanal) / iOS I 17.0 y superior
 * [AltStore Classic](https://altstore.io/) - Descarga lateral de WiFi (actualización semanal) / iOS 14.0 y superior / [Repo Viewer](https://therealfoxster.github.io/altsource-viewer/), [2](https://altsource.by.lao.sb/browse/) / [AltServer](https://github.com/NyaMisty/AltServer-Linux) / [Guía](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows)

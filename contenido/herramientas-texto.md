@@ -82,6 +82,7 @@
 * [⁠Mozhi](https://codeberg.org/aryak/mozhi#instances) - Interfaz de motor de traducción múltiple
 * [LibreTranslate](https://libretranslate.com/), [2](https://translate.disroot.org/) - Traductor de software libre / Autoalojado / Sin conexión / [GitHub](https://github.com/LibreTranslate/LibreTranslate)
 * [Translate Shell](https://www.soimort.org/translate-shell/) - CLI de traducción / [GitHub](https://github.com/soimort/translate-shell)
+* [Dialect](https://github.com/dialect-app/dialect) - Traductor / Linux
 * [Bing Translator](https://www.bing.com/translator) - Online
 * [Yandex Translator](https://translate.yandex.com/) - Online
 * [Reverso](https://context.reverso.net/translation/) - Traducciones en contexto en línea
@@ -484,7 +485,6 @@
 
 * ⭐ **[MarkD](https://markd.it/)**
 * ⭐ **[HedgeDoc](https://hedgedoc.org/)**
-* [⁠Markdown Monster](https://markdownmonster.west-wind.com/) / [GitHub](https://github.com/RickStrahl/MarkdownMonster)
 * [Zettlr](https://www.zettlr.com/) / [GitHub](https://github.com/Zettlr/Zettlr)
 * [Dillinger](https://dillinger.io/)
 * [Tinymarkdwn Editor](https://jmcrafter26.github.io/tinymarkdwn-editor/) / [GitHub](https://github.com/JMcrafter26/tinymarkdwn-editor)
