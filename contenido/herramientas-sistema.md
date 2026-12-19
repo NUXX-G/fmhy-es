@@ -38,7 +38,7 @@
 * [⁠Hex](https://anoma.ly/hex/) - Dictado de voz
 * [OpenRecall](https://github.com/openrecall/openrecall) o [Windrecorder](https://github.com/yuka-friends/Windrecorder/) - App de búsqueda de memoria / Grabadores del sistema
 * [Time.is](https://time.is/) - Verificar la precisión del reloj del sistema
-* [⁠LenovoLegionToolkit](https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit) - Lenovo Vantage + Reemplazo de teclas de acceso rápido para portátiles Lenovo Legion
+* [⁠LenovoLegionToolkit](https://lenovolegiontoolkit-team.github.io/) - Lenovo Vantage + Reemplazo de teclas de acceso rápido para portátiles Lenovo Legion / [GitHub](https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit)
 * [ASUS G-Helper](https://github.com/seerge/g-helper) - Reemplazo de caja de armería para portátiles ASUS
 * [⁠PreySense](https://github.com/hammadzaigham/PreySense) - Reemplazo de caja de armería para portátiles Acer Predator
 
@@ -97,7 +97,6 @@
 * [⁠CrossMacro](https://alper-han.github.io/CrossMacro/)/Windows, macOS, Linux/[GitHub](https://github.com/alper-han/CrossMacro)
 * [OculiX](https://oculix.org/)/Windows, macOS, Linux/[GitHub](https://github.com/oculix-org/Oculix)
 * [ChoEazyCopy](https://github.com/Cinchoo/ChoEazyCopy)/Windows
-* [MacroRecorder](https://www.macrorecorder.com/)/Windows, macOS
 * [Organize](https://organize.readthedocs.io) - Administrador de archivos automatizado / Windows, macOS, Linux, Docker / [GitHub](https://github.com/tfeldmann/organize)
 
 ***

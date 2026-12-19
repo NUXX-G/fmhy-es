@@ -220,6 +220,7 @@
 * Herramientas de nociones: [Recursos](https://www.notioneverything.com/notion-world), [2](https://chief-ease-8ab.notion.site/List-of-200-Notion-Resources-e1b46cd365094265bd47b8a2b25bb41e) / [Guía](https://easlo.notion.site/Notion-Beginner-to-Advanced-8a492960b049433289c4a8d362204d20) / [Markdown Extractor](https://notionconvert.com/) / [Web Clipper](https://www.notion.com/web-clipper)
 * [Lokus](https://www.lokusmd.com/) - Notas en Markdown / Windows, macOS, Linux / [GitHub](https://github.com/lokus-ai/lokus)
 * [Trilium](https://triliumnotes.org/) - Administrador de información / Windows, macOS, Linux / [GitHub](https://github.com/TriliumNext/Trilium)
+* [quiet.md](https://quiet.md/) - Notas en Markdown / Windows, macOS, Linux / [GitHub](https://github.com/s1dashu/quiet-md)
 * [Mochi Cards](https://mochi.cards/) - Toma de notas / Herramientas de estudio / Todas las plataformas
 * [Silicon](https://github.com/cu/silicon) - Toma de notas / Autoalojado
 * [Tolaria](https://tolaria.md/) - Notas en Markdown / Windows, macOS, Linux / [GitHub](https://github.com/refactoringhq/tolaria)

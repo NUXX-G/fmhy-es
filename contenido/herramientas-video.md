@@ -83,7 +83,7 @@
 ## ▷ Grabación de pantalla
 
 * ⭐ **[OBS Studio](https://obsproject.com/)** / Windows, macOS, Linux / [Discord](https://discord.com/invite/obsproject) / [GitHub](https://github.com/obsproject/obs-studio)
-* [Segra](https://segra.tv/) / [GitHub](https://github.com/Segergren/Segra), [⁠Rewind](https://biobuch.github.io/Rewind/) / [GitHub](https://github.com/BioBuch/Rewind), [SteelSeries Moments](https://steelseries.com/gg/moments), [⁠Ascent](https://www.tryascent.gg/), [Vice](https://splitshotz.github.io/Vice-Website/) / [GitHub](https://github.com/splitshotz/Vice)
+* [Segra](https://segra.tv/) / [GitHub](https://github.com/Segergren/Segra), [⁠Rewind](https://biobuch.github.io/Rewind/) / [GitHub](https://github.com/BioBuch/Rewind), [SteelSeries Moments](https://steelseries.com/gg/moments), [⁠Ascent](https://www.ascent.gg/), [Vice](https://splitshotz.github.io/Vice-Website/) / [GitHub](https://github.com/splitshotz/Vice)
  o [RePlays](https://github.com/lulzsun/RePlays) - Grabación/recorte de juegos
 * [Shinobi](https://shinobi.video/) - Grabador de vídeo en red / Mac OS, Linux / [Discord](https://discord.com/invite/mdhmvuH) / [GitLab](https://gitlab.com/Shinobi-Systems/Shinobi)
 * [MythTV](https://www.mythtv.org/) - Grabador de vídeo digital (DVR) / Windows, macOS, Linux / [GitHub](https://github.com/MythTV/mythtv)

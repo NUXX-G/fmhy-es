@@ -262,7 +262,6 @@
 * [ripgrep](https://github.com/BurntSushi/ripgrep) o [Sift](https://sift-tool.org/) - `grep` Alternativas
 * [⁠bat](https://github.com/sharkdp/bat) / [Extras](https://github.com/eth-p/bat-extras/) o [Shiki](https://shiki.style/) - Resaltadores de registros
 * [Edbrowse](https://edbrowse.org/) - Editor de línea de comando / Navegador / Cliente de correo
-* [Command Not Found](https://command-not-found.com/) - Instalar comandos faltantes
 * [Atuin](https://atuin.sh/) - Sincronización, búsqueda y copia de seguridad del historial del Shell
 * [pueue](https://github.com/Nukesor/pueue) - Administrador de comandos de Shell
 * [Zoxide](https://github.com/ajeetdsouza/zoxide) - Comando CD mejorado
@@ -341,6 +340,7 @@
 * [Itch.io Assets](https://itch.io/game-assets/free) - Recursos de juego gratuitos
 * [Dev Assets](https://devassets.com/) - Recursos de juego gratuitos
 * [Quaternius](https://quaternius.com/) - Recursos de juego gratuitos
+* [⁠Fab](https://www.fab.com/search?is_free=1) - Recursos de juego gratuitos
 * [Game UI Database](https://www.gameuidatabase.com/) - Base de datos de la interfaz de usuario del juego
 * [Game-icons](https://game-icons.net/) - Iconos del juego
 * [r/GameAssets](https://www.reddit.com/r/gameassets/) - Comunidad Reddit

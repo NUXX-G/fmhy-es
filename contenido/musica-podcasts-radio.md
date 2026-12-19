@@ -701,7 +701,7 @@
 * ⭐ **[Discogs](https://www.discogs.com/)** - Valoraciones / Reseñas / [Timestamps](https://martinbarker.me/tagger) / [Sale Notifications](https://discdogs.app/) / [Scout](https://greasyfork.org/en/scripts/439452-discogs-scout) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/partitioned-cookies.md)
 * ⭐ **[Sputnikmusic](https://www.sputnikmusic.com/)** - Valoraciones / Reseñas
 * ⭐ **[Last.fm](https://www.last.fm/home)** / [Herramientas](musica-podcasts-radio.md#-herramientas-de-lastfm), [Sonosphere](https://sonosphere.fm/), [Libre.fm](https://libre.fm/) o [ListenBrainz](https://listenbrainz.org/) - Seguimiento de los hábitos de escucha / Canciones
-* ⭐ **[Muspy](https://muspy.com/)**, [⁠Midloop](https://midloop.net/) / [Discord](https://discord.gg/AvUxR59Yv5), [MusicButler](https://www.musicbutler.io/) o [Brew.fm](https://www.brew.fm/) - Obtenga actualizaciones de lanzamiento de álbumes
+* ⭐ **[Muspy](https://muspy.com/)**, [MusicButler](https://www.musicbutler.io/) o [Brew.fm](https://www.brew.fm/) - Obtenga actualizaciones de lanzamiento de álbumes
 * ⭐ **[Tunefind](https://www.tunefind.com/)** - Buscar música de películas / Programas de televisión
 * ⭐ **[MixesDB](https://www.mixesdb.com/)** - Base de datos de sesiones de DJ / [Essentials List](https://rentry.co/dancemixbible/)
 * [⁠Record Club](https://record.club/) - Valoraciones / Reseñas

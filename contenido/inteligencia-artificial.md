@@ -18,14 +18,14 @@
 
 ## ▷ Sitios oficiales de modelos
 
-* ⭐ **[Google AI Mode](https://google.com/aimode)** - Géminis 4 Hidrógeno (Sin registro)
-* ⭐ **[Google AI Studio](https://aistudio.google.com/app/prompts/new_chat)** - Géminis 4 Hidrógeno / Registro de Google / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
-* ⭐ **[Gemini](https://gemini.google.com/)** - Géminis 4 Hidrógeno / Registro de Google / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Límites](https://support.google.com/gemini/answer/16275805) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
-* ⭐ **[Meta AI](https://www.meta.ai/)** - Musa chispa 1.3 / Muse Glimmer 30B / Puede requerir metacuenta / Ilimitado
-* ⭐ **[DeepSeek](https://chat.deepseek.com/)** - Búsqueda profunda 4.1-Flash-1214 / Registro / [Subreddit](https://www.reddit.com/r/DeepSeek/) / [Discord](https://discord.com/invite/Tc7c45Zzu5) / [GitHub](https://github.com/deepseek-ai)
+* ⭐ **[Google AI Studio](https://aistudio.google.com/app/prompts/new_chat)** - Géminis 4 Hidrógeno / Ilimitado / Sin registro / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
+* ⭐ **[Google AI Mode](https://google.com/aimode)** - Géminis 4 Hidrógeno / Ilimitado / Sin registro 
+* ⭐ **[Gemini](https://gemini.google.com/)** - Helio Géminis / Destello de Géminis / Registro de Google / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Límites](https://support.google.com/gemini/answer/16275805) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
+* ⭐ **[Meta AI](https://www.meta.ai/)** - Musa chispa 1.3 / Muse Glimmer 30B / Meta registro / Ilimitado
 * ⭐ **[Qwen Studio](https://chat.qwen.ai/)** - Qwen4 máximo / Qwen3.8-Max / Agente / Registro / [Subreddit](https://www.reddit.com/r/Qwen_AI/) / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)
-* ⭐ **[Tencent AI Studio](https://aistudio.tencent.ai/)** - hy4 / Ilimitado / Registro
-* ⭐ **[⁠Ask Brave](https://search.brave.com/ask)** - valiente león
+* ⭐ **[DeepSeek](https://chat.deepseek.com/)** - Búsqueda profunda 4.1-Flash-1214 / Registro / [Subreddit](https://www.reddit.com/r/DeepSeek/) / [Discord](https://discord.com/invite/Tc7c45Zzu5) / [GitHub](https://github.com/deepseek-ai)
+* ⭐ **[⁠Ask Brave](https://search.brave.com/ask)** - Valiente Pregúntale a Ai / Investigación profunda / Sin registro / Ilimitado
+* ⭐ **[Tencent AI Studio](https://aistudio.tencent.ai/)** - hy4 / Registro
 * [⁠Z.ai](https://chat.z.ai/) - Flash GLM 5.3 / Agente / Diapositivas / Registro / [Discord](https://discord.gg/QR7SARHRxK) / [GitHub](https://github.com/zai-org)
 * [ChatGPT](https://chatgpt.com/) - GPT-5.6 Luna / [Ilimitado](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq#how-do-rate-limits-work-on-the-free-tier) / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [r/OpenAI](https://www.reddit.com/r/OpenAI/) / [r/ChatGPT](https://www.reddit.com/r/ChatGPT/) / [Discord](https://discord.com/invite/openai)
 * [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Kimi K2.6 / Diapositivas / Se requiere inicio de sesión de Google o número de teléfono / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)
@@ -33,33 +33,31 @@
 * [⁠MiMo Studio](https://aistudio.xiaomimimo.com/) - MiMo-V2.6-Pro / MiMo-V2.6-Flash / Registro
 * [MiniMax AI](https://agent.minimax.io/) - Flash MiniMax M3.1 / Agente / Registro / [GitHub](https://github.com/MiniMax-AI/)
 * [Grok](https://grok.com/) - Grok 4.5 / Agente / Basado en el tráfico / [Rate Display](https://greasyfork.org/en/scripts/558017), [2](https://chromewebstore.google.com/detail/grok-rate-limit-display/fcoijmefliggikpeofhojmkpoooocifk) / [Subreddit](https://www.reddit.com/r/grok/) / [Discord](https://discord.com/invite/kqCc86jM55)
-* [⁠Chat Motif](https://chat.motiftech.io/chat) - Motivo 3 / Ilimitado
 * [Microsoft Copilot](https://copilot.microsoft.com) - AMI / Registro / [Límites](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas)
+* [⁠StepFun](https://studio.stepfun.ai/) - Paso 5 / Registro
+* [⁠Inception](https://chat.inceptionlabs.ai/) - Mercurio 3 / Sin registro / Ilimitado
 * [Mistral](https://chat.mistral.ai) o [Mistral Studio](https://console.mistral.ai/home) - Mistral Medio 3.5 / [Subreddit](https://www.reddit.com/r/MistralAI/) / [Discord](https://discord.gg/mistralai)
-* [⁠StepFun](https://studio.stepfun.ai/) - Paso 5
 * [Claude](https://claude.ai/) - Soneto de Claudio 5.5 / Claude Haiku 5.5 / Requiere registro + A veces número de teléfono / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Recursos](https://awesomeclaude.ai/) / [Aprendizaje](https://github.com/ComposioHQ/awesome-claude-skills), [2](https://github.com/BehiSecc/awesome-claude-skills) / [Usage Tracker](https://github.com/lugia19/Claude-Usage-Extension) / [Subreddit](https://www.reddit.com/r/ClaudeAI/) / [Discord](https://discord.com/invite/6PPFFzqPDZ)
-* [⁠Ai2 Playground](https://playground.allenai.org/) - Olmo 3.1 32B Piensa / Sin registro / Ilimitado / [Discord](https://discord.gg/NE5xPufNwu)
 * [⁠Solar](https://solar-chat.upstage.ai/), [2](https://console.upstage.ai/playground/chat) - Solar Pro 4 / Sin registro / [Discord](https://discord.com/invite/Cge9FYjV4h)
-* [⁠Inception](https://chat.inceptionlabs.ai/) - Mercurio 3 / Ilimitado
+* [⁠Chat Motif](https://chat.motiftech.io/chat) - Motivo 3 / Sin registro / Ilimitado
+* [⁠Ai2 Playground](https://playground.allenai.org/) - Olmo 3.1 32B Piensa / Sin registro / Ilimitado / [Discord](https://discord.gg/NE5xPufNwu)
 
 ***
 
 ## ▷ Múltiples sitios modelo
 
 * 🌐 **[Awesome AI Web Search](https://github.com/felladrin/awesome-ai-web-search), [2](https://huggingface.co/spaces/Felladrin/awesome-ai-web-search)** - Índice de motores de búsqueda de IA
-* ⭐ **[⁠Together.ai](https://chat.together.ai/)** - DeepSeek V4.1 Flash 1017 / Kimi K3.1 Pro / GLM 5.3 / Registro / Hasta 110 diarios / [Discord](https://discord.gg/9Rk6sSeWEG)
+* ⭐ **[⁠Together.ai](https://chat.together.ai/)** - DeepSeek V4.1 Flash 1214/ Kimi K3.1 Pro / GLM 5.3 / Registro / Hasta 110 diarios / [Discord](https://discord.gg/9Rk6sSeWEG)
 * [NVIDIA NIM](https://build.nvidia.com/models) - Kimi K3.1 Pro / DeepSeek V4.1 Flash 1017 / Ilimitado / Sin registro
-* [Sarvam](https://dashboard.sarvam.ai/chat) - GLM 5.3 / DeepSeek V4.1 Flash 1017 / Registro
+* [Sarvam](https://indus.sarvam.ai/token-factory/models) - GLM 5.3 / DeepSeek V4.1 Flash 1214 / Registro
 * [⁠Lumo](https://lumo.proton.me/) - GLM 5.3 Flash (20 diarios) / Apertus 1.5 70B / Registro / [Reasoning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/better-reasoning.md)
 * [⁠ISH](https://ish.chat/) - DeepSeek V4 Flash 0731 / Flash GLM 5.3 / 50.000 tokens diarios / [Subreddit](https://www.reddit.com/r/Ishchat/) / [Discord](https://discord.gg/cwDTVKyKJz)
-* [Arena](https://arena.ai/text/direct) - Varios modelos / Agente / Registro / [Límites](https://help.arena.ai/articles/5476762589-credit-sytem) / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
+* [Arena](https://arena.ai/text/direct) / [Web Seach](https://arena.ai/search/direct) - Varios modelos / Agente / Registro / [Límites](https://help.arena.ai/articles/5476762589-credit-sytem) / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
+* [Perplexity](https://www.perplexity.ai/) - Varios modelos / [Mejoras](https://www.cplx.app/) / [Discord](https://discord.com/invite/perplexity-ai)
 * [⁠Ecosia AI](https://www.ecosia.org/ai-chat) - Mistral Pequeño 4 / Mistral Pequeño 3.2 / Ilimitado
 * [AI Assistant](https://aiassistantbot.pages.dev/) - GLM 4.7 / gpt-oss-120b / Sin registro
 * [Apertus](https://publicai.co/chat), [2](https://chat.publicai.co/) - Apertus 1.5 8B (Sin registro) / Apertus 1.5 70B (Registro)
-* [⁠Sakana Chat](https://chat.sakana.ai/) - Varios modelos
-* [Perplexity](https://www.perplexity.ai/) - Varios modelos / [Mejoras](https://www.cplx.app/) / [Discord](https://discord.com/invite/perplexity-ai)
-* [⁠Exa](https://exa.ai/search) - Varios modelos
-* [Vane](https://github.com/ItzCrazyKns/Vane) - Varios modelos / Autoalojado / [Discord](https://discord.gg/26aArMy8tT)
+* [⁠Sakana Chat](https://chat.sakana.ai/) - Múltiples modelos /Namazu (sin registro) y Fugu Max 1.0 (registro)
 
 ***
 
@@ -69,6 +67,7 @@
 * [Learn About](https://learning.google.com/experiments/learn-about) o [Learning Coach](https://gemini.google.com/gem/learning-coach) - Las IA de búsqueda educativa de Google
 * [⁠Sci-Bot](https://sci-bot.ru/) - Chatbot de investigación de Sci-Hub
 * [Alphaxiv](https://www.alphaxiv.org/) - Chatbot de investigación
+* [⁠Exa](https://exa.ai/search) - Chatbot de investigación
 * [⁠Bohrium](https://www.bohrium.com/) - Chatbot de investigación
 * [SciSpace](https://scispace.com/) - Chatbot de investigación / [Discord](https://discord.com/invite/cR3r8wP92C)
 * [Scinito](https://ekb.scinito.ai/ai/chat) - Chatbot de investigación
@@ -123,6 +122,8 @@
 * [LLM-API-Key-Proxy](https://github.com/Mirrowel/LLM-API-Key-Proxy) - Proxy de clave API de LLM
 * [⁠Can I Run AI Locally](https://www.canirun.ai/), [⁠Can I Run This LLM?](https://llmrun.dev/) o [What Models?](https://whatmodelscanirun.com/) - Determine qué modelos de IA puede ejecutar localmente
 * [⁠LocalAI](https://localai.io/) - Modelos autohospedados / [GitHub](https://github.com/mudler/LocalAI)
+* [Vane](https://github.com/ItzCrazyKns/Vane) - Autoalojado / [Discord](https://discord.gg/26aArMy8tT)
+
 
 ***
 
@@ -168,12 +169,11 @@
 * ⭐ **[Google Flow](https://flow.google.com/)** - Veo 3.1 / Veo 3.1 Lite / flash omnidireccional / 50 créditos diarios / Registro de Google / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs)
 * ⭐ **[Vibes](https://vibes.ai/)** - Ilimitado / Meta registro
 * [Intelligence](https://intelligence.ai/) - Varios modelos / Edición de vídeo / Modelos aleatorios / Restablecer límites / con correo temporal / [X](https://x.com/designarena) / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
-* [Wan AI](https://create.wan.video/explore/video/generate?model=wan2.7) - Pálido 2.7 / Imagen a vídeo / 10 créditos diarios (basado en crédito rápido, lento ilimitado) / [GitHub](https://github.com/Wan-Video/Wan2.1)
-* [⁠Klipy](https://klipy.com/create/gif-maker/) - veo 3 / Sólo GIF / 4s-5s / 4 diarios / Registro
+* [Wan AI](https://create.wan.video/explore/video/generate?model=wan3.0) - Wan 3 / Imagen a vídeo / 10 créditos diarios (basado en crédito rápido, lento ilimitado) / [GitHub](https://github.com/Wan-Video/Wan2.1)
+* [⁠Klipy](https://klipy.com/create/gif-maker/) - Minimáx H3 / Sólo GIF / 4s-5s / 4 diarios / Registro
 * [AIFreeVideo](https://aifreevideo.com/) - Vídeo minimax-01 / 4 diarios / Registro
 * [⁠Longcat AI Video](https://longcat.ai/chat/) - 10 diarios / Registro
 * [ModelScope Video](https://modelscope.ai/civision/video-generation) - Pálido 2.2 14B / 3 diarios / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelscope.md)
-* [PixVerse](https://pixverse.ai/) - 3 diarios / [Discord](https://discord.com/invite/MXHErdJHMg)
 * [FramePack](https://github.com/colinurbs/FramePack-Studio) - App de escritorio / Modelos locales / Requiere GPU NVIDIA
 * [⁠Amuse](https://www.amuse-ai.com/) - App de escritorio / Modelos locales / [GitHub](https://github.com/saddam213/AmuseAI) / [X](https://x.com/Amuse_AI)
 * [Eggnog](https://www.eggnog.ai/) - Mezclador + editor de vídeo de personajes AI
@@ -196,18 +196,17 @@
 * [Perchance](https://perchance.org/ai-photo-generator) / [2](https://perchance.org/ai-text-to-image-generator) - Basado en croma / Ilimitado / [Recursos](https://perchance.org/perlist) / [Lemmy](https://lemmy.world/u/perchance) / [Subreddit](https://www.reddit.com/r/perchance/) / [Discord](https://discord.gg/43qAQEVV9a)
 * [Qwen](https://chat.qwen.ai/) - 30 por 24 horas / Edición / Registro / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)
 * [Wan AI Image](https://create.wan.video/explore/image/generate?model=wan2.7-pro) - Wan 2.7 Pro / Pálido 2.6 / 10 créditos diarios (basado en crédito rápido, lento ilimitado) / Registro
-* [OpenSourceGen](https://opensourcegen.com/) - Imagen de Hunyuan 3.0 / Turbo de imagen Z / 1500 créditos por día / Registro / [Discord](https://discord.gg/W4Svx2QhHb)
 * [Recraft](https://www.recraft.ai/) - 30 diarios / Registro / [Discord](https://discord.gg/recraft)
 * [TheresAnAIForThat](https://theresanaiforthat.com/@taaft/image-to-image-generator/) o [⁠Vheer](https://vheer.com/app/image-to-image) / [X](https://x.com/VheerAI) / [Discord](https://discord.com/invite/33qfQRCp5j) - Edición / Ilimitado / Desarrollador Flux Kontext
-* [⁠PhotoGPT](https://photogpt.io/) - 8 diarios / Múltiples generadores / Restablecer límites con VPN
 * [Arena](https://arena.ai/image/direct) - Múltiples generadores / Edición / 15 diarios / Registro / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
 * [⁠MAI Labs](https://labs.microsoft.ai/chat?model=mai-image-2-7) - MAI-Imagen-2.7 / MAI-Imagen-2.7 Flash / 10 diarios / Registro
-* [ModelScope Images](https://modelscope.ai/civision/image-generation) - Editar imagen de Qwen / Turbo de imagen Z / 100 créditos diarios / El costo del modelo varía / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelscope.md)
+* [ModelScope Images](https://modelscope.ai/civision/image-generation) - Imagen Qwen 2.1/Imagen Z Turbo / Krea-2-Turbo / 200 créditos diarios / El costo del modelo varía / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelscope.md)
+* [AI Gallery](https://aigallery.app/) / [Telegram](https://t.me/aigalleryapp) - Krea-2-Turbo / Turbo de imagen Z / Ilimitado / Sin registro
 * [ImageFree](https://imagefree.net/), [Freegen](https://freegen.app/), [AIGazou](https://muryou-aigazou.com/) / [Discord](https://discord.gg/v6KzUbPeKh) o [AIFreeForever](https://aifreeforever.com/image-generators) - Turbo de imagen Z
 * [ERNIE (HF)](https://huggingface.co/spaces/akhaliq/ERNIE-Image-Turbo) - Edición / Registro
 * [LongCat AI](https://longcat.ai/chat/) - 100 diarios / Edición
 * [⁠ChatGPT Images](https://chatgpt.com/images/) - Imagen GPT 2 / 8 diarios / Registro
-* [Mage](https://www.mage.space/) / [Discord](https://discord.com/invite/GT9bPgxyFP), [⁠Tater AI](https://taterai.github.io/Text2Image-Generator.html), [Loras](https://www.loras.dev/) / [X](https://x.com/tater_ai) / [GitHub](https://github.com/Nutlope/loras-dev), [AI Gallery](https://aigallery.app/) / [Telegram](https://t.me/aigalleryapp), or [Art Genie](https://artgenie.pages.dev/) - Flujo Schnell
+* [Mage](https://www.mage.space/) / [Discord](https://discord.com/invite/GT9bPgxyFP), [Loras](https://www.loras.dev/) / [GitHub](https://github.com/Nutlope/loras-dev) - Flujo Schnell
 * [⁠Coze](https://space.coze.cn/) - Sueño marino 4.0 / 50 diarios / Regístrese con el número de teléfono / EE. UU. Seleccione CA
 * [Diffusers Image Outpaint](https://huggingface.co/spaces/fffiloni/diffusers-image-outpaint) - Extensor de imágenes AI / [Límites](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/hugging-face-warning.md)
 * [Genie](https://lumalabs.ai/genie) / [Discord](https://discord.com/invite/ASbS3EykXm) o [threestudio](https://github.com/threestudio-project/threestudio) / [Colab](https://colab.research.google.com/github/threestudio-project/threestudio/blob/main/threestudio.ipynb) / [Discord](https://discord.gg/ejer2MAB8N) - Generadores de imágenes 3D

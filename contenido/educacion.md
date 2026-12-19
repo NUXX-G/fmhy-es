@@ -1120,7 +1120,6 @@
 * [⁠Kaya](https://kayago.app/) - Herramienta de análisis de tablero Go (Baduk/Weiqi) / [GitHub](https://github.com/kaya-go/kaya)
 * [Black to Play](https://blacktoplay.com/) - Ir rompecabezas
 * [KataGo](https://katagotraining.org/) o [KaTrain](https://github.com/sanderland/katrain) - La red neuronal de código abierto pasa a la IA
-* [The Interactive Way To Go](https://playgo.to/en) - Tutorial interactivo para principiantes
 * [Josekipedia](https://www.josekipedia.com/) - Diccionario de aberturas de esquina
 * [Waltheri's Go Pattern Search](https://ps.waltheri.net/) - Motor de búsqueda de patrones de juegos profesional
 * [GoProblems](https://goproblems.com/) - Base de datos de rompecabezas tácticos
@@ -1810,7 +1809,6 @@
 * [r/CATpreparation](https://www.reddit.com/r/CATpreparation/) - Preparación para el examen CAT / [Discord](https://discord.gg/CAvHUZY6rH)
 * [Revisely](https://www.revisely.com/) - Ayuda para el examen GCSE
 * [⁠free-clep-prep](https://free-clep-prep.com/) o [ModernStates](https://modernstates.org/) - CLEP gratis / Preparación para el examen DSST
-* [⁠Past Year Questions](https://www.afterboards.in/past-year-question) - Artículos anteriores de IPMAT y CUET / Preguntas de práctica
 * [nzqa.toasting](https://nzqa.toasting.me/) - Artículos anteriores de NZQA / Preguntas de práctica
 * [CatchaScience](https://catchascience.wordpress.com/), [IGCSEResources](https://sites.google.com/view/igcseresources/home), [r/IGCSE](https://www.reddit.com/r/igcse/) o [ZNotes](https://znotes.org/) - Notas de estudio del IGCSE / Recursos
 * [IGCSE Papers](https://igcse.net/igcse-past-papers-download/), [⁠exam-mate](https://www.exam-mate.com/pastpapers), [⁠Study Hatch](https://studyhatch.com/), [RevisionScience](https://revisionscience.com/) o [Physics & Maths Tutor](https://www.physicsandmathstutor.com/) - Descargar GCSE anterior / Documentos IGCSE
@@ -1829,7 +1827,6 @@
 * [DSATuz](https://t.me/DSATuz) - Exámenes de práctica del SAT / Preguntas / [Telegram](https://t.me/DSATuzchat)
 * [The SAT: Practice Tests](https://satsuite.collegeboard.org/practice/practice-tests) - Exámenes de práctica del SAT / Preguntas
 * [1600.lol](https://1600.lol/) - Exámenes de práctica del SAT / Preguntas
-* [⁠Bluebooky](https://bluebooky.org/) - Exámenes de práctica del SAT / Preguntas / Requiere registro
 * [SATArchive](https://www.satarchive.com/) - Archivo de pruebas SAT anteriores
 * [SAT Reading](https://rentry.co/satreading) - Lectura sugerida para el SAT
 
@@ -1844,6 +1841,7 @@
 * [JEE Hub](https://jeehub.vercel.app/) - JEE / PYQ NiNi
 * [JEE Books](https://t.me/+iHmGydsEO343ODk1) - Archivos de libros JEE
 * [Genetry](https://genetry.carrd.co/) o [Lec.Branch](https://t.me/addlist/pgaJblpaVWIwYjFl) - Conferencias JEE
+* [⁠Past Year Questions](https://www.afterboards.in/past-year-question) - Artículos anteriores de IPMAT y CUET / Preguntas de práctica
 * [YouTube Lengths](https://redd.it/1614jn5), [Fastlane Lengths](https://redd.it/17d1qt3) o [Normal Lane Lengths](https://redd.it/183er1y) - Duración de las conferencias / Datos
 * [MarksAPP](https://web.getmarks.app/) - Guías / Material de estudio / [Telegram](https://telegram.me/getmarksapp)
 

@@ -462,7 +462,7 @@
 
 ## ▷ Descarga / Téléchargement
 
-* ⭐ **[⁠Loadix](https://loadix.fun/)** - Películas / Series / Anime
+* ⭐ **[⁠Loadix](https://loadix.cc/)** - Películas / Series / Anime
 * [WawaCity](https://www.wawacity.press/) - Películas / Series / [Estado](https://wawacity-info.com/) / [Telegram](https://t.me/Wawacityofficiel)
 * [Extreme-Down](https://www.extreme-down.rentals/) - Vídeo / Audio / Libros
 * [MuaDib](https://muaddib-sci-fi.blogspot.com/) - Películas de ciencia ficción
@@ -507,7 +507,7 @@
 * [Voiranime](https://voiranime.cx/) - Anime / Subtitulado / 1080p
 * [FRAnime](https://franime.fr/) - Anime / Subtitulado / 1080p
 * [vostfree](https://vostfree.ws/) - Anime / Subtitulado / 1080p
-* [anime-sama](https://anime-sama.to/), [2](https://anime-sama.pw/) - Anime
+* [anime-sama](https://anime-sama.tv/), [2](https://anime-sama.pw/) - Anime
 * [French Anime](https://french-anime.com/) - Anime / Subtitulado / 1080p
 * [dessinanime](https://dessinanime.cc/) - Dibujos animados / Anime
 * [Miaw Sports](https://miaw.ltd/) - TV en directo / Deportes
@@ -677,6 +677,7 @@
 * [hdmozi](https://hdmozi.hu/) - Películas / Series / Subtitulado / Doblado / 1080p
 * [OnlineFilmekIngyen](https://www.onlinefilmekingyen1.com/) - Películas / Subtitulado / Doblado / 1080p
 * [filmezek](https://filmezek.com/) - Películas
+* [Videa](https://videa.hu/) - Películas / Series
 * [animedrive](https://animedrive.hu/) - Anime
 * [Myonlinerádió](https://myonlineradio.hu/) - Estaciones de radio
 
@@ -1765,7 +1766,6 @@
 * [⁠HocMai Hướng Nghiệp](https://huongnghiep.hocmai.vn/) - Orientación Profesional + Universitaria
 * [DOL THPT](https://dolthpt.vn/) o [DOL IELTS](https://tuhoc.dolenglish.vn/) - Preparación de exámenes
 * [Forumvi](https://www.forumvi.com/) - Creador del foro
-* [MuaThongMinh](https://muathongminh.vn/) - Seguimiento de precios de comercio electrónico
 
 ## ▷ Torrenting / Tải tệp bằng torrent
 

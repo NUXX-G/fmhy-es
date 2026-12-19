@@ -442,7 +442,7 @@
 * [openmediavault](https://www.openmediavault.org/) / [GitHub](https://github.com/openmediavault/openmediavault/), [Cloudreve](https://cloudreve.org/) / [GitHub](https://github.com/cloudreve/Cloudreve/), [SeaFile](https://www.seafile.com/en/home/) o [Linux Server](https://github.com/ZizzyDizzyMC/linx-server/) - Almacenamiento en la nube autohospedado
 * [Tube Archivist](https://www.tubearchivist.com/) - Servidor multimedia de YouTube autohospedado / [GitHub](https://github.com/tubearchivist/tubearchivist)
 * [⁠RaveBSD](https://ravebooksearch.com/) - Motor de búsqueda de libros autohospedable
-* [FileBrowser Quantum](https://filebrowserquantum.com/) / [GitHub](https://github.com/gtsteffaniak/filebrowser) o [⁠copyparty](https://github.com/9001/copyparty/) - Administradores de archivos web autohospedados
+* [FileBrowser Quantum](https://filebrowserquantum.com/) / [GitHub](https://github.com/gtsteffaniak/filebrowser) o [⁠copyparty](https://copyparty.eu/) / [GitHub](https://github.com/9001/copyparty/) - Administradores de archivos web autohospedados
 * [⁠SilverBullet](https://silverbullet.md/) - Toma de notas de Markdown autohospedada
 * [Lightning](https://williamhorning.dev/lightning/) - Marco de chatbot multiplataforma autohospedado
 * [⁠ConvertX](https://github.com/C4illin/ConvertX) o [Transmute](https://transmute.sh/) / [GitHub](https://github.com/transmute-app/transmute) - Convertidores de archivos autohospedados
@@ -574,7 +574,7 @@
 * ⭐ **[i3wm](https://i3wm.org)** - Administrador de ventanas de mosaico manual / [Reference Card](https://i3wm.org/docs/refcard.html) / [GitHub](https://github.com/i3/i3)
 * ⭐ **[awesomewm](https://awesomewm.org)** / [GitHub](https://github.com/awesomeWM/awesome), **[xmonad](https://xmonad.org)**, [Qtile](https://qtile.org/) / [GitHub](https://github.com/qtile/qtile/) o [dwm](https://dwm.suckless.org) / [Código fuente](https://git.suckless.org/dwm/log.html) - Administradores de ventanas de mosaico dinámico
 * ⭐ **[Hyprland](https://hypr.land/)** - Compositor dinámico de mosaicos Wayland / [Recursos](https://github.com/hyprland-community/awesome-hyprland) / [Arch Wiki](https://wiki.archlinux.org/title/Hyprland) / [Simple Config](https://github.com/mylinuxforwork/dotfiles), [2](https://ii.clsty.link/en/) / [Test Configs](https://github.com/amarsbar/rice-cooker) / [Discord](https://discord.com/invite/hQ9XvMUjjr) / [GitHub](https://github.com/hyprwm/Hyprland)
-* ⭐ **[niri](https://github.com/YaLTeR/niri)** - Compositor Wayland con mosaicos desplazables / [Config](https://github.com/srinivasr/nirimod)
+* ⭐ **[niri](https://github.com/niri-wm/niri)** - Compositor Wayland con mosaicos desplazables / [Config](https://github.com/srinivasr/nirimod)
 * ⭐ **[Sway](https://swaywm.org/)** / [Arch Wiki](https://wiki.archlinux.org/title/Sway) / [GitHub](https://github.com/swaywm/sway) o [SwayFx](https://github.com/WillPower3309/swayfx) - Compositores Wayland compatibles con i3
 * [Waycheck](https://gitlab.freedesktop.org/serebit/waycheck) - Enumera los protocolos implementados por un compositor Wayland
 * [mangowm](https://mangowm.github.io/) - Compositor dinámico de mosaicos Wayland / [Discord](https://discord.gg/CPjbDxesh5) / [GitHub](https://github.com/mangowm/mango)

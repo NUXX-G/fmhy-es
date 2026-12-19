@@ -26,6 +26,7 @@
 * [⁠Greenlight](https://github.com/unknownskl/greenlight) - Cliente xCloud mejorado / Juegos en la nube de Xbox
 * [⁠Better xCloud](https://better-xcloud.github.io/) - Agregar funciones a xCloud / [X](https://x.com/redphx) / [Telegram](https://t.me/betterxcloud) / [GitHub](https://github.com/redphx/better-xcloud)
 * [⁠PrintedWaste](https://printedwaste.com/gfn) - Rastreador de tiempo de cola GeForce NOW
+* [⁠Allspeak](https://allspeak.space/) - Archivos de idioma del juego
 * [Ghost Hunter Pro](https://github.com/MarchTheDev/GhostHunterPro) - Elimina los archivos sobrantes del juego
 * [⁠Arcade Database](https://zenius-i-vanisher.com/v5.2/arcades.php) - Mapa del juego Arcade + Base de datos
 * [⁠Lets Play Index](https://www.letsplayindex.com/) - Índice de Lets Plays / obras largas
@@ -279,7 +280,7 @@
 * [RiotPixels](https://en.riotpixels.com/) - Base de datos del juego / Capturas de pantalla / Reseñas
 * [rate.house](https://rate.house/chart/game) o [listal](https://www.listal.com/) - Calificaciones de juegos / Reseñas / Listas de colección
 * [IMDb Advanced Search](https://www.imdb.com/search/) - Créditos de videojuegos / Información de lanzamiento / Búsqueda avanzada
-* [Incendar](https://incendar.com/), [gamereleases.gg](https://gamereleases.gg/) o [Midloop](https://midloop.net/) - Próximos lanzamientos de juegos / Calendarios de lanzamiento / [Midloop Discord](https://discord.gg/AvUxR59Yv5)
+* [Incendar](https://incendar.com/) o [gamereleases.gg](https://gamereleases.gg/) - Próximos lanzamientos de juegos / Calendarios de lanzamiento
 * [GOG Database](https://www.gogdb.org/) - Base de datos de la tienda GOG / Metadatos del juego / Historiales de precios
 * [VNDB](https://vndb.org/) - Base de datos de novela visual / Etiquetas / Personajes / Lanzamientos / [API](https://api.vndb.org/kana)
 * [JRPGC](https://jrpgc.com/) - Bases de datos JRPG / [Discord](https://discord.com/invite/jrpgc)
@@ -350,6 +351,7 @@
 
 * 🌐 **[Steam Tool Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=451698754)**, [steam.tools](https://steam.tools/) o [SteamInternals](https://cs.rin.ru/forum/viewtopic.php?f=10&t=65887) - Índices de herramientas de vapor
 * 🌐 **[Lua Providers](https://rentry.co/lua-providers)** - Índice de proveedores de Steam Lua
+* ⭐ **[BetterSteamtools](https://rentry.co/FMHYB64#bettersteamtools)** o [LuaTools](https://lua.tools/) / [Discord](https://discord.gg/luatools) / [GitHub](https://github.com/madoiscool/LuaTools) -  Multiherramientas de vapor / Herramientas de manifiesto
 * ⭐ **[SDD GUI](https://github.com/mmvanheusden/SteamDepotDownloaderGUI)** o [DepotDownloader](https://depotdownloader.aphex.cc/) / [GitHub](https://github.com/SteamRE/DepotDownloader) - Depósito de vapor / Descargadores de manifiestos
 * ⭐ **[RedAlt SteamUp](https://cs.rin.ru/forum/viewtopic.php?f=14&t=138413&p=3000090)** - Creador de actualizaciones de Steam Depot
 * [Steam Link](https://store.steampowered.com/remoteplay#anywhere) - Transmitir la biblioteca de Steam a la TV / Dispositivos
@@ -361,7 +363,6 @@
 * [SamRewritten](https://github.com/PaulCombal/SamRewritten) o [SteamAchievementManager](https://github.com/gibbed/SteamAchievementManager) - Gestores de logros de Steam
 * [SteamHunters](https://steamhunters.com/) / [Discord](https://discord.com/invite/SeJ25Xv) o [TrueSteamAchievements](https://truesteamachievements.com/) - Seguimiento de logros de Steam / Rankings / Perfiles
 * [⁠VSThemes Steam](https://vsthemes.org/en/steam/) - Perfiles de Steam personalizados
-* [LuaTools](https://lua.tools/) - Multiherramienta de vapor / Herramienta de manifiesto / [Discord](https://discord.gg/luatools) / [GitHub](https://github.com/madoiscool/LuaTools)
 * [SteamID](https://steamid.io/) / [2](https://steamid.uk/), [SteamDetective](https://steamdetective.com/) o [SteamFinder](https://steamidfinder.com/) - Búsqueda de ID de Steam
 * [SteamGuard](https://github.com/dyc3/steamguard-cli) - Generar códigos Steam 2FA
 * [Super Steam Packer](https://cs.rin.ru/forum/viewtopic.php?f=29&t=131328) - Empaca y comparte tus juegos de Steam
@@ -403,6 +404,7 @@
 * [Koalageddon](https://gitlab.com/DumbCodeGenerator/koalageddon) - Contenido descargable de vapor / Desbloqueador familiar
 * [DreamAPI](https://cs.rin.ru/forum/viewtopic.php?f=10&t=111520) - Desbloqueador de DLC para Origin y EA
 * [LuaTools](https://lua.tools/) - Desbloqueador de juegos Steam con multiherramienta, desbloqueadores de DLC + corrección automática en línea / [GitHub](https://github.com/madoiscool/LuaTools)
+* [BetterSteamtools](https://rentry.co/FMHYB64#bettersteamtools) - Desbloqueador de juegos Steam con multiherramienta
 * [⁠Pub's Lounge](https://discord.gg/pubslounge), [⁠Anti Denuvo Sanctuary](https://rentry.denuvosanctuary.com/discordinvite) / [Subreddit](https://www.reddit.com/r/Denuvosanctuary/) / [GitHub](https://github.com/denuvosanctuary) o [The Dark Tides](https://discord.gg/thedarktides) - Omisión de DRM / Servidores de activación
 * [Anadius](https://rentry.co/FMHYB64#anadius) - Desbloqueador de contenido descargable de EA
 * [ScreamAPI](https://cs.rin.ru/forum/viewtopic.php?p=3559996#p3559996) - Desbloqueador de DLC épico
@@ -780,7 +782,7 @@
 
 * 🌐 **[Minecraft Launcher Comparisons](https://mc-launcher.tayou.org/)** - Cuadro comparativo del lanzador de Minecraft / [GitHub](https://github.com/TayouVR/MinecraftLauncherComparison)
 * ⭐ **[Prism Launcher](https://prismlauncher.org/)** - Lanzador rico en funciones / [CurseForge Downloads](https://rentry.co/FMHYB64#curseforge-overwolf) / Windows, macOS, Linux / [Subreddit](https://www.reddit.com/r/PrismLauncher/) / [Discord](https://discord.com/invite/ArX2nafFz2) / [GitHub](https://github.com/PrismLauncher/PrismLauncher)
-* [⁠OneClient](https://polyfrost.org/projects/oneclient) - Lanzador rico en funciones
+* [⁠OneClient](https://polyfrost.org/projects/oneclient) - Lanzador rico en funciones / [GitHub](https://github.com/Polyfrost/OneLauncher)
 * [ATLauncher](https://atlauncher.com/) / [Discord](https://discord.com/invite/B7TrrzH) / [GitHub](https://github.com/ATLauncher/ATLauncher), [Technic Launcher](https://www.technicpack.net/) / [Discord](https://discord.com/invite/technic), [FjordLauncher](https://github.com/unmojang/FjordLauncher) o [PandoraLauncher](https://pandora.moulberry.com/) / [GitHub](https://github.com/Moulberry/PandoraLauncher) - Lanzadores de Modpack de escritorio
 * [BedrockOnLinux](https://github.com/Wyze3306/BedrockOnLinux) - Lanzador de lecho de roca / Linux
 * [Amethyst](https://github.com/AngelAuraMC/Amethyst-Android) / [iOS](https://github.com/AngelAuraMC/Amethyst-iOS) / [Discord](https://discord.gg/5ptqkyZxEy) o [MB Loader](https://play.google.com/store/apps/details?id=io.github.bambosan.mbloader) - Lanzadores móviles / Android, iOS
@@ -1228,7 +1230,7 @@
 * ↪️ **[Listas de demonios de GD](almacen.md#listas-de-demonios-de-geometry-dash)**
 * ⭐ **[Geode](https://geode-sdk.org/)** - Menú de modificación / Marco de modificación / [Modlist](https://geode-sdk.org/mods) / [Level Send Tracker](https://senddb.dev/) / [X](https://twitter.com/GeodeSDK) / [Discord](https://discord.com/invite/9e43WMKzhp) / [GitHub](https://github.com/geode-sdk)
 * ⭐ **[⁠Geometry Dash Wiki](https://geometrydash.wiki.gg/)** - ⁠Geometry Dash Wiki / [Subreddit](https://www.reddit.com/r/geometrydash) / [Discord](https://discord.gg/geometrydash)
-* ⭐ **[GDDP](https://gddp.pro/)** / [Discord](https://discord.gg/gddp) o **[GD Demon Ladder](https://gdladder.com/)** / [Discord](https://discord.gg/gddl) - Practica y mejora tus habilidades
+* ⭐ **[GD Demon Ladder](https://gdladder.com/)** / [Discord](https://discord.gg/gddl) o **[GDDP](https://gddp.pro/)** / [Discord](https://discord.gg/gddp) - Practica y mejora tus habilidades
 * [GD Optimization Guide](https://docs.google.com/document/d/1_chEwUWp961ZUsQ9RVvTUR_1gkjFgO0suT2w7o803OU/) - Consejos de optimización de Geometry Dash
 * [GD Hardware Guide](https://docs.google.com/spreadsheets/d/1KcFrx61sztRZNOoZAXz96EggUBBGZgjDDww-ZnIx7jw/) - Recomendaciones de hardware de Geometry Dash
 * [⁠GD Creator School](https://www.gdcreatorschool.com/) - Guía del creador de GD / [Discord](https://discord.gg/gdlevels) / [GitHub](https://github.com/komatic5/gdcs2)

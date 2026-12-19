@@ -891,6 +891,7 @@
 * ⭐ **[AudioRelay](android-ios.md#-apk-modificados)** (search), [⁠Litz Audio](https://arturoatomplay.github.io/litz-audio/) / [GitHub](https://github.com/ArturoAtomplay/litz-audio) o [Audio Share](https://github.com/mkckr0/audio-share) - Transmitir audio entre dispositivos
 * ⭐ **[Pano Scrobbler](https://kawaiidango.github.io/pano-scrobbler/)** - Scrobbler de Android / [GitHub](https://github.com/kawaiiDango/pano-scrobbler)
 * ⭐ **[CApod](https://github.com/d4rken-org/capod)**, [OpenPods](https://github.com/adolfintel/OpenPods) o [MaterialPods](https://play.google.com/store/apps/details?id=com.pryshedko.materialpods) - Monitores AirPod / Rastreadores de batería
+* [Redomi](https://github.com/acszo/Redomi/) - Convertidor de enlaces multiplataforma
 * [⁠LibrePods](https://github.com/kavishdevar/librepods) - Agregue funciones de AirPod a Android / [Root Requirements](https://github.com/kavishdevar/librepods#root-requirement)
 * [FastLyrics](https://github.com/TecCheck/FastLyrics) o [Rush](https://github.com/shub39/Rush) - Apps de letras en directo
 * [ListenBrainz](https://github.com/metabrainz/listenbrainz-android) o [MusicSearch](https://github.com/lydavid/MusicSearch) - Seguimiento de música / Calificación
@@ -935,7 +936,6 @@
 
 * ⭐ **[⁠ArchiveTune](https://archivetune.miuka.moe/)** - Streaming multiplataforma / [Modules](https://github.com/rukamori/ArchiveTuneModules) / [Telegram](https://t.me/ArchiveTuneGC) / [Discord](https://discord.com/invite/XF2fpb9rTq) / [GitHub](https://github.com/rukamori/ArchiveTune)
 * [NewPipe](https://newpipe.net/) - Streaming multiplataforma / [Backup Convert/Merge](https://kraxen72.github.io/npconv/) / [GitHub](https://github.com/TeamNewPipe/NewPipe/)
-* [Redomi](https://github.com/acszo/Redomi/) - Streaming multiplataforma
 * [Echo](https://echomusicdocs.vercel.app/) - Streaming multiplataforma / [Discord](https://discord.com/invite/J3WvbBUU8Z) / [GitHub](https://github.com/brahmkshatriya/echo)
 * [⁠Quackify](https://github.com/23fpsz/Quackify), [Encore](https://rentry.co/FMHYB64#encore) o [Spotify (official)](https://play.google.com/store/apps/details?id=com.spotify.music) - Apps de Spotify
 * Herramientas de Spotify: [Friend Activity](https://spotivity.me/) / [Mute Ads](https://play.google.com/store/apps/details?id=live.teekamsuthar.mutify), [2](https://github.com/aghontpi/ad-silence) / [Estadísticas](https://stats.fm/) / [Improved Lyrics](https://github.com/WXRIW/Lyricify-App)
@@ -1159,7 +1159,7 @@
 * [ChatGPT](https://apps.apple.com/app/id6448311069), [Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729), [DeepSeek](https://apps.apple.com/us/app/deepseek-ai-assistant/id6737597349), [Mollama](https://apps.apple.com/app/mollama/id6736948278), [Locally AI](https://apps.apple.com/app/id6741426692), [Oscilla](https://apps.apple.com/app/id6759628356), [Chatbox](https://chatboxai.app/) / [GitHub](https://github.com/chatboxai/chatbox), [Minis](https://openminis.app/) / [GitHub](https://github.com/OpenMinis/OpenMinis) o [PocketPal AI](https://pocketpal.dev/) / [GitHub](https://github.com/a-ghorbani/pocketpal-ai) - Chatbots de IA
 * [Keka](android-ios.md#-ipas-para-ios) (búsqueda) - Archivador de archivos
 * [Santander](https://github.com/NSAntoine/Santander) o [Documentos](https://apps.apple.com/app/documents-file-manager-docs/id364901807) - Administradores de archivos
-* [⁠WQFiles](https://github.com/kolbicz/WQFiles) - Administrador de datos + Limpiador de caché / iOS 26 y 27
+* [⁠WQFiles](https://github.com/kolbicz/WQFiles) - Administrador de datos + Limpiador de caché / iOS 15=27
 * [fGet](https://apps.apple.com/app/fget-file-manager-browser/id1582654012) - Gestor de descargas
 * [⁠Sushitrain](https://github.com/pixelspark/sushitrain) - Sincronización de archivos iOS + macOS / Sincronizar cosa
 * [Sia Storage](https://sia.storage) - Almacenamiento en la nube / 50GB / [GitHub](https://github.com/siafoundation)
@@ -1300,9 +1300,9 @@
 
 * ⭐ **[TrollStore](https://github.com/opa334/TrollStore)** - Apps que no son de la tienda de apps / Semi-jailbreak / 14.0 - 16.6.1, 16.7 CR, 17.0 / [External Repos](https://github.com/TheResonanceTeam/TrollApps/) / [Decrypt](https://github.com/donato-fiore/TrollDecrypt) / [Guía](https://ios.cfw.guide/installing-trollstore/) / [App web](https://theresonanceteam.github.io/trollapps-web/)
 * ⭐ **[SideStore](https://sidestore.io/)** o [⁠SideInstaller](https://sideinstaller.net/)/[GitHub](https://github.com/FrizzleM/SideInstaller) (iOS 27): carga lateral de WiFi (actualización semanal)/iOS 14.0 y superiores/instalación con [⁠iloader](https://iloader.app/)/[Discord](https://discord.gg/sQ5Y8vbYJS)/[GitHub](https://github.com/nab138/iloader/)/[Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/limit-bypass-note.md)
+* ⭐ **[⁠NexSideloading](https://sideloading.net/guides/nexstore-free-cert/)** - Herramientas de descarga de iOS / [Web + Free Cert](https://sideloading.net/guides/web-free-cert/)
 * ⭐ **[LiveContainer](https://github.com/LiveContainer/LiveContainer)**, [2](https://github.com/LiveContainerMirror/LiveContainer/) - Lanzador de contenedores de apps iOS / [Discord](https://discord.gg/qNMUaC3JA6) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/livecontainer.md)
 * ⭐ **[Sideloadly](https://sideloadly.io/)** - Descarga lateral de WiFi (actualización semanal) (iOS 7.0 y superior)
-* [⁠NexSideloading](https://sideloading.net/guides/nexstore-free-cert/) - Herramientas de descarga de iOS / [Web + Free Cert](https://sideloading.net/guides/web-free-cert/)
 * [Sideloading Guide](https://rentry.co/sideloading-guide) o [ios.cfw.guide](https://ios.cfw.guide/sideloading-apps/) - Guías de carga lateral
 * [⁠spanani Store](https://github.com/spananide/spanani-store) - Descarga lateral de WiFi (actualización semanal) / iOS I 17.0 y superior
 * [AltStore Classic](https://altstore.io/) - Descarga lateral de WiFi (actualización semanal) / iOS 14.0 y superior / [Repo Viewer](https://therealfoxster.github.io/altsource-viewer/), [2](https://altsource.by.lao.sb/browse/) / [AltServer](https://github.com/NyaMisty/AltServer-Linux) / [Guía](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows)
@@ -1355,7 +1355,7 @@
 * [AppDB](https://appdb.to) - Biblioteca de apps
 * [iOSVizor](https://iosvizor.com/) - Apps modificadas / [Request](https://iosvizor.com/suggest/) / [Telegram](https://t.me/iosvizor)
 * [DriftyWinds](https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json) - Fuente de la app AltStore
-* [⁠Alan's Gigantic Repo](https://fastsign.dev/) - Biblioteca de apps modificada / [Discord](https://discord.gg/UAYA4ZuKXD)
+* [⁠FastSign](https://fastsign.dev/) - Biblioteca de apps modificada / [Discord](https://discord.gg/UAYA4ZuKXD)
 * [⁠iosBoom](https://iosboom.com/) - Biblioteca de apps modificada
 * [fnd](https://fnd.io/) - Búsqueda en la tienda de apps
 * [Accretion](https://getaccretion.app/) - Búsqueda de apps AltStore y SideStore
@@ -1409,6 +1409,7 @@
 * [SNMessenger](https://github.com/NguyenASang/SNMessenger) - Ajuste de Facebook Messenger
 * [Frosty](https://www.frostyapp.io/) / [GitHub](https://github.com/tommyxchow/frosty) o [⁠TwitchUnblock](https://github.com/MXFia19/TwitchUnblock) - Clientes de contracción
 * [Chatsen](https://chatsen.app/) - Chat de Twitch multiplataforma / [Discord](https://discord.com/invite/5G8hpgHkXB) / [GitHub](https://github.com/chatsen/chatsen)
+* [⁠KickUnblock](https://github.com/ismaeltechwastaken/KickUnblock) - Cliente de patada
 * [Graysky](https://graysky.app/), [Skeets](https://www.skeetsapp.com/) o [Bluesky Social](https://apps.apple.com/app/bluesky-social/id6444370199) - Clientes de Bluesky
 * [⁠Bluesky Tracker](https://blueskytracker.app/) - Administrador de red Bluesky / Perspectivas
 * [Chance](https://github.com/moffatman/chan) - App 4chan

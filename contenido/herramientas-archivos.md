@@ -109,7 +109,7 @@
 * [Tablacus Explorer](https://tablacus.github.io/explorer_en.html) / [GitHub](https://github.com/tablacus/TablacusExplorer) o [Multi Commander](https://multicommander.com/) - Administradores de archivos de pestañas
 * [Vifm](https://vifm.info/) - Administrador de archivos basado en Vim / [GitHub](https://github.com/vifm/vifm)
 * [eza](https://eza.rocks/) / [GitHub](https://github.com/eza-community/eza) o [lsd](https://github.com/lsd-rs/lsd) - Reemplazos `ls` modernos
-* [FileBrowser Quantum](https://filebrowserquantum.com/) / [GitHub](https://github.com/gtsteffaniak/filebrowser) o [⁠copyparty](https://github.com/9001/copyparty/) - Administradores de archivos web autohospedados
+* [FileBrowser Quantum](https://filebrowserquantum.com/) / [GitHub](https://github.com/gtsteffaniak/filebrowser) o [⁠copyparty](https://copyparty.eu/) / [GitHub](https://github.com/9001/copyparty/) - Administradores de archivos web autohospedados
 
 ***
 
@@ -120,6 +120,7 @@
 * [DocFetcher](https://docfetcher.sourceforge.io/) - Motor de búsqueda de archivos
 * [Orange](https://0-range.github.io/) - Motor de búsqueda de archivos
 * [AnyTXT](https://anytxt.net/) - Motor de búsqueda de archivos
+* [⁠Anything](https://github.com/prash-p/anything) - Motor de búsqueda de archivos
 * [⁠Lertaro](https://github.com/Lertaro/Lertaro) - Motor de búsqueda de archivos
 * [WizFile](https://antibody-software.com/wizfile/) - Motor de búsqueda de archivos
 * [AstroGrep](https://sourceforge.net/projects/astrogrep/), [grepWin](https://github.com/stefankueng/grepWin) o [dnGrep](https://dngrep.github.io/) - Utilidades Grep de la GUI de Windows

@@ -807,6 +807,7 @@
 * [TIC-80 Games](https://tic80.com/play/games/top) - Juegos de navegador TIC-80
 * [Noel Friedrich](https://www.noel-friedrich.de/terminal/) - Juegos de terminal de navegador
 * [ABA Games](https://www.asahi-net.or.jp/~cs8k-cyu/browser.html) - Juegos de un solo botón
+* [⁠Awesome AI Game Platforms](https://github.com/rarelygoeshere/awesome-ai-game-platforms) - Directorio de plataformas de juegos de IA
 * [Cool Math Games](https://www.coolmathgames.com/) - Juegos de navegador educativos
 
 ***
@@ -1030,6 +1031,7 @@
 
 * ↪️ **[Constructores de RPG/TTRPG](herramientas-videojuegos.md#-rpg-de-construcción-del-mundo)**
 * ↪️ **[Herramientas ARPG/MMORPG](herramientas-videojuegos.md#-herramientas-arpgmmorpg)**
+* ⭐ **[⁠Champion Island](https://www.google.com/logos/2020/kitsune/rc7/kitsune20.html)** - RPG de navegador
 * [Fallen London](https://www.fallenlondon.com/) - Juego de rol basado en texto
 * [Yume Nikki Online Project](https://ynoproject.net/) - Yume Nikki multijugador / [Discord](https://discord.com/invite/fRG3AxUeKN)
 * [⁠Stravaeger](https://stravaeger.com/) - RPG retro de supervivencia y artesanía / [Discord](https://discord.gg/SV5rS8Xs6B)
@@ -1043,7 +1045,6 @@
 * [⁠OFF](https://off.zchr.org/) - RPG de navegador
 * [Forumwarz](https://www.forumwarz.com/) - RPG de navegador
 * [Dungeon Crawl](https://crawl.develz.org/) - RPG de navegador
-* [⁠Champion Island](https://www.google.com/logos/2020/kitsune/rc7/kitsune20.html) - RPG de navegador
 * [Isleward](https://www.isleward.com/), [2](https://bigbadwaffle.itch.io/isleward) - RPG de navegador / Es necesario registrarse
 * [Hordes.io](https://hordes.io/) - MMORPG de navegador / [Discord](https://discord.com/invite/hordes)
 * [Aberoth](https://aberoth.com/) - MMORPG de navegador
