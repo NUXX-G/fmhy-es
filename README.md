@@ -8,7 +8,7 @@
 
 [Web (solo enlaces en español)](https://nuxx-g.github.io/fmhy-es/) · [Contenido en español](ESPANOL.md) · [Todo el contenido](#todo-el-contenido) · [Proponer una web](https://github.com/NUXX-G/fmhy-es/issues/new?template=anadir-web.yml)
 
-<sub>Última actualización: 19 de diciembre de 2026 a las 21:50 (hora de España) · Se actualiza automáticamente cada día</sub>
+<sub>Última actualización: 20 de diciembre de 2026 a las 22:01 (hora de España) · Se actualiza automáticamente cada día</sub>
 
 </div>
 
