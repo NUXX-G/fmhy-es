@@ -163,7 +163,7 @@
 * [⁠go2rtc](https://github.com/AlexxIT/go2rtc) - Puente de cámara de seguridad + Administrador de transmisión
 * [Team Elite](https://www.te-home.net/) - Software de seguridad
 * [YourDigitalRights](https://yourdigitalrights.org/) - Consiga que las organizaciones eliminen sus datos personales
-* [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List), [⁠f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers), [⁠Serus](https://www.serus.ai/) o [⁠Data Broker Watch](https://databrokerswatch.org/) - Métodos de exclusión y eliminación del agente de datos
+* [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List), [⁠f*ck data brokers](https://databrokers.dev/) / [GitHub](https://github.com/gary23w/f-ck_data_brokers), [⁠Serus](https://www.serus.ai/) o [⁠Data Broker Watch](https://databrokerswatch.org/) - Métodos de exclusión y eliminación del agente de datos
 * [⁠DataRequests](https://www.datarequests.org/) - Generador de solicitudes GDPR / Herramientas / [GitHub](https://github.com/datenanfragen)
 * [Surfer Protocol](https://github.com/Surfer-Org/Protocol) - Exportador de datos de usuario multiplataforma / [Discord](https://discord.gg/5KQkWApkYC)
 * [GnuPG](https://gnupg.org/) - Datos / Herramienta de cifrado de comunicaciones / [Installer](https://www.gpg4win.org/) / [Key Manager](https://github.com/orhun/gpg-tui)
@@ -492,7 +492,6 @@
 * ↪️ **[Gran derivación del cortafuegos](otros-idiomas.md#-gran-cortafuegos)**
 * ⭐ **[⁠Project Atlas](https://project-atlas-dbb.pages.dev/)** - Guía para evitar la censura
 * ⭐ **[⁠Net4people](https://github.com/net4people/bbs/issues)** - Debate mundial sobre la elusión de la censura
-* ⭐ **[ByeDPIAndroid](https://github.com/dovecoteescapee/ByeDPIAndroid)** - Herramienta de alteración de paquetes de red / Android
 * ⭐ **[DNSveil](https://msasanmh.github.io/DNSveil/)** - Cliente DNSCrypt, DoH y DoT / Windows / [GitHub](https://github.com/msasanmh/DNSveil)
 * ⭐ **[zapret](https://github.com/bol-van/zapret2)**, **[SpoofDPI](https://github.com/xvzc/SpoofDPI)** o **[GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI/)** - Herramientas de alteración de paquetes de red
 * [⁠Geph](https://geph.io/) - Proxy anticensura / [GitHub](https://github.com/geph-official)
@@ -516,6 +515,7 @@
 * [Phantom](https://phantom.lol/) / [Discord](https://discord.com/invite/goshadow)
 * [Reflect4](https://reflect4.me/), [CroxyProxy](https://www.croxyproxy.com/) o [Blockaway](https://www.blockaway.net/)
 * [ProxyPal](https://proxypal.net/) / [Telegram](https://t.me/PlainProxies)
+* [Proxyfox](https://pr0xyfox.dev/) - Utiliza `?go= parameter` con el número en la parte inferior
 * [Proxyium](https://proxyium.com/)
 * [Startpage](https://www.startpage.com/) - Usar vista anónima / [Subreddit](https://www.reddit.com/r/StartpageSearch/)
 * [Google Translate](https://translate.google.com/) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/google-translate-note.md)

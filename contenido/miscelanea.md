@@ -363,7 +363,7 @@
 * 🌐 **[Sports Games](https://rentry.co/c7zwkv9t)** - Índice de juegos de draft de deportes simulados
 * ↪️ **[Deportes en directo](peliculas-series-anime.md#-deportes-en-directo)** / **[Repeticiones](peliculas-series-anime.md#-repeticiones-deportivas)**
 * ⭐ **[The Athletic](https://www.nytimes.com/athletic/)** - Noticias deportivas / [Bypass Paywall](herramientas-internet.md#-omisión-del-muro-de-pago) / [Móvil](android-ios.md#-apk-modificados) (búsqueda)
-* [Slated](https://bandzz.slatedtv.workers.dev/) o [⁠EntertainMe](https://www.entertainme.fun/) - Calendarios deportivos / Horarios
+* [⁠EntertainMe](https://www.entertainme.fun/) - Calendarios deportivos / Horarios
 * [Sofascore](https://www.sofascore.com/) o [⁠FlashScore](https://www.flashscore.com/) - Resultados deportivos, situación y horarios
 * [⁠Sports Reference](https://www.sports-reference.com/) o [Opta Analyst](https://theanalyst.com/) - Estadísticas deportivas / Analítica
 * [⁠spotrac](https://www.spotrac.com/) - Base de datos financiera deportiva / Contratos

@@ -16,6 +16,7 @@ Para ver fácilmente qué sitios son confiables y cuáles no son seguros, prueba
 
 * 🌐 **[Untrusted Sites](https://rentry.org/pgames#untrusted-sites)** / **[Uploaders](https://rentry.org/pgames#untrusted-uploaders)** - Listas más completas
 * 🌐 **[Fake FitGirl Sites](https://clarasguide.valeena.workers.dev/Guides/FakeFitgirlwebsites/)**
+* 🌐 **[LucentWaves (Roblox Extensions)](https://i.imgur.com/j5UCatd.png)**, [2](https://i.ibb.co/JR7ypGcm/image.png) - Responsable del incidente de SearchBlox que comprometió más de 200.000 cuentas de Roblox
 * OceanOfGames: atrapado con malware varias veces
 * xGIROx - Atrapado con malware
 * BBRepacks: atrapado con malware
@@ -25,6 +26,7 @@ Para ver fácilmente qué sitios son confiables y cuáles no son seguros, prueba
 * GameFabrique - Cargas de IGG + [instaladores de adware](https://clarasguide.valeena.workers.dev/Announcements/gamefabrique_adware/)
 * SteamUnlocked - [IGG / NosTeam uploads](https://i.ibb.co/VgW2ymY/YUnRNpN.png) + host de archivos muy lento
 * game-repack - Shady [botones DL falsos](https://i.ibb.co/tqZSG9M/image.png) / [2](https://i.imgur.com/fbJ16Yq.png) + eliminan comentarios [preguntando sobre eso](https://i.ibb.co/2qGQQjT/40hzLVh.png) / [2](https://i.imgur.com/40hzLVh.png)
+
 
 ***
 
@@ -86,7 +88,7 @@ Para ver fácilmente qué sitios son confiables y cuáles no son seguros, prueba
 
 * Descargar (descargador de vídeos) - Crypto miner
 * Nekogram: [registrar números de teléfono de personas](https://x.com/sotanews/status/2039652946233688273) quedó atrapado a través de una puerta trasera oculta de uno de sus propios robots
-* Nightcord: quedó atrapado [registrando tokens de discordia de personas](https://i.ibb.co/gbG0SYhM/image.png) en versiones anteriores
+* Nightcord: quedó atrapado en [registrando tokens de discordia de personas](https://i.imgur.com/eigymir.png), [2](https://i.ibb.co/gbG0SYhM/image.png) en versiones anteriores
 * BlueKik / Bluecord (mods de chat) - Historial de [spam](https://redd.it/12h2v6n) / [espiar](https://i.imgur.com/cK9dqQ5.png), [2](https://i.ibb.co/TBzGzFYN/05Bb5eD.png)
 * Kik (app de mensajería): app utilizada por muchos [depredadores / estafadores](https://youtu.be/9sPaJxRmIPc)
 * Flix Vision: app maliciosa que [habilita de forma remota TraffMonetizer](https://github.com/fmhy/edit/issues/2835)

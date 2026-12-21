@@ -192,7 +192,7 @@
 * [CloverBootloader](https://github.com/CloverHackyColor/CloverBootloader/) - Cargador de arranque de Windows, Mac y Linux / [Config](https://mackie100projects.altervista.org/)
 * [zfsBootMenu](https://docs.zfsbootmenu.org/) - Cargador de arranque ZFS
 * [⁠hop](https://github.com/Arjun-Ingole/hop) - Herramienta de arranque dual
-* [coreboot](https://coreboot.org/), [Heads](https://osresearch.net/) / [GitHub](https://github.com/linuxboot/heads), [⁠Canoeboot](https://canoeboot.org/) o [Libreboot](https://libreboot.org/) - Reemplace el firmware propietario BIOS/UEFI
+* [coreboot](https://coreboot.org/), [Heads](https://osresearch.net/) / [GitHub](https://github.com/linuxboot/heads), [RBoot](https://rboot.org/) o [Libreboot](https://libreboot.org/) - Reemplace el firmware propietario BIOS/UEFI
 * [GParted](https://gparted.org/) - Administrador de particiones
 * [CoreELEC](https://coreelec.org) / [GitHub](https://github.com/CoreELEC/CoreELEC) o [LibreELEC](https://libreelec.tv/) / [GitHub](https://github.com/LibreELEC/LibreELEC.tv) - Sistema operativo basado en Kodi
 * [Linux-KVM](https://www.linux-kvm.org/page/Downloads) - Módulo de kernel de virtualización
@@ -284,7 +284,7 @@
 
 * [todo](https://github.com/sioodmy/todo/) - Apps de tareas pendientes
 * [⁠Planify](https://useplanify.com/) - Administrador de tareas / App para hacer / [GitHub](https://github.com/alainm23/planify)
-* [Mindfulness at the Computer](https://fswb.codeberg.page/mindfulness-at-the-computer/) - Gerentes de productividad
+* [Mindfulness at the Computer](https://fswb.codeberg.page/mindfulness-at-the-computer/) - Gerentes de productividad / [Código fuente](https://codeberg.org/tord/mindfulness-at-the-computer)
 * [GNOME Evolution](https://help.gnome.org/evolution/) - Calendario de escritorio
 * [dLine](https://github.com/jazz-it/dline) o [⁠calcurse](https://calcurse.org/) - Calendarios CLI
 
@@ -400,7 +400,7 @@
 * [Luakit](https://luakit.github.io/) - Navegador Linux ligero / [GitHub](https://github.com/luakit/luakit)
 * [browsh](https://www.brow.sh/) - Navegador basado en texto / [GitHub](https://github.com/browsh-org/browsh)
 * [mx moment](https://mx-moment.xyz/) - Cliente de chat cifrado / [GitLab](https://gitlab.com/mx-moment/moment)
-* [Polari](https://apps.gnome.org/Polari/) / [GitLab](https://gitlab.gnome.org/GNOME/polari), [Irssi](https://irssi.org/) / [GitHub](https://github.com/irssi/irssi) o [Weechat](https://weechat.org/) - Clientes IRC
+* [Polari](https://apps.gnome.org/Polari/) / [GitLab](https://gitlab.gnome.org/GNOME/polari), [Irssi](https://irssi.org/) / [GitHub](https://github.com/irssi/irssi) o [Weechat](https://weechat.org/) / [GitHub](https://github.com/weechat) - Clientes IRC
 * [Dino](https://dino.im/) - XMPP Client / [GitHub](https://github.com/dino/dino)
 * [gurk-rs](https://github.com/boxdot/gurk-rs) - Cliente de señal
 * [ZapZap](https://rtosta.com/zapzap/) - Cliente WhatsApp / [GitHub](https://github.com/rafatosta/zapzap)
@@ -420,7 +420,7 @@
 * 🌐 **[⁠RackRat](https://rackrat.net/)** - Precios de servidores montados en bastidor de eBay / Comparativas
 * ↪️ **[Servidores/herramientas multimedia](herramientas-video.md#-servidores-multimedia)**
 * ↪️ **[Galerías de imágenes autohospedadas](herramientas-imagen.md#-galerías-sin-conexión)**
-* ⭐ **[Homepage](https://gethomepage.dev/)** / [GitHub](https://github.com/gethomepage/homepage), **[Dashy](https://dashy.to/)** / [GitHub](https://github.com/Lissy93/dashy), [Flame](https://github.com/pawelmalak/flame), [Homer](ttps://github.com/homer-dashboard/homer), [Lab Dash](https://github.com/AnthonyGress/lab-dash), [mafl](https://mafl.hywax.space/), [Homarr](https://homarr.dev/) / [GitHub](https://github.com/homarr-labs/homarr) o [Organizr](https://github.com/causefx/Organizr) - Páginas de inicio del servidor doméstico / Paneles de control
+* ⭐ **[Homepage](https://gethomepage.dev/)** / [GitHub](https://github.com/gethomepage/homepage), **[Dashy](https://dashy.to/)** / [GitHub](https://github.com/Lissy93/dashy), [Flame](https://github.com/pawelmalak/flame), [Homer](ttps://github.com/homer-dashboard/homer), [Lab Dash](https://github.com/AnthonyGress/lab-dash), [mafl](https://mafl.hywax.space/) / [GitHub](https://github.com/hywax/mafl), [Homarr](https://homarr.dev/) / [GitHub](https://github.com/homarr-labs/homarr) o [Organizr](https://github.com/causefx/Organizr) - Páginas de inicio del servidor doméstico / Paneles de control
 * [Glance](https://github.com/glanceapp/glance) - Panel de alimentación
 * [⁠ThingsBoard](https://github.com/thingsboard/thingsboard) - Administrador de dispositivos IoT / Visualizador / Recopilación de datos
 * [Self Managed Life](https://wiki.futo.org/) - FOSS / Guía de autohospedaje / [Vídeo](https://youtu.be/Et5PPMYuOc8), [2](https://youtu.be/3fW9TV1WQi8)

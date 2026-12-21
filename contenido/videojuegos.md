@@ -281,7 +281,7 @@
 * ⭐ **[Dolphin Guides](https://dolphin-emu.org/docs/guides/)** o [Dolphin Performance Guide](https://github.com/shiiion/dolphin/wiki/Performance-Guide) - Configuración de delfines / Guías de rendimiento
 * ⭐ **[Cemu Guide](https://cemu.cfw.guide/)** o [r/CemuPiracy Tutorial](https://www.reddit.com/r/CemuPiracy/wiki/tutorial/) - wii-u / Guías de configuración de BOTW
 * [Switch Emulation](https://rentry.co/FMHYB64#switch-emulation) - Guías de configuración del emulador de conmutador
-* [Wiki of Axekin](https://wiki.axekin.com/) - Guías de emulación / [Discord](https://discord.gg/CUpf57y5Vg)
+* [Wiki of Axekin](https://wiki.axekin.com/) - Guías de emulación / [Fluxer](https://fluxer.axekin.com/register?registration_url=ed071cd6-8663-4e0b-9e88-44cde672e9e6) / [Discord](https://discord.gg/CUpf57y5Vg)
 * [⁠Retro Game Corps](https://retrogamecorps.com/) - Consola / Guías del emulador portátil
 * [Handhelds Wiki](https://handhelds.wiki/) - Wiki Ordenadores de mano retro / Guías de emulación⁠
 * [RetroCatalog](https://retrocatalog.com/) o [Handheld Emulation Compatibility](https://docs.google.com/spreadsheets/d/1irg60f9qsZOkhp0cwOU7Cy4rJQeyusEUzTNQzhoTYTU/) - Compatibilidad con emulación portátil / Info
@@ -333,7 +333,7 @@
 
 * 🌐 **[ROM Sites Wiki](https://emulation.gametechwiki.com/index.php/ROM_%26_ISO_Sites)** - Lista de sitios de descarga de ROM
 * 🌐 **[r/ROMs Mega](https://r-roms.github.io/)** - ROMs
-* ⭐ **[Axekin](https://www.axekin.com/)** - ROMs / [Discord](https://discord.gg/CUpf57y5Vg)
+* ⭐ **[Axekin](https://www.axekin.com/)** - ROMs / [RSS](https://www.axekin.com/rss.xml) / [API](https://www.axekin.com/api-docs) / [Base de datos](https://db.axekin.com/) / [Estado](https://status.axekin.com/status/axekin) / [Wiki](https://wiki.axekin.com/) / [Fluxer](https://fluxer.axekin.com/register?registration_url=ed071cd6-8663-4e0b-9e88-44cde672e9e6) / [Discord](https://discord.gg/CUpf57y5Vg)
 * ⭐ **[Vimm's Lair](https://vimm.net/)** - ROMs / [Discord](https://discord.com/invite/XReX2ZGNcV)
 * ⭐ **[No-Intro Archive](https://rentry.co/FMHYB64#no-intro)** - ROMs / No oficial
 * ⭐ **[ROM Heaven](https://romheaven.com/)** - ROMs
@@ -739,7 +739,6 @@
 * [Lander](https://ehmorris.com/lander/) - Juego de aterrizaje de nave espacial
 * [⁠HALDANE-4](https://haldane4.denisbondare.com/) - Juego de terror ASCII
 * [Dino Swords](https://dinoswords.gg/) - Chrome Dino con armas
-* [Rooms](https://rooms.xyz/) - Juego de diseño de habitaciones
 * [⁠Crazy Cattle 3D](https://crazycattle3d.github.io/) - Batalla real de ovejas
 * [Haxball](https://www.haxball.com/) - Fútbol basado en la física
 * [⁠Minigolfle](https://minigolfle.com/) - Minigolf con navegador
@@ -765,6 +764,7 @@
 * [⁠wasm.rip](https://wasm.rip/) - Puertos de juegos de PC del navegador / [Discord](https://discord.gg/uubyGYPHQw)
 * [Arcadia](https://arcadia.baby/) - Puertos de juegos de PC del navegador / Agregador
 * [⁠Lemon Web Games](https://www.lemon-web.net/applications/lemon-web-games) - Puertos de juegos de PC del navegador
+* [⁠WASM Arcade](https://wasmarcade.com/) - Puertos de juegos de PC del navegador
 * [⁠Fancade](https://play.fancade.com/) - Mundo de juegos de navegador / Creador
 * [Andkon](https://andkon.com/arcade/) - Agregador de juegos de navegador
 * [⁠GamesFrog](https://gamesfrog.com/) - Agregador de juegos de navegador
@@ -845,7 +845,6 @@
 * ⭐ **[mizu](https://mizumath.com/study.html)** - Juegos de navegador / [Discord](https://discord.gg/MwKRJkJrJB)
 * ⭐ **[GN-Math](https://gn-math.dev/)** - Juegos de navegador / Ports / utilizar bloqueador de anuncios / [Discord](https://discord.com/invite/D4c9VFYWyU)
 * [⁠Obsidian](https://playobsidian.com/store) - Juegos de navegador / Ports
-* [Ivy](https://ivy.rest/) - Juegos de navegador / Ports / [Discord](https://discord.gg/ivyubg)
 * [fern](https://fern.best/) - Juegos de navegador / Ports / [Discord](https://discord.com/invite/TV2tWzSU7x)
 * [UBG365](https://ubg365.github.io/) - Juegos de navegador
 * [Truffled](https://truffled.lol/g) - Juegos de navegador / Ports / **Desactivar anuncios en configuración** / [Discord](https://discord.com/invite/truffled)

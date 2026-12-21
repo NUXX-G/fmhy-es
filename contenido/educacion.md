@@ -749,6 +749,8 @@
 * [Atom Central](https://www.atomcentral.com/) - Archivo histórico de pruebas atómicas y nucleares / [YouTube](https://www.youtube.com/@atomcentral)
 * [NuclearWeaponArchive](https://nuclearweaponarchive.org/) - Historia de las armas nucleares
 
+
+
 ***
 
 ## ▷ Mitología / Folclore
@@ -1776,7 +1778,7 @@
 
 * 🌐 **[Everything AI/ML](https://viveknaskar.github.io/everything-ai-ml/)** - Recursos de aprendizaje de LLM / [GitHub](https://github.com/viveknaskar/everything-ai-ml)
 * ↪️ **[Recursos de aprendizaje automático](herramientas-desarrollo.md#-aprendizaje-automático)**
-* [Awesome Free AI Books](https://github.com/MarcosSete/awesome-free-ai-books), [AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners), [mlsysbook](https://www.mlsysbook.ai/), [udlbook](https://udlbook.github.io/udlbook/) / [GitHub](https://github.com/udlbook/udlbook/), [ML Engineering](https://github.com/stas00/ml-engineering), [Beginner Guides](https://microsoft.github.io/generative-ai-for-beginners/) o [HF Learn](https://huggingface.co/learn) - Libros de aprendizaje automático / Guías
+* [AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners), [mlsysbook](https://www.mlsysbook.ai/), [udlbook](https://udlbook.github.io/udlbook/) / [GitHub](https://github.com/udlbook/udlbook/), [ML Engineering](https://github.com/stas00/ml-engineering), [Beginner Guides](https://microsoft.github.io/generative-ai-for-beginners/) o [HF Learn](https://huggingface.co/learn) - Libros de aprendizaje automático / Guías
 * [LLM Course](https://github.com/mlabonne/llm-course), [DeepLearningWizard](https://www.deeplearningwizard.com/), [IAILab](https://iailab.kaist.ac.kr/teaching/deep-learning), [Handson ML3](https://github.com/ageron/handson-ml3) o [⁠Anthropic Courses](https://anthropic.skilljar.com/) - Cursos de aprendizaje automático
 * [Deep Learning Drizzle](https://deep-learning-drizzle.github.io/) - Cursos de aprendizaje automático en YouTube
 * [Machine Learning Roadmap](https://rentry.org/machine-learning-roadmap) - Hoja de ruta del aprendizaje automático / Guía

@@ -224,7 +224,6 @@
 * [Wuxiabox](https://www.wuxiabox.com/) - Lectura online
 * [⁠Cyrisia](https://cyrisia.com/) - Lectura online / [Discord](https://discord.gg/D658v592RV)
 * [WuxiaSpot](https://www.wuxiaspot.com/) - Lectura online
-* [⁠ReChapters](https://www.rechapters.com/) - Lectura online
 * [WTR-LAB](https://wtr-lab.com/) - Lectura online / Requiere registro para traducciones AI
 * [Translated Light Novels](https://rentry.co/FMHYB64#translated-light-novels) - Descargas
 * [⁠jnovels](https://jnovels.com/) - Descargas
@@ -427,7 +426,6 @@
 * 🌐 **[EverythingMoe](https://everythingmoe.com/section/manga)** - Índice de sitios de manga / [Subreddit](https://www.reddit.com/r/everythingmoe/) / [Discord](https://discord.gg/GuueaDgKdS)
 * 🌐 **[⁠JustIndex](https://justindex.cc/)** - Índice de sitios de manga / [Espejos](https://projectjust.xyz/) / [Subreddit](https://www.reddit.com/r/ProjectJust) / [Discord](https://discord.gg/P3yqksmGun)
 * 🌐 **[Rawmangaz](https://clarasguide.valeena.workers.dev/Guides/rawmangaz/)** - Lista de sitios de manga sin formato
-* ⭐ **[Kagane](https://kagane.org/)**
 * ⭐ **[MangaDot](https://mangadot.net/)**, [2](https://mangadot.to/) / [Matrix](https://fuckdm.ca/)
 * ⭐ **[Weeb Central](https://weebcentral.com/)**
 * ⭐ **[Atsumaru](https://atsu.moe/)** / [Discord](https://discord.gg/Tj4QmEF4uV)

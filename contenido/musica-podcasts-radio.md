@@ -19,7 +19,7 @@
 * ↪️ **[Herramientas de música de YouTube](musica-podcasts-radio.md#-herramientas-de-música-de-youtube)**
 * ↪️ **[YouTube Música Móvil](android-ios.md#-música-de-youtube)**
 * ⭐ **[⁠Limusic](https://limusic.app/)** - Cliente de YouTube Music / Windows, macOS, Linux / [Discord](https://discord.gg/jWWydPV3FF) / [GitHub](https://github.com/SimoHypers/limusic)
-* ⭐ **[⁠ytm-rs](https://grapedjuice.github.io/ytm-rs/)** - Cliente de YouTube Music / Windows, macOS, Linux / [GitHub](https://github.com/grapedjuice/ytm-rs)
+* ⭐ **[⁠Aeri](https://aerimusic.app/)** - Cliente de YouTube Music / Windows, macOS, Linux / [GitHub](https://github.com/grapedjuice/ytm-rs)
 * [Sonora](https://sonorahq.org/) - Streaming / [Discord](https://discord.gg/a8N8Tx23rV) / [GitHub](https://github.com/nolight132/sonora)
 * [Pear Desktop](https://github.com/pear-devs/pear-desktop) - Cliente de YouTube Music / [Ad-Block Guide](https://github.com/pear-devs/pear-desktop/issues/4531)
 * [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Reproductor basado en complementos / Windows, macOS, Linux / [App web](https://beatboss-web.thevolecitor.qzz.io/) / [GitHub](https://github.com/TheVolecitor/BeatBoss) / [Discord](https://discord.gg/85jnfZGfV5)

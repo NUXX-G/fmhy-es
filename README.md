@@ -8,7 +8,7 @@
 
 [Web (solo enlaces en español)](https://nuxx-g.github.io/fmhy-es/) · [Contenido en español](ESPANOL.md) · [Todo el contenido](#todo-el-contenido) · [Proponer una web](https://github.com/NUXX-G/fmhy-es/issues/new?template=anadir-web.yml)
 
-<sub>Última actualización: 20 de diciembre de 2026 a las 22:01 (hora de España) · Se actualiza automáticamente cada día</sub>
+<sub>Última actualización: 22 de diciembre de 2026 a las 0:59 (hora de España) · Se actualiza automáticamente cada día</sub>
 
 </div>
 
@@ -43,8 +43,8 @@ Todas las webs con contenido en español: descargas, torrents, streaming, TV en 
 | Idioma | Webs | Secciones |
 |---|---|---|
 | **[Castellano](ESPANOL.md#castellano)** | 13 | [Descargas](ESPANOL.md#-descargas) (8) · [Torrents](ESPANOL.md#-torrents) (4) · [Streaming](ESPANOL.md#-streaming) (1) |
-| **[Latino](ESPANOL.md#latino)** | 24 | [Descargas](ESPANOL.md#-descargas-1) (15) · [Torrents](ESPANOL.md#-torrents-1) (1) · [Streaming](ESPANOL.md#-streaming-1) (8) |
-| **[Español general](ESPANOL.md#español-general)** | 147 | [General](ESPANOL.md#-general) (8) · [Descargas](ESPANOL.md#-descargas-2) (24) · [Torrents](ESPANOL.md#-torrents-2) (6) · [Streaming](ESPANOL.md#-streaming-2) (56) · [Lectura](ESPANOL.md#-lectura) (51) · [En otras secciones de FMHY](ESPANOL.md#-en-otras-secciones-de-fmhy) (2) |
+| **[Latino](ESPANOL.md#latino)** | 23 | [Descargas](ESPANOL.md#-descargas-1) (14) · [Torrents](ESPANOL.md#-torrents-1) (1) · [Streaming](ESPANOL.md#-streaming-1) (8) |
+| **[Español general](ESPANOL.md#español-general)** | 145 | [General](ESPANOL.md#-general) (8) · [Descargas](ESPANOL.md#-descargas-2) (24) · [Torrents](ESPANOL.md#-torrents-2) (6) · [Streaming](ESPANOL.md#-streaming-2) (55) · [Lectura](ESPANOL.md#-lectura) (50) · [En otras secciones de FMHY](ESPANOL.md#-en-otras-secciones-de-fmhy) (2) |
 
 **Leyenda:** ⭐ recomendado por FMHY · **Castellano** = español de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos en español
 

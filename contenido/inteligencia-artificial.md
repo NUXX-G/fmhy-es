@@ -18,7 +18,7 @@
 
 ## ▷ Sitios oficiales de modelos
 
-* ⭐ **[Google AI Studio](https://aistudio.google.com/app/prompts/new_chat)** - Géminis 4 Hidrógeno / Ilimitado / Sin registro / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
+* ⭐ **[Google AI Studio](https://aistudio.google.com/app/prompts/new_chat)** - Géminis 4 Hidrógeno / Helio Géminis / Ilimitado / Registro de Google / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
 * ⭐ **[Google AI Mode](https://google.com/aimode)** - Géminis 4 Hidrógeno / Ilimitado / Sin registro 
 * ⭐ **[Gemini](https://gemini.google.com/)** - Helio Géminis / Destello de Géminis / Registro de Google / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Límites](https://support.google.com/gemini/answer/16275805) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
 * ⭐ **[Meta AI](https://www.meta.ai/)** - Musa chispa 1.3 / Muse Glimmer 30B / Meta registro / Ilimitado

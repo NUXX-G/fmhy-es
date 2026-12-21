@@ -190,7 +190,7 @@
 * [⁠Boorusama](https://play.google.com/store/apps/details?id=com.degenk.boorusama) / [GitHub](https://github.com/khoadng/Boorusama) o [Waifu Deck](https://waifudeck.app/) / [GitHub](https://github.com/fancydirty/waifu-deck) - Apps multi-Booru
 * [TikTokModCloud](https://t.me/TikTokModCloud), [2](https://t.me/modsfortt) - Cliente TikTok modificado
 * [Telegram-Themer](https://github.com/therxmv/Telegram-Themer) o [Telegram Monet](https://github.com/mi-g-alex/Telegram-Monet) / [Telegram](https://t.me/tgmonet) - Creadores de temas de Telegram
-* [InstaEclipse](https://t.me/Eclipse_mods_a) - Cliente de Instagram modificado / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/insta-android-critical.md)
+* [InstaEclipse](https://eclipsemods.com/) - Cliente de Instagram modificado / [Telegram](https://t.me/Eclipse_mods_a) / [Discord](https://discord.gg/DWTGnjgMYS) / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/insta-android-critical.md)
 * [Launch Chat](https://github.com/vinaygopinath/launch-chat), [WhatsAppNoContact](https://github.com/theolm/WhatsAppNoContact) o [Tellurium](https://play.google.com/store/apps/details?id=com.quadren.tellurium) - Chat de WhatsApp sin números
 * [WaEnhancer](https://github.com/Dev4Mod/WaEnhancer) (raíz) - WhatsApp Patcher / [Telegram](https://t.me/waenhancer)
 * [Whatsapp Backup Reader](https://whatsappbr.netlify.app/) - Leer chats de WhatsApp exportados
@@ -840,6 +840,8 @@
 * ⭐ **[Voice](https://voice.woitaschek.de/)** - Reproductor de audiolibros / [GitHub](https://github.com/PaulWoitaschek/Voice/)
 * ⭐ **[Smart Audiobook Player](https://play.google.com/store/apps/details?id=ak.alizandro.smartaudiobookplayer)** - Reproductor de audiolibros
 * ⭐ **[Mobilism](https://forum.mobilism.org/viewforum.php?f=398)**, [2](https://forum.mobilism.me/viewforum.php?f=398) o [Mobilism Material](https://github.com/LosLonelyDevs/Mobilism-Material) - Requiere registro / [Rangos de usuario](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mobilism-ranks.md)
+* [⁠Episteme Reader](https://github.com/Aryan-Raj3112/episteme) - Lector de ebooks
+* [ReadWise](https://play.google.com/store/apps/details?id=com.bookwise)- Lector de libros electrónicos
 * [MJ PDF](https://github.com/mudlej/mj_pdf) - Lector de PDF
 * [ElevenReader](https://elevenreader.io/) o [ReadWise](https://readwise.io/read) (restablecer prueba) - Conversores de libros a audiolibros
 * [Sirin](https://play.google.com/store/apps/details?id=com.sirin.android) - Reproductor de audiolibros
@@ -849,8 +851,6 @@
 * [Legado MD3](https://github.com/HapeLee/legado-with-MD3/releases) - Lector de ebooks
 * [⁠Book Story](https://github.com/Acclorite/book-story) - Lector de ebooks
 * [⁠Fireside](https://firesidereader.com/) - Lector de ebooks
-* [⁠Episteme Reader](https://github.com/Aryan-Raj3112/episteme) - Lector de ebooks
-* [ReadWise](https://play.google.com/store/apps/details?id=com.bookwise)- Lector de libros electrónicos
 * [JellyBook](https://github.com/JellyBookOrg/JellyBook) - Lector de ebooks
 * [Chaka](https://github.com/elementdavv/chaka) - Lector de ebooks
 * [Anx Reader](https://anx.anxcye.com/) - Lector de ebooks / [GitHub](https://github.com/anxcye/anx-reader)
@@ -1117,6 +1117,7 @@
 * [⁠VyseTV](https://vysetv.cc/) - Series / Deportes / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)
 * [M3U8 Downloader](https://play.google.com/store/apps/details?id=com.leavjenn.m3u8downloader) - Descargar app M3U8
 * [Live Sports HD](android-ios.md#-apk-modificados) (búsqueda) - Deportes
+* [⁠GrandStand](https://gstandtv.github.io/) - Deportes / Código: `1189428` / [Telegram](https://t.me/GrandStandApp)
 * [RBTV77](android-ios.md#-apk-modificados) (búsqueda) - Deportes
 * [FreeTV](https://github.com/phstudio2/FreeTV) - App de televisión en directo
 
@@ -1168,7 +1169,7 @@
 * [The National Do Not Call Registry](https://www.donotcall.gov/) - Optar por no recibir llamadas de telemercadeo
 * [touchHLE](https://github.com/touchHLE/touchHLE) - Emulador de escritorio de apps iOS / [Compatibilidad](https://appdb.touchhle.org/)
 * [⁠Swipterm](https://github.com/swipt-automation/Swipterm) - Entorno Linux y terminal basado en Ghostty
-* [⁠Husk](https://github.com/Leviidev/Husk) - Ejecute apps de Android en iOS
+* [⁠Husk](https://itslevii.dev/Husk/) - Ejecute apps de Android en iOS / [GitHub](https://github.com/Leviidev/Husk)
 * [⁠Andarium](https://andarium.net/) - Ejecute apps de Android y Linux en iOS / [GitHub](https://github.com/imxieyi/Kernarium)
 * [⁠Madeira](https://github.com/willfaust/Madeira) - Ejecute juegos de PC x86-64 en iOS / [Discord](https://discord.gg/4t5mNjwCn7)
 * [⁠Applesauce](https://github.com/johnny901901901/touchHLE) - Ejecute juegos iOS heredados de 32 bits en iDevices modernos
@@ -1349,13 +1350,13 @@
 * 🌐 **[⁠App Store Tracker](https://appstoretracker.com/)** - Análisis de la tienda de apps / Tracker
 * 🌐 **[iOS Console Emulators](https://www.reddit.com/r/EmulationOniOS/wiki/emulators)** - Índice de emuladores de juegos
 * ⭐ **[⁠ShrubLibrary](https://shrublibrary.pages.dev/)** - Agregador de repositorios IPA / Buscador / [Discord](https://discord.gg/Zt3cgdSvkd) / [GitHub](https://github.com/zoinkdoggie94/ShrubLibrary)
+* ⭐ **[⁠FastSign](https://fastsign.dev/)** - Biblioteca de apps modificada / [Discord](https://discord.gg/UAYA4ZuKXD)
 * ⭐ **PDALife** - [Juegos](https://pdalife.com/ios/games) / [Apps](https://pdalife.com/ios/programmy/) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)
 * [IPALibrary](https://ipalibrary.me/) - Apps modificadas
 * [4PDA](https://4pda.to/forum/) - Apps modificadas / Utiliza Safari para traducir / [Captcha Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/captcha-4pda.md)
 * [AppDB](https://appdb.to) - Biblioteca de apps
 * [iOSVizor](https://iosvizor.com/) - Apps modificadas / [Request](https://iosvizor.com/suggest/) / [Telegram](https://t.me/iosvizor)
 * [DriftyWinds](https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json) - Fuente de la app AltStore
-* [⁠FastSign](https://fastsign.dev/) - Biblioteca de apps modificada / [Discord](https://discord.gg/UAYA4ZuKXD)
 * [⁠iosBoom](https://iosboom.com/) - Biblioteca de apps modificada
 * [fnd](https://fnd.io/) - Búsqueda en la tienda de apps
 * [Accretion](https://getaccretion.app/) - Búsqueda de apps AltStore y SideStore
@@ -1542,11 +1543,11 @@
 * ⭐ **[Readera](https://readera.org/)** - Lector de ebooks
 * [Suwatte](https://github.com/suwatte) - Lector de cómics / [Extensiones](https://bergelmir.mantton.com/) / [Discord](https://discord.gg/8wmkXsT6h5)
 * [Prologue](https://prologue.audio/) - Audiolibros para Plex
+* [Readwise](https://apps.apple.com/app/readwise/id1476885528) - Lector de ebooks
 * [JellyBook](https://github.com/JellyBookOrg/JellyBook) - Lector de ebooks
 * [Anx Reader](https://anx.anxcye.com/) - Lector de ebooks / [GitHub](https://github.com/anxcye/anx-reader)
 * [eBoox](https://eboox.app/) - Lector de ebooks
 * [⁠Fireside](https://firesidereader.com/) - Lector de ebooks
-* [Readwise](https://apps.apple.com/app/readwise/id1476885528) - Lector de ebooks
 * [Cantook](https://apps.apple.com/app/cantook-by-aldiko/id1476410111) - Lector de ebooks
 * [FBReader](https://apps.apple.com/app/fbreader-epub-and-fb2-reader/id1067172178) - Lector de ebooks
 * [SideBooks](https://apps.apple.com/app/id409777225) - Lector de PDF

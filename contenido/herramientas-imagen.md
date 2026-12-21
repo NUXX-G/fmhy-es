@@ -337,7 +337,7 @@
 * [⁠ShareTextures](https://www.sharetextures.com/) - Texturas
 * [⁠VasTexture](https://sites.google.com/view/infinitexture/) - Texturas
 * [TextureCan](https://www.texturecan.com/) - Texturas
-* [⁠PBRPX](https://library.pbrpx.com/asset?category=995) - Texturas
+* [⁠PBRPX](https://library.pbrpx.com/) - Texturas
 * [TexturesForFree](https://texturesforfree.com/) - Texturas
 * [texture4photoshop](https://t.me/texture4photoshop) - Texturas
 * [MatLib](https://matlib.gpuopen.com/main/materials/all) - Texturas
@@ -571,14 +571,15 @@
 
 ## ▷ Apps de modelado 3D
 
-* ⭐ **[Blender](https://www.blender.org/)** - App de modelado 3D FOSS / [Foros](https://blenderartists.org/) / [Código fuente](https://projects.blender.org/blender/blender)
+* ⭐ **[Blender](https://www.blender.org/)** - App de modelado 3D / [Foros](https://blenderartists.org/) / [Código fuente](https://projects.blender.org/blender/blender)
 * ⭐ **Herramientas de Blender** - [Recursos](https://awesome-blender.netlify.app/), [GitHub](https://github.com/agmmnn/awesome-blender) / [Extensiones](https://extensions.blender.org/) / [Communities](https://www.blender.org/community/) / [Complementos](https://t.me/BlenderUniverse/3) / [Plugins](https://t.me/blenderplugs) / [Texturas](https://github.com/carson-katri/dream-textures) / [Client Manager](https://victor-ix.github.io/Blender-Launcher-V2/) / [Renderer](https://github.com/prman-pixar/RenderManForBlender) / [3D Nodes](https://t.me/geometrynodes) / [AI Render](https://github.com/sakalond/StableGen)
 * ⭐ **[MCprep](https://theduckcow.com/dev/blender/mcprep/)** - Complemento de Minecraft Blender todo en uno / [Discord](https://discord.com/invite/mb8hBUC) / [GitHub](https://github.com/Moo-Ack-Productions/MCprep)
 * [Meshy.ai](https://www.meshy.ai/) / [Discord](https://discord.com/invite/KgD5yVM9Y4), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail) or [TRELLIS](https://trellis3d.github.io/) / [GitHub](https://github.com/microsoft/TRELLIS) / [Hugging Face](https://huggingface.co/spaces/trellis-community/TRELLIS) - Generadores de modelos 3D de IA
 * [VFXmed](https://www.vfxmed.com/) - Complementos de licuadora
-* [Wings 3D](https://www.wings3d.com/) - App de modelado 3D multiplataforma / [GitHub](https://github.com/dgud/wings)
-* [⁠Dust3D](https://dust3d.org/) - App de modelado 3D multiplataforma / [GitHub](https://github.com/huxingyi/dust3d)
-* [Bforartists](https://www.bforartists.de/) - App de modelado 3D multiplataforma / [Discord](https://discord.com/invite/yKuR77v) / [GitHub](https://github.com/Bforartists/Bforartists)
+* [Wings 3D](https://www.wings3d.com/) - App de modelado 3D / [GitHub](https://github.com/dgud/wings)
+* [⁠Daz 3D](https://www.daz3d.com/) - App de modelado 3D 
+* [⁠Dust3D](https://dust3d.org/) - App de modelado 3D / [GitHub](https://github.com/huxingyi/dust3d)
+* [Bforartists](https://www.bforartists.de/) - App de modelado 3D / [Discord](https://discord.com/invite/yKuR77v) / [GitHub](https://github.com/Bforartists/Bforartists)
 * [JustSketchMe](https://justsketch.me/) - Herramienta de referencia de pose 3D multiplataforma
 * [MakeHuman](https://static.makehumancommunity.org/) - Modelador humanoide 3D
 * [PoseMy.art](https://app.posemy.art/), [SetPose](https://setpose.com/), [DesignDoll](https://terawell.net/en/index.php), [Magic Poser](https://magicposer.com/), [Quickposes](https://quickposes.com/en) o [JustSketchMe](https://app.justsketch.me/) - Herramientas para posar
@@ -894,7 +895,7 @@
 * [OKLCH](https://oklch.com/) o [Picular](https://picular.co/) - Selectores de color
 * [Colorpicker](https://colorpicker.fr/) o [Just Color Picker](https://annystudio.com/software/colorpicker/) - Apps de escritorio del selector de color
 * [ColourCode](https://www.toptal.com/designers/colourcode/) - Encuentra colores moviendo el ratón
-* [Geenes](https://geenes.app/welcome) o [Leonardo](https://leonardocolor.io/) - Encuentra paletas de colores de la interfaz de usuario
+* [Leonardo](https://leonardocolor.io/) - Encuentra paletas de colores de la interfaz de usuario
 * [Sorted CSS Colors](https://enes.in/sorted-colors/) - Buscar colores CSS similares
 * [Color Hunt](https://colorhunt.co/), [SchemeColor](https://www.schemecolor.com/) o [Colorffy](https://colorffy.com/) - Encuentra paletas de colores
 * [Adobe Color](https://color.adobe.com/) - Encuentra paletas de colores con la rueda de colores

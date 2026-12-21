@@ -309,7 +309,7 @@
 
 # ► Herramientas para YouTube
 
-* ↪️ **[Anuncio de YouTube + Bloqueo de patrocinadores](privacidad.md#-bloqueo-de-anuncios)**
+* ↪️ **[Anuncio de YouTube + Bloqueo de patrocinador](privacidad.md#-bloqueo-de-anuncios)**
 * ⭐ **[PocketTube](https://pockettube.io/)** o [Kadium](https://kadium.kasper.space/) - Gerentes de suscripción
 * ⭐ **[LocalTube Manager](https://localtubemanager.pages.dev/)** - Suscríbete, dale Me gusta a los vídeos, crea listas de reproducción localmente sin cuenta / [GitHub](https://github.com/abhishekY495/localtube-manager)
 * [Youtube-shorts block](https://github.com/doma-itachi/Youtube-shorts-block) o [Shorts Deflector](https://evenevan.github.io/shorts-deflector/) / [GitHub](https://github.com/evenevan/shorts-deflector) - Reproduzca cortos en la interfaz de escritorio normal
@@ -639,7 +639,7 @@
 ## ▷ Visores/Descargadores
 
 * ⭐ **[Instaloader](https://instaloader.github.io/)** - Descargador CLI / [GitHub](https://github.com/instaloader/instaloader)
-* [KittyGram](https://kittygram.irelephant.net/), [2](https://kg.meowing.de) / [.onion](http://instab6cpzrbczpkrvjj3gutly5qx3o2xzpyhlmtwthtzjmjw4tppvad.onion/) / [Código fuente](https://codeberg.org/irelephant/kittygram), [Dumpor](https://dumpor.io/), [anonyig](https://anonyig.com/) o [Imginn](https://imginn.com) - Interfaces de Instagram / Visores
+* [KittyGram](https://kittygr.am/), [2](https://kg.meowing.de) / [.onion](http://instab6cpzrbczpkrvjj3gutly5qx3o2xzpyhlmtwthtzjmjw4tppvad.onion/) / [Código fuente](https://codeberg.org/irelephant/kittygram), [Dumpor](https://dumpor.io/), [anonyig](https://anonyig.com/) o [Imginn](https://imginn.com) - Interfaces de Instagram / Visores
 * [⁠ReelSave](https://reelsave.app/), [FastDL](https://fastdl.app/en2) o [SaveFromWeb](https://www.savefromweb.com/) - Vídeo de Instagram / Descargadores de audio
 * [IG Helper](https://greasyfork.org/en/scripts/404535) - Descargador de scripts de usuario / [GitHub](https://github.com/SN-Koarashi/ig-helper/)
 

@@ -3,7 +3,7 @@
 # Contenido en español
 
 > Todas las webs con contenido en español que recoge FMHY, traducidas y ordenadas, más las que añades tú en `extras.json`.
-> Última actualización: **20 de diciembre de 2026 a las 22:01** (hora de España).
+> Última actualización: **22 de diciembre de 2026 a las 0:59** (hora de España).
 
 **Leyenda:** ⭐ recomendado por FMHY · **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos
 
@@ -49,7 +49,6 @@
 * [Hackstore.rs](https://hackstore2.com/) - Películas / Series / Anime / 1080p / Latino
 * [MegaPeliculasRip](https://megapeliculasrip.me/) - Películas / Clásicos / Series / Animación / 1080p / Latino
 * [SeiresHD](https://seireshd.com/) - Películas / Series / Animación / 1080p / Latino
-* [mirandopeliculas](https://www.mirandopeliculas.com/) - Películas / Series / Latino
 * [Bajalo Gratis](https://bajalogratis.com/) - Películas / Latino
 * [Mega DVDRip](https://peliculas-dvdrip.com/) - Películas / Series / Latino / Castellano / Subtitulado
 * [Gatonplayseries](https://gatonplayseries.com/) - Películas / Series / Latino / Anime
@@ -170,7 +169,6 @@
 * [Cinemargentino](https://www.cinemargentino.com/) - Películas / Documentales / Requiere registro
 * [⁠retinalatina](https://www.retinalatina.org/) - Películas / Documentales
 * [Platfo Filmo](https://filmo.platfo.es/pages/home) - Archivo de cine español
-* [CCLM](https://www.cclm.cl/cineteca-online) - Archivos Cinematográficos Chilenos
 * [Naranjas de Hiroshima](https://www.naranjasdehiroshima.com/) - Documentales / Archivos
 * [DocumaniaTV](https://www.documaniatv.com/) - Documentales
 * [Area Documental](https://www.area-documental.com/) - Documentales / [Remove Watermark](https://pastebin.com/e77cHmgm), [2](https://github.com/acridsoul/Clear-Mark)
@@ -221,7 +219,6 @@
 * [⁠Animebbg](https://animebbg.net/) - Manga
 * [anzmangashd](https://www.anzmanga25.com/) - Manga
 * [vermanhwa](https://vermanhwa.com/) - Manga
-* [manhwaweb](https://manhwaweb.top/) - Manhwa / Manga / Algo de NSFW / [Discord](https://discord.com/invite/BRY6qya8uc)
 * [SkyMangas](https://www.skymangas.com/) - Manga / [Discord](https://discord.com/invite/4aS7HBNFkf)
 * [faneo](https://www.faneo.es/) - Manga
 * [⁠RN scalation](https://rncalation.online/) - Manga / [Discord](https://discord.com/invite/drzqCgaZgU)

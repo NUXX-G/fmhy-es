@@ -538,8 +538,8 @@
 * 🌐 **[⁠Free Coding Agents](https://docs.google.com/spreadsheets/d/1j0v2102Xznu06JJoscHZS2C0zdIQqWdA/)**
 * ↪️ **[Agentes de IA](inteligencia-artificial.md#-agentes-de-ia)**
 * ⭐ **[OpenCode](https://opencode.ai/)** - IA para programar / V4.1 Flash 1214 Gratis / GLM-5.3-Flash / MiMo-V2.6-Flash / [Config Manager](https://opencode-studio.micr.dev/) / [Discord](https://discord.com/invite/opencode) / [GitHub](https://github.com/anomalyco/opencode)
-* ⭐ **[⁠Pi](https://pi.dev/)** - Agente de codificación de terminales / [GUI](https://pi-docs.aiuo.net/) / [GitHub](https://github.com/earendil-works/pi)
-* ⭐ **[OpenChamber](https://openchamber.dev/)** - Cliente de codificación de IA / [GitHub](https://github.com/openchamber/openchamber)
+* ⭐ **[⁠Pi](https://pi.dev/)** - Agente de codificación de terminales / [GUI](https://pi-docs.aiuo.net/) / [Discord](https://discord.com/invite/3cU7Bz4UPx) / [GitHub](https://github.com/earendil-works/pi)
+* ⭐ **[OpenChamber](https://openchamber.dev/)** - Cliente de codificación de IA / [Discord](https://discord.gg/ZYRSdnwwKA) / [GitHub](https://github.com/openchamber/openchamber)
 * [Cline](https://cline.bot/) / [Discord](https://discord.gg/cline) / [GitHub](https://github.com/cline/cline) o [⁠Zoo Code](https://github.com/Zoo-Code-Org/Zoo-Code/) / [Subreddit](https://www.reddit.com/r/ZooCode/) - Agentes autónomos de código VS
 * [Paseo](https://paseo.sh/) - Entorno de codificación multiagente / Todas las plataformas / [GitHub](https://github.com/getpaseo/paseo)
 * [OpenHands](https://www.openhands.dev/) - IA para programar / [GitHub](https://github.com/All-Hands-AI/OpenHands)
@@ -1216,7 +1216,7 @@
 * ⭐ **[Cap](https://trycap.dev/)** / [GitHub](https://github.com/tiagozip/cap), [LibreCaptcha](https://github.com/librecaptcha/lc-core), [mCaptcha](https://mcaptcha.org/) / [GitHub](https://github.com/mCaptcha/mCaptcha) o [Anubis](https://anubis.techaro.lol/) / [GitHub](https://github.com/TecharoHQ/anubis) - Protección contra robots / captchas
 * [⁠Iocaine](https://iocaine.madhouse-project.org/) - Software anti-rastreador web / [Código fuente](https://git.madhouse-project.org/iocaine/iocaine)
 * [⁠The Crawler Zoo](https://crawlerzoo.com/) - Base de datos del rastreador web / Guías de bloqueo de bots
-* [SupaBase](https://supabase.com/), [PocketBase](https://pocketbase.io/) / [Código fuente](https://ganigeorgiev.com/pocketbase/pocketbase), [⁠Convex](https://www.convex.dev/) / [GitHub](https://github.com/convex) o [Neon](https://neon.com/) / [GitHub](https://github.com/neondatabase/neon) - Plataformas backend de código abierto
+* [SupaBase](https://supabase.com/) / [GitHub](https://github.com/supabase/supabase), [PocketBase](https://pocketbase.io/) / [Código fuente](https://ganigeorgiev.com/pocketbase/pocketbase), [⁠Convex](https://www.convex.dev/) / [GitHub](https://github.com/convex) o [Neon](https://neon.com/) / [GitHub](https://github.com/neondatabase/neon) - Plataformas backend de código abierto
 * [WebAuthn](https://webauthn.guide/) - API de autenticación web: [Demo](https://webauthn.io/)
 * [Hydra](https://github.com/ory/hydra), [Pocket ID](https://pocket-id.org/) / [GitHub](https://github.com/pocket-id/pocket-id), [⁠Tinyauth](https://tinyauth.app/) / [GitHub](https://github.com/tinyauthapp/tinyauth) o [⁠Keycloak](https://www.keycloak.org/) - Servidores OAuth 2.0 / Proveedores de conexión OpenID
 * [SuperTokens](https://supertokens.com/) o [⁠Better Auth](https://better-auth.com/) - Autenticación de usuario

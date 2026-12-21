@@ -99,7 +99,7 @@ Si ve una cadena de texto similar a esta `aHR0cHM6Ly9mbWh5Lm5ldC8`, puedes usar 
 * **Descargando: [Z-Library](https://z-lib.gd/)**
 * **Audiolibros: [Mobilism Audiobooks](https://forum.mobilism.org/viewforum.php?f=124) / [AudiobookBay](https://audiobookbay.lu/) / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/audiobookbay-critical.md)**
 * **Lectores de libros electrónicos: [Readest](https://readest.com/) / [Koodo](https://www.koodoreader.com/) / [Google Play Books](https://play.google.com/books)**
-* **Manga: [Weeb Central](https://weebcentral.com/) / [Kagane](https://kagane.org/) / [MangaDot](https://mangadot.net/)**
+* **Manga: [Weeb Central](https://weebcentral.com/) / [MangaDot](https://mangadot.net/)**
 * **Cómics: [BatCave](https://batcave.biz/) / [GetComics](https://getcomics.org/)**
 * **Lectores de Android: [Librera](https://librera.mobi/) / [Moon+ Reader](https://www.moondownload.com/) + [Theme Guide](https://clarasguide.valeena.workers.dev/Guides/moontheme/)**
 * **Seguimiento: [StoryGraph](https://www.thestorygraph.com/) / [Hardcover](https://hardcover.app/) (Libros) / [MAL](https://myanimelist.net/) (Manga) / [League of Comic Geeks](https://leagueofcomicgeeks.com/) (Cómics)**

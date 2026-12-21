@@ -618,7 +618,7 @@
 ## ▷ Generadores de fuentes/texto
 
 * ⭐ **[FontoGen](https://github.com/SerCeMan/fontogen)** o [⁠Refont](https://refont.ai/) - Generadores de fuentes AI personalizados
-* ⭐ **[Make WordArt](https://www.makewordart.com/)**, [TitleArt](https://titleart.dvy.io/), [FlameText](https://www.flamingtext.com/), [MakeText](https://maketext.io/), [TextGiraffe](https://www.textgiraffe.com/), [Text Pro](https://textpro.me/) o [CoolText](https://cooltext.com/) - Generadores de WordArt / Texto 3D
+* ⭐ **[Make WordArt](https://www.makewordart.com/)**, [TitleArt](https://titleart.dvy.io/), [FlameText](https://www.flamingtext.com/), [MakeText](https://maketext.io/), [TextGiraffe](https://www.textgiraffe.com/) o [Text Pro](https://textpro.me/) - Generadores de WordArt / Texto 3D
 * [Polona Typo](https://typo.polona.pl/en/) - Genere WordArt a partir de letras de libros, carteles y mapas
 * [⁠PixelFrame](https://pixelframe.design/) - Fuente de cultura pop personalizada / Generador gráfico
 * [⁠gradient text generator](https://lovewich.neocities.org/widgets/gradient-text), [Text Color Fader](https://patorjk.com/text-color-fader/) o [⁠Colorize FUN](https://colorize.fun/) - Generador de texto arcoiris

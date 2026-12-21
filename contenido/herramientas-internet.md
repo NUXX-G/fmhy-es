@@ -121,7 +121,7 @@
 * [Valour](https://valour.gg/) - Plataforma de comunicación / Discordia alternativa / Windows, Linux, Android, Web / [GitHub](https://github.com/Valour-Software/Valour)
 * [Miranda NG](https://www.miranda-ng.org/en/) - App de chat / Windows
 * [Stoat](https://stoat.chat/) - Plataforma de comunicación / Discordia alternativa / Todas las plataformas / [Bots](https://rvlt.gg/discover/bots) / [Recursos](https://github.com/stoatchat/awesome-stoat)
-* [WeeChat](https://weechat.org/) - App de chat / Mac OS, Linux
+* [WeeChat](https://weechat.org/) - App de chat / Mac OS, Linux / [GitHub](https://github.com/weechat)
 * [Spacebar](https://github.com/spacebarchat/spacebarchat) - Plataforma de chat autohospedada / Infraestructura del servidor
 * [Twist](https://twist.com/) - Administrador de chat de colaboración / Todas las plataformas
 * [Altus](https://github.com/amanharwara/altus) o [⁠ZapFast](https://zapfast.rocks/) - Clientes WhatsApp / Windows, macOS, Linux
@@ -392,7 +392,6 @@
 * [refer.is](https://refer.is/) - `refer.is/gpdvk7zf`
 * [X.gd](https://x.gd/) - `x.gd/rcg0Z`
 * [nolog.link](https://nolog.link/) - `nolog.link/s/rITQhH`
-* [Bom.so](https://bom.so/) - `bom.so/VevMJv`
 * [By.com.vn](https://by.com.vn/) - `byvn.net/XXty`
 * [ujeb link](https://ujeb.link/) - `ujeb.link/sqkwpd`
 * [Bly.to](https://blyto.com/) - `bly.to/3e04d1`
@@ -915,7 +914,6 @@
 
 * 🌐 **[Awesome Web Scraping](https://github.com/lorien/awesome-web-scraping)** o **[Web Scraping FYI](https://webscraping.fyi/)** - Herramientas de raspado web / Recursos
 * [⁠FlareSolverr](https://github.com/FlareSolverr/FlareSolverr), [Byparr](https://github.com/ThePhaseless/Byparr) o [⁠Trawl](https://github.com/germondai/trawl) - Proxies para resolver desafíos
-* [SpiderSuite](https://spidersuite.io/) - Rastreador web avanzado / [GitHub](https://github.com/spidersuite/SpiderSuite)
 * [Heritrix](https://heritrix.readthedocs.io/) - Rastreador web de Internet Archive / [GitHub](https://github.com/internetarchive/heritrix3)
 * [80legs](https://80legs.com/) - Basado en la nube
 * [Crawly](https://crawly.diffbot.com/) - Raspador en línea

@@ -73,7 +73,6 @@
 * [Streamtape](https://streamtape.com/), [2](https://streamtape.to/) - 15GB / Requiere registro
 * [Dubz](https://dubz.co/) - 100MB / Para siempre
 * [Streamable](https://streamable.com/) - 250MB / 2 Días (90 Días con Cuenta)
-* [Uguu](https://uguu.se/) - 128MB / 3 horas / [GitHub](https://github.com/nokonoko/uguu)
 * [webmshare](https://webmshare.com/) - Alojamiento WebM y GIF / 20MB / Para siempre
 * [Videy](https://videy.co/) - 100MB / Sólo MP4
 * [⁠SpectrShare](https://spectrshare.com/) - Transmisión de vídeo P2P / Archivos temporales
@@ -213,10 +212,10 @@
 * 🌐 **[Awesome Video](https://github.com/krzemienski/awesome-video)** - Recursos de transmisión de vídeo
 * 🌐 **[Video Help](https://www.videohelp.com/software/sections/video-players?orderby=Rating)** - Índice del reproductor de vídeo
 * 🌐 **[MPV Clients](https://mpv.rocks/)** - Índice de clientes basado en MPV
-* ⭐ **[MPV](https://mpv.io/)** / [Frontend](https://github.com/tomasklaen/uosc) / [Custom Builder](https://mpv-easy.github.io/mpv-build/) / [Frontends](https://github.com/mpv-player/mpv/wiki/Applications-using-mpv) / Windows, macOS, Linux / [GitHub](https://github.com/mpv-player/mpv)
+* ⭐ **[MPV](https://mpv.io/)** / [Herramientas](herramientas-video.md#-herramientas-para-monovolúmenes) / [Frontend](https://github.com/tomasklaen/uosc) / [Custom Builder](https://mpv-easy.github.io/mpv-build/) / [Frontends](https://github.com/mpv-player/mpv/wiki/Applications-using-mpv) / Windows, macOS, Linux / [GitHub](https://github.com/mpv-player/mpv)
 * ⭐ **[MPC-HC](https://github.com/clsid2/mpc-hc/)** o [MPC-BE](https://sourceforge.net/projects/mpcbe/) / Windows / [YT-DL Support](https://www.free-codecs.com/guides/how_to_stream_videos_with_mpc-hc.htm) / [OpenSubtitles Bypass](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mp-opensubs.md) / [GitHub](https://github.com/Aleksoid1978/MPC-BE) 
 * ⭐ **[MPC-QT](https://mpc-qt.github.io/)** - MPC UI con reproductor interno MPV / Fácil configuración / Windows, macOS, Linux / [GitHub](https://github.com/mpc-qt/mpc-qt)
-* ⭐ **[VLC](https://nightlies.videolan.org/)**, [2](https://www.videolan.org/) / Usar todas las noches para obtener colores correctos / Windows, macOS, Linux / [GitHub](https://github.com/videolan/vlc)
+* ⭐ **[VLC](https://nightlies.videolan.org/)**, [2](https://www.videolan.org/) / Usar todas las noches para obtener colores correctos / [Herramientas](herramientas-video.md#-herramientas-vlc) / Windows, macOS, Linux / [GitHub](https://github.com/videolan/vlc)
 * ⭐ **[FastStream](https://faststream.online/)** - Extensión de transmisión de fragmentación / [Firefox Note](https://github.com/Andrews54757/FastStream?tab=readme-ov-file#notice-for-firefox-extension-store-users) / Web / [GitHub](https://github.com/Andrews54757/FastStream/)
 * ⭐ **[OpenVideo](https://openvideofs.github.io)** o [Stream-Bypass](https://github.com/ByteDream/stream-bypass) - Utiliza sitios de streaming en un reproductor sin publicidad con suscriptores, control de velocidad y más / Web
 * [Codec Guide](https://www.codecguide.com/), [ALF FreeWare VideoCODECs](https://codec.kyiv.ua/), or [Free-Codecs](https://www.free-codecs.com/) - Colecciones de códecs de reproductores de vídeo
