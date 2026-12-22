@@ -18,8 +18,7 @@
 
 ***
 
-* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Audio dual / Subtítulos externos / Ad-Toggle
-* 🌟 **[Movy](https://www.movy.sx/)** o [Racz](http://www.racz.to) - 4K / Audio dual / Subtítulos externos / Ad-Toggle
+* 🌟 **[Movy](http://movy.sc/)** o [Racz](http://www.racz.to) - 4K / Audio dual / Subtítulos externos / Ad-Toggle
 * 🌟 **[Vumeto](https://vumeto.live/)** - 4K / Audio dual / Subtítulos externos / Ad-Toggle
 * 🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/) - 4K / Audio dual / Subtítulos externos / Ad-Toggle / [Espejos](https://7movies.fyi/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)
 * 🌟 **[Catflix](https://catflix.mov/)** - 4K / Subtítulos externos / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)
@@ -31,7 +30,7 @@
 * 🌟 **[CineLite](https://cinelite.st/)** - 4K / Audio dual / Ad-Toggle / [Estado](https://rentry.co/cinelite) / [Discord](https://discord.gg/x8EZ4mpdCA)
 * 🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) o [Sinya](https://sinya.st/) - 4K / Audio dual / Subtítulos externos / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)
 * 🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) o [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Audio dual / Subtítulos externos / Ad-Toggle
-* ⭐ **[BingeBang](https://bingebang.sx/)** - 4K / Subtítulos externos / Ad-Toggle / [Estado](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)
+* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Audio dual / Subtítulos externos / Ad-Toggle
 * ⭐ **[Chillflix](https://chillflix.lol/)**, [Toflix](https://toflix.co/) o [Vuflix](https://vuflix.co/) - 4K / Audio dual / Subtítulos externos / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)
 * ⭐ **[Way2Movies](https://way2movies.vip/)**, [2](https://old.way2movies.vip), [3](https://beta.way2movies.live/), [4](https://way2movies.live/) - 4K / Audio dual / Subtítulos externos / Ad-Toggle / [Telegram](https://t.me/Way2MoviesFun) / [Discord](https://discord.gg/mH4zsaAmv7)
 * ⭐ **[moanatv.](https://moanatv.live/)**, [2](https://moanatv.lfmx.app/beta) - 4K / Audio dual / Subtítulos externos / Ad-Toggle / [Estado](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)
@@ -45,7 +44,10 @@
 * ⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.ac/) o [wolftv](https://wolftv.st/) - 4K / Audio dual / Subtítulos externos / Ad-Toggle / [Estado](https://ghostflix.top/), [2](https://redflix.fans/)
 * ⭐ **[dulo](https://dulo.mov/)** - 4K / Subtítulos externos / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)
 * ⭐ **[Spacedom](https://spacedom.live/)**, [2](https://grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Audio dual / Sin pop-ups ni redirecciones / [Discord](https://discord.com/invite/6NU9thcPYs)
+* ⭐ **[BingeBang](https://bingebang.sx/)** - 4K / Subtítulos externos / Ad-Toggle / [Estado](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)
+* [RIVO](https://rivo.st/) - 1080p / Audio dual / Sin pop-ups ni redirecciones / [Discord](https://discord.gg/jKRZrTTWd4)
 * [watched](https://watched.cx/) - 4K / Audio dual / Subtítulos externos / Sin pop-ups ni redirecciones
+* [Moonflix](https://moonflix.website/) - 1080p / Audio dual / Sin pop-ups ni redirecciones / [Telegram](https://t.me/Moonflix_official_Channel) / [Discord](https://discord.com/invite/XgndcbuKNG)
 * [Reeflix](https://reeflix.st/) - 4K / Audio dual / Subtítulos externos / Ad-Toggle / [Espejos](https://rentry.co/reeflix) / [Discord](https://discord.gg/29H2dUCS8)
 * [Lightflix](https://lightflix.app/) o [Afterdusk](https://afterdusk.app/) - 4K / Audio dual / Subtítulos externos / Ad-Toggle
 * [Bingr](https://bingr.st/home) o [SnugTV](https://snugtv.one/) - 4k / Audio dual / Subtítulos externos / Ad-Toggle / [Discord](https://discord.com/invite/Dxq6bFv4FP)
@@ -55,15 +57,11 @@
 * [Reelby](https://reelby.st/) - 4K / Subtítulos externos / Sin pop-ups ni redirecciones
 * [Koddo](https://koddo.to/) - 4K / Audio dual / Subtítulos externos / Ad-Toggle / [Discord](https://discord.gg/Ss2x86nsvK)
 * [MovieBite](https://moviebite.org/) - 1080p / Ad-Toggle / [Telegram](https://t.me/+8Wluy50R049kMmVk) / [Discord](https://discord.gg/ygexZUCXVa)
-* [Tonitrus](https://tonitrus.online/), [2](https://tonitrus.live/), [3](https://tonitrus.stream/) - 4K / Sin pop-ups ni redirecciones / Subtítulos externos  / [Estado](https://tonitrus.online/status) / [Espejos](https://tonitrus.site/) / [Telegram](https://t.me/tonitrus_updates)
 * [SvStream](https://svstream.cc/), [2](https://nomorflix.cc/), [3](https://diostream.cc/) - 4K / Subtítulos externos / Ad-Toggle / [Estado](https://nomorflix.com/)
-* [Moonflix](https://moonflix.website/) - 1080p / Audio dual / Sin pop-ups ni redirecciones / [Telegram](https://t.me/Moonflix_official_Channel) / [Discord](https://discord.com/invite/XgndcbuKNG)
 * [Daoban](https://daoban.lol/) - 4K / Audio dual / Subtítulos externos / Sin pop-ups ni redirecciones / [Discord](https://discord.com/invite/BGDypgnpUm)
 * [NUUH](https://nuuh.lat/) - 4K / Audio dual / Sin pop-ups ni redirecciones
-* [RIVO](https://rivo.st/) - 1080p / Audio dual / Sin pop-ups ni redirecciones / [Discord](https://discord.gg/jKRZrTTWd4)
 * [TaroFlix](https://taroflix.net/) o [Cinetaro](https://cinetaro.mov/) - 4K / Audio dual / Ad-Toggle
 * [Chillnight](https://chillnight.cc/) - 1080p / Audio dual / Subtítulos externos
-* [Zenox](https://zenox.lol/) - 4K / Audio dual / Subtítulos externos / Sin pop-ups ni redirecciones / [Discord](https://discord.com/invite/mYvhW9FNC9)
 * [4Movie](https://4movie.in/) - 1080p / Audio dual / Ad-Toggle / Subtítulos externos / [Discord](https://discord.gg/vS8uWRhHn)
 * [Shrooms](https://shrooms.llc/) - 4K / Subtítulos externos / Sin pop-ups ni redirecciones
 * [ZXCSTREAM](https://zxcstream.com/) - 4K / Subtítulos externos / Sin pop-ups ni redirecciones
@@ -75,7 +73,6 @@
 * [VaultPlayer](https://vaultplayer.co.uk/) - 1080p / Sin pop-ups ni redirecciones
 * [VidPlay](https://vidplay.to/) - 1080p / Subtítulos externos / Sin pop-ups ni redirecciones
 * [NontonFlix](https://nontonflix.com/) - 1080p / Audio dual / Subtítulos externos / Sin pop-ups ni redirecciones
-* [Nflix](https://nflixtv.cc/) - 4K / Subtítulos externos / Sin pop-ups ni redirecciones
 * [HiveX](https://hivex.stream/) - 4K / Audio dual / Subtítulos externos / Ad-Toggle
 * [Willow](https://willowmovies.com/) - 1080p / [4K Guide](https://rentry.co/willow-guide) / [Discord](https://discord.gg/2JhNGEQdQB)
 * [Nxsha](https://web.nxsha.app/) - 1080p / Audio dual / Subtítulos externos / [Telegram](https://telegram.me/+8_u943HkSAY5ODA1)
@@ -84,7 +81,7 @@
 * [FlixHeaven](https://flixheaven.com/) - 1080p / Audio dual / Ad-Toggle
 * [Cyneva](https://cyneva.space/) - 4K / Audio dual / Subtítulos externos / Sin pop-ups ni redirecciones
 * [Donkey](https://www.donkey.to/) - 1080p / Audio dual / Ad-Toggle
-* [frameXTV](https://framextv.fun/), [2](https://framextv.xyz/) [3](https://framextv.tech/) [4](https://framextv.cc/) - 4K / Subtítulos externos / [Discord](https://discord.gg/vPCHZ6PgRX)
+* [frameXTV](https://framextv.app/) - 4K / Subtítulos externos / [Discord](https://discord.gg/vPCHZ6PgRX)
 * [Mapple](https://mapple.fun/) - 4K / Subtítulos externos / [Telegram](https://t.me/mapple_tv)
 * [3eyedraven](https://3eyedraven.watch/) - 1080p / Ad-Toggle
 * [MovieNerds](https://movienerds.site/), [2](https://vidflix.live/), [3](https://movieplex.online/) - 1080p / Audio dual / Sin pop-ups ni redirecciones
@@ -132,7 +129,6 @@
 * [ShowBox](https://www.showbox.media/) - 4K / Audio dual / Subtítulos externos / Sin pop-ups ni redirecciones / Utiliza [Throwaway Gmail](herramientas-internet.md#-correo-temporal)
 * [AZMovies](https://azmovies.to/) - 1080p / Subtítulos externos
 * [Flixtrz](https://flixtrz.com/) - 720p / Audio dual / Ad-Toggle
-* [Abibli](https://abibli.com/) - 720p / Audio dual / Sin pop-ups ni redirecciones
 * [RidoMovies](https://ridomovie.to/) - 1080p / Subtítulos externos
 * [Filmo](https://filmo.to/) - 720p / Audio dual / Sin pop-ups ni redirecciones / [Espejos](https://filmo.domains/)
 * [Play4u](https://play4u.org/), [2](https://hdplay4u.tv/), [3](https://vegaplay.im/) - 1080p / Audio dual / Sin pop-ups ni redirecciones
@@ -189,7 +185,7 @@
 * [TVids](https://www.tvids.to/), [2](https://www.tvids.net/), [3](https://watch-tvseries.net/), [4](https://tvids.me/) - 11 fuentes
 * [Movies To Watch](https://www.moviestowatch.top/) - 25 fuentes / Sin pop-ups ni redirecciones
 * [WatchOrbit](https://watchorbit.me/) - 51 fuentes
-* [Moviepire](https://moviepire.ru/), [2](https://phland.org/) - 38 fuentes / [Telegram](https://t.me/hdoboxapk2)
+* [Phland](https://phland.org/) - 38 fuentes / [Telegram](https://t.me/hdoboxapk2)
 * [Ev01](https://ev01.ws/), [2](https://bingebox24.org/), [3](https://cine2am.org/), [4](https://take2tv.org/) - 54 fuentes
 * [FlixFusion](https://flixfusion.cyou/) - 40 fuentes
 * [Streaming CSE](https://cse.google.com/cse?cx=006516753008110874046:cfdhwy9o57g##gsc.tab=0), [2](https://cse.google.com/cse?cx=006516753008110874046:o0mf6t-ugea##gsc.tab=0), [3](https://cse.google.com/cse?cx=98916addbaef8b4b6), [4](https://cse.google.com/cse?cx=0199ade0b25835f2e) - Búsqueda en varias webs
@@ -325,7 +321,7 @@
 * ⭐ **[⁠Anistream](https://anistream.one/)** - Subtitulado / Doblado / Siguiente automático / [Discord](https://discord.gg/kwgASavPvG)
 * ⭐ **[WeebTube](https://weebtube.cc/)** o [JJBA.lol](https://jjba.lol/) - Subtitulado / Doblado / Siguiente automático / [Estado](https://jjba.site/) / [Discord](https://discord.com/invite/vJW2vwzTGD)
 * [⁠JustAnime](https://justanime.to/) - Subtitulado / Doblado / Siguiente automático / [Espejos](https://projectjust.xyz/) / [Subreddit](https://www.reddit.com/r/ProjectJust/) / [Discord](https://discord.gg/P3yqksmGun)
-* [KickAssAnime](https://kaa.lt/) - Subtitulado / Doblado / Siguiente automático / [Telegram](https://t.me/kickassanimev3) / [Discord](https://discord.gg/6EGTnNQAaV)
+* [KickAssAnime](https://kaa.al/) - Subtitulado / Doblado / Siguiente automático / [Telegram](https://t.me/kickassanimev3) / [Discord](https://discord.gg/6EGTnNQAaV)
 * [⁠Anime Nexus](https://anime.nexus/) - Subtitulado / Doblado / Siguiente automático / [Discord](https://discord.gg/cDZwX3XEkc)
 * [Zanix](https://zanix.tr/) - Subtitulado / Doblado / Siguiente automático
 * [Kuroko](https://kuroko.cc/) - Subtitulado / Doblado / Siguiente automático / [Subreddit](https://www.reddit.com/r/officialKuroko/) / [Discord](https://discord.gg/cdBcrvR7es)
@@ -336,7 +332,7 @@
 * [⁠HinataTV](https://hinatatv.site/) - Subtitulado / Siguiente automático
 * [⁠Aniraku](https://www.aniraku.tech/) - Subtitulado / Doblado / Siguiente automático
 * [⁠bAnime](https://banime.top/) - Subtitulado / Doblado / Siguiente automático / [Estado](https://status.banime.top/) / [Discord](https://discord.gg/tJqRjg5WzH)
-* [⁠Lunar](https://lunarx.to/) - Subtitulado / Doblado / [Telegram](https://t.me/lunarcommunity)
+* [⁠Lunar](https://lunarx.cz/) - Subtitulado / Doblado / [Telegram](https://t.me/lunarcommunity)
 * [AniSnatch](https://anisnatch.cz/), [2](https://anisnatch.site/) - Subtitulado / Doblado / [Telegram](https://t.me/anisnatch) / [Discord](https://discord.com/invite/3zrNYqeT4e)
 * [AnimeStream](https://anime.uniquestream.net/) - Subtitulado
 * [⁠AniGato](https://anigato.lol/) - Subtitulado / Doblado / Siguiente automático
@@ -568,6 +564,7 @@
 * [NTV](https://ntv.cx/), [2](https://ntvs.cx/) / [Discord](https://discord.gg/uY3ud5gcpW)
 * [LiveTV](https://livetv.sx/enx/)
 * [⁠ScoreZone TV](https://scorezonetv.cv/)
+* [⁠Cinevid](https://cinevid.link/)
 * [DaddyLiveHD](https://daddylive.mov/), [2](https://daddylive.app/), [3](https://daddylive.li/) / [Espejos](https://rentry.co/daddylivehd) / [Telegram](https://t.me/addlist/khVpZrgJToIxNTJl) / [Discord](https://discord.gg/qc4jksxk7a)
 * [Live24](https://livelive24.com/), [2](https://livelive24.st/)
 * [Sportsurge](https://v2.sportsurge.net/)
@@ -586,7 +583,7 @@
 * [TheTVApp](https://thetvapp.plus/)
 * [F1 Live](https://flive.st/)
 * [Rerace](https://www.rerace.lol/sports/)
-* [⁠FCTV33](https://www.fctv33go.quest/) / [Telegram](https://t.me/madplay77_b)
+* [⁠FCTV33](https://www.fctv33go.rest/) / [Telegram](https://t.me/madplay77_b)
 * [VIP Box Sports](https://vipleague.li/), [2](https://olympiclive.me/), [3](https://fbstream.st/) / [Espejos](https://rentry.co/vipbox-mirrors)
 * [FawaNews](http://www.fawanews.sc/)
 * [Baked.live](https://baked.live/) - MMA / lucha libre / [Discord](https://discord.com/invite/baked)
@@ -924,7 +921,7 @@
 * ⭐ **[ExT](https://ext.to/)**, [2](https://search.extto.com/) / [Proxy](https://extranet.torrentbay.st/)
 * ⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) o [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - Películas / Series / Anime / [Estado](https://rentry.co/rivestream)
 * ⭐ **[EZTV](https://eztvx.to/)** - Series / Anime
-* [Heartive](https://heartives.pages.dev/) - Películas / Series / Anime
+* [Heartive](https://heartive.watch/) - Películas / Series / Anime
 * [⁠DVDeez](https://dvdeez.top/) - DVD + Bluray ISO
 * [Youplex Torrents](https://youplex.cc/) - Películas / Series / Anime / 4K
 * [TPB Movies](https://thepiratebay.org/search.php?q=top100:200) - Películas / Series / 4K / **Evitar software / Juegos**
@@ -933,6 +930,7 @@
 * [⁠Kontrast](https://kontrast.top/) - Películas / Series
 * [TorrentSurf](https://torrentsurf.to/) - Películas / Series
 * [MSearch](https://msearch.vercel.app/) - Películas / Series
+* [Q62](https://q62flix.ws/) - Películas / Series / Anime
 * [⁠RARBGLite](https://rarbglite.github.io/) - Archivo magnético de películas RARBG
 * [Public Domain Movie Torrents](https://www.publicdomaintorrents.info/) - Películas
 * [YTS](https://yts.pw/) o [YifyMovies](https://yifymovies.xyz/) - Películas / 4K / [Proxies](https://ytsproxies.com/) / [Estado](https://yifystatus.com/) / [Discord](https://discord.gg/GwDraJjMga) / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/yts-yify-critical.md)
@@ -1029,6 +1027,7 @@
 * [Syncler](https://syncler.net/) - App de streaming / [Providers](https://www.reddit.com/r/providers4syncler/)
 * [⁠SkyStream](https://skystream.site/) - App de streaming / [Discord](https://discord.gg/73XGA8Mxn9) / [GitHub](https://github.com/akashdh11/skystream)
 * [Nexa App](https://nexa.mov/apps) - App de streaming
+* [⁠FlixQuest](https://flix.quest/) - App de streaming / Código: `9138647` / [Telegram](https://t.me/flixquestapp)
 * [Vyla TV](https://vyla.cc/products/tv) - App de streaming / [GitLab](https://gitlab.com/vyla-entertainment/TV)
 * [⁠ClipsBoX](https://clipbox.mov/) - App de streaming
 * [ARVIO](https://arvio.tv/) - Servidor multimedia de TV con complementos Stremio + compatibilidad con IPTV / [GitHub](https://github.com/ProdigyV21/ARVIO)
@@ -1040,7 +1039,6 @@
 * [⁠Zangetsu](https://zangetsu.online/) - App de streaming de anime / Complementos de Stremio / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu)
 * [⁠Tatakai](https://tatakai.app/) - App de streaming de anime / Basado en extensión / [Discord](https://discord.com/invite/TWmbr7NYAW) / [GitHub](https://github.com/snozxyx/tatakai)
 * [aDrama](https://adrama.app/) - App de transmisión de drama asiático
-* [⁠GrandStand](https://gstandtv.github.io/) - Deportes en directo / Código: `1189428` / [Telegram](https://t.me/GrandStandApp)
 * [DigilogTV](https://github.com/aldrinzigmundv/digilogtv) - App de transmisión de noticias
 * [APKUpdater](https://github.com/rumboalla/apkupdater) - Instalador de APK / Actualizador
 * [atvHerramientas](android-ios.md#-apk-modificados) (búsqueda): instalar apps, ejecutar ADB, comandos de Shell, etc.

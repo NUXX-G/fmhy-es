@@ -243,7 +243,7 @@
 * [3D Aim Trainer](https://www.3daimtrainer.com/), [Aimlabs](https://aimlabs.com/), [Aiming.Pro](https://aiming.pro/) o [AimTrainer](https://aimtrainer.io/) - Entrenamiento de puntería
 * [⁠x76 Strafe Aim Guide](https://x76.gg/wiki/strafe-aim-guide/) - Guía de puntería de ametrallamiento
 * [LiveSplit](https://livesplit.org/) - Temporizador Speedrun personalizable
-* [The Manual Project](https://vimm.net/manual), [ReplacementDocs](https://replacementdocs.com/) o [GamesDatabase](https://www.gamesdatabase.org/) - Manuales de juego
+* [ReplacementDocs](https://replacementdocs.com/) o [GamesDatabase](https://www.gamesdatabase.org/) - Manuales de juego
 * [Sym.gg](https://sym.gg/) - Información del juego FPS y estadísticas de armas / [Discord](https://discord.com/invite/RVRZ3RgYNP)
 * [Roundtable Guides](https://roundtablehold.net/) - Guía del anillo de Elden / Lista de verificación
 * [⁠Balatro Wiki](https://balatrowiki.org/) - Wiki Balatro mantenido por la comunidad / Base de datos de tarjetas
@@ -446,9 +446,9 @@
 
 # ► Herramientas multijugador
 
+* ⭐ **[⁠Soda Arcade](https://soda-arcade.com/)** - Transmisión de juegos multijugador / Emparejamiento / Torneos / Requiere registro / Windows, Linux, Web / [Discord](https://discord.com/invite/DsR9NubWYk)
 * ⭐ **[Nucleus Co-op](https://github.com/SplitScreen-Me/splitscreenme-nucleus)** - Multijugador local para PC con pantalla dividida / [Subreddit](https://www.reddit.com/r/nucleuscoop/) / [Discord](https://discord.com/invite/distro-nucleusco-op-142649962839277568)
 * [⁠GameDate](https://www.gamedate.org/) / [Subreddit](https://www.reddit.com/r/GameDate/) o [Broop](https://broop.id/) - Programación de sesiones de juego / Buscadores de grupos
-* [⁠Soda Arcade](https://soda-arcade.com/) - Transmisión de juegos multijugador / Emparejamiento / Torneos / Requiere registro / [Discord](https://discord.com/invite/DsR9NubWYk)
 * [⁠Nearcade](http://nearcade.cutefame.net/) - Juego remoto autohospedado / [Discord](https://discord.gg/Yz3NeEBdPQ) / [GitHub](https://github.com/TheRealFame/Nearcade)
 * [⁠start.gg](https://www.start.gg/) - organizar / Seguimiento de torneos de deportes electrónicos
 * [⁠bo3.gg](https://bo3.gg/) - Seguimiento de partidos, puntuaciones y transmisiones de deportes electrónicos
@@ -770,7 +770,7 @@
 * [HMCL](https://hmcl.huangyuhui.net/) / [GitHub](https://github.com/HMCL-dev/HMCL), [SKlauncher](https://skmedix.pl/) / [Ad Bypass](https://greasyfork.org/en/scripts/563188), [X Minecraft Launcher](https://xmcl.app/) / [Discord](https://discord.com/invite/W5XVwYY7GQ), [Quantum Launcher](https://mrmayman.github.io/quantumlauncher/) / [Discord](https://discord.com/invite/bWqRaSXar5) / [GitHub](https://github.com/Mrmayman/quantum-launcher/), [Legacy Launcher](https://llaun.ch/en), [⁠OneForAllLauncher](https://github.com/liwwyy/OneForAllLauncher) o [PrismLauncher-Cracked](https://github.com/Diegiwg/PrismLauncher-Cracked) - Lanzadores multiplataforma
 * [LeviLauncher](https://levimc.org/LeviLauncher/) / [Mods](https://discord.gg/v5R5P4vRZk), [2](https://discord.gg/VqQaC8vWz8) / [GitHub](https://github.com/LiteLDev/LeviLauncher) o [Bedrock Launcher](https://bedrocklauncher.github.io/) / [GitHub](https://github.com/BedrockLauncher/BedrockLauncher) - Lanzadores de lecho de roca / [Guías](https://mcdoc.site/) / Windows
 * [LeviLaunchroidUnlocked](https://github.com/0Sombra666/LeviLaunchroidUnlocked) - Lanzador de lecho de roca (1.21.80+) / Android / [Mods](https://discord.gg/v5R5P4vRZk), [2](https://discord.gg/VqQaC8vWz8)
-* [Betacraft Launcher](https://betacraft.uk/) / [2](https://betacraft.ee/) / [3](https://betacraft.ovh/) / [LegacyFix](https://github.com/betacraftuk/legacyfix) o [Minecraft Legacy](https://rentry.co/FMHYB64#mc-legacy) - Lanzadores de ediciones heredadas y de consola
+* [Betacraft Launcher](https://betacraft.uk/) / [2](https://betacraft.ee/) / [3](https://betacraft.ovh/) / [LegacyFix](https://github.com/betacraftuk/legacyfix) o [LCE Emerald Launcher](https://rentry.co/FMHYB64#emerald) - Lanzadores de ediciones heredadas y de consola
 
 ***
 

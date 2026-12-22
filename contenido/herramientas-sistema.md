@@ -135,6 +135,7 @@
 * [HopToDesk](https://www.hoptodesk.com/) / Windows, macOS, Linux, Android, iOS / [GitLab](https://gitlab.com/hoptodesk/hoptodesk)
 * [p2p.kiwi](https://p2p.kiwi/)/Windows, macOS, Linux/[GitHub](https://github.com/dont-be-evil-company/p2p.kiwi)
 * [⁠DWS](https://www.dwservice.net/)/Windows, macOS, Linux
+* [⁠TailRemote](https://github.com/LewisOrton/tailremote)/Windows, macOS, Linux
 * [Remote Desktop Connection](https://support.microsoft.com/en-us/windows/how-to-use-remote-desktop-5fe128d5-8fb1-7a23-3b8a-41e636865e8c) - Integrado en Windows / Windows / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/rdc.md)
 * [Remotly](https://remotly.com/)/Windows, Linux
 * [ChromeRemoteDesktop](https://remotedesktop.google.com/) - Navegador
@@ -153,7 +154,7 @@
 
 * ⭐ **[Ditto](https://sabrogden.github.io/Ditto/)**/Windows/[GitHub](https://github.com/sabrogden/Ditto)
 * [PasteBar](https://www.pastebar.app/)/Windows, macOS/[GitHub](https://github.com/PasteBar/PasteBarApp)
-* [CrossPaste](https://crosspaste.com/)/Windows, macOS, Linux/[GitHub](https://github.com/crosspaste/crosspaste-desktop)
+* [CrossPaste](https://crosspaste.com/en)/Windows, macOS, Linux/[GitHub](https://github.com/crosspaste/crosspaste-desktop)
 * [UniClipboard](https://www.uniclipboard.app/) / Windows, macOS, Linux, Android, iOS / [GitHub](https://github.com/UniClipboard/UniClipboard)
 * [ArsClip](https://www.joejoesoft.com/vcms/97/)/Windows
 * [ClipAngel](https://sourceforge.net/projects/clip-angel/)/Windows
@@ -355,6 +356,7 @@
 * [SonyHeadphonesClient](https://github.com/mos9527/SonyHeadphonesClient) - Clon de auriculares Sony
 * [VB-Audio](https://vb-audio.com/Cable/) - Cable de audio virtual / Seleccione Descargar en la página de inicio / La donación es opcional.
 * [LowAudioLatency](https://github.com/spddl/LowAudioLatency/) - Reducir la latencia de audio
+* [⁠BlueCaster](https://github.com/SeiyaFunaokaJP/BlueCaster) - Convierta el adaptador Bluetooth en un transmisor de audio de alta fidelidad
 * [DigitalFeed](https://abx.digitalfeed.net/) - Prueba del sistema de sonido de audio sin pérdidas
 * [Online Mic Test](https://onlinemictest.com/) o [Check Mic](https://webcammictest.com/mic/) - Prueba de micrófono
 * [Sound Meter](https://mybrowseraddon.com/sound-meter.html) o [REW](https://www.roomeqwizard.com) - Medir el nivel de sonido circundante

@@ -79,7 +79,6 @@
 * ⭐ **[Equicord](https://equicord.org)** / [Discord](https://discord.gg/5Xh2W87egW) / [GitHub](https://github.com/Equicord/Equicord) o [⁠Equibop](https://equibop.org/) / [GitHub](https://github.com/Equicord/Equibop) - Mod de cliente de Discord / [Plugins](https://equicord.org/plugins)
 * ⭐ **[WebCord](https://github.com/SpacingBat3/WebCord)** - Cliente con privacidad reforzada / [Discord](https://discord.gg/aw7WbDMua5)
 * [Legcord](https://legcord.app/) - Cliente de discordia / [Privacy-Fork](https://github.com/Milkshiift/GoofCord) / [Discord](https://discord.gg/TnhxcqynZ2) / [GitHub](https://github.com/Legcord/Legcord)
-* [Replugged](https://replugged.dev/) - Mod de cliente de Discord / [Discord](https://discord.gg/HnYFUhv4x4) / [GitHub](https://github.com/replugged-org/replugged)
 * [BetterDiscord](https://betterdiscord.app/) - Mod de cliente de Discord / [Plugins](https://betterdiscord.app/plugins) / [Banned Plugins](https://rentry.co/BDBannedPlugins) / [Discord](https://discord.gg/0Tmfo5ZbORCRqbAd) / [GitHub](https://github.com/BetterDiscord/BetterDiscord)
 * [Discordo](https://github.com/ayn2op/discordo) - Cliente de terminal de discordia
 * [Dorion](https://spikehd.dev/projects/dorion/) - Mod de cliente de Discord / [GitHub](https://github.com/SpikeHD/Dorion)

@@ -334,10 +334,8 @@
 * 🌐 **[ROM Sites Wiki](https://emulation.gametechwiki.com/index.php/ROM_%26_ISO_Sites)** - Lista de sitios de descarga de ROM
 * 🌐 **[r/ROMs Mega](https://r-roms.github.io/)** - ROMs
 * ⭐ **[Axekin](https://www.axekin.com/)** - ROMs / [RSS](https://www.axekin.com/rss.xml) / [API](https://www.axekin.com/api-docs) / [Base de datos](https://db.axekin.com/) / [Estado](https://status.axekin.com/status/axekin) / [Wiki](https://wiki.axekin.com/) / [Fluxer](https://fluxer.axekin.com/register?registration_url=ed071cd6-8663-4e0b-9e88-44cde672e9e6) / [Discord](https://discord.gg/CUpf57y5Vg)
-* ⭐ **[Vimm's Lair](https://vimm.net/)** - ROMs / [Discord](https://discord.com/invite/XReX2ZGNcV)
 * ⭐ **[No-Intro Archive](https://rentry.co/FMHYB64#no-intro)** - ROMs / No oficial
 * ⭐ **[ROM Heaven](https://romheaven.com/)** - ROMs
-* ⭐ **[Ziperto](https://ziperto.com/)** - ROMs
 * ⭐ **[LoLROMs](https://rentry.co/FMHYB64#lolroms)** - ROMs
 * ⭐ **[RuTracker ROMs](https://rutracker.org/forum/viewforum.php?f=548)** - ROMs / Torrents / Utiliza [VPN](privacidad.md#-vpn) / [Herramientas](torrents.md#-webs-de-torrents)
 * ⭐ **[RetroGameTalk](https://retrogametalk.com/)** (sign-up required) / [Subreddit](https://www.reddit.com/r/RetroGameTalk/), [CDRomance](https://cdromance.com/), [⁠ROMHack.ing](https://www.romhack.ing/) / [Discord](https://discord.gg/uAufcgz), [ROMhacking](https://www.romhacking.net/) o [⁠ROMHack Plaza](https://romhackplaza.org/) / [Discord](https://discord.gg/5CKzeWmZZU) - Traducciones de fans de ROM / trucos
@@ -707,7 +705,6 @@
 
 * ↪️ **[Juguetes/juegos de navegador](miscelanea.md#-aleatorio)** - Juguetes de navegador/índices de juegos
 * ⭐ **[Allchemy](https://allchemy.io/)**, [Little Alchemy](https://littlealchemy.com/), [Little Alchemy 2](https://littlealchemy2.com/) o [Infinite Craft](https://neal.fun/infinite-craft/) / [Wiki](https://expitau.com/InfiniteCraftWiki/) / [Búsqueda](https://infinibrowser.wiki/) - Juegos de creación de objetos infinitos
-* ⭐ **[The World's Biggest Pac-Man](https://worldsbiggestpacman.com/)** - Pac-Man personalizado infinito
 * ⭐ **[Super Monkey Ball Web](https://rentry.co/FMHYB64#mb-online)** - Navegador Super Monkey Ball
 * ⭐ **[Marble Blast Gold Web](https://marbleblast.vaniverse.io/)** / [GitHub](https://github.com/Vanilagy/MarbleBlast) o [Marble Blast Ultra](https://marbleblastultra.randomityguy.me/) / [GitHub](https://github.com/RandomityGuy/MBHaxe) - Explosión de mármol del navegador
 * ⭐ **[QWOP](https://www.foddy.net/Athletics.html)** - Juego de correr muñeco de trapo
@@ -905,6 +902,7 @@
 * [WebMC](https://webmc.xyz/), [2](https://webmc.colbster937.dev/), [3](https://webmc-launcher.vercel.app/) - Lanzador multiversión Eaglercraft
 * [EaglerCraftX](https://client.eaglercraft.win/) - Espejo Eaglercraft / Versiones alternativas
 * [MessCraft](https://mess.eu.org/) - Red de servidores Eaglercraft / [Discord](https://discord.com/invite/kbzUdZQWgd)
+* [MCTM](https://rentry.co/FMHYB64#mc-legacy) - Ediciones de consola Minecraft basadas en navegador
 * [Classic Launcher](https://radmanplays.github.io/classic-launcher/) o [Minecraft Classic](https://classic.minecraft.net/) - Preclásico basado en navegador / Minecraft clásico
 * [ClassiCube](https://www.classicube.net/) - Clon de Minecraft basado en navegador / [Discord](https://discord.com/invite/DvYYyRw) / [GitHub](https://github.com/UnknownShadow200/ClassiCube)
 * [Bloxd](https://bloxd.io/) - Clon de Minecraft basado en navegador / [Texture Editor / Assets](https://www.bloxdforge.com/) / [Discord](https://discord.com/invite/vwMp5y25RX)

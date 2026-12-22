@@ -136,7 +136,6 @@
 ## ▷ Streaming / স্ট্রিমিং
 
 * [Fibwatch](https://fibwatch.art/) - Películas / Series
-* [jadoocinema](https://jadoocinema.net/) - Películas / Series / Subtitulado / Doblado / 1080p
 
 ***
 
@@ -752,7 +751,6 @@
 * [flixsix](https://flixsix.com/) - Películas / Series / Doblado / 1080p
 * [HydraHD](https://hydrahd.com/) - Películas / Series / Anime / Siguiente automático / [Estado](https://hydrahd.info/)
 * [Anime Joker](https://animejoker.com/) - Películas / Series / Anime
-* [Abibli](https://abibli.com/) - Películas / Series
 * [myflixbd](https://myflixbd.to/) - Películas / Series / Anime
 * [PRMovies](https://prmovies.exchange/) - Películas / Series / Anime
 * [UniqueStream](https://uniquestream.net/) - Películas / Series / Anime / 720p / [Discord](https://discord.gg/f2AMMdgbAq)
@@ -1762,7 +1760,7 @@
 
 ## ▷ Streaming / Phát trực tuyến
 
-* [⁠Sofaflix](https://vuonphim.com/) - Películas / Series / Anime / Subtitulado / Doblado / 1080p / [Threads](https://www.threads.com/@vuonphim_com) / [Telegram](https://t.me/sofaflixxx)
+* [⁠Sofaflix](https://vuonphim.com/) - Películas / Series / Anime / Subtitulado / Doblado / 1080p / [Threads](https://www.threads.com/@sofaflix.beauty) / [Telegram](https://t.me/sofaflixxx)
 * [kkphim](https://kkphim.com/), [2](https://kkphim2.com/) - Películas / Series / Anime / Subtitulado / Doblado / 1080p / [Telegram](https://t.me/phimnguon)
 * [NGUỒN C](https://phim.nguonc.com/) - Películas / Series / Anime / Subtitulado / Doblado / 1080p / [Telegram](https://t.me/+nGQkkhEvZuk5MGI1)
 * [⁠Trạm Phim](https://tramphim.beer/) - Películas / Series / Anime / Subtitulado / Doblado / 1080p / 4K / [Threads](https://www.threads.com/@tram_phim) / [Telegram](https://t.me/tramphimorgTV)
@@ -1790,6 +1788,7 @@
 * [SachHay](https://www.sachhayonline.com/) - Libros
 * [tailieuonthi](https://tailieuonthi.edu.vn/) - Libros de texto
 * [TruyenQQ](https://truyenqqko.com/) - Manga / Manhwa / Manhua
+* [⁠Cứu Truyện](https://cuutruyen.net/) - Manga
 * [COMI](https://comi.mobi/) - Manga / Manhwa / Manhua / novela
 * [Sonako](https://sonako.fandom.com/vi/wiki/Sonako_Light_Novel) - Novelas ligeras / [Facebook](https://www.facebook.com/SonakoWiki/)
 * [TruyenFull](https://truyenfull.live/) - Manga / Novelas ligeras

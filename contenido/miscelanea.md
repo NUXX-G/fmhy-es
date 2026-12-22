@@ -27,6 +27,7 @@
 * ⭐ **[Couleur Tweak Tips](https://ctt.cx/)** - Centro integral de recursos y herramientas / [Discord](https://discord.gg/CTT)
 * ⭐ **[r/InternetIsBeautiful](https://reddit.com/r/InternetIsBeautiful)** - Útil / Webs divertidas
 * ⭐ **[FMHY Search](https://fmhy.net/posts/search)** - Buscar en la Wiki
+* [FMHY Android](https://omeg4-dev.github.io/fmhy-android/) - App FMHY para Android / [GitHub](https://github.com/omeg4-dev/fmhy-android)
 * [Wispy Docs](https://wispydocs.pages.dev/) - Lista de guías de Wispy
 * [Track Awesome List](https://www.trackawesomelist.com/) - Actualizaciones diarias de listas impresionantes
 * [⁠ForumDirectory](https://www.forumdirectory.com/) - Directorio del foro
@@ -50,7 +51,6 @@
 * [OldSchoolSitesCatalogue](https://github.com/rarelygoeshere/OldSchoolSitesCatalogue), [404PageFound](https://www.404pagefound.com/) o [href.cool](https://href.cool/) - Índices de sitios de la vieja escuela
 * [Funny / Useless](https://rentry.org/aksry2vc) - divertido / Sitios web inútiles
 * [Websites From Hell](https://websitesfromhell.net/) - Sitios con diseños cuestionables
-* [FMHY Android](https://omeg4-dev.github.io/fmhy-android/) - App FMHY para Android / [GitHub](https://github.com/omeg4-dev/fmhy-android)
 
 
 ***
@@ -288,7 +288,7 @@
 # ► Hogar
 
 * ↪️ **[Herramientas de frambuesa Pi](linux-macos.md#-frambuesa-pi)**
-* ⭐ **[Home Assistant](https://www.home-assistant.io/)** - Asistente de hogar / IoT / [Tracker](https://github.com/djdevil/person-tracker-card/) / [Appliances](https://github.com/mmalolepszy/hon-revived) / [GUI](https://github.com/LAB02-Research/HASS.Agent) / [Mobile Apps](https://companion.home-assistant.io/)
+* ⭐ **[Home Assistant](https://www.home-assistant.io/)** - Asistente de hogar / IoT / [Tracker](https://github.com/djdevil/person-tracker-card/) / [Appliances](https://github.com/mmalolepszy/hon-revived) / [GUI](https://github.com/LAB02-Research/HASS.Agent) / [Mobile Apps](https://companion.home-assistant.io/) / [GitHub](https://github.com/home-assistant/home-assistant.io)
 * ⭐ **[Grocy](https://grocy.info/)** - comestibles / Herramienta de gestión del hogar / [Android](https://patrickzedler.com/grocy/) / [Subreddit](https://www.reddit.com/r/grocy) / [GitHub](https://github.com/grocy/grocy)
 * [OpenHab](https://www.openhab.org/) - Asistente de hogar / IoT / [Setup](https://github.com/openhab/openhabian) / [Móvil](https://github.com/openhab/openhab-android)
 * [Esphome](https://esphome.io/) - Asistente de hogar / IoT / [Discord](https://discord.com/invite/KhAMKrd) / [GitHub](https://github.com/esphome/esphome)

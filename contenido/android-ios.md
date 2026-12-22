@@ -23,7 +23,7 @@
 * ⭐ **[4PDA](https://4pda.to/forum/)** - Requiere registro / Utiliza [Traductor](herramientas-texto.md#-traductores) / [App](https://github.com/slartus/4pdaClient-plus) / [Telegram](https://t.me/real4pda) / [Captcha Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/captcha-4pda.md)
 * ⭐ **[RockMods](https://www.rockmods.net/)** / [Telegram](https://t.me/RBMods) / [Discord](https://discord.gg/b8vbYBarm4)
 * ⭐ **[PlatinMods](https://platinmods.com/)** / Requiere registro
-* ⭐ **[PDALife](https://pdalife.com/)**, [2](https://pdalife.ru/) / [App](https://pdalife.com/pdalife-app-android-a40597.html) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)
+* ⭐ **[PDALife](https://pdalife.com/)**, [2](https://pdalife.ru/) - Sólo móvil / [App](https://pdalife.com/pdalife-app-android-a40597.html) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)
 * ⭐ **[ApkVision](https://apkvision.org/)** / [Request](https://apkvision.org/request/) / [Telegram](https://t.me/apkvision) o [APKBomb](https://www.apkbomb.com/)
 * ⭐ **[AN1](https://an1.com/)** / [Telegram](https://t.me/android1com)
 * [Virgil APK Search](https://virgil.samidy.com/?engine=android#gsc.tab=0) / [2](https://virgil-search.pages.dev/?engine=android), [Android APK CSE](https://cse.google.com/cse?cx=e0d1769ccf74236e8) / [2](https://cse.google.com/cse?cx=73948689c2c206528) / [3](https://cse.google.com/cse?cx=a805854b6a196d6a6) o [Apps & Games Search](https://cse.google.com/cse?cx=066a762d5699f4d91) - Motores de búsqueda de APK
@@ -294,6 +294,7 @@
 * [⁠CleverKeys](https://github.com/tribixbite/CleverKeys) - Teclado basado en gestos con soporte Termux
 * [Thumb-Key](https://github.com/dessalines/thumb-key) - Deslizar el teclado
 * [Flickboard](https://codeberg.org/natkr/flickboard) - Teclado
+* [⁠PixelBoard](https://github.com/Akshayykadam/PixelBoard) - Teclado de voz AI
 * [Sayboard](https://github.com/ElishaAz/Sayboard) - Teclado de voz AI
 * [⁠Outspoke](https://github.com/minburg/outspoke) - Teclado de voz AI
 * [KeyMapper](https://github.com/keymapperorg/KeyMapper) - Reasignar claves / [Documentación](https://keymapper.app/) / [Discord](https://discord.com/invite/jutQhBeKpb)
@@ -448,6 +449,7 @@
 * ⭐ **[MacroDroid](android-ios.md#-apk-modificados)** (search) / [Subreddit](https://www.reddit.com/r/macrodroid/), [Tasker](android-ios.md#-apk-modificados) (search) or [Automate](https://llamalab.com/automate/) / [Subreddit](https://www.reddit.com/r/AutomateUser/) - Automatización de Android
 * ⭐ **[Unified Remote](android-ios.md#-apk-modificados)** (search), [2](https://www.unifiedremote.com/) o [KDE Connect](https://kdeconnect.kde.org/) - Teléfono / Controladores de PC + Conectores
 * ⭐ **[Gadgetbridge](https://gadgetbridge.org/)** - Administrador de gadgets / [Supported Devices](https://gadgetbridge.org/gadgets/) / [Código fuente](https://codeberg.org/Freeyourgadget/Gadgetbridge)
+* [FMHY Android](https://omeg4-dev.github.io/fmhy-android/) - App FMHY para Android / [GitHub](https://github.com/omeg4-dev/fmhy-android)
 * [⁠Life Tool](https://play.google.com/store/apps/details?id=com.bryanf.tool), [Tooly](https://play.google.com/store/apps/details?id=com.yousx.thetoolsapp) o [fooView](https://play.google.com/store/apps/details?id=com.fooview.android.fooview) - Apps multiherramienta
 * [LightCut](https://play.google.com/store/apps/details?id=com.lightcut.videoeditor), [⁠Lossless Video Cutter](https://play.google.com/store/apps/details?id=com.losslessvideocutter), [⁠KwaiCut](https://play.google.com/store/apps/details?id=com.kwai.editor), [open-video-editor](https://github.com/devhyper/open-video-editor), [InShot](android-ios.md#-apk-modificados) (search) or [Vaux](https://pastebin.com/5HA3Avyz) - Editores de vídeo
 * [Inverse AI](https://play.google.com/store/apps/details?id=com.inverseai.video_converter) - Convertidor de vídeo / Compresor
@@ -457,7 +459,6 @@
 * [⁠SU_IMD](https://github.com/soul-99/SU_IMD) o [Geto](https://github.com/JackEblan/Geto) - Configuración de apps personalizadas + administradores de servicios / Requiere Shizuku
 * [ClassicPowerMenu](https://github.com/KieronQuinn/ClassicPowerMenu) - Reemplazo del menú de energía de Android / raíz
 * [LSPatch](https://github.com/JingMatrix/LSPatch) - Marco Xposed no raíz / [Modules](https://modules.lsposed.org/)
-* [FMHY Android](https://omeg4-dev.github.io/fmhy-android/) - App FMHY para Android / [GitHub](https://github.com/omeg4-dev/fmhy-android)
 * [Catima](https://catima.app/) - Administradores de tarjetas de fidelización
 * [Shortcut Maker](https://play.google.com/store/apps/details?id=rk.android.app.shortcutmaker) o [Quikshort](https://play.google.com/store/apps/details?id=com.atolphadev.quikshort) - Crear accesos directos a apps
 * [Touch The Notch](https://play.google.com/store/apps/details?id=com.notch.touch) o [Action Notch](https://play.google.com/store/apps/details?id=com.androxus.touchthenotch) - Usar la muesca de la cámara como botón
@@ -1049,6 +1050,7 @@
 * [⁠KinoHD](https://kinohd.app/) - Películas / Series / Anime / [Discord](https://discord.gg/C58M47R6he)
 * [Atlantic](https://atlantic.st/android) - Películas / Series / Anime
 * [⁠Cinephile](https://cinephile.gregoryam.com/) - Películas / Series / Anime
+* [⁠Reeflix](https://reeflix.st/apps) - Películas / Series / Anime
 * [⁠Zangetsu](https://zangetsu.online/) - Películas / Series / Anime / Complementos de Stremio / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu)
 * [OnStream](android-ios.md#-apk-modificados) (buscar) - Películas/TV/Requiere SPlayer
 * [FilmPlus](android-ios.md#-apk-modificados) (buscar) - Películas/TV/Requiere BPlayer
@@ -1117,7 +1119,6 @@
 * [⁠VyseTV](https://vysetv.cc/) - Series / Deportes / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)
 * [M3U8 Downloader](https://play.google.com/store/apps/details?id=com.leavjenn.m3u8downloader) - Descargar app M3U8
 * [Live Sports HD](android-ios.md#-apk-modificados) (búsqueda) - Deportes
-* [⁠GrandStand](https://gstandtv.github.io/) - Deportes / Código: `1189428` / [Telegram](https://t.me/GrandStandApp)
 * [RBTV77](android-ios.md#-apk-modificados) (búsqueda) - Deportes
 * [FreeTV](https://github.com/phstudio2/FreeTV) - App de televisión en directo
 
@@ -1160,7 +1161,7 @@
 * [ChatGPT](https://apps.apple.com/app/id6448311069), [Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729), [DeepSeek](https://apps.apple.com/us/app/deepseek-ai-assistant/id6737597349), [Mollama](https://apps.apple.com/app/mollama/id6736948278), [Locally AI](https://apps.apple.com/app/id6741426692), [Oscilla](https://apps.apple.com/app/id6759628356), [Chatbox](https://chatboxai.app/) / [GitHub](https://github.com/chatboxai/chatbox), [Minis](https://openminis.app/) / [GitHub](https://github.com/OpenMinis/OpenMinis) o [PocketPal AI](https://pocketpal.dev/) / [GitHub](https://github.com/a-ghorbani/pocketpal-ai) - Chatbots de IA
 * [Keka](android-ios.md#-ipas-para-ios) (búsqueda) - Archivador de archivos
 * [Santander](https://github.com/NSAntoine/Santander) o [Documentos](https://apps.apple.com/app/documents-file-manager-docs/id364901807) - Administradores de archivos
-* [⁠WQFiles](https://github.com/kolbicz/WQFiles) - Administrador de datos + Limpiador de caché / iOS 15=27
+* [⁠WQ Files](https://github.com/kolbicz/WQFiles) - Administrador de datos + Limpiador de caché / iOS 15=27
 * [fGet](https://apps.apple.com/app/fget-file-manager-browser/id1582654012) - Gestor de descargas
 * [⁠Sushitrain](https://github.com/pixelspark/sushitrain) - Sincronización de archivos iOS + macOS / Sincronizar cosa
 * [Sia Storage](https://sia.storage) - Almacenamiento en la nube / 50GB / [GitHub](https://github.com/siafoundation)
@@ -1299,20 +1300,22 @@
 
 ***
 
+* ⭐ **[Sideloading Guide](https://rentry.co/sideloading-guide)** o [ios.cfw.guide](https://ios.cfw.guide/sideloading-apps/) - Guías de carga lateral
 * ⭐ **[TrollStore](https://github.com/opa334/TrollStore)** - Apps que no son de la tienda de apps / Semi-jailbreak / 14.0 - 16.6.1, 16.7 CR, 17.0 / [External Repos](https://github.com/TheResonanceTeam/TrollApps/) / [Decrypt](https://github.com/donato-fiore/TrollDecrypt) / [Guía](https://ios.cfw.guide/installing-trollstore/) / [App web](https://theresonanceteam.github.io/trollapps-web/)
 * ⭐ **[SideStore](https://sidestore.io/)** o [⁠SideInstaller](https://sideinstaller.net/)/[GitHub](https://github.com/FrizzleM/SideInstaller) (iOS 27): carga lateral de WiFi (actualización semanal)/iOS 14.0 y superiores/instalación con [⁠iloader](https://iloader.app/)/[Discord](https://discord.gg/sQ5Y8vbYJS)/[GitHub](https://github.com/nab138/iloader/)/[Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/limit-bypass-note.md)
 * ⭐ **[⁠NexSideloading](https://sideloading.net/guides/nexstore-free-cert/)** - Herramientas de descarga de iOS / [Web + Free Cert](https://sideloading.net/guides/web-free-cert/)
 * ⭐ **[LiveContainer](https://github.com/LiveContainer/LiveContainer)**, [2](https://github.com/LiveContainerMirror/LiveContainer/) - Lanzador de contenedores de apps iOS / [Discord](https://discord.gg/qNMUaC3JA6) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/livecontainer.md)
 * ⭐ **[Sideloadly](https://sideloadly.io/)** - Descarga lateral de WiFi (actualización semanal) (iOS 7.0 y superior)
-* [Sideloading Guide](https://rentry.co/sideloading-guide) o [ios.cfw.guide](https://ios.cfw.guide/sideloading-apps/) - Guías de carga lateral
 * [⁠spanani Store](https://github.com/spananide/spanani-store) - Descarga lateral de WiFi (actualización semanal) / iOS I 17.0 y superior
 * [AltStore Classic](https://altstore.io/) - Descarga lateral de WiFi (actualización semanal) / iOS 14.0 y superior / [Repo Viewer](https://therealfoxster.github.io/altsource-viewer/), [2](https://altsource.by.lao.sb/browse/) / [AltServer](https://github.com/NyaMisty/AltServer-Linux) / [Guía](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows)
 * [r/Sideloaded](https://reddit.com/r/sideloaded) - Subreddit de descarga lateral
 * [Feather](https://github.com/claration/feather) - Firmante de apps (iOS 15.0 y superiores) / Requiere certificado de desarrollo de Apple
 * [⁠Ksign](https://github.com/Nyasami/Ksign) - Firmante de la app / Tenedor de pluma
 * [NexStore](https://sideloading.net/nexstore/) - Firmante de la app / Tenedor de pluma / [GitHub](https://github.com/NexSideloading/NexStore)
+* [⁠IPASignX](https://t.me/ipasignxbot) - Firmante de la app / Bot de Telegrama
 * [SignTools](https://github.com/SignTools/SignTools) - Firmante de apps autohospedado
 * [Cyan](https://github.com/asdfzxcvbn/pyzule-rw) - Modificar IPA / Inyectar ajustes
+* [⁠Appsync Unified](https://github.com/akemin-dayo/AppSync) - Biblioteca dinámica unificada de AppSync para iOS 5+ 
 
 ***
 
@@ -1351,7 +1354,7 @@
 * 🌐 **[iOS Console Emulators](https://www.reddit.com/r/EmulationOniOS/wiki/emulators)** - Índice de emuladores de juegos
 * ⭐ **[⁠ShrubLibrary](https://shrublibrary.pages.dev/)** - Agregador de repositorios IPA / Buscador / [Discord](https://discord.gg/Zt3cgdSvkd) / [GitHub](https://github.com/zoinkdoggie94/ShrubLibrary)
 * ⭐ **[⁠FastSign](https://fastsign.dev/)** - Biblioteca de apps modificada / [Discord](https://discord.gg/UAYA4ZuKXD)
-* ⭐ **PDALife** - [Juegos](https://pdalife.com/ios/games) / [Apps](https://pdalife.com/ios/programmy/) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)
+* ⭐ **[PDALife](https://pdalife.com/ios/programmy/)** - Sólo móvil / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)
 * [IPALibrary](https://ipalibrary.me/) - Apps modificadas
 * [4PDA](https://4pda.to/forum/) - Apps modificadas / Utiliza Safari para traducir / [Captcha Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/captcha-4pda.md)
 * [AppDB](https://appdb.to) - Biblioteca de apps

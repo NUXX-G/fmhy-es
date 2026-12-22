@@ -26,6 +26,7 @@
 * [yewtube](https://github.com/mps-youtube/yewtube) - Cliente de YouTube Music
 * [⁠Meiro](https://meiro.elianiva.com/) - Cliente de YouTube Music / [GitHub](https://github.com/elianiva/meiro)
 * [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Cliente de YouTube Music
+* [⁠melo](https://melo-foundation.github.io/melo/) - Cliente de YouTube Music / Windows, Linux / [GitHub](https://github.com/melo-foundation/melo)
 * [⁠Metrolist](https://metrolist.cc/) - Cliente de YouTube Music / Windows, macOS, Linux
 * [⁠Zenith](https://github.com/tonieninja/zenith-player) - Cliente de YouTube Music / Windows, macOS, Linux
 * [⁠ytm-player](https://github.com/peternaame-boop/ytm-player) - YouTube Música TUI

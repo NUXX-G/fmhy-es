@@ -549,7 +549,7 @@
 * [⁠Historic Spacecraft](https://historicspacecraft.com/) - Nave espacial / Cohete Fotos e ilustraciones
 * [⁠HeroicRelics](http://heroicrelics.org/) - Archivo de información técnica de naves espaciales
 * [⁠Encyclopedia Astronautica](http://www.astronautix.com/) - Enciclopedia de historia de los vuelos espaciales y los cohetes
-* [⁠Starship Telemetry](https://telemetry.starshipspaceprogram.com/) - Repeticiones de pruebas de vuelo de Starship + telemetría / [X](https://x.com/fael097) / [Discord](https://discord.gg/2VeySaYN3x)
+* [⁠StarDash](https://stardash.live/) - Telemetría de vuelo de nave estelar / [X](https://x.com/stardashlive)
 * [⁠Ringwatchers](https://ringwatchers.com/) - Diagramas de nave estelar / Artículos / Comunidad / [X](https://x.com/ringwatchers) / [Discord](https://discord.com/invite/ringwatchers)
 * [Energia-Buran Archive](https://buranarchive.space/) - Archivo de imágenes de Energia-Buran / [X](https://x.com/11K25_Energia)
 * [Andegraf Rockets](https://rockets.andegraf.com/) - Diagramas de cohetes

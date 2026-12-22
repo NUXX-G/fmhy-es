@@ -298,7 +298,6 @@
 * ⭐ **[protondb](https://www.protondb.com/)** - Base de datos de compatibilidad de juegos / [Steam Extension](https://github.com/Trsnaqe/protondb-community-extension) / [Discord](https://discord.com/invite/uuwK9EV)
 * ⭐ **[Bottles](https://usebottles.com/)** - Administrar contenedores de vino / [Discord](https://discord.com/invite/wF4JAdYrTR) / [GitHub](https://github.com/bottlesdevs/Bottles)
 * ⭐ **[SLSsteam](https://cs.rin.ru/forum/viewtopic.php?f=29&t=146352&hilit=SLSsteam)** - Steamclient Mod con desbloqueador de DLC y logros emulados / [Auto Install / Update](https://github.com/Deadboy666/h3adcr-b) / [Discord](https://discord.com/invite/j3ZzjeV4eQ) / [GitHub](https://github.com/AceSLS/SLSsteam)
-* ⭐ **[Accela](https://github.com/ciscosweater/enter-the-wired)** - Juego Steam + Desbloqueador DLC / [Setup Guide](https://redd.it/1tniqhc)
 * ⭐ **[ProtonPlus](https://protonplus.vysp3r.com/)** / [GitHub](https://github.com/Vysp3r/ProtonPlus) o [ProtonUp-QT](https://davidotek.github.io/protonup-qt/) / [GitHub](https://github.com/DavidoTek/ProtonUp-Qt/) - Administradores de herramientas de compatibilidad de Linux
 * ⭐ **[GE-Proton](https://github.com/GloriousEggroll/proton-ge-custom)** - Versión personalizada de protones / [Discord](https://discord.com/invite/6y3BdzC)
 * ⭐ **[Kapital Sin](https://www.kapitalsin.com/forum/index.php?board=4.0)** - Juegos para Linux / Utiliza [Traductor](herramientas-texto.md#-traductores)
@@ -635,7 +634,6 @@
 * [CrossOver](linux-macos.md) (buscar): ejecutar software de Windows en Mac
 * [PortingKit](https://www.portingkit.com/) - Ejecutar juegos de Windows / Programas en Mac
 * [PlayCover](https://playcover.io/) - Ejecute apps de iOS en Apple Silicon Macs / [GitHub](https://github.com/PlayCover/PlayCover)
-* [SwiftUI Win11](https://jinxiansen.github.io/Windows11/) - Cliente de escritorio de Windows 11 para macOS
 * [Latest](https://github.com/mangerlahn/latest) - Actualizador de software
 * [OrbStack](https://orbstack.dev/) - Cliente acoplable
 * [Bookshelf](https://apps.apple.com/us/app/bookshelf-reading-tracker/id1469372414) - Rastreador de libros
@@ -883,7 +881,7 @@
 * [OpenMTP](https://openmtp.ganeshrvel.com/) - macOS / Transferencia de archivos de Android / [GitHub](https://github.com/ganeshrvel/openmtp)
 * [Progress](https://github.com/Xfennec/progress) - Mostrar el progreso de los datos copiados
 * [Bruji](https://www.bruji.com/) - Paquete de software de catalogación de medios
-* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) o [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - Administradores de archivos
+* [⁠Rustyfiles](https://rustyfiles.com/) / [GitHub](https://github.com/gelenmedya/rustyfiles) o [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - Administradores de archivos
 * [macFUSE](https://macfuse.github.io/) - Integración de archivos Mac / [GitHub](https://github.com/macfuse/macfuse)
 * [JDownloader](https://jdownloader.org/) - Administrador de descarga de archivos / [Debloat](https://clarasguide.valeena.workers.dev/Guides/jdownloader2/) / [Dark Theme](https://redd.it/q3xrgj), [2](https://github.com/moktavizen/material-darker-jdownloader/) / [Dracula Theme](https://draculatheme.com/jdownloader2)
 * [Go Speed](https://gopeed.com/) - Administrador de descarga de archivos / [Extensión](https://github.com/GopeedLab/browser-extension) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [GitHub](https://github.com/GopeedLab/gopeed)

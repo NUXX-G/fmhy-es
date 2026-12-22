@@ -29,8 +29,8 @@
 
 ***
 
-* ⭐ **[AB Download Manager](https://abdownloadmanager.com/)** - Gestor de descargas / Windows, macOS, Linux, Android / [Firefox](https://addons.mozilla.org/firefox/addon/ab-download-manager/) / [Chrome](https://chromewebstore.google.com/detail/ab-download-manager-brows/bbobopahenonfdgjgaleledndnnfhooj) / [Telegram](https://t.me/abdownloadmanager_discussion) / [GitHub](https://github.com/amir1376/ab-download-manager)
-* ⭐ **[Rayburst](https://rayburst.pages.dev/)** - Gestor de descargas / [Extensiones](https://rayburst.pages.dev/#connect) / [GitHub](https://github.com/AnInsomniacy/rayburst)
+* ⭐ **[Rayburst](https://rayburst.pages.dev/)** - Gestor de descargas / Windows, macOS, Linux / [Extensiones](https://rayburst.pages.dev/#connect) / [GitHub](https://github.com/AnInsomniacy/rayburst)
+* ⭐ **[AB Download Manager](https://abdownloadmanager.com/)** - Gestor de descargas / Windows, macOS, Linux, Android / [Extensiones](https://github.com/amir1376/ab-download-manager#browser-extensions) / [Telegram](https://t.me/abdownloadmanager_discussion) / [GitHub](https://github.com/amir1376/ab-download-manager)
 * ⭐ **[JDownloader](https://jdownloader.org/)** - Gestor de descargas / Windows, macOS, Linux / [Debloat Guide](https://clarasguide.valeena.workers.dev/Guides/jdownloader2/) / [Apps](https://my.jdownloader.org/apps/) / [Dark Themes](https://support.jdownloader.org/knowledgebase/article/dark-mode-theme)
 * ⭐ **[IDM](https://rentry.co/FMHYB64#idm)**, [2](descargas.md#-webs-de-software), [3](videojuegos.md#-descargar-juegos) (búsqueda) - Administrador de descargas / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/tonec-idm-integration-module/) / [Chrome](https://chromewebstore.google.com/detail/idm-integration-module/ngpampappnmepgilojfohadhhmbhlaek) / Windows
 * [Go Speed](https://gopeed.com/) - Gestor de descargas / Todas las plataformas / [Extensión](https://github.com/GopeedLab/browser-extension) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [GitHub](https://github.com/GopeedLab/gopeed)
@@ -98,7 +98,7 @@
 * [Yazi](https://yazi-rs.github.io/) / [GitHub](https://github.com/sxyazi/yazi) o [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - Administradores de archivos de terminales
 * [OneCommander](https://www.onecommander.com/) - Gestor de archivos
 * [FreeCommander](https://freecommander.com/) - Gestor de archivos
-* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) - Gestor de archivos
+* [⁠Rustyfiles](https://rustyfiles.com/) - Gestor de archivos / [GitHub](https://github.com/gelenmedya/rustyfiles)
 * [Q-Dir](https://www.softwareok.com/?seite=Freeware/Q-Dir) - Gestor de archivos
 * [Explorer Tab Utility](https://github.com/w4po/ExplorerTabUtility) - Gestor de archivos
 * [⁠Arke](https://github.com/Koimsurai/Arke) - Gestor de archivos
@@ -109,7 +109,6 @@
 * [Tablacus Explorer](https://tablacus.github.io/explorer_en.html) / [GitHub](https://github.com/tablacus/TablacusExplorer) o [Multi Commander](https://multicommander.com/) - Administradores de archivos de pestañas
 * [Vifm](https://vifm.info/) - Administrador de archivos basado en Vim / [GitHub](https://github.com/vifm/vifm)
 * [eza](https://eza.rocks/) / [GitHub](https://github.com/eza-community/eza) o [lsd](https://github.com/lsd-rs/lsd) - Reemplazos `ls` modernos
-* [FileBrowser Quantum](https://filebrowserquantum.com/) / [GitHub](https://github.com/gtsteffaniak/filebrowser) o [⁠copyparty](https://copyparty.eu/) / [GitHub](https://github.com/9001/copyparty/) - Administradores de archivos web autohospedados
 
 ***
 
@@ -315,7 +314,7 @@
 * [termscp](https://termscp.rs/) - Transferencia de archivos TUI / [GitHub](https://github.com/veeso/termscp)
 * [WinSCP](https://winscp.net/eng/index.php) - Cliente FTP / Windows
 * [⁠robocopy](https://learn.microsoft.com/windows-server/administration/windows-commands/robocopy) - Guía de transferencia de archivos integrada de Windows / [WebUI](https://ar-puuk.github.io/robocopy-gui/)
-* [⁠dufs](https://github.com/sigoden/dufs) - Servidor de archivos 
+* [FileBrowser Quantum](https://filebrowserquantum.com/) / [GitHub](https://github.com/gtsteffaniak/filebrowser), [⁠dufs](https://github.com/sigoden/dufs) o [⁠copyparty](https://copyparty.eu/) / [GitHub](https://github.com/9001/copyparty/) - Servidores de archivos web autohospedados / Gestores
 
 ***
 

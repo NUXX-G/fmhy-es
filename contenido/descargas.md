@@ -21,7 +21,7 @@
 * 🌐 **[Adobe Alternatives](https://github.com/KenneyNL/Adobe-Alternatives)** - Índice alternativo de software de Adobe
 * ↪️ **[Software de edición](torrents.md#-webs-de-torrents)** o [llama clave](https://rentry.co/FMHYB64#keyflame) - Software de edición
 * ⭐ **[Virgil Software Search](https://virgil.samidy.com/?engine=software)**, [2](https://virgil-search.pages.dev/?engine=software) / [GitHub](https://github.com/SamidyFR/Virgil) o [Software CSE](https://cse.google.com/cse?cx=ae17d0c72fa6cbcd4) - Búsqueda de software en varios sitios
-* ⭐ **[CracksURL](https://cracksurl.com/)** / [Download Guide](https://cracksurl.com/how-to-download/) / [Telegram](https://t.me/+Fu_l5ukw7wNkMDll), [2](https://t.me/+8zQaYybFs_wyMzhl)
+* ⭐ **[CracksURL](https://cracksurl.com/)** - Evita redirecciones / Usa un bloqueador de anuncios / [Download Guide](https://cracksurl.com/how-to-download/) / [Telegram](https://t.me/+Fu_l5ukw7wNkMDll), [2](https://t.me/+8zQaYybFs_wyMzhl)
 * ⭐ **[Soft98](https://soft98.ir/)** - Utiliza [Traductor](herramientas-texto.md#-traductores)
 * ⭐ **[Nsane Forums](https://www.nsaneforums.com/)** - Requiere registro
 * ⭐ **[Mobilism](https://forum.mobilism.org/)** - Requiere registro / [Rangos de usuario](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mobilism-ranks.md)

@@ -73,7 +73,6 @@
 ## ▷ Búsqueda de PDF
 
 * ⭐ **[OceanOfPDF](https://oceanofpdf.com/)** - Libros / Cómics
-* [pdfroom](https://pdfroom.com/) - Libros / Cómics
 * [Ebook PDF](https://ebookpdf.com/) - Libros
 * [KuPDF](https://kupdf.net/) - Libros
 * [ePDF](https://epdf.pub/), [2](https://epdf.pub/) - Libros
@@ -765,6 +764,7 @@
 * [Catalyzex](https://www.catalyzex.com/), [AI Reading List](https://docs.google.com/document/d/1bEQM1W-1fzSVWNbS4ne5PopB2b7j8zD4Jc3nm4rbK-U/) o [Daily Papers](https://huggingface.co/papers) - Artículos de investigación sobre IA
 * [CensorBib](https://censorbib.nymity.ch/) o [Censored Planet](https://censoredplanet.org/) - Artículos de investigación sobre censura en Internet
 * [Connected Papers](https://www.connectedpapers.com/) o [LitMaps](https://app.litmaps.com/) - Encuentre artículos académicos conectados
+* [Sci-Net](https://sci-net.xyz/) - Solicitar artículos científicos / De pago
 
 ***
 

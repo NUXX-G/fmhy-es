@@ -142,10 +142,11 @@
 * ⭐ **[Inkscape](https://inkscape.org/)** - Dibujo / Bocetos / Windows, macOS, Linux / [GitLab](https://gitlab.com/inkscape/inkscape)
 * ⭐ **[miniPaint](https://viliusle.github.io/miniPaint/)** - Pintura del navegador / Web / [GitHub](https://github.com/viliusle/miniPaint)
 * ⭐ **[Pinta](https://www.pinta-project.com/)** - App de pintura / Windows, macOS, Linux / [GitHub](https://github.com/PintaProject/Pinta)
+* [⁠Ink Studio](https://praisesora.github.io/inkstudio/) - App de pintura / Colaborativo / Windows, macOS, Linux / [GitHub](https://github.com/praisesora/inkstudio)
+* [FireAlpaca](https://firealpaca.com/) - App de pintura / Windows, macOS
 * [Magma](https://magma.com/), [⁠MagicalDraw](https://draw.kuku.lu/) o [malmal](https://malmal.app/) - Dibujo colaborativo / Web
 * [DrawPile](https://drawpile.net/) - Dibujo colaborativo / Windows, macOS, Linux, Android, Web
 * [⁠Wigglypaint](https://internet-janitor.itch.io/wigglypaint) o [FizzPaint](https://fizzpaint.ameniwa.com/) - Pintura del navegador / Pinceles animados / Web
-* [FireAlpaca](https://firealpaca.com/) - App de pintura / Windows, macOS
 * [PixiEditor](https://pixieditor.net/) - Editor vectorial / App de pintura / Windows, macOS, Linux / [Discord](https://discord.com/invite/qSRMYmq) / [GitHub](https://github.com/PixiEditor/PixiEditor)
 * [KRESKA.art](https://kreska.art/) - Pintura del navegador / Dibujo / Web
 * [Milton](https://www.miltonpaint.com/) - Pintura de lienzo infinito / Windows, Linux / [GitHub](https://github.com/serge-rgb/milton)
@@ -572,7 +573,7 @@
 ## ▷ Apps de modelado 3D
 
 * ⭐ **[Blender](https://www.blender.org/)** - App de modelado 3D / [Foros](https://blenderartists.org/) / [Código fuente](https://projects.blender.org/blender/blender)
-* ⭐ **Herramientas de Blender** - [Recursos](https://awesome-blender.netlify.app/), [GitHub](https://github.com/agmmnn/awesome-blender) / [Extensiones](https://extensions.blender.org/) / [Communities](https://www.blender.org/community/) / [Complementos](https://t.me/BlenderUniverse/3) / [Plugins](https://t.me/blenderplugs) / [Texturas](https://github.com/carson-katri/dream-textures) / [Client Manager](https://victor-ix.github.io/Blender-Launcher-V2/) / [Renderer](https://github.com/prman-pixar/RenderManForBlender) / [3D Nodes](https://t.me/geometrynodes) / [AI Render](https://github.com/sakalond/StableGen)
+* ⭐ **Herramientas de Blender** - [Recursos](https://awesome-blender.netlify.app/), [GitHub](https://github.com/agmmnn/awesome-blender) / [Extensiones](https://extensions.blender.org/) / [Communities](https://www.blender.org/community/) / [Complementos](https://t.me/BlenderUniverse/3), [2](https://t.me/free_blender_courses) / [Addons / Models](https://t.me/BlenderStorage) / [Plugins](https://t.me/blenderplugs) / [Texturas](https://github.com/carson-katri/dream-textures) / [Client Manager](https://victor-ix.github.io/Blender-Launcher-V2/) / [Renderer](https://github.com/prman-pixar/RenderManForBlender) / [3D Nodes](https://t.me/geometrynodes) / [AI Render](https://github.com/sakalond/StableGen)
 * ⭐ **[MCprep](https://theduckcow.com/dev/blender/mcprep/)** - Complemento de Minecraft Blender todo en uno / [Discord](https://discord.com/invite/mb8hBUC) / [GitHub](https://github.com/Moo-Ack-Productions/MCprep)
 * [Meshy.ai](https://www.meshy.ai/) / [Discord](https://discord.com/invite/KgD5yVM9Y4), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail) or [TRELLIS](https://trellis3d.github.io/) / [GitHub](https://github.com/microsoft/TRELLIS) / [Hugging Face](https://huggingface.co/spaces/trellis-community/TRELLIS) - Generadores de modelos 3D de IA
 * [VFXmed](https://www.vfxmed.com/) - Complementos de licuadora

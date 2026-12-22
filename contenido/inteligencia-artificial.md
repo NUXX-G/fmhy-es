@@ -18,26 +18,26 @@
 
 ## ▷ Sitios oficiales de modelos
 
-* ⭐ **[Google AI Studio](https://aistudio.google.com/app/prompts/new_chat)** - Géminis 4 Hidrógeno / Helio Géminis / Ilimitado / Registro de Google / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
+* ⭐ **[Google AI Studio](https://aistudio.google.com/app/prompts/new_chat)** - Helio Géminis / Géminis 4 Hidrógeno / Registro de Google / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
 * ⭐ **[Google AI Mode](https://google.com/aimode)** - Géminis 4 Hidrógeno / Ilimitado / Sin registro 
 * ⭐ **[Gemini](https://gemini.google.com/)** - Helio Géminis / Destello de Géminis / Registro de Google / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Límites](https://support.google.com/gemini/answer/16275805) / [Subreddit](https://www.reddit.com/r/Bard/) / [Discord](https://discord.com/invite/gemini)
-* ⭐ **[Meta AI](https://www.meta.ai/)** - Musa chispa 1.3 / Muse Glimmer 30B / Meta registro / Ilimitado
-* ⭐ **[Qwen Studio](https://chat.qwen.ai/)** - Qwen4 máximo / Qwen3.8-Max / Agente / Registro / [Subreddit](https://www.reddit.com/r/Qwen_AI/) / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)
+* ⭐ **[Meta AI](https://www.meta.ai/)** - Musa chispa 1.3 / Muse Glimmer 30B / Puede requerir metainscripción / Ilimitado
+* ⭐ **[Qwen Studio](https://chat.qwen.ai/)** - Qwen4-Max / Qwen3.8-Max / Agente / Registro / [Subreddit](https://www.reddit.com/r/Qwen_AI/) / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)
 * ⭐ **[DeepSeek](https://chat.deepseek.com/)** - Búsqueda profunda 4.1-Flash-1214 / Registro / [Subreddit](https://www.reddit.com/r/DeepSeek/) / [Discord](https://discord.com/invite/Tc7c45Zzu5) / [GitHub](https://github.com/deepseek-ai)
 * ⭐ **[⁠Ask Brave](https://search.brave.com/ask)** - Valiente Pregúntale a Ai / Investigación profunda / Sin registro / Ilimitado
 * ⭐ **[Tencent AI Studio](https://aistudio.tencent.ai/)** - hy4 / Registro
 * [⁠Z.ai](https://chat.z.ai/) - Flash GLM 5.3 / Agente / Diapositivas / Registro / [Discord](https://discord.gg/QR7SARHRxK) / [GitHub](https://github.com/zai-org)
 * [ChatGPT](https://chatgpt.com/) - GPT-5.6 Luna / [Ilimitado](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq#how-do-rate-limits-work-on-the-free-tier) / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [r/OpenAI](https://www.reddit.com/r/OpenAI/) / [r/ChatGPT](https://www.reddit.com/r/ChatGPT/) / [Discord](https://discord.com/invite/openai)
-* [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Kimi K2.6 / Diapositivas / Se requiere inicio de sesión de Google o número de teléfono / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)
+* [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Kimi K3.2 / Diapositivas / Se requiere inicio de sesión de Google o número de teléfono / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)
 * [⁠LongCat](https://longcat.ai/chat/) - Gato largo 2.5 / Registro / Ilimitado / [X](https://x.com/Meituan_LongCat)
 * [⁠MiMo Studio](https://aistudio.xiaomimimo.com/) - MiMo-V2.6-Pro / MiMo-V2.6-Flash / Registro
+* [Claude](https://claude.ai/) - Soneto de Claudio 5.6 / Claude Haiku 5.5 / Requiere registro + A veces número de teléfono / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Recursos](https://awesomeclaude.ai/) / [Aprendizaje](https://github.com/ComposioHQ/awesome-claude-skills), [2](https://github.com/BehiSecc/awesome-claude-skills) / [Usage Tracker](https://github.com/lugia19/Claude-Usage-Extension) / [Subreddit](https://www.reddit.com/r/ClaudeAI/) / [Discord](https://discord.com/invite/6PPFFzqPDZ)
 * [MiniMax AI](https://agent.minimax.io/) - Flash MiniMax M3.1 / Agente / Registro / [GitHub](https://github.com/MiniMax-AI/)
 * [Grok](https://grok.com/) - Grok 4.5 / Agente / Basado en el tráfico / [Rate Display](https://greasyfork.org/en/scripts/558017), [2](https://chromewebstore.google.com/detail/grok-rate-limit-display/fcoijmefliggikpeofhojmkpoooocifk) / [Subreddit](https://www.reddit.com/r/grok/) / [Discord](https://discord.com/invite/kqCc86jM55)
 * [Microsoft Copilot](https://copilot.microsoft.com) - AMI / Registro / [Límites](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas)
 * [⁠StepFun](https://studio.stepfun.ai/) - Paso 5 / Registro
 * [⁠Inception](https://chat.inceptionlabs.ai/) - Mercurio 3 / Sin registro / Ilimitado
-* [Mistral](https://chat.mistral.ai) o [Mistral Studio](https://console.mistral.ai/home) - Mistral Medio 3.5 / [Subreddit](https://www.reddit.com/r/MistralAI/) / [Discord](https://discord.gg/mistralai)
-* [Claude](https://claude.ai/) - Soneto de Claudio 5.5 / Claude Haiku 5.5 / Requiere registro + A veces número de teléfono / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Recursos](https://awesomeclaude.ai/) / [Aprendizaje](https://github.com/ComposioHQ/awesome-claude-skills), [2](https://github.com/BehiSecc/awesome-claude-skills) / [Usage Tracker](https://github.com/lugia19/Claude-Usage-Extension) / [Subreddit](https://www.reddit.com/r/ClaudeAI/) / [Discord](https://discord.com/invite/6PPFFzqPDZ)
+* [Mistral](https://chat.mistral.ai) o [Mistral Studio](https://console.mistral.ai/home) - Ambiente Mistral / [Subreddit](https://www.reddit.com/r/MistralAI/) / [Discord](https://discord.gg/mistralai)
 * [⁠Solar](https://solar-chat.upstage.ai/), [2](https://console.upstage.ai/playground/chat) - Solar Pro 4 / Sin registro / [Discord](https://discord.com/invite/Cge9FYjV4h)
 * [⁠Chat Motif](https://chat.motiftech.io/chat) - Motivo 3 / Sin registro / Ilimitado
 * [⁠Ai2 Playground](https://playground.allenai.org/) - Olmo 3.1 32B Piensa / Sin registro / Ilimitado / [Discord](https://discord.gg/NE5xPufNwu)
@@ -167,7 +167,7 @@
 
 * 🌐 **[VBench](https://huggingface.co/spaces/Vchitect/VBench_Leaderboard)** - Tabla de clasificación del modelo de generación de vídeo
 * ⭐ **[Google Flow](https://flow.google.com/)** - Veo 3.1 / Veo 3.1 Lite / flash omnidireccional / 50 créditos diarios / Registro de Google / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs)
-* ⭐ **[Vibes](https://vibes.ai/)** - Ilimitado / Meta registro
+* ⭐ **[Vibes](https://vibes.ai/)** - Ilimitado / Puede requerir metainscripción
 * [Intelligence](https://intelligence.ai/) - Varios modelos / Edición de vídeo / Modelos aleatorios / Restablecer límites / con correo temporal / [X](https://x.com/designarena) / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
 * [Wan AI](https://create.wan.video/explore/video/generate?model=wan3.0) - Wan 3 / Imagen a vídeo / 10 créditos diarios (basado en crédito rápido, lento ilimitado) / [GitHub](https://github.com/Wan-Video/Wan2.1)
 * [⁠Klipy](https://klipy.com/create/gif-maker/) - Minimáx H3 / Sólo GIF / 4s-5s / 4 diarios / Registro
@@ -185,11 +185,11 @@
 # ► Generación de imágenes
 
 * 🌐 **[Arena Text to Image](https://arena.ai/leaderboard/text-to-image)** o **[Arena Editing](https://arena.ai/leaderboard/image-edit)** - Puntos de referencia de generación de imágenes / Rankings
-* ⭐ **[Google Flow](https://flow.google.com/)** - nanoplátano 3 / 20+ por día (varía) / Nanoplátano 2.1 / Nano Plátano 2 Lite / Ilimitado / Iniciar sesión en Google / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs) / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574)
+* ⭐ **[Google Flow](https://flow.google.com/)** - nanoplátano 3 / 20+ por día / Nanoplátano 2.1 / Nano Plátano 2 Lite / Ilimitado / Iniciar sesión en Google / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs) / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574)
 * ⭐ **[Google AI Mode](https://google.com/aimode)** - nanoplátano 3 / 30 por día / Editar+ Generar / Iniciar sesión en Google / [Discord](https://discord.com/invite/googlelabs)
 * ⭐ **[Gemini](https://gemini.google.com/)** - nanoplátano 3 / 20+ por día / Iniciar sesión en Google / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574) / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Discord](https://discord.com/invite/gemini)
-* ⭐ **[Meta AI](https://www.meta.ai/)** - Imagen de musa / Generando + Editando / Ilimitado / Meta registro
-* [Bing Create](https://www.bing.com/images/create) - Ilimitado / MAI-Imagen-2.5-Flash / Edición / generando / Registro
+* ⭐ **[Meta AI](https://www.meta.ai/)** - Imagen de musa / Generando + Editando / Ilimitado / Puede requerir metainscripción
+* [Bing Create](https://www.bing.com/images/create) - Imagen-AI-2.6-Flash / Editar + Generar / Registro / Ilimitado
 * [Intelligence](https://intelligence.ai/) - Múltiples generadores / Edición / Registro / Modelos aleatorios / Restablecer límites / con correo temporal / [Discord](https://discord.com/invite/Bw9Ajcb3pR)
 * [Google AI Studio](https://aistudio.google.com/generate-image) - Nano Plátano 2 Lite / Editar+ Generar / Iniciar sesión en Google / [Discord](https://discord.com/invite/gemini)
 * [Dreamina ](https://dreamina.capcut.com/ai-tool/home?type=image) - Seedream 5.0 Flash / Seedream 5.0 Lite / 120 créditos por día

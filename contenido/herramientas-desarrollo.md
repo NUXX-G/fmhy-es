@@ -170,7 +170,7 @@
 * 🌐 **[Console](https://console.substack.com/)** - Buscar proyectos en OpenSourceHub.io
 * 🌐 **[Forge Comparison](https://git.sdf.org/humanacollaborator/humanacollabora/src/branch/master/forge_comparison.md)** o [Forgejo](https://forgejo.org/compare/#only-develops-free-software) - Comparación de herramientas de colaboración Git
 * ↪️ **[Índices de proyectos Git](miscelanea.md#-índices-de-proyectos-git)**
-* ⭐ **[Fork](https://git-fork.com/)** (infinite trial), [SourceGit](https://sourcegit-scm.github.io/) o [GitButler](https://github.com/gitbutlerapp/gitbutler) - Clientes de escritorio Git
+* ⭐ **[Fork](https://git-fork.com/)** (infinite trial),[GH Desktop Plus](https://github.com/desktop-plus/desktop-plus), [SourceGit](https://sourcegit-scm.github.io/) o [GitButler](https://github.com/gitbutlerapp/gitbutler) - Clientes de escritorio Git
 * [⁠git.gay](https://git.gay/), [GitHub.com](https://github.com/), [⁠CodeFloe](https://codefloe.com/), [⁠Tangled](https://tangled.org/) / [Discord](https://discord.com/invite/W7SRR4xHhd), [GitLab](https://about.gitlab.com/), [Radicle](https://radicle.dev/), [⁠Upd.dev](https://upd.dev/), [Codeberg](https://codeberg.org/) / [Matrix](https://matrix.to/#/#codeberg-space:matrix.org), [git.sr.ht](https://git.sr.ht/), [GitGud.io](https://about.gitgud.io/), [GitGud](https://gitgud.io/) o [Notabug](https://notabug.org/) - Servicios de alojamiento Git
 * [Forgejo](https://forgejo.org/) o [Gitea](https://about.gitea.com/) - Plataformas de repositorio autohospedadas
 * [Git](https://git-scm.com/) o [Jujutsu](https://www.jj-vcs.dev) - Sistemas de control de versiones
@@ -196,7 +196,7 @@
 * 🌐 **[Awesome README](https://github.com/matiassingers/awesome-readme)** - Recursos Léame de GitHub
 * 🌐 **[Awesome Badges](https://dev.to/envoy_/150-badges-for-github-pnk)** - Recursos de la insignia de GitHub
 * ⭐ **[refined-github](https://github.com/refined-github/refined-github)** - Interfaz GitHub mejorada
-* ⭐ **[GitHub Desktop](https://github.com/apps/desktop)** / [Linux](https://github.com/desktop-plus/desktop-plus) - Cliente de escritorio GitHub
+* ⭐ **[GitHub Desktop](https://github.com/apps/desktop)** - Cliente de escritorio GitHub
 * [⁠Is GitHub Cooked?](https://isgithubcooked.com/) - Historial de incidentes de GitHub
 * [Gothub](https://codeberg.org/gothub/gothub) - Interfaz de GitHub
 * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet) - Hoja de trucos de GitHub
@@ -340,7 +340,10 @@
 * [Itch.io Assets](https://itch.io/game-assets/free) - Recursos de juego gratuitos
 * [Dev Assets](https://devassets.com/) - Recursos de juego gratuitos
 * [Quaternius](https://quaternius.com/) - Recursos de juego gratuitos
+* [AssetStore](https://assetstore.unity.com/search#cf-ec_category=3d&nf-ec_price_filter=0...0) - Recursos de juego gratuitos
+* [GameDevUE](https://t.me/GameDevUE) - Recursos de juego gratuitos
 * [⁠Fab](https://www.fab.com/search?is_free=1) - Recursos de juego gratuitos
+* [UE Free](https://t.me/Unreal_Engine_Free) - Recursos de juego gratuitos
 * [Game UI Database](https://www.gameuidatabase.com/) - Base de datos de la interfaz de usuario del juego
 * [Game-icons](https://game-icons.net/) - Iconos del juego
 * [r/GameAssets](https://www.reddit.com/r/gameassets/) - Comunidad Reddit
@@ -349,7 +352,6 @@
 * [xonotic](https://github.com/xonotic) o [Warsow](https://github.com/Warsow) - Activos del juego FPS
 * [GameDev Market](https://www.gamedevmarket.net/) - Activos para desarrolladores independientes
 * [OpenGameArt.org](https://opengameart.org/) - Comunidad de arte de juegos
-* [AssetStore](https://assetstore.unity.com/search#cf-ec_category=3d&nf-ec_price_filter=0...0) o [GameDevUE](https://t.me/GameDevUE) - Activos de Unity y Unreal Engine
 * [SteamGridDB](https://www.steamgriddb.com/) - Activos de videojuegos personalizados / [Automation](https://www.steamgriddb.com/boop)
 * [S2V](https://s2v.app/) - Visor y descompilador de código fuente 2 / [GitHub](https://github.com/ValveResourceFormat/ValveResourceFormat)
 
@@ -540,7 +542,7 @@
 * ⭐ **[OpenCode](https://opencode.ai/)** - IA para programar / V4.1 Flash 1214 Gratis / GLM-5.3-Flash / MiMo-V2.6-Flash / [Config Manager](https://opencode-studio.micr.dev/) / [Discord](https://discord.com/invite/opencode) / [GitHub](https://github.com/anomalyco/opencode)
 * ⭐ **[⁠Pi](https://pi.dev/)** - Agente de codificación de terminales / [GUI](https://pi-docs.aiuo.net/) / [Discord](https://discord.com/invite/3cU7Bz4UPx) / [GitHub](https://github.com/earendil-works/pi)
 * ⭐ **[OpenChamber](https://openchamber.dev/)** - Cliente de codificación de IA / [Discord](https://discord.gg/ZYRSdnwwKA) / [GitHub](https://github.com/openchamber/openchamber)
-* [Cline](https://cline.bot/) / [Discord](https://discord.gg/cline) / [GitHub](https://github.com/cline/cline) o [⁠Zoo Code](https://github.com/Zoo-Code-Org/Zoo-Code/) / [Subreddit](https://www.reddit.com/r/ZooCode/) - Agentes autónomos de código VS
+* [Cline](https://github.com/cline/cline) / [Discord](https://discord.gg/cline) o [⁠Zoo Code](https://github.com/Zoo-Code-Org/Zoo-Code/) / [Subreddit](https://www.reddit.com/r/ZooCode/) - Agentes autónomos de código VS
 * [Paseo](https://paseo.sh/) - Entorno de codificación multiagente / Todas las plataformas / [GitHub](https://github.com/getpaseo/paseo)
 * [OpenHands](https://www.openhands.dev/) - IA para programar / [GitHub](https://github.com/All-Hands-AI/OpenHands)
 * [Cursor](https://rentry.co/FMHYB64#cursor) - IA para programar
