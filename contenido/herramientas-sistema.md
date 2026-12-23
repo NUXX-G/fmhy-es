@@ -135,7 +135,7 @@
 * [HopToDesk](https://www.hoptodesk.com/) / Windows, macOS, Linux, Android, iOS / [GitLab](https://gitlab.com/hoptodesk/hoptodesk)
 * [p2p.kiwi](https://p2p.kiwi/)/Windows, macOS, Linux/[GitHub](https://github.com/dont-be-evil-company/p2p.kiwi)
 * [⁠DWS](https://www.dwservice.net/)/Windows, macOS, Linux
-* [⁠TailRemote](https://github.com/LewisOrton/tailremote)/Windows, macOS, Linux
+* [⁠TailRemote](https://tailremote.com/)/Windows, macOS, Linux/[GitHub](https://github.com/LewisOrton/tailremote)
 * [Remote Desktop Connection](https://support.microsoft.com/en-us/windows/how-to-use-remote-desktop-5fe128d5-8fb1-7a23-3b8a-41e636865e8c) - Integrado en Windows / Windows / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/rdc.md)
 * [Remotly](https://remotly.com/)/Windows, Linux
 * [ChromeRemoteDesktop](https://remotedesktop.google.com/) - Navegador
@@ -312,6 +312,7 @@
 * 🌐 **[r/MechanicalKeyboards Wiki](https://www.reddit.com/r/MechanicalKeyboards/wiki/index)** - Recursos de teclado mecánico
 * 🌐 **[⁠Keebfolio](https://keebfolio.netlify.app/)** - Índice de proyectos de teclado mecánico / [GitHub](https://github.com/Keycapsss/awesome-mechanical-keyboard)
 * ↪️ **[Comparaciones de ratón/teclado](miscelanea.md#-teclados--ratones)**
+* ↪️ **[Pruebas de mecanografía / Juegos](herramientas-texto.md#-lecciones-de-mecanografía)**
 * ⭐ **[KeyCombiner](https://keycombiner.com/)** o [Use The Keyboard](https://usethekeyboard.com/) - Hojas de trucos de teclas de acceso rápido
 * ⭐ **[VIA](https://www.caniusevia.com/)** / [GitHub](https://github.com/the-via/app), [SharpKeys](https://github.com/randyrants/sharpkeys/), [Kanata](https://github.com/jtroo/kanata), [keymapper](https://github.com/houmain/keymapper), [Mahou](https://gitea.com/BladeMight/Mahou) - Diseños de teclado personalizados / Reasignación
 * ⭐ **[geekhack](https://geekhack.org/)** o [KeebTalk](https://www.keebtalk.com/) - Foros de teclado

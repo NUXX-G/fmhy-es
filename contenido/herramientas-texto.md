@@ -182,6 +182,7 @@
 * [TypeRacer](https://play.typeracer.com/), [ZType](https://zty.pe/), [TypeRush](https://www.typerush.com/) o [ARRRType](https://www.arrrtype.com/) - Juegos de mecanografía
 * [NGram Type](https://ranelpadon.github.io/ngram-type/), [KeyZen MAB](https://adamgradzki.com/keyzen-mab/) o [Keyzen Colemak](https://ranelpadon.github.io/keyzen-colemak-dh/) - Pruebas de mecanografía táctil
 * [⁠Typersguild](https://typersguild.com/), [TypeBook](https://typebook.lol/), [TypeLit.io](https://www.typelit.io/) o [Entertrained](https://entertrained.app/) - Practica la mecanografía con libros
+* [⁠type!beat](https://typebeat.sh/) - Juego de ritmo de escritura lírica
 * [TypingStudy](https://www.typingstudy.com/) o [TypeFast](https://typefast.io/) - Pruebas de mecanografía multilingüe
 * [10fastfingers](https://10fastfingers.com/) - Concursos de mecanografía / [Discord](https://discord.gg/4KypVEM)
 

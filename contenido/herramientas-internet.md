@@ -360,7 +360,7 @@
 * ⭐ **[Bypass.vip](https://bypass.vip/)** - Evitar enlaces publicitarios / [Userscript](https://github.com/bypass-vip/userscript/raw/refs/heads/main/bypass-vip.user.js) / [Discord](https://bypass.vip/discord) / [GitHub](https://github.com/bypass-vip)
 * ⭐ **[⁠Bypass.lc](https://bypass.lc/)** - Evitar enlaces publicitarios / [Discord](https://discord.gg/TctJ5vu6Va)
 * [Adsbypasser](https://adsbypasser.github.io/) - Acortadores de enlaces de derivación / [Userscript](https://adsbypasser.github.io/releases/adsbypasser.full.user.js) / [GitHub](https://github.com/adsbypasser/adsbypasser)
-* [RIP Linkvertise](https://rip.linkvertise.lol/) - Evitar enlaces publicitarios / [Userscript](https://trw.lat/install/userscript/u.user.js?v=L) / [Discord](https://trw.lat/ds) / [Bookmarklet](https://rip.linkvertise.lol/clientside)
+* [RIP Linkvertise](https://rip.linkvertise.lol/) - Evitar enlaces publicitarios / [Discord](https://trw.lat/ds) / [Bookmarklet](https://rip.linkvertise.lol/clientside)
 * [⁠BypassKit](https://bypasskit.co/) - Evitar enlaces publicitarios / [Chrome](https://chromewebstore.google.com/detail/bypasskit-link-unlocker/aiddkahemeniiedmpfblodnmcjoelbjl) / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/bypasskit-link-unlocker/) / [Edge](https://microsoftedge.microsoft.com/addons/detail/bypasskit-link-unlocker/jpdmlobalaahflgppobfnhbdobpfpoao)
 * [TimerHooker](https://timer.palerock.cn/en/) - Saltar temporizadores en hosts de archivos / [Userscript](https://palerock.cn/node-service/scripts/install/@hook-js_timer/hook.timer.user.js)
 * [bypass.city](https://bypass.city/), [2](https://adbypass.org/) - Acortadores de enlaces de derivación / [Userscript](https://api2.adbypass.org/userscript/download/bypass.user.js) / [Discord](https://discord.gg/bypass-city)
@@ -497,6 +497,7 @@
 * [Bloody Vikings!](https://addons.mozilla.org/en-US/firefox/addon/bloody-vikings/) - Extensión de correo electrónico temporal
 * [Tmail.io](https://tmail.io/) - Gmail / Para siempre / 1 día / 4 dominios
 * [⁠TempTom](https://www.temptom.com/) - Gmail / Para siempre / 1 día / 15 dominios
+* [⁠TempMail360](https://tempmail360.com/temp-gmail) - Gmail / 1 día / 3+ dominios
 * [CF Temp Mail](https://mail.awsl.uk/en) - Para siempre / Para siempre / 5 dominios / [GitHub](https://github.com/dreamhunter2333/cloudflare_temp_email/blob/main/README_EN.md)
 * [TemporaryMail.com](https://temporarymail.com/) - Para siempre (usar una vez cada 14 días) / 7 dominios
 * [MailPorary](https://mailporary.com/) - Para siempre / 1 día / 3 dominios / perspectiva / hotmail

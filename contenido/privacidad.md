@@ -170,14 +170,6 @@
 * [PrivNote](https://privnote.com/), [PrivateBin](https://privatebin.net/), [⁠Ente Paste](https://paste.ente.com/), [Online Clipboard](https://online-clipboard.io/), [One Time Secrets](https://ots.fyi/) / [GitHub](https://github.com/Luzifer/ots), [SafeNote](https://safenote.co/) / [GitHub](https://github.com/devrolabs), [Burn.Link](https://burn.link/), [s.cr](https://s.cr/), [Yopass](https://yopass.se/) / [GitHub](https://github.com/jhaals/yopass), [Nyanbin](https://nyan.ist/) / [GitHub](https://github.com/feelmypain/nyanbin), [Burn My Note](https://www.burnmynote.link/) o [OneTimeSecret](https://onetimesecret.com/) / [GitHub](https://github.com/onetimesecret/onetimesecret) - Mensajes autodestructivos / Notas privadas
 * [⁠Portable Secret](https://alcazarsec.github.io/portable-secret/) - Archivos HTML autónomos que se descifran localmente en el navegador / [GitHub](https://github.com/alcazarsec/portable-secret)
 * [Forensic Focus](https://www.forensicfocus.com/forums/) - Foros de debate sobre ciencia forense digital / [Discord](https://discord.gg/97zKvTXHeS)
-* [SurveillanceWatch](https://www.surveillancewatch.io/) - Conexiones de empresas de vigilancia
-* [⁠Atlas of Surveillance](https://www.atlasofsurveillance.org/) - policia / Mapa tecnológico de vigilancia
-* [⁠Sparrow Map](https://map.sparrowmap.com/) - Mapa de vehículos policiales / Red de cámaras comunitarias
-* [ALPR Watch](https://alprwatch.org/), [⁠FlockHopper](https://dontgetflocked.com/), [⁠Flock Surveillance Map](https://uncensored.ai/flocksurveillance), [DeFlock](https://deflock.org/)/[Discord](https://discord.gg/aV7v4R3sKT)/[GitHub](https://github.com/FoggedLens/deflock) o [Panopti](https://panopti.ca/)/[GitHub](https://github.com/resistanceisliberty/panopti.ca) (Canadá): cámaras con lector de matrículas automatizado con IA/mapas ALPR
-* [EyesOnFlock](https://eyesonflock.com/) - Base de datos de vigilancia de bandadas de IA / Seguimiento
-* [Have I Been Flocked?](https://haveibeenflocked.com/) - Verifique si su plato ha sido marcado por la vigilancia de bandadas
-* [People Over Papers](https://www.peopleoverpapersmap.com/) o [ICE Map](https://www.icemap.dev/) - Información de actividad de ICE / Mapas
-* [If An Agent Knocks](https://docs.google.com/document/d/176Yds1p63Q3iaKilw0luChMzlJhODdiPvF2I4g9eIXo/) - Mejores prácticas si lo contactan agentes
 
 ***
 
@@ -190,7 +182,6 @@
 * ⭐ **[No Trace](https://www.notrace.how/)** - Guía educativa / [.onion](http://i4pd4zpyhrojnyx5l3d2siauy4almteocqow4bp2lqxyocrfy6prycad.onion/)
 * ⭐ **[Awesome Privacy](https://awesome-privacy.xyz/)** / [GitHub](https://github.com/lissy93/awesome-privacy), [⁠Techlore SPA](https://tools.techlore.tech/), [Awesome Security Hardening](https://github.com/decalage2/awesome-security-hardening) o [pluja's Awesome Privacy](https://awesomeprivacy.org/) / [GitHub](https://github.com/pluja/awesome-privacy) - Apps de privacidad / Servicios
 * ⭐ **[Consumer Rights Wiki](https://consumerrights.wiki/)** - Documenta prácticas que impactan los derechos del consumidor / [Extensión](https://github.com/FULU-Foundation/CRW-Extension) / [Discord](https://discord.gg/8w5rSNAXRf)
-* ⭐ **[Surveillance Self-Defense](https://ssd.eff.org/)** - Guía educativa
 * [Digital Defense](https://digital-defense.io/) - Lista de verificación personal para privacidad y seguridad / [GitHub](https://github.com/lissy93/personal-security-checklist)
 * [Defensive Computing Checklist](https://defensivecomputingchecklist.com/) - Guía educativa
 * [⁠Whonix Wiki](https://www.whonix.org/wiki) - Guía educativa / [Foro](https://forums.whonix.org/)
@@ -218,6 +209,21 @@
 * [Simplewall](https://github.com/henrypp/simplewall) - Cortafuegos
 * [Fort](https://github.com/tnodir/fort) - Cortafuegos
 * [WFC](https://www.binisoft.org/wfc.php) - Cortafuegos
+
+***
+
+## ▷ Antivigilancia
+
+* ⭐ **[Surveillance Self-Defense](https://ssd.eff.org/)** - Guía antivigilancia
+* [ALPR Watch](https://alprwatch.org/), [⁠FlockHopper](https://dontgetflocked.com/), [⁠Flock Surveillance Map](https://uncensored.ai/flocksurveillance), [DeFlock](https://deflock.org/)/[Discord](https://discord.gg/aV7v4R3sKT)/[GitHub](https://github.com/FoggedLens/deflock) o [Panopti](https://panopti.ca/)/[GitHub](https://github.com/resistanceisliberty/panopti.ca) (Canadá): cámaras con lector de matrículas automatizado con IA/mapas ALPR
+* [EyesOnFlock](https://eyesonflock.com/) - Base de datos de vigilancia de bandadas de IA / Seguimiento
+* [Have I Been Flocked?](https://haveibeenflocked.com/) - Verifique si su plato ha sido marcado por la vigilancia de bandadas
+* [⁠Atlas of Surveillance](https://www.atlasofsurveillance.org/) - policia / Mapa tecnológico de vigilancia
+* [⁠Sparrow Map](https://map.sparrowmap.com/) - Mapa de vehículos policiales / Red de cámaras comunitarias
+* [⁠Fieldwatch](https://github.com/OffGridPete/Fieldwatch) - Observador LE Wi-Fi y Bluetooth de solo recepción / [X](https://x.com/OGridPete)
+* [People Over Papers](https://www.peopleoverpapersmap.com/) o [ICE Map](https://www.icemap.dev/) - Información de actividad de ICE / Mapas
+* [If An Agent Knocks](https://docs.google.com/document/d/176Yds1p63Q3iaKilw0luChMzlJhODdiPvF2I4g9eIXo/) - Mejores prácticas si lo contactan agentes
+* [SurveillanceWatch](https://www.surveillancewatch.io/) - Conexiones de empresas de vigilancia
 
 ***
 

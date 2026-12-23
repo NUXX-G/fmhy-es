@@ -365,7 +365,7 @@
 * ⭐ **[The Athletic](https://www.nytimes.com/athletic/)** - Noticias deportivas / [Bypass Paywall](herramientas-internet.md#-omisión-del-muro-de-pago) / [Móvil](android-ios.md#-apk-modificados) (búsqueda)
 * [⁠EntertainMe](https://www.entertainme.fun/) - Calendarios deportivos / Horarios
 * [Sofascore](https://www.sofascore.com/) o [⁠FlashScore](https://www.flashscore.com/) - Resultados deportivos, situación y horarios
-* [⁠Sports Reference](https://www.sports-reference.com/) o [Opta Analyst](https://theanalyst.com/) - Estadísticas deportivas / Analítica
+* [⁠Sports Reference](https://www.sports-reference.com/), [⁠Real Sports](https://www.realapp.com/) o [Opta Analyst](https://theanalyst.com/) - Estadísticas deportivas / Puntuaciones / Analítica
 * [⁠spotrac](https://www.spotrac.com/) - Base de datos financiera deportiva / Contratos
 * [The Number Wall](https://thenumberwall.com/) - Base de datos de números de Jersey
 * [⁠PROGRID](https://www.progrid.org/) - Calendario de la NFL / Cuadro de horarios
@@ -1815,6 +1815,7 @@
 * [The Dictionary of Obscure Sorrows](https://www.thedictionaryofobscuresorrows.com/) - Palabras inventadas para los dolores
 * [⁠Museum of Failure](https://museumoffailure.com/) - Productos fallidos / Historial de servicios
 * [⁠Detective Board](https://www.detectiveboard.io/) - hacer / Explora los foros comunitarios de detectives
+* [⁠Awesome Billionaire Wealth Simulators](https://github.com/rarelygoeshere/Awesome-Billionaire-Wealth-Sim) - Simuladores de riqueza multimillonaria
 * [Game a-b-street](https://a-b-street.github.io/docs/) - Simulación de tráfico
 * [John Conway’s Game of Life](https://playgameoflife.com/) - Juego de autómata móvil / [Patterns](https://conwaylife.appspot.com/library/) / [Vídeo](https://youtu.be/CgOcEZinQ2I), [2](https://youtu.be/R9Plq-D1gEk)
 * [Judge My Music](https://pudding.cool/2021/10/judge-my-music/) - Haga que una IA juzgue su gusto musical

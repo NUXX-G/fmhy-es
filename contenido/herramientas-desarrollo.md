@@ -591,7 +591,7 @@
 
 * 🌐 **[⁠Awesome AI Coding Tools](https://github.com/ai-for-developers/awesome-ai-coding-tools)** - Índice de herramientas de desarrollo de IA
 * 🌐 **[⁠MCP Market](https://mcpmarket.com/)** - Índice del servidor MCP
-* 🌐 **[Skills](https://skills.sh/)** o **[⁠an-eye](https://rentry.co/an-eye)** - Índices de habilidades de agentes de IA
+* 🌐 **[⁠an-eye](https://rentry.co/an-eye)** - Índices de habilidades de agentes de IA
 * ⭐ **[⁠CodeRabbit](https://www.coderabbit.ai/)** / [Discord](https://discord.gg/coderabbit) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/CodeRabbit.md) o [PR-Agent](https://github.com/qodo-ai/pr-agent) - Revisiones de solicitudes de extracción / Comentarios
 * [Honey](https://github.com/Green-PT/honey-for-devs) o [⁠Ponytail](https://ponytail.dev/) - Hacer que los agentes de codificación de IA sean más eficientes / Guardar fichas / [GitHub](https://github.com/DietrichGebert/ponytail)
 * [⁠9Router](https://github.com/decolua/9router) - Proxy de modelo de IA local y ahorro de tokens

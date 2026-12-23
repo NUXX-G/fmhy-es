@@ -303,7 +303,7 @@
 * [croc](https://getcroc.com/) - Online / Windows, macOS, Linux, Android / [GUI](https://github.com/howeyc/crocgui) / [GitHub](https://github.com/schollz/croc)
 * [LANDrop](https://landrop.app/) - Local / Todas las plataformas / [Discord](https://discord.com/invite/5adm6sPugT) / [X](https://x.com/LANDropApp)
 * [NahrajSoubor](https://new.nahrajsoubor.cz/) - Online / Web
-* [FilePizza](https://file.pizza/) - Online / Web
+* [FilePizza](https://file.pizza/) - Online / Web / [GitHub](https://github.com/kern/filepizza)
 * [Free Transfer](https://transfert.free.fr/upload) - Online / Web
 * [IPFS](https://ipfs.tech/) - Escritorio / Transferencia Móvil / [Discord](https://discord.gg/vj7qWuAyHY)
 * Herramientas IPFS: [Recursos](https://awesome.ipfs.tech/), [2](https://github.com/ipfs/awesome-ipfs) / [Extensión](https://github.com/ipfs/ipfs-companion) / [Escritorio](https://github.com/ipfs/ipfs-desktop)
@@ -312,7 +312,7 @@
 * [FileZilla](https://filezilla-project.org/) - Cliente FTP / Windows, macOS, Linux / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/filezilla-critical.md)
 * [⁠Sendme](https://www.iroh.computer/sendme) / [GitHub](https://github.com/n0-computer/sendme) o [DashBeam](https://dashbeam.net/) / [GitHub](https://github.com/tonyantony300/dashbeam) - CLI de transferencia de archivos
 * [termscp](https://termscp.rs/) - Transferencia de archivos TUI / [GitHub](https://github.com/veeso/termscp)
-* [WinSCP](https://winscp.net/eng/index.php) - Cliente FTP / Windows
+* [WinSCP](https://winscp.net/eng/index.php) - Cliente FTP / Windows / [GitHub](https://github.com/winscp/winscp)
 * [⁠robocopy](https://learn.microsoft.com/windows-server/administration/windows-commands/robocopy) - Guía de transferencia de archivos integrada de Windows / [WebUI](https://ar-puuk.github.io/robocopy-gui/)
 * [FileBrowser Quantum](https://filebrowserquantum.com/) / [GitHub](https://github.com/gtsteffaniak/filebrowser), [⁠dufs](https://github.com/sigoden/dufs) o [⁠copyparty](https://copyparty.eu/) / [GitHub](https://github.com/9001/copyparty/) - Servidores de archivos web autohospedados / Gestores
 

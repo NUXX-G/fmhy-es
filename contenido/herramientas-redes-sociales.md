@@ -532,7 +532,8 @@
 ## ▷ Bloqueadores de anuncios de Twitch
 
 * 🌐 **[TwitchAdSolutions](https://github.com/ryanbr/TwitchAdSolutions)** - Soluciones / Scripts para bloquear anuncios de Twitch
-* ⭐ **[VAFT Script](https://github.com/ryanbr/TwitchAdSolutions#scripts)** - Bloqueador de anuncios de Twitch
+* ⭐ **[AdGuard Extra](https://github.com/AdguardTeam/AdGuardExtra)** - Bloqueador de anuncios de Twitch / Userscript funciona mejor
+* [VAFT Script](https://github.com/ryanbr/TwitchAdSolutions#scripts) - Bloqueador de anuncios de Twitch
 * [TTV LOL PRO](https://github.com/younesaassila/ttv-lol-pro) - Bloqueador de anuncios de Twitch / [Proxies](https://wiki.cdn-perfprod.com/v1/must-read/proxies)
 * [PurpleAdblock](https://github.com/arthurbolsoni/Purple-adblock) - Bloqueador de anuncios de Twitch
 * [luminous-ttv](https://github.com/AlyoshaVasilieva/luminous-ttv) - Bloqueador de anuncios de Twitch

@@ -761,7 +761,7 @@
 * 🌐 **[/music discovery/](https://rentry.co/musicdiscovery)** - Guía de descubrimiento de música
 * ⭐ **[NTS Radio](https://www.nts.live/)** - Descubrimiento de música curada por humanos / [Interactive Tracklist](https://greasyfork.org/scripts/592656) / [Descargador](https://github.com/everdrone/nts)
 * ⭐ **[RateYourMusic Charts](https://rateyourmusic.com/charts/)** - Gráficos de descubrimiento de música personalizables / [Añade funciones](https://rateyourmusic.com/list/kknq/evenbetterrym-browser-extension/) / [Foro](https://rym.fm/)
-* ⭐ **[EveryNoise](https://everynoise.com/)** - Descubrimiento interactivo de géneros musicales / [New Music](https://furia.com/page.cgi?type=log&skip=20#id492)
+* ⭐ **[EveryNoise](https://everynoise.com/)** / [New Music](https://furia.com/page.cgi?type=log&skip=20#id492) o [BeatGrove](https://beatgrove.online/) - Descubrimiento interactivo de géneros musicales
 * ⭐ **[cosine.club](https://cosine.club/)** - Búsqueda de similitudes musicales basada en audio / Música Electrónica Subterránea
 * ⭐ **[Musicmap](https://musicmap.info/)** - Historia del género musical interactivo / Influencias / Pistas de ejemplo
 * [NTS In Focus](https://rentry.co/ntsinfocus), [NTS Guide To](https://rentry.co/ntsguideto) o [Discovery Guide](https://rentry.co/musicdiscovery/#nts-radio) - Guías de descubrimiento de música NTS / Índices de episodios
@@ -1070,7 +1070,7 @@
 
 ## ▷ Editores de navegador/sintetizadores
 
-* ⭐ **[BandLab](https://www.bandlab.com/)**, **[Audioalter](https://audioalter.com/)**, **[WavaCity](https://wavacity.com/)**, [⁠Riffle](https://www.riffle.studio/), [Bosca Ceoil](https://humnom.net/apps/boscaceoil/), [⁠Audiotool](https://www.audiotool.com/), [AudioMass](https://github.com/pkalogiros/audiomass), [editor.audio](https://editor.audio/), [TwistedWave](https://twistedwave.com/online) o [xAudioPro](https://www.xaudiopro.com/en/) - Editores en línea / DAW web
+* ⭐ **[Audioalter](https://audioalter.com/)**, **[WavaCity](https://wavacity.com/)**, [⁠Riffle](https://www.riffle.studio/), [Bosca Ceoil](https://humnom.net/apps/boscaceoil/), [⁠Audiotool](https://www.audiotool.com/), [AudioMass](https://github.com/pkalogiros/audiomass), [editor.audio](https://editor.audio/), [TwistedWave](https://twistedwave.com/online) o [xAudioPro](https://www.xaudiopro.com/en/) - Editores en línea / DAW web
 * ⭐ **[Drumhaus](https://www.drumha.us/)**, [⁠10K Drum Machines](https://10kdrummachines.com/), [iO-808](https://io808.com/), [Sequencer64](https://www.sequencer64.com/), [Drummy](https://drummy.io/), [DrumBit](https://drumbit.app/), [Roland50.studio](https://roland50.studio/), [Acid Machine 2](https://errozero.co.uk/acid-machine/), [orDrumbox](https://www.ordrumbox.com/) o [Hydrogen](http://hydrogen-music.org/) - Cajas de ritmos virtuales
 * [UltraBox](https://ultraabox.github.io/), [AbyssBox](https://choptop84.github.io/abyssbox-app/), [JummBox](https://jummb.us/) / [GitHub](https://github.com/jummbus/jummbox), [BeepBox](https://www.beepbox.co/) o [GoldBox](https://aurysystem.github.io/goldbox/) - Secuenciador en línea / Horquillas BeepBox
 * [Efflux](https://www.igorski.nl/application/efflux/) - Rastreador en línea / Secuenciador

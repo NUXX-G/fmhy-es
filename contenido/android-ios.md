@@ -153,7 +153,7 @@
 * 🌐 **[Patch Bundle Registry](https://patch-bundles.jmancentral.com/)** - Índice de parches / [GitHub](https://github.com/Jman-Github/Patch-Bundle-Registry)
 * 🌐 **[Reseam Patch Index](https://reseam.app/patches/)** - Índice de parches de costura
 * ⭐ **[Morphe / Piko Obtainium Guide](https://wispydocs.pages.dev/morphe-piko-obtainium/)** - APK actualizables prediseñados
-* ⭐ **[Morphe](https://morphe.software/)** - Parcheador de apps de Android / [X](https://x.com/MorpheApp) / [Escritorio](https://github.com/MorpheApp/morphe-desktop) / [Recursos](https://xdaforums.com/t/app-guides-unofficial-morphe-megathread.4774994/) / [Subreddit](https://reddit.com/r/MorpheApp) / [GitHub](https://github.com/MorpheApp/morphe-manager)
+* ⭐ **[Morphe](https://morphe.software/)** - Parcheador de apps de Android / [X](https://x.com/MorpheApp) / [APK Fetcher](https://github.com/rushiranpise/helper-for-morphe) / [Escritorio](https://github.com/MorpheApp/morphe-desktop) / [Recursos](https://xdaforums.com/t/app-guides-unofficial-morphe-megathread.4774994/) / [Subreddit](https://reddit.com/r/MorpheApp) / [GitHub](https://github.com/MorpheApp/morphe-manager)
 * ⭐ **[⁠Reseam](https://reseam.app/)** - Parcheador y modificador de apps / [X](https://x.com/reseamapp) / [Subreddit](https://www.reddit.com/r/reseamapp/) / [Telegram](https://t.me/reseamapp) / [Discord](https://discord.com/invite/R6R6FF6K6x) / [Código fuente](https://git.reseam.app/reseam/) / [GitHub](https://github.com/orgs/Reseam/)
 * ⭐ **[Lucky Patcher](android-ios.md#-apk-modificados)** (búsqueda): emular compras dentro de la app / [Guía](https://flixbox.github.io/lp-compat/docs/intro) / [Compatibilidad](https://flixbox.github.io/lp-compat/) / [Subreddit](https://www.reddit.com/r/luckypatcher/) / [Discord](https://discord.com/invite/RS5ddYf7mw)
 * [Universal Patch Manager](https://github.com/Jman-Github/Universal-Patch-Manager) - Parcheador de apps de Android
@@ -373,7 +373,7 @@
 
 * 🌐 **[Android-based Operating System Comparison](https://eylenburg.github.io/android_comparison.htm)** o [Android ROM List](https://github.com/musabcel/android_rom_list)
 * 🌐 **[GSI List](https://github.com/TrebleDroid/treble_experimentations/wiki/Generic-System-Image-(GSI)-list)** - Índice de imágenes del sistema genérico
-* ⭐ **[GrapheneOS](https://grapheneos.org/)** - Android reforzado con seguridad y privacidad / Solo Google Píxel / [Bank App Compatibility](https://privsec.dev/posts/android/banking-applications-compatibility-with-grapheneos/) / [Matrix](https://matrix.to/#/%23community:grapheneos.org) / [Discord](https://discord.com/invite/grapheneos) / [Telegram](https://t.me/GrapheneOS) / [GitHub](https://github.com/GrapheneOS)
+* ⭐ **[GrapheneOS](https://grapheneos.org/)** - Android reforzado con seguridad y privacidad / Seleccione solo dispositivos Pixel + Motorola / [Bank App Compatibility](https://privsec.dev/posts/android/banking-applications-compatibility-with-grapheneos/) / [Matrix](https://matrix.to/#/%23community:grapheneos.org) / [Discord](https://discord.com/invite/grapheneos) / [Telegram](https://t.me/GrapheneOS) / [GitHub](https://github.com/GrapheneOS)
 * [AyraProject](https://t.me/AyraProject) - ROM personalizada / Ports
 * [⁠Custom ROM Hardware](https://customromhardware.miraheze.org/) - Compatibilidad de distribuciones de Android AOSP / Base de datos
 * [LineageOS](https://www.lineageos.org/) - SO centrado en la privacidad / [Discord](https://discord.gg/gD6DMtf) / [GitHub](https://github.com/lineageos)
@@ -941,6 +941,7 @@
 * [⁠Quackify](https://github.com/23fpsz/Quackify), [Encore](https://rentry.co/FMHYB64#encore) o [Spotify (official)](https://play.google.com/store/apps/details?id=com.spotify.music) - Apps de Spotify
 * Herramientas de Spotify: [Friend Activity](https://spotivity.me/) / [Mute Ads](https://play.google.com/store/apps/details?id=live.teekamsuthar.mutify), [2](https://github.com/aghontpi/ad-silence) / [Estadísticas](https://stats.fm/) / [Improved Lyrics](https://github.com/WXRIW/Lyricify-App)
 * [⁠Revera](https://github.com/caruno-git/Revera) - Streaming multiplataforma / Basado en complementos
+* [⁠Monochrome](https://monochrome.st/download) - Streaming
 * [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Streaming multiplataforma / [Discord](https://discord.gg/85jnfZGfV5) / [GitHub](https://github.com/TheVolecitor/BeatBoss)
 * [⁠Eclipse](https://eclipsemusic.app/) - Streaming multiplataforma / [Discord](https://discord.gg/sNG37F27eY)
 * [⁠Shimu](https://help.shiopa.com/docs/shimu#get-shimu) - Streaming
@@ -1150,8 +1151,8 @@
 * ↪️ **[Administradores de contraseñas de iOS](herramientas-internet.md)**
 * ↪️ **[Extensiones de Safari](herramientas-internet.md#-extensiones-de-safari)**
 * ↪️ **[Apps de noticias para hackers](miscelanea.md#-herramientas-de-noticias-para-hackers)**
-* ⭐ **[PairVPN Hotspot](https://pairvpn.com/hotspot)**, [Tether](https://github.com/viktor-svirsky/tether) o [⁠Ferry](https://github.com/c12n/ferry) - Crear puntos de acceso móviles
 * ⭐ **[Reincubate Camo](https://camo.com/studio)** o [Iriun](https://iriun.com/) - Utiliza el dispositivo iOS como cámara web
+* [Tether](https://github.com/viktor-svirsky/tether) o [⁠Ferry](https://github.com/c12n/ferry) - Crear puntos de acceso móviles
 * [iTorrent](https://github.com/XITRIX/iTorrent) / [AltStore](https://therealfoxster.github.io/altsource-viewer/view/?source=https://xitrix.github.io/iTorrent/AltStore.json) o [PikaTorrent](https://www.pikatorrent.com/) / [GitHub](https://github.com/G-Ray/pikatorrent) - Clientes de torrents
 * [⁠iDescriptor](https://idescriptor.github.io/) - Herramienta de gestión de iDevice (iPhone/iPad) / [GitHub](https://github.com/iDescriptor/iDescriptor)
 * [iOS Settings URLs](https://github.com/FifiTheBulldog/ios-settings-urls) - Lista de URL de configuración de iOS
@@ -1322,7 +1323,7 @@
 ## ▷ Bloqueo de anuncios de iOS
 
 * ↪️ **[Bloqueo de anuncios DNS](privacidad.md#-bloqueo-de-anuncios-dns)**
-* ⭐ **[wBlock](https://skula.me/project/wblock/)** - Bloqueador de anuncios de Safari / [GitHub](https://github.com/0xCUB3/wBlock)
+* ⭐ **[wBlock](https://skula.me/project/wblock/)** - Bloqueador de anuncios de Safari / [Discord](https://discord.gg/Y3yTFPpbXr) / [GitHub](https://github.com/0xCUB3/wBlock)
 * ⭐ **[AdGuard](https://adguard.com/en/adguard-ios/overview.html)** - bloqueador de anuncios / [Guía](https://avieshek.wordpress.com/2024/07/07/how-to-filter-ads-and-block-popups-on-iphone-and-macos/), [2](https://justpaste.it/adguard) / [Pro](https://t.me/blatants) (requiere parche) / [Subreddit](https://www.reddit.com/r/Adguard/)
 * ⭐ **[Brave](https://apps.apple.com/app/id1052879175)** - Navegador de bloques de anuncios
 * [DNSecure](https://apps.apple.com/en/app/dnsecure/id1533413232) - bloqueador de anuncios / [GitHub](https://github.com/kkebo/DNSecure)
@@ -1369,7 +1370,7 @@
 * [PlatinMods](https://platinmods.com/) - Apps modificadas / Requiere registro
 * [AppTesters](https://repository.apptesters.org/) - Apps modificadas / [Telegram](https://t.me/AppleTesters)
 * [IPA Archive](https://stuffed18.github.io/ipa-archive-updated) - Archivo de apps / Buscador
-* [⁠Legacy Store](https://legacystore.app/) / [GitHub](https://github.com/samhenrigold/jangle) o [iOSObscura](https://archive.org/details/iOSObscura) / [Búsqueda](https://iosapps.litten.ca/) - Archivos de apps clásicas / Búsqueda
+* [⁠Legacy Store](https://legacystore.app/) / [GitHub](https://github.com/samhenrigold/jangle) o [iOSObscura](https://archive.org/details/iOSObscura) / [Búsqueda](https://iosapps.litten.ca/) / [Discord](https://discord.gg/Y4WdVpZn9P) - Archivos de apps clásicas / Búsqueda
 * [AppleCensorship](https://applecensorship.com/) - Apps censuradas de la tienda de apps
 * [IPATool](https://github.com/majd/ipatool) - Búsqueda / Descargar paquetes de apps
 * [ARM Store](https://armconverter.com/store/us) o [AnyIPA](https://anyipa.me/) / [Telegram](https://t.me/AnyIPAme) / [Discord](https://discord.gg/c233DYUzsw) - Apps iOS descifradas
@@ -1439,6 +1440,7 @@
 * [⁠Eclipse](https://eclipsemusic.app/) - Streaming basado en módulos / [Discord](https://discord.gg/sNG37F27eY)
 * [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Transmisión basada en complementos / [Discord](https://discord.gg/85jnfZGfV5) / [GitHub](https://github.com/TheVolecitor/BeatBoss)
 * [Demus](https://demus.app/) - Streaming
+* [⁠Monochrome](https://monochrome.st/download) - Streaming
 * [⁠Shimu](https://help.shiopa.com/docs/shimu#get-shimu) - Streaming
 * [Soundcloud](https://soundcloud.com/download) - Streaming / [Tweak](https://github.com/Rov3r/scmusicplus)
 * [⁠Lyra](https://lyramusic.app/) - Música de YouTube / [Discord](https://discord.gg/64fVZ2QdZ9)
