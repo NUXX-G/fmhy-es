@@ -335,8 +335,8 @@
 * 🌐 **[r/ROMs Mega](https://r-roms.github.io/)** - ROMs
 * ⭐ **[Axekin](https://www.axekin.com/)** - ROMs / [RSS](https://www.axekin.com/rss.xml) / [API](https://www.axekin.com/api-docs) / [Base de datos](https://db.axekin.com/) / [Estado](https://status.axekin.com/status/axekin) / [Wiki](https://wiki.axekin.com/) / [Fluxer](https://fluxer.axekin.com/register?registration_url=ed071cd6-8663-4e0b-9e88-44cde672e9e6) / [Discord](https://discord.gg/CUpf57y5Vg)
 * ⭐ **[No-Intro Archive](https://rentry.co/FMHYB64#no-intro)** - ROMs / No oficial
-* ⭐ **[ROM Heaven](https://romheaven.com/)** - ROMs
 * ⭐ **[LoLROMs](https://rentry.co/FMHYB64#lolroms)** - ROMs
+* ⭐ **[ROM Heaven](https://romheaven.com/)** - ROMs / Usa un bloqueador de anuncios
 * ⭐ **[RuTracker ROMs](https://rutracker.org/forum/viewforum.php?f=548)** - ROMs / Torrents / Utiliza [VPN](privacidad.md#-vpn) / [Herramientas](torrents.md#-webs-de-torrents)
 * ⭐ **[RetroGameTalk](https://retrogametalk.com/)** (sign-up required) / [Subreddit](https://www.reddit.com/r/RetroGameTalk/), [CDRomance](https://cdromance.com/), [⁠ROMHack.ing](https://www.romhack.ing/) / [Discord](https://discord.gg/uAufcgz), [ROMhacking](https://www.romhacking.net/) o [⁠ROMHack Plaza](https://romhackplaza.org/) / [Discord](https://discord.gg/5CKzeWmZZU) - Traducciones de fans de ROM / trucos
 * [WowROMs](https://wowroms.com/en) - ROMs
@@ -362,7 +362,6 @@
 * [Minerva](https://rentry.co/FMHYB64#myrient-backup) - ROMs / Archivo Myrient / [Subreddit](https://www.reddit.com/r/savemyrient/)
 * [Emuparadise](https://www.emuparadise.me/) - ROMs / [Foro](https://www.epforums.org/) / [Fix Downloads](https://gist.github.com/infval/c69b479ff0bd590f2dd7e1975fe2fcad/raw/8be1b17f03837939c8baab3b2247eb60a22fa89a/emuparadise.download.user.js)
 * [ROM-Collections](https://rentry.co/FMHYB64#rom-collections) - ROMs
-* [Romspedia](https://www.romspedia.com/) - ROMs
 * [ROMSPack](https://www.romspack.com/) - ROMs
 * [NGR](https://www.nextgenroms.com/) - ROMs / [Discord](https://discord.gg/BQPzkwj)
 * [FantasyAnime](https://fantasyanime.com/) - ROMs
@@ -600,7 +599,6 @@
 * [⁠Duotrigordle](https://duotrigordle.com/) - Wordle de 32 palabras y variantes
 * [Wordle VS](https://wordlevs.com/) - Palabra multijugador
 * [⁠Infinite Wordle](https://gregcameron.com/infinite-wordle/) o [Wordle Unlimited](https://wordleunlimited.org/) - Wordle sin límites diarios
-* [Fusele](https://fusele.netlify.app/) - Variante de Wordle
 * [Word500](https://word500.com/) - Wordle + Mente maestra
 * [Wordly](https://wordly.org/) - Clon de Wordle
 * [Octordle](https://www.merriam-webster.com/games/octordle/) - Palabra de ocho palabras
@@ -855,7 +853,7 @@
 * ⭐ **[Gartic Phone](https://garticphone.com/)** - Juego telefónico / [Discord](https://discord.gg/gartic)
 * ⭐ **[skribbl](https://skribbl.io/)** / [Extra Features](https://typo.rip/) / [GitHub](https://github.com/toobeeh/skribbltypo), [DrawBattle](https://drawbattle.io/) / [Discord](https://discord.gg/D6aHB4hRhK), [Sketchful](https://sketchful.io/) / [Subreddit](https://reddit.com/r/Sketchful) / [Discord](https://discord.gg/MEvtMCv), [⁠DrawWars](https://drawwars.io/), [Drawize](https://www.drawize.com/) o [Gartic](https://gartic.io/) - Dibujo / Juego de adivinanzas / Multijugador
 * [⁠GuessMe](https://guessme.io/) - La mayoría responde al juego de adivinanzas / [Discord](https://discord.gg/U9YbWWBJn5)
-* [⁠GamingCouch](https://gamingcouch.com/) / [Discord](https://discord.gg/UqSX9ZGz5u), [⁠Doot](https://doot.games/) o [Couchplay](https://www.couchplay.tv/index_en.php) - Juegos de sofá multijugador / Juegos de teléfono + mando de juegos
+* [⁠GamingCouch](https://gamingcouch.com/) / [Discord](https://discord.gg/UqSX9ZGz5u) o [⁠Doot](https://doot.games/) - Juegos de sofá multijugador / Juegos de teléfono + mando de juegos
 * [⁠What's A Mook?](https://whatsamook.games/) - Multijugador / Juegos de fiesta / [Discord](https://discord.com/invite/NM7x5R6)
 * [Billiards Pool Game](https://billiards.tailuge.workers.dev/lobby) - Billar, billar y snooker 3D multijugador / [GitHub](https://github.com/tailuge/billiards)
 * [⁠Tough Love Arena](https://toughlovearena.com/) - Juego de lucha multijugador en navegador / [Discord](https://discord.gg/gMBRaUPDT7)
@@ -951,6 +949,7 @@
 * [Venge](https://venge.io/) - PvP FPS
 * [ev.io](https://ev.io/) - PvP FPS
 * [⁠StickFrag](https://stickfrag.com/) - PvP FPS
+* [OpenIGI](https://rentry.co/FMHYB64#openigi) - Proyecto I.G.I. 1/2 Proyecto de avivamiento
 * [Deadshot](https://deadshot.io/) - PvP FPS
 * [LolShot](https://lolshot.io/) - PvP FPS
 * [⁠Kirka.io](https://kirka.io/) - PvP FPS

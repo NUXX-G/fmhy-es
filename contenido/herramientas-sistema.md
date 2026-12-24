@@ -35,7 +35,6 @@
 * [Winbindex](https://winbindex.m417z.com/) - Archivos de sistema de Windows / binarios / [GitHub](https://github.com/m417z/winbindex)
 * [OfflineInsiderEnroll](https://github.com/abbodi1406/offlineinsiderenroll), [2](https://gitlab.com/stdout12/offlineinsiderenroll), [3](https://codeberg.org/stdout12/offlineinsiderenroll) - Habilite Windows Insider sin cuenta
 * [Rhasspy](https://rhasspy.readthedocs.io/en/latest/) - Asistente de voz
-* [⁠Hex](https://anoma.ly/hex/) - Dictado de voz
 * [OpenRecall](https://github.com/openrecall/openrecall) o [Windrecorder](https://github.com/yuka-friends/Windrecorder/) - App de búsqueda de memoria / Grabadores del sistema
 * [Time.is](https://time.is/) - Verificar la precisión del reloj del sistema
 * [⁠LenovoLegionToolkit](https://lenovolegiontoolkit-team.github.io/) - Lenovo Vantage + Reemplazo de teclas de acceso rápido para portátiles Lenovo Legion / [GitHub](https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit)
@@ -238,7 +237,7 @@
 * [BatteryMode](https://en.bmode.tarasovlabs.com/) - Porcentaje de batería de la bandeja del sistema / Gestores / Windows / [GitHub](https://github.com/tarcode-apps/BatteryMode)
 * [fastfetch](https://github.com/fastfetch-cli/fastfetch) - Información y monitoreo del sistema de línea de comando / Windows, macOS, Linux, Android
 * [⁠btop4win](https://github.com/aristocratos/btop4win) - Información y monitoreo del sistema / Windows
-* [⁠NeoHtop](https://abdenasser.github.io/neohtop/), [NeoHtop-cli](https://github.com/Abdenasser/neohtop-cli), [Argus](https://argustask.com/en/) / [Telegram](https://t.me/argustask) / [GitHub](https://github.com/Ray-lea/Argus), [Task Manager DeLuxe](https://www.mitec.cz/wp/tmx/), [⁠AppControl](https://www.appcontrol.com/) / [Discord](https://discord.gg/txdQZtW8AV) o [System Informer](https://systeminformer.io/) / [GitHub](https://github.com/winsiderss/systeminformer/) - Administrador de tareas
+* [⁠NeoHtop](https://abdenasser.github.io/neohtop/), [NeoHtop-cli](https://github.com/Abdenasser/neohtop-cli), [Argus](https://argustask.com/en/) / [Telegram](https://t.me/argustask) / [GitHub](https://github.com/Ray-lea/Argus), [Task Manager DeLuxe](https://www.mitec.cz/app_tmx.html), [⁠AppControl](https://www.appcontrol.com/) / [Discord](https://discord.gg/txdQZtW8AV) o [System Informer](https://systeminformer.io/) / [GitHub](https://github.com/winsiderss/systeminformer/) - Administrador de tareas
 * [Libre Hardware Monitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) - Bifurcación actualizada de Open Hardware Monitor / Windows
 * [FanControl](https://getfancontrol.com/) / [GitHub](https://github.com/Rem0o/FanControl.Releases) o [FanCtrl](https://github.com/lich426/FanCtrl) - Controladores de ventiladores para PC / Windows
 * [bottom](https://bottom.pages.dev) / [GitHub](https://github.com/ClementTsang/bottom) o [Glances](https://nicolargo.github.io/glances/) / [GitHub](https://github.com/nicolargo/glances) - Monitores de hardware de terminales / Windows, macOS, Linux
@@ -286,7 +285,7 @@
 * ↪️ **[Monitorear comparaciones](miscelanea.md#-televisores--monitores)**
 * ⭐ **[DisplayFusion](https://www.displayfusion.com/)** o [Dual Monitor Tool](https://sourceforge.net/projects/dualmonitortool/) - Herramientas de doble monitor
 * ⭐ **[f.lux](https://justgetflux.com/)**, [LightBulb](https://github.com/Tyrrrz/LightBulb) o [ScreenTemperature](https://github.com/massaiTHEdog1/ScreenTemperature) - Ajuste automático del color de la pantalla / Temperatura
-* ⭐ **[Monitorian](https://github.com/emoacht/Monitorian)**, **[Twinkle Tray](https://twinkletray.com/)** / [GitHub](https://github.com/xanderfrangos/twinkle-tray) o [Dimmer](https://www.nelsonpires.com/software/dimmer) - Ajustar el brillo del monitor
+* ⭐ **[Monitorian](https://github.com/emoacht/Monitorian)**, **[Twinkle Tray](https://twinkletray.com/)** / [GitHub](https://github.com/xanderfrangos/twinkle-tray), [⁠DDCBrightness](https://gitlab.com/minecraftpiston/DDCBrightness) o [Dimmer](https://www.nelsonpires.com/software/dimmer) - Ajustar el brillo del monitor
 * [EIZO](https://www.eizo.be/monitor-test/), [Monitor](https://www.monitortests.com/) o [LCDTech](https://displaytech.org/en/tests/) - Supervisar las pruebas de rendimiento
 * [TestUFO](https://www.testufo.com/) - Monitorear prueba de velocidad de fotogramas
 * [LittleBigMouse](https://github.com/mgth/LittleBigMouse) - Prueba de PPP
@@ -330,7 +329,7 @@
 * [win-vind](https://pit-ray.github.io/win-vind/) - Combinaciones de teclas estilo Vim para Windows
 * [Vial](https://get.vial.today/) - Herramienta de configuración de teclado personalizado / [GitHub](https://github.com/vial-kb)
 * [KeyViz](https://github.com/mulaRahul/keyviz) - Visualizador de pulsaciones de teclas
-* [Plover](https://www.openstenoproject.org/plover/) - Motor de estenografía / [Discord](https://discord.gg/NAzMz7C3wq) / [GitHub](https://github.com/openstenoproject/plover)
+* [Plover](https://opensteno.org/plover/) - Motor de estenografía / [Discord](https://discord.gg/NAzMz7C3wq) / [GitHub](https://github.com/openstenoproject/plover)
 * [WhatPulse](https://whatpulse.org/) - ratón / Analizador de uso del teclado
 * [Kmonad](https://github.com/kmonad/kmonad) - Administrador de teclado
 * [Deskhop](https://github.com/hrvach/deskhop) - Cambie rápidamente dispositivos entre ordenadores
@@ -433,7 +432,7 @@
 * ⭐ **[VSThemes](https://vsthemes.org/en/)**, [WindowsCustomization](https://windowscustomization.com/) o [7Themes](https://7themes.su/) - Colecciones temáticas
 * Temas con estilo: [Anime](https://winmoes.com/) / [Modern Style](https://www.vinstartheme.com/) / [Estilo MacOS](https://redd.it/pd5ha6) / [Old School Style](https://winclassic.boards.net/), [2](https://forum.spacehey.com/topic?id=94545)
 * [VirtualCustoms](https://virtualcustoms.net/), [⁠WinClassic](https://winclassic.net/) o [winthemers](https://discord.com/invite/8FFWAqdtc4) - Comunidades de personalización
-* [Desktops](https://deskto.ps/) - Vitrinas de personalización
+* [deskto.ps](https://deskto.ps/) - Vitrinas de personalización
 * [⁠ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) - App de personalización de estilo Win 10 para Windows 11
 * [⁠WacOS](https://gitlab.com/renzyx/WacOS) - Carcasa de macOS para Windows 11
 * [SecureUxTheme](https://github.com/namazso/SecureUxTheme) o [UltraUXThemePatcher](https://mhoefs.eu/software_uxtheme.php?ref=syssel&lang=en) - Parcheador de UX

@@ -156,6 +156,7 @@
 * ↪️ **[Formateo de unidad/eliminación de archivos](herramientas-archivos.md#-formateo--eliminación)**
 * ↪️ **[Fotografía forense/metadatos](herramientas-imagen.md#-fotografía-forensemetadatos)**
 * ↪️ **[Sistemas operativos Android centrados en la privacidad](android-ios.md#-sistemas-operativos)**
+* ↪️ **[Notas autodestructivas](almacen.md)**
 * ⭐ **[Whonix](https://www.whonix.org/)** / [Subreddit](https://www.reddit.com/r/Whonix) / [X](https://twitter.com/Whonix) / [Telegram](https://t.me/s/Whonix) / [GitHub](https://github.com/Whonix), **[Qubes](https://www.qubes-os.org/)** / [Subreddit](https://www.reddit.com/r/Qubes) / [X](https://twitter.com/QubesOS) / [GitHub](https://github.com/QubesOS) o **[Tails](https://tails.net/)** / [X](https://twitter.com/Tails_live) / [Telegram](https://t.me/torproject) / [GitHub](https://github.com/torproject) - Sistemas operativos centrados en la privacidad
 * [W10Privacy](https://www.w10privacy.de/english-home/) - Herramientas de privacidad y protección de datos
 * [Telemetry.md](https://gist.github.com/ave9858/a2153957afb053f7d0e7ffdd6c3dcb89) - Deshabilitar la telemetría de Windows 10/11
@@ -167,7 +168,6 @@
 * [⁠DataRequests](https://www.datarequests.org/) - Generador de solicitudes GDPR / Herramientas / [GitHub](https://github.com/datenanfragen)
 * [Surfer Protocol](https://github.com/Surfer-Org/Protocol) - Exportador de datos de usuario multiplataforma / [Discord](https://discord.gg/5KQkWApkYC)
 * [GnuPG](https://gnupg.org/) - Datos / Herramienta de cifrado de comunicaciones / [Installer](https://www.gpg4win.org/) / [Key Manager](https://github.com/orhun/gpg-tui)
-* [PrivNote](https://privnote.com/), [PrivateBin](https://privatebin.net/), [⁠Ente Paste](https://paste.ente.com/), [Online Clipboard](https://online-clipboard.io/), [One Time Secrets](https://ots.fyi/) / [GitHub](https://github.com/Luzifer/ots), [SafeNote](https://safenote.co/) / [GitHub](https://github.com/devrolabs), [Burn.Link](https://burn.link/), [s.cr](https://s.cr/), [Yopass](https://yopass.se/) / [GitHub](https://github.com/jhaals/yopass), [Nyanbin](https://nyan.ist/) / [GitHub](https://github.com/feelmypain/nyanbin), [Burn My Note](https://www.burnmynote.link/) o [OneTimeSecret](https://onetimesecret.com/) / [GitHub](https://github.com/onetimesecret/onetimesecret) - Mensajes autodestructivos / Notas privadas
 * [⁠Portable Secret](https://alcazarsec.github.io/portable-secret/) - Archivos HTML autónomos que se descifran localmente en el navegador / [GitHub](https://github.com/alcazarsec/portable-secret)
 * [Forensic Focus](https://www.forensicfocus.com/forums/) - Foros de debate sobre ciencia forense digital / [Discord](https://discord.gg/97zKvTXHeS)
 
@@ -517,7 +517,6 @@
 * ↪️ **[Listas de proxy](almacen.md#listas-de-proxy)**
 * [Titanium Network](https://titaniumnetwork.org/#services) - Proxy múltiple / [Instancias](https://discord.gg/unblock) / [Discord](https://discord.gg/unblock) / [GitHub](https://github.com/titaniumnetwork-dev)
 * [SSLSecureProxy](https://www.sslsecureproxy.com/), [2](https://www.4everproxy.com/), [3](https://www.hideip.co/)
-* [ProxyOf2](https://proxyof2.com/)
 * [Phantom](https://phantom.lol/) / [Discord](https://discord.com/invite/goshadow)
 * [Reflect4](https://reflect4.me/), [CroxyProxy](https://www.croxyproxy.com/) o [Blockaway](https://www.blockaway.net/)
 * [ProxyPal](https://proxypal.net/) / [Telegram](https://t.me/PlainProxies)

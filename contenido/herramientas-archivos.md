@@ -33,14 +33,14 @@
 * ⭐ **[AB Download Manager](https://abdownloadmanager.com/)** - Gestor de descargas / Windows, macOS, Linux, Android / [Extensiones](https://github.com/amir1376/ab-download-manager#browser-extensions) / [Telegram](https://t.me/abdownloadmanager_discussion) / [GitHub](https://github.com/amir1376/ab-download-manager)
 * ⭐ **[JDownloader](https://jdownloader.org/)** - Gestor de descargas / Windows, macOS, Linux / [Debloat Guide](https://clarasguide.valeena.workers.dev/Guides/jdownloader2/) / [Apps](https://my.jdownloader.org/apps/) / [Dark Themes](https://support.jdownloader.org/knowledgebase/article/dark-mode-theme)
 * ⭐ **[IDM](https://rentry.co/FMHYB64#idm)**, [2](descargas.md#-webs-de-software), [3](videojuegos.md#-descargar-juegos) (búsqueda) - Administrador de descargas / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/tonec-idm-integration-module/) / [Chrome](https://chromewebstore.google.com/detail/idm-integration-module/ngpampappnmepgilojfohadhhmbhlaek) / Windows
-* [Go Speed](https://gopeed.com/) - Gestor de descargas / Todas las plataformas / [Extensión](https://github.com/GopeedLab/browser-extension) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [GitHub](https://github.com/GopeedLab/gopeed)
+* [Go Speed](https://gopeed.com/) - Gestor de descargas / Todas las plataformas / [Extensión](https://github.com/GopeedLab/browser-extension) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [Discord](https://discord.gg/ZUJCAedDXp) / [GitHub](https://github.com/GopeedLab/gopeed)
 * [FDM](https://www.freedownloadmanager.org/) - Gestor de descargas / [YTDL Addon](https://github.com/meowcateatrat/elephant) / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/free-download-manager-addon/) / [Chrome](https://chrome.google.com/webstore/detail/free-download-manager-chr/ahmpjcflkgiildlgicmcieglgoilbfdp/RK%3D2/RS%3DfQzscgKGm9aMezJJ7Gf2Fcc.JSo-) / Windows, macOS, Linux, Android
-* [Brisk](https://github.com/BrisklyDev/brisk/)/Windows, macOS, Linux
+* [Brisk](https://github.com/BrisklyDev/brisk/)/Windows, macOS, Linux/[Extensión](https://github.com/BrisklyDev/brisk-browser-extension)
 * [Plexo](https://getplexo.app/) - Conexión múltiple / Windows, macOS, Linux / [GitHub](https://github.com/anmolkapil/plexo)
 * [Motrix](https://github.com/agalwood/motrix)/Windows, macOS, Linux
 * [XDM](https://xtremedownloadmanager.com/)/Windows, macOS, Linux/[GitHub](https://github.com/subhra74/xdm)
 * [⁠Aria2 Next](https://github.com/AnInsomniacy/aria2-next) o [aria2](https://aria2.github.io/) / [GitHub](https://github.com/aria2/aria2) - Administrador de descargas de terminales / [WebUI](https://github.com/ziahamza/webui-aria2), [2](https://ariang.mayswind.net/) / Windows, Mac OS, Android
-* [Varia](https://github.com/giantpinkrobots/varia) - Gestor de descargas / [Firefox](https://addons.mozilla.org/firefox/addon/varia-integrator/) / [Chrome](https://chrome.google.com/webstore/detail/dacakhfljjhgdfdlgjpabkkjhbpcmiff) / [Extensión](https://github.com/BrisklyDev/brisk-browser-extension) / Windows, macOS, Linux
+* [Varia](https://github.com/giantpinkrobots/varia) - Gestor de descargas / [Extensión](https://github.com/giantpinkrobots/varia#browser-extension) / Windows, macOS, Linux
 * [⁠Surge](https://github.com/surge-downloader/surge) - Administrador de descargas TUI / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/surge/) / Windows, macOS, Linux
 * [Cyberdrop-DL](https://pypi.org/project/cyberdrop-dl-patched) - Administrador de descargas TUI / [GitHub](https://github.com/Cyberdrop-DL/cyberdrop-dl) / Windows, macOS, Linux
 * [DownThemAll](https://github.com/downthemall/downthemall) - Descargar extensión de gestión / [Firefox](https://addons.mozilla.org/addon/downthemall/) / [Chrome](https://chrome.google.com/webstore/detail/downthemall/nljkibfhlpcnanjgbnlnbjecgicbjkge)
@@ -117,7 +117,7 @@
 * ⭐ **[Everything](https://voidtools.com/)** - Motor de búsqueda de archivos / [Date Searching](https://rentry.co/etfd) / [Taskbar Integration](https://github.com/srwi/EverythingToolbar)
 * [Recoll](https://www.recoll.org/) - Motor de búsqueda de archivos / [Addon](https://addons.mozilla.org/en-US/firefox/addon/recoll-we/)
 * [DocFetcher](https://docfetcher.sourceforge.io/) - Motor de búsqueda de archivos
-* [Orange](https://0-range.github.io/) - Motor de búsqueda de archivos
+* [Orange](https://0-range.github.io/) - Motor de búsqueda de archivos / [GitHub](https://github.com/naaive/orange)
 * [AnyTXT](https://anytxt.net/) - Motor de búsqueda de archivos
 * [⁠Anything](https://github.com/prash-p/anything) - Motor de búsqueda de archivos
 * [⁠Lertaro](https://github.com/Lertaro/Lertaro) - Motor de búsqueda de archivos
@@ -191,7 +191,7 @@
 * ⭐ **[Fileinfo](https://fileinfo.com/)** o [Filext](https://filext.com/) - Bibliotecas de extensiones de archivos
 * ⭐ **[Phockup](https://github.com/ivandokov/phockup)** - Organizar fotos / Vídeos por fecha EXIF
 * [⁠HashCheck](https://github.com/idrassi/HashCheck), [⁠HashMyFiles](https://www.nirsoft.net/utils/hash_my_files.html) o [RapidCRC Unicode](https://github.com/OV2/RapidCRC-Unicode) - Suma de comprobación / Verificador de hash
-* [MediaInfo](https://mediaarea.net/en/MediaInfo) - Análisis de archivos multimedia / Visor de metadatos / [Online](https://mediaarea.net/MediaInfoOnline)
+* [MediaInfo](https://mediaarea.net/en/MediaInfo) - Análisis de archivos multimedia / Visor de metadatos / [Online](https://mediaarea.net/MediaInfoOnline) / [GitHub](https://github.com/MediaArea/MediaInfo)
 * [MediaPeek](https://mediapeek.plnk.workers.dev/) - Análisis de archivos multimedia en línea / Visor de metadatos / [GitHub](https://github.com/luminalreason/mediapeek)
 * [⁠FilesMD](https://www.filesmd.com/) o [Metadata2Go](https://www.metadata2go.com/) - Visores de metadatos / Editores
 * [⁠PrivMeta](https://www.privmeta.com/) / [GitHub](https://github.com/DScaife/privmeta/), [MetaStrip](https://metastrip.app/) / [GitHub](https://github.com/lars-1987/metastrip), [Metadata Remover](https://ianonymous3000.github.io/metadata-remover/) / [GitHub](https://github.com/iAnonymous3000/metadata-remover) o [mat2](https://github.com/jvoisin/mat2) / [Versión web](https://0xacab.org/jvoisin/mat2-web) - Eliminar metadatos de archivos

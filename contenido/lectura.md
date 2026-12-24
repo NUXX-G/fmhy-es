@@ -75,7 +75,7 @@
 * ⭐ **[OceanOfPDF](https://oceanofpdf.com/)** - Libros / Cómics
 * [Ebook PDF](https://ebookpdf.com/) - Libros
 * [KuPDF](https://kupdf.net/) - Libros
-* [ePDF](https://epdf.pub/), [2](https://epdf.pub/) - Libros
+* [ePDF](https://epdf.pub/) - Libros
 * [PDFCoffee](https://pdfcoffee.com) - Libros
 * [AWS S3](https://www.google.com/search?q=site%3As3.amazonaws.com+%3CSearch+term%3E+filetype%3Apdf) - Encuentre archivos PDF en AWS
 
@@ -314,7 +314,7 @@
 * [ThoughtCo](https://www.thoughtco.com/us-historical-newspapers-online-by-state-1422215)
 * [Library of Congress Newspapers](https://guides.loc.gov/foreign-newspapers/digital-resources)
 * [Archive.org Newspapers](https://rentry.co/FMHYB64#archiveorg-newspapers)
-* [World-Newspapers](https://world-newspapers.com/), [NewsPaperIndex](https://www.newspaperindex.com/) o [Paperboy](https://www.thepaperboy.com/) - Índices de periódicos en línea
+* [World-Newspapers](https://world-newspapers.com/) o [Paperboy](https://www.thepaperboy.com/) - Índices de periódicos en línea
 * [LA Times](https://latimes.newspapers.com/)
 * [Front Pages](https://www.frontpages.com/) - Portadas de periódicos
 * [Elephind](https://www.elephind.com/) - Hemeroteca Histórica
@@ -507,10 +507,10 @@
 * [freemagazines](https://freemagazines.top/) - VK
 * [FreeMagazinePDF](https://freemagazinespdf.com/) - VK
 * [⁠EBooksYard](https://ebooksyard.com/) - VK
+* [⁠Magazedia](https://en.magazedia.com/) / Algunos NSFW
 * [4kw Magazines](https://4kw.in/) - VK
 * [ENMagazine](https://t.me/enmagazine) - Telegram
 * [World Mags](https://www.worldmags.net/) - nitroflare / Novafile
-* [PDF Dude](https://pdfdude.com/) - Novafile
 * [PDF Magazines Download](https://pdf-magazines-download.com/) - Novafile
 * [PDF Magaz](https://www.pdfmagaz.in/) - Novafile / Algo de NSFW
 * [PDF Magazines Archive](https://pdf-magazines-archive.com/) - Novafile
@@ -564,7 +564,6 @@
 * [OpenEdition](https://www.openedition.org/) - Libros / Revistas académicas
 * [JSTOR](https://www.jstor.org/) - Libros / Revistas académicas
 * [UCL Press](https://www.uclpress.co.uk/) - Libros / Revistas académicas
-* [](https://doabooks.org/) -
 * [2012 Book Archive](https://2012books.lardbucket.org/) - Libros Creative Commons
 * [⁠DOAB](https://doabooks.org/) - Open Access Books 
 * [CK-12](https://www.ck12.org/browse/) - Libros de texto interactivos
@@ -792,7 +791,6 @@
 * [Heystacks](https://heystacks.com/) - Documentos públicos de Google
 * [Higher Intellect](https://preterhuman.net/) - Búsqueda de documentos
 * [PDFHost](https://pdfhost.io/) - Búsqueda de documentos
-* [DOKU.PUB](https://doku.pub/) - Ciencia / Artículos
 * [Academic Journals](https://academicjournals.org/) - Ciencia / Artículos
 * [DOAJ](https://doaj.org/) - Revistas académicas / Artículos
 * [Proquest](https://www.proquest.com/) - Revistas académicas / Artículos

@@ -19,14 +19,13 @@
 * ↪️ **[Herramientas de música de YouTube](musica-podcasts-radio.md#-herramientas-de-música-de-youtube)**
 * ↪️ **[YouTube Música Móvil](android-ios.md#-música-de-youtube)**
 * ⭐ **[⁠Limusic](https://limusic.app/)** - Cliente de YouTube Music / Windows, macOS, Linux / [Discord](https://discord.gg/jWWydPV3FF) / [GitHub](https://github.com/SimoHypers/limusic)
-* ⭐ **[⁠Aeri](https://aerimusic.app/)** - Cliente de YouTube Music / Windows, macOS, Linux / [GitHub](https://github.com/grapedjuice/ytm-rs)
+* ⭐ **[⁠Aeri](https://aerimusic.app/)** - Cliente de YouTube Music / Windows, macOS, Linux / [Discord](https://discord.gg/wj9ycNgHV6) / [GitHub](https://github.com/grapedjuice/ytm-rs)
 * [Sonora](https://sonorahq.org/) - Streaming / [Discord](https://discord.gg/a8N8Tx23rV) / [GitHub](https://github.com/nolight132/sonora)
 * [Pear Desktop](https://github.com/pear-devs/pear-desktop) - Cliente de YouTube Music / [Ad-Block Guide](https://github.com/pear-devs/pear-desktop/issues/4531)
 * [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Reproductor basado en complementos / Windows, macOS, Linux / [App web](https://beatboss-web.thevolecitor.qzz.io/) / [GitHub](https://github.com/TheVolecitor/BeatBoss) / [Discord](https://discord.gg/85jnfZGfV5)
 * [yewtube](https://github.com/mps-youtube/yewtube) - Cliente de YouTube Music
 * [⁠Meiro](https://meiro.elianiva.com/) - Cliente de YouTube Music / [GitHub](https://github.com/elianiva/meiro)
 * [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Cliente de YouTube Music
-* [⁠melo](https://melo-foundation.github.io/melo/) - Cliente de YouTube Music / Windows, Linux / [GitHub](https://github.com/melo-foundation/melo)
 * [⁠Metrolist](https://metrolist.cc/) - Cliente de YouTube Music / Windows, macOS, Linux
 * [⁠Zenith](https://github.com/tonieninja/zenith-player) - Cliente de YouTube Music / Windows, macOS, Linux
 * [⁠ytm-player](https://github.com/peternaame-boop/ytm-player) - YouTube Música TUI
@@ -120,7 +119,7 @@
 * ⭐ **[Tiny Desk Concerts](https://www.npr.org/series/tiny-desk-concerts/)** - Conciertos íntimos en la sede de NPR / [YouTube](https://www.youtube.com/@nprmusic)
 * ⭐ **[setlist.fm](https://www.setlist.fm/)** - Base de datos de listas de canciones
 * [⁠HearHear](https://hearhear.fm/), [ConcertArchives](https://www.concertarchives.org/) o [⁠EntertainMe](https://www.entertainme.fun/) - Seguimiento de conciertos / Bases de datos
-* [OperaVision](https://operavision.eu/) o [OperaOnVideo](https://www.operaonvideo.com/) - Grabaciones de ópera
+* [OperaVision](https://operavision.eu/) o [OperaOnVideo](https://www.operaonvideo.ch/) - Grabaciones de ópera
 * [r/MusicalBootlegs](https://www.reddit.com/r/MusicalBootlegs) o ["Slime Tutorials"](https://youtube.com/playlist?list=PLsIt5G4GJ27lxWP9Qi5N70zRSkJAT0ntc) - Grabaciones de espectáculos de Broadway
 * [JamBase](https://www.jambase.com/videos) - Grabaciones de conciertos
 * [Relisten](https://relisten.net/) - Grabaciones de conciertos / [GitHub](https://github.com/relistennet)
@@ -428,7 +427,7 @@
 * [Rhythmax TIDAL Downloader](https://tidal.odskyler.com/) - Tidal / FLAC / [Discord](https://discord.gg/PAKgD6Jhfm)
 * [⁠loudl](https://loudl.top/) - Tidal / Campamento de banda / SoundCloud
 * [⁠Rip Anything From Anywhere](https://anything.rip/) - Multisitio / MP3 a 320 kbps
-* [vdwn.cloud](https://vdwn.cloud/), [2](https://vdriv.net), [3](ttps://mp4s.uk), [4](ttps://mp3s.uk) - Multisitio / MP3 a 320 kbps
+* [vdwn.cloud](https://vdwn.cloud/), [2](https://vdriv.net), [3](https://mp4s.uk), [4](https://mp3s.uk) - Multisitio / MP3 a 320 kbps
 * [⁠CYBROX](https://cybrox.pro/) - Multisitio / MP3 a 320 kbps
 * [AMP3](https://amp3.cc/) - Multisitio / MP3 a 320 kbps
 * [⁠AudioFetcher](https://audiofetcher.com/) - Multisitio / obra / MP3 a 320 kbps / [Discord](https://discord.gg/DFZaejcJfg)
@@ -469,10 +468,10 @@
 
 ## ▷ Bots de Telegramas
 
+ * [⁠alac_collab_bot](https://t.me/alac_collab_bot) - música de manzana / Qobuz / Tidal / ALAC / FLAC / atmósfera / AAC / 20 diarios cada uno / [Guía](https://music.hhrcloud.me/help) / [Telegram](https://t.me/apple_music_bot_alac)
 * [DeezerMusicBot](https://t.me/DeezerMusicBot) - Deezer / SoundCloud / VK / MP3 a 320 kbps / FLAC / [Support](https://t.me/DeezerMusicNews)
 * [deezload2bot](https://t.me/deezload2bot) - Deezer / MP3 a 320 kbps / [Updates](https://t.me/DEDSEClulz)
 * [scdlbot](https://t.me/scdlbot) - YouTube / SoundCloud / Campamento de banda / nube mixta / MP3 de 128kb
-* [⁠alac_collab_bot](https://t.me/alac_collab_bot) - música de manzana / ALAC / atmósfera / AAC / 20 diarios / [Telegram](https://t.me/apple_music_bot_alac)
 * [⁠AppleMusicDW Bot](https://t.me/applemusicdw_bot) - música de manzana / ALAC / AAC / 50 diarios
 * [vkmusbot](https://t.me/vkmusbot) o [Meph Bot](https://t.me/mephbot) - VK / MP3 a 320 kbps
 * [GlomaticoBlueMusicBot](https://t.me/GlomaticoBlueMusicBot) - Descargador de música de Amazon / [Telegram](https://t.me/GlomaticoBotSupport) / [Discord](https://discord.gg/aBjMEZ9tnq)
@@ -491,7 +490,6 @@
 * [FlacMusic](https://www.flacmusic.info/) - FLAC
 * [DiscogC](https://www.discogc.com/) - FLAC
 * [LosslessAlbums](https://losslessalbums.club/) - FLAC
-* [IntMusic](https://intmusic.net/) - MP3 / FLAC
 * [GetRockMusic](https://getrockmusic.net/) - MP3 / FLAC
 * [Core Radio](https://coreradio.online/) - MP3 / FLAC
 * [AlterPortal](https://alterportal.net/) - MP3 / FLAC
@@ -503,7 +501,6 @@
 * [iPlusFree](https://www7.iplusfree.org/) - itunes m4a
 * [musify](https://musify.club/) - 320kb / MP3
 * [ccMixter](https://ccmixter.org/) - DL / corriente / 320kb / MP3
-* [RockDownload](https://www.rockdownload.org/) - 320kb / MP3
 * [punk.cat](https://punkcata.blogspot.com/) - 320kb / MP3
 * [SongsLover](https://songslover.net/) - 256kb / MP3
 * [Ezhevika](https://ezhevika.blogspot.com/) - 192kb / MP3
@@ -720,7 +717,6 @@
 * [ClassicRockHistory](https://www.classicrockhistory.com/classic-rock-bands-list-and-directory/) - Archivo de bandas de rock clásico
 * [dbkpop](https://dbkpop.com/), [KPop Fandom](https://kpop.fandom.com/wiki/) o [KPopping](https://kpopping.com/) - Bases de datos de K-Pop
 * [⁠VocaDB](https://vocadb.net/), [⁠TouhouDB](https://touhoudb.com/), or [⁠UtaiteDB](https://utaitedb.net/) - Anime / Bases de datos de música Doujin / [VocaDB Discord](https://discord.com/invite/3bwXQNXKCz) / [TouhouDB Discord](https://discord.com/invite/GscZYEE) / [UtaiteDB Discord](https://discord.com/invite/hEY9JDb)
-* [IDM Discovery](https://www.idmdiscovery.com/) - Archivo de artistas IDM
 * [⁠Six Degrees of Hip-Hop](https://www.sixdegreesofhiphop.com/) - Mapa de conexiones de hip-hop
 * [Odesli](https://odesli.co/) / [Telegram Bot](https://t.me/odesli_bot) o [Squigly](https://squigly.link/) - Canción / Búsqueda de plataforma de podcasts
 * [TuneMyMusic](https://www.tunemymusic.com/) - Transferir listas de reproducción entre servicios

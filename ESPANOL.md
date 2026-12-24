@@ -3,7 +3,7 @@
 # Contenido en español
 
 > Todas las webs con contenido en español que recoge FMHY, traducidas y ordenadas, más las que añades tú en `extras.json`.
-> Última actualización: **23 de diciembre de 2026 a las 23:30** (hora de España).
+> Última actualización: **24 de diciembre de 2026 a las 23:26** (hora de España).
 
 **Leyenda:** ⭐ recomendado por FMHY · **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos
 
@@ -85,7 +85,7 @@
 * [Diccionario RAE en un clic](https://chromewebstore.google.com/detail/diccionario-rae-en-un-cli/gejdeepcjkfbepfkcfdgiodgoglakiii) - Extensión de diccionario
 * [SubDivX](https://www.subdivx.com/) - Subtítulos
 * [⁠Fundacion CNSE](https://fundacioncnse-dilse.org/) - Diccionario de lengua de signos española
-* [Diccionario de LESCO](https://diccionario.handsonlesco.com/) o [⁠Diccionario LESCO](https://lesco.cenarec.go.cr/index.php/diccionariolesco) - Diccionarios de lengua de signos costarricense
+* [Diccionario de LESCO](https://diccionario.handsonlesco.com/) - Diccionario de Lengua de Señas Costarricense
 * [WikiDex](https://www.wikidex.net/) - Wiki de Pokémon / [Discord](https://discord.com/invite/Tb6B3Fq)
 
 ### ▷ Descargas

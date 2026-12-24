@@ -109,6 +109,7 @@
 * [Vibe](https://thewh1teagle.github.io/vibe/) - Transcripción de audio / Windows, macOS, Linux
 * [Buzz](https://github.com/chidiwilliams/buzz) - Herramienta de transcripción de audio / Windows, macOS, Linux
 * [Handy](https://handy.computer/) - Herramienta de transcripción de audio / Windows, macOS, Linux / [Discord](https://discord.gg/WVBeWsNXK4) / [GitHub](https://github.com/cjpais/Handy)
+* [⁠Hex](https://anoma.ly/hex/) - Herramienta de transcripción de audio / Todas las plataformas
 * [Parakeet](https://huggingface.co/spaces/nvidia/parakeet-tdt-0.6b-v2) - Transcripción de audio / Web
 * [SpeechNotes](https://speechnotes.co/) - App de notas de reconocimiento de voz / Web
 * [VoiceNotebook](https://voicenotebook.com/) - Cuaderno de transcripción de voz / Android, iOS, Web
@@ -319,6 +320,7 @@
 * [ZippyJot](https://www.zippyjot.com/) - Partidas guardadas en la nube
 * [TinyList](https://tinylist.app/) - Partidas guardadas en la nube / [GitHub](https://github.com/baggachipz/tinylist)
 * [TextSlave](https://www.textslave.com/) - Partidas guardadas en la nube
+* [Self-Destructing Notes](almacen.md)
 
 ***
 
@@ -405,7 +407,7 @@
 * [⁠Neo](https://github.com/hughhowey/neo) - Editor de novelas
 * [Novelist](https://beta.novelist.app) - Editor de novelas
 * [Bibisco](https://bibisco.com/) - Editor de novelas
-* [Infinite Story](https://infinite-story.com/), [Strand](https://strand.jinay.dev/), [Agora](https://www.agorawriter.com/) o [WriteAlong](https://www.writealong.io/) - Escritura colaborativa / Comentarios
+* [Infinite Story](https://infinite-story.com/), [Strand](https://strand.jinay.dev/) o [Agora](https://www.agorawriter.com/) - Escritura colaborativa / Comentarios
 * [Gateway Forge](https://gatewayforge.com/) / [Modules](https://gatewayforge.com/resources) / [Discord](https://discord.gg/c3PEQxxKfn) o [Chronicler](https://chronicler.pro/) / [Discord](https://discord.gg/cXJwcbe2b7) / [GitHub](https://github.com/mak-kirkland/chronicler) - Construcción del mundo / Apps para escribir historias
 * [⁠Heavyweight](https://heavyweight.cc/) - Genere cartas que parezcan importantes
 * [LanguageIsAVirus](https://www.languageisavirus.com/) - Indicaciones de escritura

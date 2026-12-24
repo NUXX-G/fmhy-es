@@ -510,7 +510,7 @@
 * [SDO Dashboard](https://sdo.gsfc.nasa.gov/data/dashboard/) - Alimentación solar en directo
 * [SkyViewer](https://skyviewer.app/) o [100,000 Stars](https://stars.chromeexperiments.com/) - Visualizaciones interactivas de estrellas
 * [⁠Space Time](https://space.pointdynamics.com/) o [⁠SpaceSim](https://spacesim.co/) - Sistema Solar 3D / Simuladores del sistema estelar
-* [TheSkyLive](https://theskylive.com/), [Solar System Scope](https://www.solarsystemscope.com/), [⁠Luna Space Simulator](https://luna.watermelonson.com/) o [Atlas of Space](https://atlasof.space/) - Simuladores del Sistema Solar / Información
+* [TheSkyLive](https://theskylive.com/), [Solar System Scope](https://www.solarsystemscope.com/) o [⁠Luna Space Simulator](https://luna.watermelonson.com/) - Simuladores del Sistema Solar / Información
 * [CelesTrack](https://celestrak.org/) - Visualización de la órbita terrestre
 * [Space Object Comparison](https://mr21.github.io/space-object-comparison/) - Comparar tamaños de objetos celestes
 * [1 Pixel moon](https://www.joshworth.com/dev/pixelspace/pixelspace_solarsystem.html), [LightYear](https://www.lightyear.fm/) o [OMG SPACE](https://omgspace.net/) - Modelo a escala del sistema solar
@@ -554,7 +554,6 @@
 * [Energia-Buran Archive](https://buranarchive.space/) - Archivo de imágenes de Energia-Buran / [X](https://x.com/11K25_Energia)
 * [Andegraf Rockets](https://rockets.andegraf.com/) - Diagramas de cohetes
 * [⁠Gunter's Space Page](https://space.skyrocket.de/) - Enciclopedia satelital / Iniciar base de datos / [X](https://x.com/Skyrocket71)
-* [⁠Sven's Space Place](https://www.svengrahn.pp.se/) - Análisis técnico de la misión espacial
 * [Orbiter](https://www.orbiter-forum.com/) - Simulador de vuelos espaciales de código abierto / [Subreddit](https://www.reddit.com/r/Orbiter/) / [GitHub](https://github.com/orbitersim/orbiter)
 * [Sen](https://www.sen.com/) - Transmisión en directo de la ISS + Archivo de vídeos / [YouTube](https://www.youtube.com/@Sen) / [X](https://x.com/sen)
 * [ISS In Realtime](https://issinrealtime.org/) - Repeticiones históricas de misiones de la ISS / Base de datos
@@ -981,7 +980,7 @@
 * [Guitar Fretboard](https://muted.io/guitar-fretboard/), [Fretastic](https://fretastic.com/guitar) o [Gitori](https://www.gitori.com/) - Diapasones virtuales / Lecciones de guitarra
 * [⁠StudyBass](https://www.studybass.com/) - Lecciones de bajo en línea
 * [coop3rdrumm3r](https://www.drumeo.com/coop3rdrumm3r/) o [FreeDrumLessons](https://www.youtube.com/c/freedrumlessons) - Lecciones de batería
-* [911tabs](https://www.911tabs.com/) o [Finger Tabs](https://fingertabs.com/) - Pestañas
+* [911tabs](https://www.911tabs.com/) - Pestañas
 * [Jazz Improvisor](https://www.cs.hmc.edu/~keller/jazz/improvisor/) - Jazz improvisado
 * [LearningSynths](https://learningsynths.ableton.com/) - Sintetizadores
 * [Sight Singing Factory](https://www.sightreadingfactory.com/) - Práctica de canto a la vista
@@ -1145,7 +1144,7 @@
 * [r/UnearthedArcana](https://www.reddit.com/r/UnearthedArcana/) - Subreddit de contenido casero de D&D
 * [Cruinne's D&D Reading Room](https://arcadia.net/Cruinne/DnD/Articles/worldbuilding.html) - Lista de verificación de construcción de mundos de D&D
 * [⁠DiceCloud](https://dicecloud.com/) - Administrador de personajes de D&D 5e / [GitHub](https://github.com/ThaumRystra/DiceCloud/)
-* [⁠DMHeroes](https://dmheroes.com/) - Generador de PNJ de D&D / [Clásico](http://classic.dmheroes.com/)
+* [⁠DMHeroes](https://dmheroes.com/) - Generador de PNJ de D&D
 * [Tetra-cube](https://tetra-cube.com/dnd/dnd-statblock.html) - Generador de bloques de estadísticas de monstruos
 
 ***
@@ -1701,7 +1700,6 @@
 * [delightful humane design](https://codeberg.org/teaserbot-labs/delightful-humane-design) - Recursos de diseño humano
 * [Laws of UX](https://lawsofux.com/) - Máximas / Principios para diseñadores de UI
 * [Deceptive Patterns](https://www.deceptive.design/) - Ejemplos de experiencias de usuario engañosas
-* [UI Coach](https://uicoach.io/) - Generador de desafíos de diseño de interfaz de usuario
 * [BFE.dev](https://bigfrontend.dev/) - Aprenda el desarrollo frontend / Interactivo
 * [HTML Dog](https://htmldog.com/) - Tutoriales y ejemplos de frontend
 * [FrontEndMentor](https://www.frontendmentor.io/) - Desafíos del diseño frontend
@@ -1933,7 +1931,6 @@
 * ⭐ **[Anki](https://apps.ankiweb.net/)** - App de tarjetas de memoria / [Subreddit](https://www.reddit.com/r/Anki/) / [Discord](https://discord.gg/jUvBM2sEs4) / [GitHub](https://github.com/ankitects/anki)
 * ⭐ **Herramientas Anki** - [Add-ons](https://ankiweb.net/shared/addons) / [Decks](https://ankiweb.net/shared/decks) / [Recursos](https://docs.ankiweb.net/resources.html)
 * [Anki Android](https://github.com/ankidroid/Anki-Android) o [AnkiWeb (iOS)](https://ankiweb.net/decks) - Apps móviles de Anki / [Discord](https://discord.gg/qjzcRTx)
-* [StudyCraft](https://studycraft.dev/) - App de tarjetas de memoria / [GitHub](https://github.com/rodmarkun/StudyCraft)
 * [StudyLib](https://www.studylib.net/) - Tarjetas de memoria online
 * [Flippity](https://www.flippity.net/) - Tarjetas de memoria online
 * [revisiondojo](https://www.revisiondojo.com/) - Tarjetas de memoria online
@@ -1964,7 +1961,7 @@
 * [Qalculate](https://qalculate.github.io/) - Calculadora de escritorio
 * [QwikTape](https://github.com/4silvertooth/QwikTape) - Calculadora de estilo de nota
 * [Kalker](https://kalker.xyz/), [⁠SpeedCrunch](https://heldercorreia.bitbucket.io/speedcrunch/index.html), [Learnbin Lab](https://lab.learnbin.net/) o [Numbat](https://numbat.dev/) - Calculadoras científicas
-* [⁠Numla](https://numla.app/) / [GitHub](https://github.com/davidesantangelo/numla) o [Math Notepad](https://mathnotepad.com/) - Blocs de notas calculativos en directo
+* [Math Notepad](https://mathnotepad.com/) - Blocs de notas calculativos en directo
 * [PhotoMath](android-ios.md#-apk-modificados) (search), [Mathway](https://www.mathway.com/), [MathDF](https://mathdf.com/), [Tiger Algebra](https://www.tiger-algebra.com/), [⁠Maxima](https://maxima.sourceforge.io/) o [Symbolab](https://www.symbolab.com/) - Matemáticas / Solucionadores de problemas de álgebra
 
 ***

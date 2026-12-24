@@ -67,7 +67,7 @@
 * [axinstagram](https://axinstagram.com/) / [GitHub](https://github.com/edideaur/axinstagram/) o [⁠OGInstagram](https://oginstagram.com/) / [GitHub](https://github.com/seirenkr/OGInstagram) - Arreglar incrustaciones de Instagram
 * [⁠fxTikTok](https://github.com/okdargy/fxTikTok) - Reparar incrustaciones de TikTok
 * [Discord Packages](https://github.com/peterhanania/discord-package) - Ver paquetes de Discord / Establecer idioma de la cuenta Inglés / Autohospedaje para mayor privacidad / [Discord](https://discordpackage.com/discord)
-* [Hammertime](https://hammertime.cyou/), [Dank.tools](https://dank.tools/discord-timestamp), [⁠DiscTimestamps](https://disctimestamps.com/), [discordtimestampgenerator.net](https://discordtimestampgenerator.net/) o [discord-timestamps](https://r.3v.fi/discord-timestamps/) - Generadores de marcas de tiempo de discordia
+* [Hammertime](https://hammertime.cyou/), [Dank.tools](https://dank.tools/discord-timestamp) o [discord-timestamps](https://r.3v.fi/discord-timestamps/) - Generadores de marcas de tiempo de discordia
 * [TagMap](https://tagmap.io/) - Conoce gente con intereses similares
 
 ***
@@ -128,7 +128,6 @@
 * [Craig](https://craig.chat/) - Bot grabador de canales de voz / [Copia de seguridad](https://craig.chat/giarc/)
 * [MonitoRSS](https://monitorss.xyz/) o [ReadyBot](https://readybot.io/) - Bots de discordia RSS
 * [⁠appeal.gg](https://dashboard.appeal.gg/) - Panel de gestión de apelaciones de prohibición del servidor
-* [Steambase Bot](https://steambase.io/tools/steam-discord-bot) - Bot de información de Steam
 * [⁠Wispbyte](https://wispbyte.com/) - Alojamiento gratuito del servidor Discord Bot / 512 MB de RAM / Disco de 1GB / Ancho de banda ilimitado
 * [Red Discordbot](https://github.com/Cog-Creators/Red-DiscordBot) o [Discord-Bot](https://github.com/CorwinDev/Discord-Bot) - Bots de moderación de discordia autohospedables
 * [Wickbot](https://wickbot.com/) - Bot de seguridad de discordia
@@ -698,7 +697,6 @@
 * [Fediverse Near Me](https://umap.openstreetmap.fr/en/map/fediverse-near-me_828094)
 * [pixelfed](https://pixelfed.org/) - Red social descentralizada para compartir imágenes / Requiere registro / [Herramientas](herramientas-redes-sociales.md#-herramientas-alimentadas-por-píxeles) / [Android](https://github.com/pixelfed/pixelfed)
 * [Nostr](https://nstart.me/), [2](https://nostr.com/) - Alternativa a Twitter / [Apps](https://nostrapps.com/) / [Recursos](https://nostr.net/)
-* [FediDB](https://fedidb.org/) - Estadísticas de red
 * [Fedi.Tips](https://fedi.tips/) - Guía del diverso universo
 * [FediSearch](https://fedi-search.com/) - Búsqueda fediversa
 * [Fedi.Garden](https://fedi.garden/) - Directorio de usuarios seleccionado

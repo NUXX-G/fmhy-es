@@ -129,7 +129,6 @@
 * [r/GRATIS](https://reddit.com/r/FREE/)
 * [⁠r/freebies](https://www.reddit.com/r/freebies/)
 * [r/eRegalos](https://reddit.com/r/eFreebies)
-* [r/udemyfreebies](https://reddit.com/r/udemyfreebies)
 * [r/Libros electrónicos gratuitos](https://reddit.com/r/FreeEBOOKS)
 
 ***
@@ -218,11 +217,10 @@
 * ⭐ **[Tandoor Recipes](https://docs.tandoor.dev/)**, [Mealie](https://mealie.io/) / [Discord](https://discord.com/invite/QuStdQGSGK), [⁠RecipeSage](https://recipesage.com/) / [GitHub](https://github.com/julianpoy/recipesage), [Cooked](https://cooked.wiki/), [⁠GrubPick](https://grubpick.com/) o [ManageMeals](https://managemeals.com/) - Administradores de recetas
 * ⭐ **[Noods.io](https://noods.io/)**, [Just the Recipe](https://www.justtherecipe.com/), [WheresTheDish](https://www.wheresthedish.com/), [⁠Forkestrate](https://app.forkestrate.com/), [Copy Me That](https://www.copymethat.com/), [drizzlelemons](https://www.drizzlelemons.com/) o [PlainOldRecipe](https://www.plainoldrecipe.com/) - Extraer recetas de sitios / [Firefox](https://addons.mozilla.org/en-US/firefox/addon/recipe-filter/) / [Chrome](https://chromewebstore.google.com/detail/ahlcdjbkdaegmljnnncfnhiioiadakae)
 * ⭐ **[SuperCook](https://www.supercook.com/)** - Buscador de recetas
-* [MyFridgeFood](https://myfridgefood.com/), [RecipeRadar](https://www.reciperadar.com/) o [WhiskIt](https://whiskit.ai/) - Encuentre recetas basadas en ingredientes
+* [MyFridgeFood](https://myfridgefood.com/) o [RecipeRadar](https://www.reciperadar.com/) - Encuentre recetas basadas en ingredientes
 * [Food Mood](https://artsandculture.google.com/experiment/food-mood/HwHnGalZ3up0EA?hl=en) - Combine dos cocinas para recetas
 * [⁠RecipeTables](https://recipetables.com/) - Convertir recetas en tablas de preparación
 * [Fit Men Cook](https://fitmencook.com/) o [PunchFork](https://www.punchfork.com/) - Recetas
-* [Search-22](https://search-22.com/recipe-search-tools) - Búsqueda de recetas en varios sitios
 * [Wikibook Recipes](https://wikibooks.org/wiki/Category:Cookbook) - Wiki de recetas
 * [Epicurious](https://www.epicurious.com/) - Buscador de recetas / Índice
 * [PublicDomainRecipes](https://publicdomainrecipes.com/) - Buscador de recetas / [GitHub](https://github.com/ronaldl29/public-domain-recipes)
@@ -366,6 +364,7 @@
 * [⁠EntertainMe](https://www.entertainme.fun/) - Calendarios deportivos / Horarios
 * [Sofascore](https://www.sofascore.com/) o [⁠FlashScore](https://www.flashscore.com/) - Resultados deportivos, situación y horarios
 * [⁠Sports Reference](https://www.sports-reference.com/), [⁠Real Sports](https://www.realapp.com/) o [Opta Analyst](https://theanalyst.com/) - Estadísticas deportivas / Puntuaciones / Analítica
+* [⁠HideScore](https://hidescore.com/) - Resultados deportivos sin spoilers / Lo más destacado
 * [⁠spotrac](https://www.spotrac.com/) - Base de datos financiera deportiva / Contratos
 * [The Number Wall](https://thenumberwall.com/) - Base de datos de números de Jersey
 * [⁠PROGRID](https://www.progrid.org/) - Calendario de la NFL / Cuadro de horarios
@@ -753,7 +752,7 @@
 * ⭐ **[Newsit](https://newsit.benwinding.com/)** - Widget de comentarios de la página web / [GitHub](https://github.com/benwinding/newsit)
 * ⭐ **[Modern HN](https://greasyfork.org/scripts/578540)** / [2](https://www.modernhn.com/) - Extensión de interfaz de usuario moderna
 * [Orange Juice](https://oj-hn.com/) - Funciones de noticias sobre piratas informáticos / Extensión / [GitHub](https://github.com/OrangeJuiceExtension/OrangeJuice)
-* [Hacki](https://github.com/Livinglist/Hacki) o [Harmoni](https://play.google.com/store/apps/details?id=com.simon.harmonichackernews) / [GitHub](https://github.com/SimonHalvdansson/Harmonic-HN) - Apps de noticias para hackers de Android
+* [Hacki](https://github.com/Livinglist/Hacki) o [Harmonic](https://play.google.com/store/apps/details?id=com.simon.harmonichackernews) / [GitHub](https://github.com/SimonHalvdansson/Harmonic-HN) - Apps de noticias para hackers de Android
 * [ZCombinator](https://github.com/Livinglist/ZCombinator), [HACK](https://apps.apple.com/app/id1464477788), [Octal](https://apps.apple.com/app/id1308885491), [Hackers](https://apps.apple.com/app/id603503901) o [Hacki](https://apps.apple.com/app/id1602043763) - Apps de noticias para hackers de iOS
 * [The Hacker Herald](https://hackerherald.com/), [⁠Brutalist HN](https://brutalisthackernews.com/), [unslop.news](https://www.unslop.news/) o [hckrnws](https://www.hckrnws.com/) - Interfaces HN
 * [HNRankings](https://hnrankings.com/) - Lo mejor de / Agregador de publicaciones principales
@@ -1553,7 +1552,7 @@
 * [Frantic Fanfic](https://franticfanfic.com/) - Juego de chat de fanfiction
 * [bugs](https://nobodyhere.com/bugs/) o [Posting.Cool](https://posting.cool/) - Foros de temas aleatorios
 * [⁠Suntown](https://suntown.town/) - Salón social diario limitado
-* [⁠Perfectly Imperfect](https://www.pi.fyi/) o [⁠Bliish](https://bliish.com/) - Sitios de redes sociales al estilo de Internet de la vieja escuela
+* [⁠Perfectly Imperfect](https://www.pi.fyi/) - Sitio de redes sociales al estilo de Internet de la vieja escuela
 * [⁠CozyTalk](https://cozy.talk/) - Chat minimalista de estilo retro / Foro
 * [Earth Reviews](https://neal.fun/earth-reviews/) - Ayude a mejorar la simulación
 * [Virtual World List](https://virtualworldslist.neocities.org/) - Lista de mundos virtuales

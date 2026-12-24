@@ -102,7 +102,7 @@
 * [eMule](https://www.emule-project.com/) - App para compartir archivos / Windows / [GitHub](https://github.com/irwir/eMule)
 * [⁠RetroShare](https://retroshare.cc/) - App para compartir archivos / [GitHub](https://github.com/RetroShare/RetroShare/)
 * [mega.archive (Discord)](https://discord.gg/R3zEZUPp3Q) / [Chat](https://discord.gg/ZRhpUtzvkC) - Archivo Megadrive
-* [Mamont](https://www.mmnt.ru/int/) o [Search-22](https://search-22.com/ftp-search-tools) - Búsqueda FTP
+* [Mamont](https://www.mmnt.ru/int/) - Búsqueda FTP
 * [Sala De Espera](https://matrix.to/#/!qbOtnJEDGsPuWZBHLX:matrix.org?via=matrix.org) - Comunidad para compartir unidades
 * [Open Directory Downloader](https://github.com/KoalaBear84/OpenDirectoryDownloader) - Indexador de directorio abierto
 * [DemoZoo](https://demozoo.org/), [Pouet](https://www.pouet.net/prodlist.php), [Curio](https://curio.scene.org/) o [scene.org](https://files.scene.org/) - Archivos de la demostración
@@ -232,7 +232,7 @@
 * [⁠NullBeat](https://nullbeat.thevolecitor.qzz.io/) - Ripper FLAC de CD y audio de alta resolución basado en TorBox
 * [⁠Get4All](https://get4all.org/) - Omisión de enlace premium / Utiliza UBO + [Filter](https://pastebin.com/VFrdqPTe) y [Redirect Bypassers](herramientas-internet.md#-saltador-de-redirecciones)
 * [⁠Rip Anything From Anywhere](https://anything.rip/) - Bypass de múltiples sitios
-* [iTeraPlay](https://iteraplay.com/), [Terabox Downloader](https://getindevice.com/terabox-downloader/), [⁠TeraBox Gen](https://terabox.hnn.workers.dev/), [TeraFetch](https://terafetch.com/) o [1024TeraDL](https://1024teradl.com/) - ⁠Descargadores de vídeos TeraBox
+* [Terabox Downloader](https://getindevice.com/terabox-downloader/), [⁠TeraBox Gen](https://terabox.hnn.workers.dev/), [TeraFetch](https://terafetch.com/) o [1024TeraDL](https://1024teradl.com/) - ⁠Descargadores de vídeos TeraBox
 * [Multi-OCH Helper](https://greasyfork.org/en/scripts/13884-multi-och-helper) - Envíe rápidamente enlaces DDL a Premiumize y NoPremium
 * [Debrid Media Manager](https://debridmediamanager.com/), [⁠Debrid Vault](https://debridvault.elfhosted.com/) o [Debrid Vault + Eclipse](https://discord.gg/B3QKzPRjhM) - ⁠Gerentes de debrid / Administradores de la nube
 * [Pixeldrain Limit Bypass](https://pixeldrain-bypass.gamedrive.org/) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/pixeldrain.md)

@@ -72,7 +72,6 @@
 * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - Cliente SSH y Telnet
 * [Webhook.site](https://webhook.site/) - Herramientas de webhook
 * [⁠Nept](https://nept.cloud/) - Implemente instantáneamente más de 20 marcos (implemente Next.js, Python, Go, etc.)
-* [Libraries.io](https://libraries.io/) - Búsqueda de paquetes, marcos y herramientas
 * [Deps.dev](https://deps.dev/) - Búsqueda de paquetes de código abierto
 * [⁠bin](https://github.com/marcosnils/bin) - Administrador binario / Windows, macOS, Linux
 * [N8N](https://github.com/n8n-io/n8n) / [Workflow Index](https://github.com/Zie619/n8n-workflows) - Automatización del flujo de trabajo
@@ -170,7 +169,7 @@
 * 🌐 **[Console](https://console.substack.com/)** - Buscar proyectos en OpenSourceHub.io
 * 🌐 **[Forge Comparison](https://git.sdf.org/humanacollaborator/humanacollabora/src/branch/master/forge_comparison.md)** o [Forgejo](https://forgejo.org/compare/#only-develops-free-software) - Comparación de herramientas de colaboración Git
 * ↪️ **[Índices de proyectos Git](miscelanea.md#-índices-de-proyectos-git)**
-* ⭐ **[Fork](https://git-fork.com/)** (infinite trial),[GH Desktop Plus](https://github.com/desktop-plus/desktop-plus), [SourceGit](https://sourcegit-scm.github.io/) o [GitButler](https://github.com/gitbutlerapp/gitbutler) - Clientes de escritorio Git
+* ⭐ **[Fork](https://git-fork.com/)** (infinite trial), [GH Desktop Plus](https://github.com/desktop-plus/desktop-plus), [SourceGit](https://sourcegit-scm.github.io/) o [GitButler](https://github.com/gitbutlerapp/gitbutler) - Clientes de escritorio Git
 * [⁠git.gay](https://git.gay/), [GitHub.com](https://github.com/), [⁠CodeFloe](https://codefloe.com/), [⁠Tangled](https://tangled.org/) / [Discord](https://discord.com/invite/W7SRR4xHhd), [GitLab](https://about.gitlab.com/), [Radicle](https://radicle.dev/), [⁠Upd.dev](https://upd.dev/), [Codeberg](https://codeberg.org/) / [Matrix](https://matrix.to/#/#codeberg-space:matrix.org), [git.sr.ht](https://git.sr.ht/), [GitGud.io](https://about.gitgud.io/), [GitGud](https://gitgud.io/) o [Notabug](https://notabug.org/) - Servicios de alojamiento Git
 * [Forgejo](https://forgejo.org/) o [Gitea](https://about.gitea.com/) - Plataformas de repositorio autohospedadas
 * [Git](https://git-scm.com/) o [Jujutsu](https://www.jj-vcs.dev) - Sistemas de control de versiones
@@ -473,7 +472,7 @@
 * [Code2Flow](https://app.code2flow.com/) o [Flowchart.js](https://flowchart.js.org/) - Convertidor de código a diagrama de flujo
 * [tuc](https://github.com/riquito/tuc) - Corte de código mejorado
 * [massCode](https://masscode.io/) - Administrador de fragmentos de código
-* [Ray](https://www.ray.so/), [Carbon](https://carbon.now.sh/), [CodeImage](https://codeimage.dev/), [ShowCode](https://showcode.app/), [Beauty Codes](https://code.html.zone/) o [Chalk](https://chalk.ist/) - Herramientas de captura de pantalla de código
+* [Ray](https://www.ray.so/), [Carbon](https://carbon.now.sh/), [CodeImage](https://codeimage.dev/), [ShowCode](https://showcode.app/) o [Chalk](https://chalk.ist/) - Herramientas de captura de pantalla de código
 * [Meld](https://meld.app/) / [2](https://meldmerge.org/) o [WinMerge](https://winmerge.org/) - Archivo / Herramientas de comparación de directorios
 * [0xacab](https://about.0xacab.org/) - Anfitrión del código
 * [RTutor](https://rtutor.ai/) - Traducir lenguaje natural a código R / Sin registro
@@ -553,7 +552,6 @@
 * [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) - Intérprete de código local / Sin registro / [Discord](https://discord.gg/Hvz9Axh84z)
 * [⁠T3 Code](https://t3.codes/) - Cliente de agente multiplataforma / [Discord](https://discord.gg/jn4EGJjrvv) / [GitHub](https://github.com/pingdotgg/t3code)
 * [Code Web Chat](https://github.com/robertpiosik/CodeWebChat) - IA para programar / Sin registro / [Discord](https://discord.com/invite/KJySXsrSX5)
-* [Supermaven](https://supermaven.com/) - Codificación de finalización de pestañas AI / Sin registro / [Discord](https://discord.com/invite/QQpqBmQH3w)
 * [Qodo](https://www.qodo.ai/) - IA para programar
 * [⁠ZCode](https://zcode.z.ai/) - IA para programar / [GitHub](https://github.com/zai-org/ZCode)
 * [Ampcode](https://ampcode.com/) - IA para programar
@@ -1020,7 +1018,7 @@
 
 # ► Herramientas de hosting
 
-* 🌐 **[FreeHosts](https://freehosts.eu/)** o **[Awesome-Web-Hosting](https://nuhmanpk.github.io/Awesome-Web-Hosting/)** / [GitHub](https://github.com/nuhmanpk/Awesome-Web-Hosting) - Índices de proveedores de hosting gratuitos
+* 🌐 **[FreeHosts](https://freehosts.eu/)** o **[Awesome-Web-Hosting](https://github.com/nuhmanpk/Awesome-Web-Hosting)** - Índices de proveedores de hosting gratuitos
 * 🌐 **[Awesome Cloudflare](https://github.com/irazasyed/awesome-cloudflare)** - Índice de recursos de Cloudflare
 * 🌐 **[VPS Comparison Chart](https://vpsfilter.com/)**, [⁠servers.fyi](https://www.servers.fyi/), [⁠VPS Price Tracker](https://vpspricetracker.com/) o [Bitcoin VPS](https://bitcoin-vps.com/) - Comparaciones de VPS
 * ↪️ **[Bloqueo de anuncios DNS](privacidad.md#-bloqueo-de-anuncios-dns)** - Proveedores de DNS y bloqueo de publicidad
@@ -1175,7 +1173,7 @@
 * 🌐 **[Awesome CI/CD Security](https://github.com/myugan/awesome-cicd-security)** - Recursos de seguridad de CI/CD
 * ↪️ **[Aprendizaje en ciberseguridad](educacion.md#-ciberseguridad)**
 * [⁠Threat Actor](https://www.shenouda.nl/threat-actor/), [⁠Ransomware.live](https://www.ransomware.live/) o [X-Force Exchange](https://exchange.xforce.ibmcloud.com/) - Plataformas de inteligencia de actores de amenazas
-* [Advisory Database](https://github.com/github/advisory-database), [⁠VEXRA](https://redteam.asia/exploit-repo/), [ThreatFox](https://threatfox.abuse.ch/), [Exploit DB](https://www.exploit-db.com/) o [Att&ck](https://attack.mitre.org/) - Bases de datos de defensa de la ciberseguridad
+* [Advisory Database](https://github.com/github/advisory-database), [ThreatFox](https://threatfox.abuse.ch/), [Exploit DB](https://www.exploit-db.com/) o [Att&ck](https://attack.mitre.org/) - Bases de datos de defensa de la ciberseguridad
 * [Bazaar](https://bazaar.abuse.ch/), [MalShare](https://malshare.com/), [URLhaus](https://urlhaus.abuse.ch/), [PulseDive](https://pulsedive.com/) o [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/) - Búsqueda de malware / Índices
 * [ThreatMap](https://threatmap.checkpoint.com/), [Threat Radar](https://radar.offseq.com/) o [CyberMap](https://cybermap.kaspersky.com/) - Mapas de distribución de malware en directo
 * [Rawsec's CyberSecurity Inventory](https://inventory.raw.pm/) - Recursos de ciberseguridad

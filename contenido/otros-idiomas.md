@@ -88,7 +88,6 @@
 * [⁠Kindleeon](https://t.me/kindleeon) - Libros para Kindle
 * [Azoramoon](https://azorafly.com/) - Manga
 * [KenManga](https://ar.kenmanga.com/) - Manga
-* [hijala](https://www.hijala.com/) - Manga / [Discord](https://discord.com/invite/sGTBCDeE2J)
 * [Stellar Saber](https://stellarsaber.pro/) - Manga
 * [⁠Arab Comics](https://arabcomics.net/) - Cómics / Requiere registro
 * [Aldiwan](https://www.aldiwan.net/) - Poemas / [Telegram](https://t.me/AldiwanNet)
@@ -147,6 +146,7 @@
 
 * [NovaPlay](https://play.nova.bg/) - TV en directo / Series / Subtitulado / Doblado / 1080p
 * [Filmifen](https://filmifen.com/) - Películas / Subtitulado / Doblado
+* [⁠FilmiZip](https://filmizip.com/) - Películas / Series
 * [BGTVI](https://bgtvi.com/) - Series / Subtitulado / Doblado / 720p
 * [BGESTV](https://bgestv.com) - Series / Subtitulado / Doblado / 720p
 * [Seir Sanduk](https://seirsanduk.online/) - TV en directo
@@ -244,7 +244,6 @@
 ## ▷ Streaming / 串流
 
 * 🌐 **[Chinese Drama Site Index](https://www.reddit.com/r/CDrama/wiki/streaming)** - Índice de sitios de dramas chinos
-* 🌐 **[klyingshi](https://www.klyingshi4.com/)** - Índice de sitios de transmisión chinos
 * ⭐ **[BiliBili](https://www.bilibili.com/)** o [BiliBili.tv](https://www.bilibili.tv/) - Alternativa de YouTube y TikTok / [Resources / Tools](herramientas-redes-sociales.md#-herramientas-para-bilibili)
 * [Tencent Video](https://v.qq.com/) - Películas / Series / Anime / Dibujos animados / Subtitulado / Doblado / 1080p / [Descargador](https://weibomiaopai.com/online-video-downloader/tencent)
 * [MoMoVOD](https://momovod.app/) - Películas / Series / Anime / Subtitulado / 1080p
@@ -286,7 +285,6 @@
 * [tuoverse](https://tuoverse.com/) - Ficción
 * [⁠EPUB.MOE](https://epub.moe/) - Ficción / No ficción
 * [BooksThatMakeYouThink](https://t.me/BooksThatMakeYouThink) - No ficción
-* [AutumnWindBookstore](https://www.qiufengshuwu.com/) - Ficción
 * [ixdzs](https://ixdzs.tw/) - Ficción
 * [99csw.com](https://99csw.com/) - Ficción / No ficción
 * [nunubook.com](https://nunubook.com/) - Ficción / No ficción
@@ -600,7 +598,6 @@
 
 ## ▷ Lectura / Lesen
 
-* [Dokumen](https://dokumen.pub/) - Libros
 * [EBook Land](https://www.ebook-land.cc/index.php) - Libros / Revistas
 * [DownMagaz](https://de.downmagaz.net/) - Revistas / NSFW
 * [MyComics](https://www.mycomics.de/) - Cómics
@@ -699,7 +696,7 @@
 
 ## ▷ Descargando
 
-* ⭐ **[VegaMovies](https://1vegamovies.baby/)** - Películas / Series / Anime / 4K / 1080p / Algo de NSFW / [Telegram](https://telegram.dog/vega_officials)
+* ⭐ **[VegaMovies](https://1vegamovies.fit/)** - Películas / Series / Anime / 4K / 1080p / Algo de NSFW / [Telegram](https://telegram.dog/vega_officials)
 * ⭐ **[UHDMovies](https://modlist.in/?type=uhdmovies)** - Películas / 4K
 * ⭐ **[HDHub4u](https://hdhub4u.fr/)** - Películas / Series / 1080p / 4K
 * ⭐ **[MoviesMod](https://mmodlist.org/?type=hollywood)** - Películas / Series / Subtitulado / Doblado / 1080p / [Bypass](https://greasyfork.org/en/scripts/474747)
@@ -736,7 +733,7 @@
 * ⭐ **[Kartoons](https://kartoons.to/home)** - Dibujos animados / [Discord](https://discord.com/invite/5fKH3TYVmE)
 * ⭐ **[PirateXPlay](https://piratexplay.cc/)** - Dibujos animados / Anime / [Espejos](https://piratexplay.com/)
 * ⭐ **[ToonStream](https://toonstream.vip/)** - Dibujos animados / Anime / 1080p / [Telegram](https://telegram.me/toonstream)
-* ⭐ **[MultiMovies](https://multimovies.wtf/)** - Películas / Series / .guru siempre redirige a principal / [Telegram](https://telegram.me/+8Is7Ezz56fNkZDZl)
+* ⭐ **[MultiMovies](https://multimovies.help/)** - Películas / Series / .guru siempre redirige a principal / [Telegram](https://telegram.me/+8Is7Ezz56fNkZDZl)
 * ⭐ **[Anime World India](https://watchanimeworld.one/)**, [2](https://animesalt.cx/) - Anime
 * [TamilMV](https://www.1tamilmv.lease/) - Películas / Series / Anime / Subtitulado / Doblado / 4K / 1080p / Lenguas de la India / [Telegram](https://t.me/tmvog)
 * [Einthusan](https://einthusan.tv/) - Películas / 1080p / Se requiere VPN
@@ -744,7 +741,7 @@
 * [⁠VyseTV](https://vysetv.cc/) - Todas las plataformas / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv)
 * [CinemaOS](https://cinemaos.live/), [2](https://cinemaos.tech/) - Películas / Series / Anime / Siguiente automático / Ver en grupo / [Discord](https://discord.gg/38yFnFCJnA)
 * [TamilGun](https://tamilgun.now/) - Películas tamiles / Series / Doblado / 1080p / 720p
-* [1Waves](http://1waves.gd/), [1Flex](https://www.1flex.org/) o [1Tube](https://www.1tube.org/) - Películas / Series / Anime / Siguiente automático / [4K Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1shows-note.md)
+* [1Waves](http://1waves.gd/), [1Flex](https://www.1flex.org/) o [1Tube](https://www.1tube.org/) - Películas / Series / Anime / Siguiente automático
 * [tamilbulb](https://tamilbulb.cc/) - Películas tamiles
 * [tamilblasters](https://www.1tamilblasters.tech/) - Películas / Series / Anime
 * [BollyZone](https://www.bollyzone.to/) - Películas / Series / 1080p
@@ -764,7 +761,6 @@
 * [⁠Anixo](https://anixohindi.cc/) - Anime
 * [⁠AniDisk](https://anidisk.org/) - Anime
 * [⁠Anime Sky](https://animesky.app/) - Anime
-* [1XAnime](https://1xanimes.com/) - Anime / [Telegram](https://t.me/onexanimes)
 * [Aniflix](https://aniflix.uno/) - Anime / [Telegram](https://t.me/Aniflix_Anime_Requests)
 * [desidubanime](https://www.desidubanime.me/) - Anime
 * [mxplayer](https://www.mxplayer.in/) - Películas
@@ -937,7 +933,6 @@
 * [KL](https://klz9.com/idx) - Manga
 * [A-zmanga](https://www.a-zmanga.net/) - Manga
 * [AsianMediaBlog Manga](https://asiamediablog.com/media/comic/manga/) - Manga
-* [Comic77.com](https://comic77.com/) - Manga
 * [888DL](https://888dl.ps/) - Manga
 * [KLManga](https://klz9.com/) - Manga
 * [rawkuma](https://rawkuma.net/) - Manga
@@ -1015,7 +1010,6 @@
 
 ## ▷ Streaming / پخش
 
-* [Live Farsi](https://www.diycraftsguide.com/safeasli) - Películas persas / Series / en directo / 1080p
 * [Nostalgik](https://nostalgiktv.org/) - Películas persas / Series / Dibujos animados / 720p
 * [imvbox](https://www.imvbox.com/) - Películas / Series / Subtitulado
 * [hikoca](https://persiamovbox.com/) - Películas / Series
@@ -1057,7 +1051,7 @@
 * ⭐ **[Shinden](https://shinden.pl/)** - Anime / Subtitulado / 1080p / [Discord](https://discord.gg/xyH5uS6)
 * ⭐ **[Obejrzyj](https://www.obejrzyj.to/)** - Películas / Series
 * ⭐ **[Grupa Mirai](https://www.grupa-mirai.pl/)** - Anime / Subtitulado / 1080p / [Discord](https://discord.gg/WyXrp6ZK5J)
-* ⭐ **[Strumyk](https://strumyk.pk/)** o [Strims24](https://strims24.pl/) / [2](https://strims24.st/) - Agregador de transmisiones / [Estado](https://strumyk.domains/)
+* ⭐ **[Strumyk](https://strumyk.pk/)**, [2](https://strims24.st/) - Agregador de transmisiones / [Estado](https://strumyk.domains/)
 * [Virpe](https://virpe.cc/) - Películas / Series
 * [Vestroiakr](https://vestroiakr.blogspot.com/) - Películas / Series / Anime
 * [Zaluknij](https://zaluknij.cc/) - Películas / Series / Anime
@@ -1242,7 +1236,6 @@
 * [Deseneledublate](https://deseneledublate.com/) - Películas / Series / Subtitulado / 720p
 * [fsonline](https://www3.fsonline.app/) - Películas / Series / Subtitulado
 * [desenefaine](https://desenefaine.com/) - Películas / Series / Subtitulado
-* [xfilme](https://xfilme.ro/) - Películas
 * [clicksud](https://click-sud.pro/) - Series
 * [filmflix](https://filmflix.ro/) - Películas
 * [vezihd](https://vezihd.ro/) - Películas
@@ -1429,7 +1422,7 @@
 * [Diccionario RAE en un clic](https://chromewebstore.google.com/detail/diccionario-rae-en-un-cli/gejdeepcjkfbepfkcfdgiodgoglakiii) - Extensión de diccionario
 * [SubDivX](https://www.subdivx.com/) - Subtítulos
 * [⁠Fundacion CNSE](https://fundacioncnse-dilse.org/) - Diccionario de lengua de signos española
-* [Diccionario de LESCO](https://diccionario.handsonlesco.com/) o [⁠Diccionario LESCO](https://lesco.cenarec.go.cr/index.php/diccionariolesco) - Diccionarios de lengua de signos costarricense
+* [Diccionario de LESCO](https://diccionario.handsonlesco.com/) - Diccionario de Lengua de Señas Costarricense
 * [WikiDex](https://www.wikidex.net/) - Wiki de Pokémon / [Discord](https://discord.com/invite/Tb6B3Fq)
 
 ## ▷ Descargas
@@ -1674,6 +1667,7 @@
 * [Dizilla](https://dizilla.la/), [2](https://selcukflix.app/), [3](https://asyawatch.com/) - Películas / Series / Subtitulado / Doblado / 1080p / Bloqueo regional
 * [kultfilmler](https://kultfilmler.net/) - Películas / Series / Anime
 * [Diziyou](https://www.diziyou.love/) - Series / Subtitulado / Doblado / 1080p
+* [⁠Dizibox (live)](https://ddizibox.live/) - Películas / Series / Usa un bloqueador de anuncios
 * [Dizibox](https://www.dizibox.live/), [2](https://yabancidizi.news/) - Series / Subtitulado / 1080p
 * [Turkish123](https://turkish123.wtf/) o [Yoturkish](https://yoturkish.to/) - TV turca con subtítulos en inglés
 * [WebDramaTurkey](https://webdramaturkey2.com/) - Dramas asiáticos
@@ -1746,7 +1740,7 @@
 
 * ⭐ **[Voz.vn](https://voz.vn/)**, [VN-Z](https://vn-z.vn/) o [TECHRUM.VN](https://www.techrum.vn/) - Foro tecnológico
 * ⭐ **[J2team](https://www.facebook.com/groups/j2team.community)** - Comunidad tecnológica
-* ⭐ **[Unikey](https://www.unikey.org/)** - Teclado vietnamita / [Código fuente](https://sourceforge.net/projects/unikey/)
+* ⭐ **[Unikey](https://www.unikey.org/)** / [Código fuente](https://sourceforge.net/projects/unikey/) o [⁠VietTelex](https://github.com/ptrinh/viettelex) - Teclados vietnamitas
 * ⭐ **[Báo Mới](https://baomoi.com/)** - Agregador de noticias / [Android](https://play.google.com/store/apps/details?id=com.epi) / [iOS](https://apps.apple.com/app/báo-mới-đọc-báo-tin-mới-24h/id651979466)
 * [Zeldris Patches](https://github.com/zeldrisho/morphe-patches) - Parches de Zalo Morphe / Android
 * [Quantrimang](https://quantrimang.com/) o [Anonyviet](https://anonyviet.com/) - Noticias de tecnología

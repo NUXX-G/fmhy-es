@@ -172,7 +172,7 @@
 * [Mod.io](https://www.mod.io/) - Compatibilidad con modificaciones de juegos multiplataforma / [Discord](https://discord.com/invite/modio)
 * [Wabbajack](https://www.wabbajack.org/) - Instalador de lista de mods automatizado / [Discord](https://discord.com/invite/wabbajack)
 * [ModWorkshop](https://modworkshop.net/) - Mods de juegos / [Discord](https://discord.com/invite/Eear4JW)
-* [GameFront](https://gamefront.com/) - Mods de juegos / [Discord](https://discord.com/invite/gamefront)
+* [GameFront](https://gamefront.com/) - Mods de juegos
 * [Video Game Mods](https://videogamemods.com/) - Mods de juegos / [Discord](https://discord.com/invite/C2JussB8hk)
 * [SMods](https://catalogue.smods.ru/) - Mods de juegos
 * [MrAntiFun](https://mrantifun.net/) - Mods de juegos / Trainers
@@ -351,9 +351,9 @@
 
 * 🌐 **[Steam Tool Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=451698754)**, [steam.tools](https://steam.tools/) o [SteamInternals](https://cs.rin.ru/forum/viewtopic.php?f=10&t=65887) - Índices de herramientas de vapor
 * 🌐 **[Lua Providers](https://rentry.co/lua-providers)** - Índice de proveedores de Steam Lua
-* ⭐ **[BetterSteamtools](https://rentry.co/FMHYB64#bettersteamtools)** o [LuaTools](https://lua.tools/) / [Discord](https://discord.gg/luatools) / [GitHub](https://github.com/madoiscool/LuaTools) -  Multiherramientas de vapor / Herramientas de manifiesto
 * ⭐ **[SDD GUI](https://github.com/mmvanheusden/SteamDepotDownloaderGUI)** o [DepotDownloader](https://depotdownloader.aphex.cc/) / [GitHub](https://github.com/SteamRE/DepotDownloader) - Depósito de vapor / Descargadores de manifiestos
 * ⭐ **[RedAlt SteamUp](https://cs.rin.ru/forum/viewtopic.php?f=14&t=138413&p=3000090)** - Creador de actualizaciones de Steam Depot
+* [LuaTools](https://lua.tools/) / [Discord](https://discord.gg/luatools) / [GitHub](https://github.com/madoiscool/LuaTools) -  Multiherramientas de vapor / Herramientas de manifiesto
 * [Steam Link](https://store.steampowered.com/remoteplay#anywhere) - Transmitir la biblioteca de Steam a la TV / Dispositivos
 * [Steam Rom Manager](https://github.com/SteamGridDB/steam-rom-manager) - Agregar ROM a Steam
 * [BoilR](https://github.com/PhilipK/BoilR) - Sincronizar plataformas de juegos con Steam
@@ -404,7 +404,6 @@
 * [Koalageddon](https://gitlab.com/DumbCodeGenerator/koalageddon) - Contenido descargable de vapor / Desbloqueador familiar
 * [DreamAPI](https://cs.rin.ru/forum/viewtopic.php?f=10&t=111520) - Desbloqueador de DLC para Origin y EA
 * [LuaTools](https://lua.tools/) - Desbloqueador de juegos Steam con multiherramienta, desbloqueadores de DLC + corrección automática en línea / [GitHub](https://github.com/madoiscool/LuaTools)
-* [BetterSteamtools](https://rentry.co/FMHYB64#bettersteamtools) - Desbloqueador de juegos Steam con multiherramienta
 * [⁠Pub's Lounge](https://discord.gg/pubslounge), [⁠Anti Denuvo Sanctuary](https://rentry.denuvosanctuary.com/discordinvite) / [Subreddit](https://www.reddit.com/r/Denuvosanctuary/) / [GitHub](https://github.com/denuvosanctuary) o [The Dark Tides](https://discord.gg/thedarktides) - Omisión de DRM / Servidores de activación
 * [Anadius](https://rentry.co/FMHYB64#anadius) - Desbloqueador de contenido descargable de EA
 * [ScreamAPI](https://cs.rin.ru/forum/viewtopic.php?p=3559996#p3559996) - Desbloqueador de DLC épico
@@ -466,7 +465,7 @@
 * [Hamachi](https://vpn.net/) - Servidores Dedicados / Arreglo para multijugador LAN
 * [⁠Porthole](https://github.com/SeStudio/porthole) - Arreglo para multijugador LAN
 * [⁠Lanemu](https://gitlab.com/Monsterovich/lanemu/) - Arreglo para multijugador LAN
-* [OpenSpy](https://openspy.net/) - Arreglo para multijugador LAN / [Discord](https://discord.com/invite/sMaWdbt) / [GitHub](https://github.com/openspy/openspy-core)
+* [OpenSpy](https://openspy.net/) - Arreglo para multijugador LAN / [GitHub](https://github.com/openspy/openspy-core)
 * [Team XLink](https://www.teamxlink.co.uk/) - Arreglo para multijugador LAN / [Discord](https://discord.com/invite/XUS9n73KSP)
 * [ZLOEmu](https://zloemu.net/) - Arreglo para multijugador LAN
 * [t7patch](https://github.com/Scroptss/T7Patch) - Correcciones en Black Ops 3
@@ -531,6 +530,7 @@
 * [OpenFusion](https://openfusion.dev/) - Resurgimiento del servidor FusionFall / [GitHub](https://github.com/OpenFusionProject/OpenFusion)
 * [⁠Cypress](https://github.com/PvZ-Cypress/Cypress) o [GardenGate](https://github.com/nocss42/GardenGate) / [Discord](https://discord.gg/sEs9NcUrF9) - PvZ Garden Warfare 1 + 2 y Battle for Neighborville Servidores Privados
 * [OpenExonaut](https://rentry.co/FMHYB64#openexonaut) - Resurgimiento del modo multijugador del Proyecto Exonaut de Cartoon Network
+* [OpenIGI](https://rentry.co/FMHYB64#openigi) - Proyecto I.G.I. 1/2 Proyecto de reactivación multijugador
 * [⁠Beat Revival](https://www.beatrevival.me/) - Mirror's Edge: Renacimiento de Catalyst Online / [Discord](https://discord.gg/FGftmuRrrG)
 * [RisingHub](https://risinghub.net/) - Proyecto de reactivación de los héroes del campo de batalla / [Discord](https://discord.gg/GqxxgBj)
 * [⁠Carbon](https://discord.gg/52d8ydB5dz) - Servidores Fortnite privados autohospedables / 1.7.2-30.00 y 30.10+ mediante proxy
@@ -546,7 +546,7 @@
 * [PSO Servers](https://www.reddit.com/r/PSO/wiki/servers) - Renacimientos del servidor Phantasy Star Online 1
 * [DramaSO](https://www.dramaso.org/) - Renacimiento del servidor de Los Sims Online
 * [⁠FlashPrivateServer](https://github.com/GlennnM/FlashPrivateServer) - Renacimiento del servidor Ninja Kiwi para múltiples juegos
-* [KOCity](https://kocity.xyz/) - Resurgimiento multijugador de Knockout City / [Discord](https://discord.gg/4kNPb4cRxN) / [GitHub](https://github.com/kocxyz/Launcher)
+* [KOCity](https://kocity.xyz/) - Resurgimiento multijugador de Knockout City / [GitHub](https://github.com/kocxyz/Launcher)
 * [Elemental Fracture](https://elefrac.com/) - Renacimiento de la comunidad Spellbreak / [Discord](https://dsc.gg/elefrac)
 * [Toontown Rewritten](https://www.toontownrewritten.com/) o [Corporate Clash](https://corporateclash.net/) - Renacimientos multijugador de Toontown
 * [Mega Man 8-Bit Deathmatch](https://mm8bdm.net/) - FPS multijugador de Mega Man creado por fans / [Discord](https://mm8bdm.net/discord)
@@ -589,7 +589,6 @@
 * [⁠Dolphin Depot](https://dolphindepot.org/) - Tienda de apps caseras de GameCube
 * [N64Brew](https://n64brew.dev/wiki/Main_Page) - Wiki N64
 * [NKit](https://wiki.gbatemp.net/wiki/NKit) - Procesador de imagen de disco
-* [NASOS](https://download.digiex.net/Consoles/GameCube/Apps/NASOSbeta1.rar) - GameCube convertidor iso.dec a ISO
 * [NESDev](https://www.nesdev.org/) - NES / Guías caseras para desarrolladores de SNES / Foro
 * [hakchi2 CE](https://github.com/TeamShinkansen/Hakchi2-CE) - Agregue más Roms a NES/SNES Classic Mini / [Discord](https://discord.gg/UUvqsAR)
 * [ROM News](http://rom-news.org/) - Lanzamiento del juego de consola PreDB / Base de datos NFO
@@ -1321,5 +1320,5 @@
 * [Dead by Stats](https://deadbystats.eu/) o [NightLight Steam Stats](https://nightlight.gg/steam-stats) - Estadísticas del jugador de Steam / Rankings
 * [DBD Randomizer](https://dbd-rando.com/) - Personaje / Aleatorizador de equipamiento
 * [AllMyPerks](https://allmyperks.com/) - Base de datos de beneficios / Diseños de mapas / cuestionarios
-* [Black Vale](https://www.blackvale.gg/skill-checks) o [LucaServers](https://dbd.lucaservers.com/) - Simuladores de verificación de habilidades
+* [LucaServers](https://dbd.lucaservers.com/) - Simuladores de verificación de habilidades
 * [DBDLeague](https://www.dbdleague.com/) - DBD competitivo / Torneos de deportes electrónicos

@@ -399,7 +399,7 @@
 * [Threads Downloader](https://threadsdownloader.com/) - Hilos
 * [Piner](https://piner.io/) - Pinterest / Online
 * [⁠ReelSave](https://reelsave.app/) - Instagram
-* [iTeraPlay](https://iteraplay.com/), [Terabox Downloader](https://getindevice.com/terabox-downloader/), [⁠TeraBox Gen](https://terabox.hnn.workers.dev/), [TeraFetch](https://terafetch.com/) o [1024TeraDL](https://1024teradl.com/) - ⁠Descargadores de vídeos TeraBox
+* [Terabox Downloader](https://getindevice.com/terabox-downloader/), [⁠TeraBox Gen](https://terabox.hnn.workers.dev/), [TeraFetch](https://terafetch.com/) o [1024TeraDL](https://1024teradl.com/) - ⁠Descargadores de vídeos TeraBox
 * [hls-downloader](https://github.com/puemos/hls-downloader), [⁠cat-catch](https://github.com/xifangczy/cat-catch/blob/master/README_en.md), [hls extension](https://webextension.org/listing/hls-downloader.html) o [hlsloader](https://www.hlsloader.com/) - Descargadores HLS
 * [GetWVKeys](https://getwvkeys.cc/) - Enviar solicitudes de Widevine / [GitHub](https://github.com/GetWVKeys/)
 * [DRM Bypass Toolkit](https://rentry.co/FMHYB64#dbt) - Guía de omisión de DRM

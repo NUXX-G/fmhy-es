@@ -214,7 +214,6 @@
 * 🌐 **[Manufacturer Specific](https://rentry.org/ekrw4)** - Herramientas móviles específicas del fabricante
 * ↪️ **[Comparaciones de teléfonos](miscelanea.md#-móviles--teléfonos)**
 * ⭐ **[XDA](https://xdaforums.com/)** / [Discord](https://discord.com/invite/e4v8qtkcBw) - Foros de discusión de Android
-* ⭐ **[Aya](https://aya.liriliri.io/)**, **[scrcpy](https://github.com/Genymobile/scrcpy)** / [Mobile App](https://github.com/zwc456baby/ScrcpyForAndroid) / [Subreddit](https://www.reddit.com/r/scrcpy), **[PlainApp](https://github.com/plainhub/plain-app)**, [ADB AppControl](https://adbappcontrol.com/en/) / [Setup Guide](https://rentry.co/adb101) / [Cheat Sheet](https://celenity.dev/posts/resources/adb/), [WebADB](https://app.webadb.com/), [⁠Linksy](https://linksy.diary.mg/)  / [GitHub](https://github.com/LinkSy-mg/linksy-desktop) (linux), [QtScrcpy](https://github.com/barry-ran/QtScrcpy), [Octi](https://github.com/d4rken-org/octi) o [ADB-Explorer](https://github.com/Alex4SSB/ADB-Explorer) / [WebUI](https://80bee.com/) / [Telegram](https://t.me/AdbAppControl_En) - Administradores de dispositivos Android / Controladores
 * ⭐ **[Shizuku Fork](https://github.com/thedjchi/Shizuku)**, [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next), [Dhizuku](https://github.com/iamr0s/Dhizuku) o [Shizuku](https://shizuku.rikka.app/)/[GitHub](https://github.com/RikkaApps/Shizuku): permitir que las apps utilicen la API del sistema/[Shizuku Apps](https://github.com/timschneeb/awesome-shizuku)
 * [Plexus](https://plexus.techlore.tech/) - Compatibilidad de dispositivos sin Google / [GitHub](https://github.com/techlore/Plexus-app)
 * [GSMHosting](https://forum.gsmhosting.com/vbb/) - Foro de debate GSM
@@ -222,9 +221,23 @@
 * [EtchDroid](https://etchdroid.app/) / [GitHub](https://github.com/etchdroid/etchdroid) o [⁠Ventoid](https://github.com/GPLaider/Ventoid) - Cree unidades USB de arranque a través de Android
 * [Techbone](https://www.techbone.net/) - Guía de uso de Android
 * [Device Info](android-ios.md#-apk-modificados) (search), [Castro](https://play.google.com/store/apps/details?id=com.itemstudio.castro), [G-CPU](https://play.google.com/store/apps/details?id=com.insideinc.gcpu), [Device Info HW](https://play.google.com/store/apps/details?id=ru.andr7e.deviceinfohw), [Athena](https://github.com/SebaUbuntu/Athena), [DevCheck](https://devcheck.app/) o [SysLog](https://github.com/Tortel/SysLog) - Información del dispositivo / Monitores
-* [TaskManager](https://github.com/RohitKushvaha01/TaskManager) (root) - Administrador de tareas para Android
 * [Swappa](https://swappa.com/imei) / [Subreddit](https://reddit.com/r/swappa) o [SickW](https://www.sickw.com/) - Comprobador IMEI, MEID, ESN
 * [FlashDim](https://github.com/cyb3rko/flashdim) - Ajustar el brillo de la linterna
+
+***
+
+## ▷ Administradores/controladores de dispositivos
+
+* ⭐ **[Aya](https://aya.liriliri.io/)** - Administrador de dispositivos / Controlador
+* **[scrcpy](https://github.com/Genymobile/scrcpy)** - Administrador de dispositivos / Controlador / [Mobile App](https://github.com/zwc456baby/ScrcpyForAndroid) / [Subreddit](https://www.reddit.com/r/scrcpy)
+* **[PlainApp](https://github.com/plainhub/plain-app)** - Administrador de dispositivos / Controlador
+* [ADB AppControl](https://adbappcontrol.com/en/) - Administrador de dispositivos / Controlador / [Setup Guide](https://rentry.co/adb101) / [Cheat Sheet](https://celenity.dev/posts/resources/adb/)
+* [WebADB](https://app.webadb.com/) - Administrador de dispositivos / Controlador
+* [⁠Linksy](https://linksy.diary.mg/) - Administrador de dispositivos / Controlador / Linux / [GitHub](https://github.com/LinkSy-mg/linksy-desktop)
+* [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - Administrador de dispositivos / Controlador
+* [Octi](https://github.com/d4rken-org/octi) - Administrador de dispositivos / Controlador
+* [ADB-Explorer](https://github.com/Alex4SSB/ADB-Explorer) - Administrador de dispositivos / Controlador / [WebUI](https://80bee.com/) / [Telegram](https://t.me/AdbAppControl_En)
+* [TaskManager](https://github.com/RohitKushvaha01/TaskManager) - Administrador de tareas para Android / Se requiere raíz
 
 ***
 
@@ -1040,7 +1053,7 @@
 * ⭐ **Recursos de CloudStream** - [Documentación](https://cloudstream.miraheze.org/wiki/Main_Page), [2](https://recloudstream.github.io/csdocs/) / [Plugins](https://discord.com/invite/wpX5Rfcx87), [2](https://rentry.org/cs3-repos), [3](https://cloudstream.miraheze.org/wiki/List_of_extensions) / [Discord](https://discord.com/invite/5Hus6fM)
 * ⭐ **[⁠VyseTV](https://vysetv.cc/)** - Películas / Series / Anime / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)
 * ⭐ **[⁠Vyla Go](https://vyla.cc/products/go)**, [2](https://vyla.qzz.io) - Películas / Series / Anime / [Subreddit](https://www.reddit.com/r/Vyla/) / [Discord](http://discord.gg/5eqRhKeywG) / [GitLab](https://gitlab.com/vyla-entertainment/home)
-* ⭐ **[Shiopa Mobile](https://help.shiopa.com/docs/)** - Películas / Series / Anime / [Telegram](https://t.me/poprink) / [Discord](https://discord.gg/PExYdyjCK4)
+* ⭐ **[Shiopa Mobile](https://help.shiopa.com/docs/)** - Películas / Series / Anime / [Telegram](https://t.me/poprink)
 * ⭐ **[Kodi](https://kodi.tv/)** - [r/Addons4Kodi](https://www.reddit.com/r/Addons4Kodi/) / [Tracker](https://kinkeadtech.com/best-kodi-streaming-addons/) / [Trending](https://kodiapps.com/addons-chart)
 * ⭐ **[BubblesUPNP](https://play.google.com/store/apps/details?id=com.bubblesoft.android.bubbleupnp)** o [Macast](https://xfangfang.github.io/Macast/) - Servidores multimedia
 * [⁠SkyStream](https://skystream.site/) - Películas / Series / Anime / [Discord](https://discord.gg/73XGA8Mxn9) / [GitHub](https://github.com/akashdh11/skystream)
@@ -1162,7 +1175,7 @@
 * [ChatGPT](https://apps.apple.com/app/id6448311069), [Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729), [DeepSeek](https://apps.apple.com/us/app/deepseek-ai-assistant/id6737597349), [Mollama](https://apps.apple.com/app/mollama/id6736948278), [Locally AI](https://apps.apple.com/app/id6741426692), [Oscilla](https://apps.apple.com/app/id6759628356), [Chatbox](https://chatboxai.app/) / [GitHub](https://github.com/chatboxai/chatbox), [Minis](https://openminis.app/) / [GitHub](https://github.com/OpenMinis/OpenMinis) o [PocketPal AI](https://pocketpal.dev/) / [GitHub](https://github.com/a-ghorbani/pocketpal-ai) - Chatbots de IA
 * [Keka](android-ios.md#-ipas-para-ios) (búsqueda) - Archivador de archivos
 * [Santander](https://github.com/NSAntoine/Santander) o [Documentos](https://apps.apple.com/app/documents-file-manager-docs/id364901807) - Administradores de archivos
-* [⁠WQ Files](https://github.com/kolbicz/WQFiles) - Administrador de datos + Limpiador de caché / iOS 15=27
+* [⁠WQ Files](https://github.com/kolbicz/WQFiles) - Administrador de datos + Limpiador de caché / iOS 15-27
 * [fGet](https://apps.apple.com/app/fget-file-manager-browser/id1582654012) - Gestor de descargas
 * [⁠Sushitrain](https://github.com/pixelspark/sushitrain) - Sincronización de archivos iOS + macOS / Sincronizar cosa
 * [Sia Storage](https://sia.storage) - Almacenamiento en la nube / 50GB / [GitHub](https://github.com/siafoundation)
@@ -1372,7 +1385,7 @@
 * [IPA Archive](https://stuffed18.github.io/ipa-archive-updated) - Archivo de apps / Buscador
 * [⁠Legacy Store](https://legacystore.app/) / [GitHub](https://github.com/samhenrigold/jangle) o [iOSObscura](https://archive.org/details/iOSObscura) / [Búsqueda](https://iosapps.litten.ca/) / [Discord](https://discord.gg/Y4WdVpZn9P) - Archivos de apps clásicas / Búsqueda
 * [AppleCensorship](https://applecensorship.com/) - Apps censuradas de la tienda de apps
-* [IPATool](https://github.com/majd/ipatool) - Búsqueda / Descargar paquetes de apps
+* [IPATool](https://ipatool.dev/) - Búsqueda / Descargar paquetes de apps / [GitHub](https://github.com/majd/ipatool)
 * [ARM Store](https://armconverter.com/store/us) o [AnyIPA](https://anyipa.me/) / [Telegram](https://t.me/AnyIPAme) / [Discord](https://discord.gg/c233DYUzsw) - Apps iOS descifradas
 
 ***
@@ -1488,13 +1501,13 @@
 
 * ↪️ **[Gratis con transmisión de anuncios](peliculas-series-anime.md#-gratis-con-anuncios)**
 * ⭐ **[⁠Nuvio](https://github.com/NuvioMedia/NuvioMobile)** o [⁠Nuvio Enhanced](https://github.com/luqmanfadlli/NuvioMobile-Enhanced) / [Plugins](https://nuvio-plugin-library.vercel.app/) / [Wiki / Guides](https://nuvio.wiki/) / [Discord](https://discord.gg/KVgDTjhA4H), [Stremio](https://www.stremio.com/) / [2](https://repo.omix4.one/) o [Stremio Origin](https://stremioorigin.com/) / [GitHub](https://github.com/stremio-origin) - Películas / Series / Anime / [Herramientas](peliculas-series-anime.md#-herramientas-stremionuvio)
-* ⭐ **[Shiopa Mobile](https://help.shiopa.com/docs/)** - Películas / Series / Anime / [Telegram](https://t.me/poprink) / [Discord](https://discord.gg/PExYdyjCK4)
+* ⭐ **[Shiopa Mobile](https://help.shiopa.com/docs/)** - Películas / Series / Anime / [Telegram](https://t.me/poprink)
 * ⭐ **[⁠VyseTV](https://vysetv.cc/)** - Películas / Series / Anime / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)
 * ⭐ **[⁠Vyla iGo](https://vyla.cc/products/go#how-to-install-on-ios-igo-for-iphone)**, [2](https://vyla.qzz.io) - Películas / Series / Anime / [Subreddit](https://www.reddit.com/r/Vyla/) / [Discord](http://discord.gg/5eqRhKeywG) / [GitLab](https://gitlab.com/vyla-entertainment/home)
 * ⭐ **[Kodi](https://kodi.tv/)** - Películas / Series / Anime / [r/Addons4Kodi](https://www.reddit.com/r/Addons4Kodi/) / [Tracker](https://kinkeadtech.com/best-kodi-streaming-addons/) / [Trending](https://kodiapps.com/addons-chart)
 * ⭐ **[Synkplay](https://github.com/yuroyami/syncplay-mobile)** - Sincronización de transmisión de vídeo
 * [⁠SkyStream](https://skystream.site/) - Películas / Series / Anime / [Discord](https://discord.gg/73XGA8Mxn9) / [GitHub](https://github.com/akashdh11/skystream)
-* [⁠Shirox](https://shiroxapp.github.io/) - Películas / Series / Anime / [TestFlight](https://testflight.apple.com/join/jvGzcXYh) / [Modules](https://library.cufiy.net/library/), [2](https://sora-modules.xdfke.me/#/library) / [Discord](https://discord.gg/6CuZuYYnKc) / [GitHub](https://github.com/xibrox/Shirox)
+* [⁠Shirox](https://shiroxapp.github.io/) - Películas / Series / Anime / [TestFlight](https://testflight.apple.com/join/jvGzcXYh) / [Modules](https://sora-modules.xdfke.me/#/library) / [Discord](https://discord.gg/6CuZuYYnKc) / [GitHub](https://github.com/xibrox/Shirox)
 * [OutPlayer](https://outplayer.app/), [VLC](https://apps.apple.com/app/id650377962), [FlickJot](https://apps.apple.com/app/id1454098557) o [Infuse](https://github.com/dayanch96/InfusePlus) - Reproductores de vídeo
 * [⁠StrexoPlayer](https://strexoplayer.onrender.com/) - Reproductor de vídeo con Stremio Sync
 * [⁠Web Video Cast](https://apps.apple.com/app/web-video-cast-browser-to-tv/id1400866497) - App de transmisión de vídeo a TV del navegador

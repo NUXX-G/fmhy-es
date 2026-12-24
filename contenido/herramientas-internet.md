@@ -124,7 +124,7 @@
 * [WeeChat](https://weechat.org/) - App de chat / Mac OS, Linux / [GitHub](https://github.com/weechat)
 * [Spacebar](https://github.com/spacebarchat/spacebarchat) - Plataforma de chat autohospedada / Infraestructura del servidor
 * [Twist](https://twist.com/) - Administrador de chat de colaboración / Todas las plataformas
-* [Altus](https://github.com/amanharwara/altus) o [⁠ZapFast](https://zapfast.rocks/) - Clientes WhatsApp / Windows, macOS, Linux
+* [Altus](https://amanharwara.com/altus) / [GitHub](https://github.com/amanharwara/altus) o [⁠ZapFast](https://zapfast.rocks/) / [GitHub](https://github.com/crmne/zapfast) - Clientes WhatsApp / Windows, macOS, Linux
 * [WhatsApp-Chat-Exporter](https://github.com/KnugiHK/WhatsApp-Chat-Exporter), [2](https://wts.knugi.dev/) - Exportador de chat HTML de WhatsApp / Requiere raíz / Windows, macOS, Linux
 * [WAIncognito](https://chromewebstore.google.com/detail/waincognito/alhmbbnlcggfcjjfihglopfopcbigmil) - Deshabilite los recibos de lectura y las actualizaciones de presencia de WhatsApp / Web / [GitHub](https://github.com/tomer8007/whatsapp-web-incognito)
 * [⁠Google Messages (Web)](https://messages.google.com/web/) - Interfaz web de mensajes de Google (SMS/RCS)
@@ -498,7 +498,7 @@
 * [Tmail.io](https://tmail.io/) - Gmail / Para siempre / 1 día / 4 dominios
 * [⁠TempTom](https://www.temptom.com/) - Gmail / Para siempre / 1 día / 15 dominios
 * [⁠TempMail360](https://tempmail360.com/temp-gmail) - Gmail / 1 día / 3+ dominios
-* [CF Temp Mail](https://mail.awsl.uk/en) - Para siempre / Para siempre / 5 dominios / [GitHub](https://github.com/dreamhunter2333/cloudflare_temp_email/blob/main/README_EN.md)
+* [CF Temp Mail](https://mail.awsl.uk/en) - Para siempre / Para siempre / 5 dominios / [GitHub](https://github.com/dreamhunter2333/cloudflare_temp_email/blob/main/README.md)
 * [TemporaryMail.com](https://temporarymail.com/) - Para siempre (usar una vez cada 14 días) / 7 dominios
 * [MailPorary](https://mailporary.com/) - Para siempre / 1 día / 3 dominios / perspectiva / hotmail
 * [TempEmail](https://www.tempemail.cc/) - Para siempre / Para siempre / 1 dominio
@@ -521,7 +521,6 @@
 * [Spambox](https://spambox.xyz/) - Para siempre / 1 día / 4 dominios
 * [Maildrop](https://maildrop.cc/), [Trashmail](https://trashmail.ws/) - Para siempre / 1 día / 1 dominio
 * [cs.email](https://cs.email/) - Para siempre / 1 hora / 12 dominios
-* [⁠TempBoxPro](https://tempboxpro.com/temp-mail) - Indefinidamente (sesión del navegador) / 6 dominios
 * [Email Generator](https://generator.email/), [Fake Email](https://email-fake.com/) o [TempM](https://tempm.com/) - Más de 50 dominios
 * [DisposableMail](https://www.disposablemail.com/) o [FakeMail](https://www.fakemail.net/) - 14 días / 14 días / 1 dominio
 * [AdGuard Temp Mail](https://adguard.com/adguard-temp-mail/overview.html) - 7 días / 1 día / 1 dominio
@@ -610,7 +609,6 @@
 * ⭐ **[Bonjourr](https://bonjourr.fr/)** / [GitHub](https://github.com/victrme/Bonjourr)
 * ⭐ **[WebOasis](https://ndsamuelson.github.io/weboas-is/)**, [2](https://wobblemaster.blogspot.com/), [3](https://weboasis.pages.dev/)
 * [r/páginas de inicio](https://www.reddit.com/r/startpages/)
-* [8bitdash](https://www.8bitdash.com/)
 * [8 Bit Dashboard](https://8bitdashboard.com/)
 * [Momentum](https://momentumdash.com/)
 * [⁠Pacatus](https://pacatus.app/)
