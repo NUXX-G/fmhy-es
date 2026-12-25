@@ -41,12 +41,12 @@
 ## ▷ Webs de streaming
 
 * ⭐ **[YouTube Music](https://music.youtube.com/)** o [⁠Ytify](https://ytify.pp.ua/) / [Telegram](https://t.me/ytifytg) - UI web de YouTube Music / [Herramientas](musica-podcasts-radio.md#-herramientas-de-música-de-youtube)
-* ⭐ **[SoundCloud](https://soundcloud.com/)** o [⁠soundcloak](https://sc.maid.zone/) / [Instancias](https://maid.zone/soundcloak/instances.html) - Canciones creadas y cargadas por usuarios / [Account Manager](https://github.com/Kuzuw/scam)
+* ⭐ **[SoundCloud](https://soundcloud.com/)** o [⁠soundcloak](https://sc.maid.zone/) / [Instancias](https://maid.zone/soundcloak/instances.html) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/soundcloak.md) - Canciones creadas y cargadas por usuarios / [Account Manager](https://github.com/Kuzuw/scam)
 * ⭐ **[ArtistGrid](https://artistgrid.cx/)** / [GitHub](https://github.com/ArtistGrid/), [yedits](https://tracker.yedits.xyz/) / [Discord](https://discord.gg/2huJDqqq6Y) o [⁠unmusic](https://unmusic.xyz/) - Inédito
 * ⭐ **[Monochrome](https://monochrome.st/)** - Música en el navegador / Sin pérdidas / [Discord](https://monochrome.st/discord) / [GitHub](https://github.com/monochrome-music/monochrome)
 * [Spotify](https://open.spotify.com/) - Reproductor web / [Lyrics](https://github.com/mantou132/Spotify-Lyrics) / [Lyrics Script](https://greasyfork.org/en/scripts/377439)
 * [Deezer](https://www.deezer.com/) - Música en el navegador / Requiere registro / [Availability](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/deezer-availability.md)
-* [⁠am-hook](https://music.ak1ra.de5.net/) - Música en el navegador / música de manzana / ALAC / atmósfera / [Telegram](https://t.me/apple_music_alac) / [GitHub](https://github.com/itouakirai/am-hook)
+* [⁠am-hook](https://music.ak1ra.de5.net/), [2](https://music.zhaarey.cn/) - Música en el navegador / música de manzana / ALAC / atmósfera / [Telegram](https://t.me/apple_music_alac) / [GitHub](https://github.com/itouakirai/am-hook)
 * [Audiomack](https://audiomack.com/) - Música en el navegador
 * [Pandora](https://www.pandora.com/) - Música en el navegador / Solo EE. UU.
 * [⁠pointify](https://pointify.qzz.io/) - Música en el navegador
@@ -378,7 +378,6 @@
 * [Kotify](https://github.com/dzirbel/kotify) o [Skiley](https://skiley.net/) - Administradores de la biblioteca de Spotify
 * [Versefy](https://versefy.app/) o [sptlrx](https://github.com/raitonoberu/sptlrx) - Mostrar letras sincronizadas
 * [Singable](https://github.com/haroldalan/singable) - Romanización, traducción y recuperación de letras de Spotify Web Player
-* [Syrics](https://github.com/akashrchandran/syrics-web) - Descargar letras sincronizadas
 * [LoaderSpot](https://loadspot.vercel.app/), [2](https://loadspot.pages.dev/) - Archivo oficial de instaladores de Spotify
 * [Random Music Generator](https://random-song.com/) - Encuentra canciones, álbumes y artistas aleatorios
 * [Opslagify](https://opslagify.app/) - Calcular el tamaño de almacenamiento de la biblioteca de Spotify
@@ -423,8 +422,9 @@
 * ⭐ **[⁠cyan-dl](https://cyan-dl.pages.dev/)** - Música Amazonas / FLAC / atmósfera / 360RA / OPUS
 * ⭐ **[DoubleDouble](https://doubledouble.top/)** - Música Amazonas / nube de sonido / FLAC / [Telegram](https://t.me/lucidahasmusic)
 * [Jumo-DL](https://jumo-dl.pages.dev/) - Qobuz / FLAC / MP3
-* [⁠ARCOD](https://arcod.xyz/) - Qobuz / FLAC / MP3 / [Discord](https://discord.com/invite/hgC6ZegbKD)
+* [⁠ARCOD](https://arcod.xyz/) - Qobuz / FLAC / MP3 a 320 kbps / [Discord](https://discord.com/invite/hgC6ZegbKD)
 * [Rhythmax TIDAL Downloader](https://tidal.odskyler.com/) - Tidal / FLAC / [Discord](https://discord.gg/PAKgD6Jhfm)
+* [⁠Flac Downloader](https://www.flacdownloader.com/en/) - Multisitio / FLAC / MP3 a 320 kbps
 * [⁠loudl](https://loudl.top/) - Tidal / Campamento de banda / SoundCloud
 * [⁠Rip Anything From Anywhere](https://anything.rip/) - Multisitio / MP3 a 320 kbps
 * [vdwn.cloud](https://vdwn.cloud/), [2](https://vdriv.net), [3](https://mp4s.uk), [4](https://mp3s.uk) - Multisitio / MP3 a 320 kbps
@@ -835,9 +835,9 @@
 * ↪️ **[Reproductores de audio Android](android-ios.md#-reproductores-de-audio-android)**
 * ⭐ **[Foobar2000](https://www.foobar2000.org/)** o [Boom Audio Player](https://www.foobar2000.org/other/boom) (lite) / Reproductor de audio con muchas funciones / Windows, macOS, Android, iOS
 * ⭐ **Herramientas Foobar2000** - [Components](https://audio-file.org/foobar2000-list-of-components/), [2](https://www.foobar2000.org/components) / [VU Meter](https://audio-file.org/foobar2000-vu-meter-skins-gallery/) / [Lyric Sync](https://rentry.co/FB2K-SyncedLyrics) / [Wiki](https://wiki.hydrogenaudio.org/index.php?title=Foobar2000:Foobar2000)
+* ⭐ **[MusicBee](https://getmusicbee.com/)** - Reproductor y administrador de audio liviano / [Quality Badges](https://wiki.musichoarders.xyz/reference/musicbee/) / [Complementos](https://getmusicbee.com/addons) / Windows
 * ⭐ **[WACUP](https://getwacup.com/)** - Proyecto de actualización de Winamp / [Foro](https://getwacup.com/community/) / Windows / [Discord](https://discord.gg/5pVTdbj)
 * ⭐ **[AIMP](https://www.aimp.ru/)** - Reproductor de audio rico en funciones / [Complementos](https://aimp.ru/?do=catalog) / Windows, Linux, Android
-* ⭐ **[MusicBee](https://getmusicbee.com/)** - Reproductor y administrador de audio liviano / [Quality Badges](https://wiki.musichoarders.xyz/reference/musicbee/) / [Complementos](https://getmusicbee.com/addons) / Windows
 * [⁠rox](https://rox.music/) - Reproductor de audio / Windows, macOS, Linux / [GitHub](https://github.com/zealsprince/rox)
 * [Audion](https://audionplayer.com/) - Reproductor de audio basado en complementos / Windows, macOS, Linux, Android / [Discord](https://discord.gg/27XRVQsBd9) / [GitHub](https://github.com/dupitydumb/Audion)
 * [Astra](https://astramusic.dev/) - Reproductor de audio / Windows, macOS, Linux / [Discord](https://discord.gg/CGESrnYfAy) / [GitHub](https://github.com/boof2015/astra)
@@ -957,7 +957,6 @@
 * [⁠Karaoke Studio](https://karaoke.zoryva.me/) - Reproductor de karaoke en línea + control remoto móvil
 * [⁠Singable](https://github.com/haroldalan/singable) - Letras, romanización y traducción sincronizadas palabra por palabra para Spotify Web Player
 * [Versefy](https://versefy.app/) o [sptlrx](https://github.com/raitonoberu/sptlrx) - Letras sincronizadas con Spotify
-* [Syrics](https://github.com/akashrchandran/syrics-web) - Descargar letras sincronizadas de Spotify
 * [FB2K-SyncedLyrics](https://rentry.co/FB2K-SyncedLyrics) - Letras sincronizadas de Foobar2000
 * [⁠LRC Maker](https://lrc-maker.github.io/) / [GitHub](https://github.com/magic-akari/lrc-maker) o [Composer](https://composer.betterlyrics.org/) / [GitHub](https://github.com/better-lyrics/composer) - Editor de letras sincronizadas
 * [X-Minus](https://x-minus.pro/), [⁠Croonify](https://croonify.com/) o [LRCMaker.com](https://lrcmaker.com/) - Crear / encontrar canciones de karaoke

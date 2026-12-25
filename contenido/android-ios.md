@@ -190,7 +190,7 @@
 * [⁠Boorusama](https://play.google.com/store/apps/details?id=com.degenk.boorusama) / [GitHub](https://github.com/khoadng/Boorusama) o [Waifu Deck](https://waifudeck.app/) / [GitHub](https://github.com/fancydirty/waifu-deck) - Apps multi-Booru
 * [TikTokModCloud](https://t.me/TikTokModCloud), [2](https://t.me/modsfortt) - Cliente TikTok modificado
 * [Telegram-Themer](https://github.com/therxmv/Telegram-Themer) o [Telegram Monet](https://github.com/mi-g-alex/Telegram-Monet) / [Telegram](https://t.me/tgmonet) - Creadores de temas de Telegram
-* [InstaEclipse](https://eclipsemods.com/) - Cliente de Instagram modificado / [Telegram](https://t.me/Eclipse_mods_a) / [Discord](https://discord.gg/DWTGnjgMYS) / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/insta-android-critical.md)
+* [InstaEclipse](https://eclipsemods.com/) - Cliente de Instagram modificado / [Telegram](https://t.me/Eclipse_mods_a) / [Discord](https://discord.gg/DWTGnjgMYS) / [Código fuente](https://git.eclipsemods.com/eclipse/InstaEclipse) / [Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/insta-android-critical.md)
 * [Launch Chat](https://github.com/vinaygopinath/launch-chat), [WhatsAppNoContact](https://github.com/theolm/WhatsAppNoContact) o [Tellurium](https://play.google.com/store/apps/details?id=com.quadren.tellurium) - Chat de WhatsApp sin números
 * [WaEnhancer](https://github.com/Dev4Mod/WaEnhancer) (raíz) - WhatsApp Patcher / [Telegram](https://t.me/waenhancer)
 * [Whatsapp Backup Reader](https://whatsappbr.netlify.app/) - Leer chats de WhatsApp exportados
@@ -228,11 +228,12 @@
 
 ## ▷ Administradores/controladores de dispositivos
 
-* ⭐ **[Aya](https://aya.liriliri.io/)** - Administrador de dispositivos / Controlador
-* **[scrcpy](https://github.com/Genymobile/scrcpy)** - Administrador de dispositivos / Controlador / [Mobile App](https://github.com/zwc456baby/ScrcpyForAndroid) / [Subreddit](https://www.reddit.com/r/scrcpy)
-* **[PlainApp](https://github.com/plainhub/plain-app)** - Administrador de dispositivos / Controlador
+* ⭐ **[scrcpy](https://github.com/Genymobile/scrcpy)** - Administrador de dispositivos / Controlador / [Móvil](https://github.com/zwc456baby/ScrcpyForAndroid) (no oficial) / [Subreddit](https://www.reddit.com/r/scrcpy)
+* ⭐ **[PlainApp](https://github.com/plainhub/plain-app)** - Administrador de dispositivos / Controlador
+* [Aya](https://aya.liriliri.io/) - Administrador de dispositivos / Controlador
 * [ADB AppControl](https://adbappcontrol.com/en/) - Administrador de dispositivos / Controlador / [Setup Guide](https://rentry.co/adb101) / [Cheat Sheet](https://celenity.dev/posts/resources/adb/)
 * [WebADB](https://app.webadb.com/) - Administrador de dispositivos / Controlador
+* [Sefirah](https://github.com/shrimqy/Sefirah) - Administrador de dispositivos / Controlador
 * [⁠Linksy](https://linksy.diary.mg/) - Administrador de dispositivos / Controlador / Linux / [GitHub](https://github.com/LinkSy-mg/linksy-desktop)
 * [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - Administrador de dispositivos / Controlador
 * [Octi](https://github.com/d4rken-org/octi) - Administrador de dispositivos / Controlador
@@ -539,7 +540,7 @@
 * [PermissionManagerX](https://github.com/mirfatif/PermissionManagerX) - Administrador de permisos de apps
 * [Orbot](https://orbot.app/en/), [2](https://guardianproject.info/apps/org.torproject.android/) - Apps de proxy Tor
 * [Privacy Guides](https://www.privacyguides.org/en/android/), [2](https://privacyguides.github.io/privacyguides.org/), [3](https://privacyguides-org-production.b-cdn.net/en/) - Guía educativa / [Discuss](https://discuss.privacyguides.net/) / [.onion](http://www.xoe4vn5uwdztif6goazfbmogh6wh5jc4up35bqdflu6bkdc5cas5vjqd.onion/) / [Matrix](https://matrix.to/#/#privacyguides:matrix.org) / [GitHub](https://github.com/privacyguides/privacyguides.org)
-* [DroidFS](https://forge.chapril.org/hardcoresushi/DroidFS) - Administrador de archivos cifrados
+* [DroidFS](https://github.com/hardcore-sushi/DroidFS) - Administrador de archivos cifrados
 * [Network Survey](https://github.com/christianrowlands/android-network-survey) - Escáner de red móvil / Herramienta de encuesta
 * [TrackerControl](https://trackercontrol.org/) / [GitHub](https://github.com/TrackerControl/tracker-control-android) o [⁠Privacy Guard](https://play.google.com/store/apps/details?id=com.franko.privacyguard) - Monitores rastreadores / Controladores
 * [LibChecker](https://github.com/LibChecker/LibChecker) - Ver bibliotecas de apps de terceros

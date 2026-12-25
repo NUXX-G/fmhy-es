@@ -12,7 +12,7 @@
 
 # ► Ebooks
 
-* 🌐 **[Open Slum](https://open-slum.org/)**, [2](https://open-slum.pages.dev/) - Índice del sitio del libro / Seguimiento del tiempo de actividad
+* 🌐 **[Open Slum](https://open-slum.org/)**, [2](https://open-slum.pages.dev/) - Reservar seguimiento del tiempo de actividad del sitio
 * ⭐ **[Z-Library](https://z-lib.gd/)**, [2](https://z-library.sk/), [3](https://1lib.sk/), [4](https://articles.sk/), [5](https://z-library.im/), [6](https://z-lib.sk/), [7](https://z-library.qa/), [8](https://z-library.gy/) - Libros / Cómics / [Apps / Extensions](https://go-to-library.sk/), [2](https://vysetv.cc/) / [.onion](http://loginzlib2vrak5zzpcocc3ouizykn6k5qecgj2tzlnab5wcbqhembyd.onion/), [2](http://bookszlibb74ugqojhzhg2a63w5i2atv5bqarulgczawnbmsb6s6qead.onion/) / [Subreddit](https://www.reddit.com/r/zlibrary/)
 * ⭐ **[Mobilism](https://forum.mobilism.org)**, [2](https://forum.mobilism.me/) - Libros / Audiolibros / Revistas / Periódicos / Cómics / [Ranks](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mobilism-ranks.md)
 * ⭐ **[MyAnonaMouse](https://www.myanonamouse.net/)** - Libros / Audiolibros / Cómics / Partituras / Torrents / [Requires Invite](https://www.myanonamouse.net/inviteapp.php)
@@ -811,7 +811,7 @@
 * [CIA Publications](https://www.cia.gov/resources/publications/) - Historia / Informes
 * [Constitute Project](https://www.constituteproject.org/) - Base de datos de Constituciones Mundiales
 * [The American Presidency Project](https://www.presidency.ucsb.edu/) - Documentos presidenciales
-* [Marine Corps Pubs](https://www.marines.mil/News/Publications/MCPEL/), [Air Force Pubs](https://www.e-publishing.af.mil/product-index/), [Army Pubs](https://armypubs.army.mil/), [⁠NZDF Documents](https://www.nzdf.mil.nz/media-centre/search-our-libraries/documents/) o [LiberatedManuals](https://www.liberatedmanuals.com/) - Documentos militares / Manuales
+* [Field Manual Vault](https://www.trex-arms.com/field-manual-vault), [Marine Corps Pubs](https://www.marines.mil/News/Publications/MCPEL/), [Air Force Pubs](https://www.e-publishing.af.mil/product-index/), [Army Pubs](https://armypubs.army.mil/), [⁠NZDF Documents](https://www.nzdf.mil.nz/media-centre/search-our-libraries/documents/) o [LiberatedManuals](https://www.liberatedmanuals.com/) - Documentos militares / Manuales
 * [NASA NTRS](https://ntrs.nasa.gov/collections/pubspace) o [STI](https://sti.nasa.gov/) - Documentos de la NASA
 * [CourtListener](https://www.courtlistener.com/) / [Unlock Docs](https://free.law/recap/), [USA Courts](https://pacer.uscourts.gov/) o [Case.law](https://case.law/) - Documentos judiciales
 * [Oyez](https://www.oyez.org/) - Resúmenes de casos de la Corte Suprema / Transcripciones

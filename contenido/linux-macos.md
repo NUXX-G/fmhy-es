@@ -328,7 +328,7 @@
 * [⁠LVRA Wiki](https://vronlinux.org/) / [Discord](https://discord.gg/EHAYe3tTYa) - Guías de juegos de realidad virtual para Linux
 * [Vice](https://splitshotz.github.io/Vice-Website/) - Grabación de juegos / Recorte / [GitHub](https://github.com/splitshotz/Vice)
 * [⁠Amethyst Mod Manager](https://github.com/ChrisDKN/Amethyst-Mod-Manager) o [Limo](https://github.com/limo-app/limo) - Administradores de modificaciones
-* [ssprea-nvidia-control](https://github.com/ssprea/ssprea-nvidia-control), [⁠LACT](https://github.com/ilya-zlobintsev/LACT/) o [CoreCtrl](https://gitlab.com/corectrl/corectrl) - Herramientas de overclocking de GPU
+* [sLimit](https://github.com/ssprea/slimit), [⁠LACT](https://github.com/ilya-zlobintsev/LACT/) o [CoreCtrl](https://gitlab.com/corectrl/corectrl) - Herramientas de overclocking de GPU
 * [⁠LeShade](https://github.com/Ishidawg/LeShade) - Administrador de ReShade
 * [DXVK](https://github.com/doitsujin/dxvk) - Direct3D basado en Vulkan para Linux / vino
 * [⁠D7VK](https://github.com/WinterSnowfall/d7vk) - D3D7/6/5 basado en Vulkan para Linux / vino

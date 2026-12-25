@@ -317,6 +317,7 @@
 * [YouTube Subscription History](https://xxluke.de/subscription-history/) - Rastreador del historial de suscripciones
 * [MassYoutubeUnsubscriber](https://github.com/DomHeadroom/MassYoutubeUnsubscriber) - Eliminación masiva de suscripciones de YouTube
 * [YouTube Spammer Purge](https://github.com/ThioJoe/YT-Spammer-Purge) - Eliminar todos los comentarios spam de YouTube / [Domain List](https://github.com/ThioJoe/YT-Spam-Lists)
+* [⁠AiSList](https://aisloplist.com/) - Ocultar creadores de contenido generado por IA de YouTube / [GitHub](https://github.com/Override92/AiSList)
 * [YT Data Tools](https://ytdt.digitalmethods.net/) - ⁠Herramientas de datos de YouTube
 * [Playboard](https://playboard.co) - Estadísticas del canal de YouTube
 * [vidIQ](https://vidiq.com/extension/) - Datos de audiencia de YouTube

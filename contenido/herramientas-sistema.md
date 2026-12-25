@@ -183,6 +183,7 @@
 * ⭐ **[Virt-Manager](https://virt-manager.org/)** / [GitHub](https://github.com/virt-manager/virt-manager), [Dexpot](https://www.dexpot.de/) o [Vagrantup](https://developer.hashicorp.com/vagrant) / [GitHub](https://github.com/hashicorp/vagrant) - Administradores de máquinas virtuales
 * [Looking Glass](https://looking-glass.io/) - Máquina virtual basada en kernel para transferencia PCI VGA / [GitHub](https://github.com/gnif/LookingGlass)
 * [Hyper-V](https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/) - Máquina virtual
+* [⁠App Sandbox](https://github.com/jamesstringer90/appsandbox) - Máquinas virtuales aceleradas por GPU / Windows, macOS / [Discord](https://discord.gg/gzKH2C3yzD)
 * [OSBoxes](https://www.osboxes.org/) - Máquina virtual preinstalada
 * [JSLinux](https://bellard.org/jslinux/) - Máquinas virtuales Linux en línea
 * [QuickEmu](https://github.com/quickemu-project/quickemu) - Creador de máquinas virtuales

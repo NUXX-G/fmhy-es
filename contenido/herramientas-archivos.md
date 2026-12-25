@@ -120,7 +120,7 @@
 * [Orange](https://0-range.github.io/) - Motor de búsqueda de archivos / [GitHub](https://github.com/naaive/orange)
 * [AnyTXT](https://anytxt.net/) - Motor de búsqueda de archivos
 * [⁠Anything](https://github.com/prash-p/anything) - Motor de búsqueda de archivos
-* [⁠Lertaro](https://github.com/Lertaro/Lertaro) - Motor de búsqueda de archivos
+* [⁠Lertaro](https://lertaro.github.io/) - Motor de búsqueda de archivos / [GitHub](https://github.com/Lertaro/Lertaro)
 * [WizFile](https://antibody-software.com/wizfile/) - Motor de búsqueda de archivos
 * [AstroGrep](https://sourceforge.net/projects/astrogrep/), [grepWin](https://github.com/stefankueng/grepWin) o [dnGrep](https://dngrep.github.io/) - Utilidades Grep de la GUI de Windows
 * [fselect](https://github.com/jhspetersson/fselect) - Motor de búsqueda tipo SQL
@@ -138,7 +138,7 @@
 * [gocryptfs](https://github.com/bailey27/cppcryptfs) - Cifrado de archivos
 * [Kryptor](https://www.kryptor.co.uk/) - Cifrado de archivos
 * [⁠VERNAM](https://vernam.app/) - Cifrado de archivos / Web / [GitHub](https://github.com/LifetimeLabsDev/VERNAM)
-* [⁠AES-256-GCM](https://d9.codeberg.page/aes-256-gcm-file-encryption.html) - Cifrador de archivos AES-256-GCM / Web
+* [⁠AES-256-GCM](https://d9.codeberg.page/aes-256-gcm-file-encryption.html) - Cifrador de archivos AES-256-GCM / Web / [GitHub](https://codeberg.org/d9/aes-256-gcm-file-encryption)
 
 ***
 

@@ -334,7 +334,7 @@
 
 ## ▷ Activos del juego
 
-* ↪️ **[Sitios de efectos de sonido](musica-podcasts-radio.md)**
+* ↪️ **[Sitios de efectos de sonido](musica-podcasts-radio.md#-sfx--muestras)**
 * ⭐ **[Kenney](https://www.kenney.nl/)** - Recursos de juego gratuitos
 * [Itch.io Assets](https://itch.io/game-assets/free) - Recursos de juego gratuitos
 * [Dev Assets](https://devassets.com/) - Recursos de juego gratuitos

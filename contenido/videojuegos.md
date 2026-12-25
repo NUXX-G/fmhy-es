@@ -251,7 +251,7 @@
 
 * ↪️ **[Renacimientos/Mods multijugador](herramientas-videojuegos.md#-modificaciones-multijugador)**
 * [Updated Classic](https://rentry.co/FMHYB64#updated-classic) - Correcciones de juegos clásicos de Rockstar + mejoras en la calidad de vida
-* [Falcon BMS](https://www.falcon-bms.com/) - Proyecto de modernización Falcon 4.0 / [Companion](https://github.com/Scorpion-41/Falcon-BMS-Companion) / [Manuales](https://wiki.falcon-bms.com/en/manuals) / [Wiki](https://wiki.falcon-bms.com/) / [Foro](https://forum.falcon-bms.com/) / [YouTube](https://www.youtube.com/@falcon-bms) / [Subreddit](https://www.reddit.com/r/falconbms/) / [Discord](https://discord.gg/KQNHQBz)
+* [Falcon BMS](https://www.falcon-bms.com/) - Proyecto de modernización Falcon 4.0 / [Companion](https://github.com/Scorpion-41/Falcon-BMS-Companion) / [Manuales](https://wiki.falcon-bms.com/en/manuals) / [Campaign Body of Knowledge](https://sites.google.com/view/falconbmscampaign/) / [Wiki](https://wiki.falcon-bms.com/) / [Foro](https://forum.falcon-bms.com/) / [YouTube](https://www.youtube.com/@falcon-bms) / [Subreddit](https://www.reddit.com/r/falconbms/) / [Discord](https://discord.gg/KQNHQBz)
 * [FlightGear](https://www.flightgear.org/) - Simulador de vuelo de código abierto / [X](https://x.com/flightgearsim) / [GitLab](https://gitlab.com/flightgear/flightgear)
 * [Sonic Runners Revival](https://sonicrunners.com/) - ⁠Renacimiento de Sonic Runners / [Discord](https://discord.gg/T5ytR6T)
 * [Age of the Ring](https://www.moddb.com/mods/the-horse-lords-a-total-modification-for-bfme) - LOTR: Mod de Renacimiento de la Batalla por la Tierra Media II / [Discord](https://discord.com/invite/MB8Kj9N)
@@ -334,6 +334,7 @@
 * 🌐 **[ROM Sites Wiki](https://emulation.gametechwiki.com/index.php/ROM_%26_ISO_Sites)** - Lista de sitios de descarga de ROM
 * 🌐 **[r/ROMs Mega](https://r-roms.github.io/)** - ROMs
 * ⭐ **[Axekin](https://www.axekin.com/)** - ROMs / [RSS](https://www.axekin.com/rss.xml) / [API](https://www.axekin.com/api-docs) / [Base de datos](https://db.axekin.com/) / [Estado](https://status.axekin.com/status/axekin) / [Wiki](https://wiki.axekin.com/) / [Fluxer](https://fluxer.axekin.com/register?registration_url=ed071cd6-8663-4e0b-9e88-44cde672e9e6) / [Discord](https://discord.gg/CUpf57y5Vg)
+* ⭐ **[Vimm's Lair](https://vimm.net/)** - ROMs / [Discord](https://discord.com/invite/XReX2ZGNcV)
 * ⭐ **[No-Intro Archive](https://rentry.co/FMHYB64#no-intro)** - ROMs / No oficial
 * ⭐ **[LoLROMs](https://rentry.co/FMHYB64#lolroms)** - ROMs
 * ⭐ **[ROM Heaven](https://romheaven.com/)** - ROMs / Usa un bloqueador de anuncios
@@ -385,7 +386,7 @@
 
 ## ▷ ROM de Nintendo
 
-* ⭐ **[hShop](https://hshop.erista.me/)** / [Discord](https://discord.gg/dYKm279) o [3DS ROMS](https://3dsroms.org) - ROMs / 3DS
+* ⭐ **[hShop](https://hshop.erista.me/)** - ROMs / 3DS / [Discord](https://discord.gg/dYKm279)
 * ⭐ **[WiiUDownloader](https://github.com/Xpl0itU/WiiUDownloader)**, [WiiUSBHelper](https://github.com/FailedShack/USBHelperInstaller/releases) o [JNUSTool](https://gbatemp.net/threads/jnustool-nusgrabber-and-cdecrypt-combined.413179/) - ROMs / wii-u
 * ⭐ **[NesFiles](https://www.nesfiles.com/)** o [FC Gallery](https://fcpic.nesbbs.com/index_en.html) - ROMs / NES / Famicom
 * ⭐ **[Sakura Shop](https://sakurashop.st/)** - ROMs / Switch

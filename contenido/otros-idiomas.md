@@ -22,7 +22,7 @@
 * [⁠Elfehrest](https://elfehrest.com/) - Agregador de blogs
 * [ZeroTaxJobs](https://zerotaxjobs.com/) - Empleos de Ingeniero de software
 * [⁠MiraiAnime](https://miraianime.net/) - Subtítulos de anime
-* [⁠Alfehrest](https://alfehrest.org/) - Historia islámica interactiva 
+* [⁠Alfehrest](https://alfehrest.org/) - Historia islámica interactiva
 
 ## ▷ Descargando / تحميل
 
@@ -446,7 +446,7 @@
 * [Remonterletemps](https://remonterletemps.ign.fr) - Francia Geográfica / Información forestal y mapas
 * [nooSFere](https://www.noosfere.org/) - Base de datos de medios de ciencia ficción
 * [Perspective Monde](https://perspective.usherbrooke.ca/) - Conjuntos de datos / Estadísticas
-* [carto.tchoo](https://carto.tchoo.net/) - Mapa de trenes en directo
+* [carto.tchoo](https://carto.tchoo.net/) o [⁠Trayn](https://trayn.fr/) - Mapas de trenes en directo / Seguimiento
 * [Prix Carburants](https://www.prix-carburants.gouv.fr/) - Precios de la gasolina
 * [Donnons](https://donnons.org/) o [⁠Geev](https://www.geev.com/) - Intercambio de cosas gratis / Regalar
 * [Signsuisse](https://www.sgb-fss.ch/signsuisse/fr/), [lsfdico](https://lsfdico.injs-metz.fr/) o [LSQ](https://lsq-fr.ca/) - Diccionarios de lengua de signos francesa
@@ -471,7 +471,7 @@
 ## ▷ Streaming
 
 * ⭐ **[⁠FlixVison](https://flixvision.xyz/)** - Películas / Series / Anime
-* [yablom](https://pirvab.com/) - Películas / Series / Anime
+* [yablom](https://pirvab.com/), [2](https://dadfoz.com/) - Películas / Series / Anime
 * [French Stream](https://fs27.lol/), [2](https://fsurl.top/) - Películas / Series / Anime / [Estado](https://fstream.info/)
 * [⁠Purstream](https://purstream.wiki/) - Películas / Series / Anime
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Extensiones](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md) / [Discord](https://discord.gg/MadMF7xb5q)

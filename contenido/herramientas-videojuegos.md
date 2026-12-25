@@ -465,7 +465,6 @@
 * [Hamachi](https://vpn.net/) - Servidores Dedicados / Arreglo para multijugador LAN
 * [⁠Porthole](https://github.com/SeStudio/porthole) - Arreglo para multijugador LAN
 * [⁠Lanemu](https://gitlab.com/Monsterovich/lanemu/) - Arreglo para multijugador LAN
-* [OpenSpy](https://openspy.net/) - Arreglo para multijugador LAN / [GitHub](https://github.com/openspy/openspy-core)
 * [Team XLink](https://www.teamxlink.co.uk/) - Arreglo para multijugador LAN / [Discord](https://discord.com/invite/XUS9n73KSP)
 * [ZLOEmu](https://zloemu.net/) - Arreglo para multijugador LAN
 * [t7patch](https://github.com/Scroptss/T7Patch) - Correcciones en Black Ops 3
@@ -664,7 +663,7 @@
 * [PS4 Package Extractor](https://www.nexusmods.com/bloodborne/mods/194) - Herramienta de extracción de paquetes de PS4 / Multijuego
 * [r/PS3Homebrew](https://reddit.com/r/ps3homebrew) o [r/PS3Piracy](https://www.reddit.com/r/ps3piracy/) - Cerveza casera de PS3 / Subreddits de piratería
 * [⁠webMAN MOD](https://aldostools.github.io/webMAN-MOD/) - Agregue servicios extendidos a las consolas PS3 / [GitHub](https://github.com/aldostools/webMAN-MOD)
-* [Brewology](https://store.brewology.com/) o [PS Network Database](https://rentry.co/FMHYB64#ps-content) - Tiendas de cerveza casera de PS3
+* [Brewology](https://store.brewology.com/) o [PS Network Database](https://rentry.co/FMHYB64#ps-content) - ps3 / PS4 / Tiendas de cerveza casera de PS5
 * [PS3 Disc Dumper](https://github.com/13xforever/ps3-disc-dumper) - Volcador de discos de PS3 descifrado
 * [Rusty Pan](https://github.com/RainbowCookie32/rusty-psn) - Actualizar juegos de PS3
 * [⁠PS2 Scene](https://discord.com/invite/Bd3A7v8) - Discordia casera de PS2

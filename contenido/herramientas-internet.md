@@ -464,7 +464,7 @@
 
 ## ▷ Clientes de correo electrónico
 
-* ⭐ **[Betterbird](https://www.betterbird.eu/)** - Tenedor Thunderbird / Windows, macOS, Linux / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/thunderbird.md)
+* ⭐ **[Betterbird](https://www.betterbird.eu/)** - Tenedor Thunderbird / Windows, macOS, Linux
 * ⭐ **[Thunderbird](https://www.thunderbird.net/en-US/)** / [Privacy Config](https://codeberg.org/celenity/Dove) / [Tray Icon](https://github.com/Ximi1970/systray-x) / [Matrix](https://matrix.to/#/#thunderbird:mozilla.org) / Windows, macOS, Linux, Android
 * ⭐ **[Mailspring](https://getmailspring.com/)** - [Temas](https://github.com/topics/mailspring-theme) / Windows, macOS, Linux / [GitHub](https://github.com/Foundry376/Mailspring)
 * [ElectronMail](https://github.com/vladimiry/ElectronMail) - Cliente de escritorio ProtonMail / Windows, macOS, Linux

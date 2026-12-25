@@ -73,12 +73,16 @@
 
 * 🌐 **[⁠Delightful Libre Hosters](https://codeberg.org/jonatasbaldin/delightful-libre-hosters)** o [⁠Surge Indexes](https://cordoba.codeberg.page/surge/public-hosting.html) / [Código fuente](https://codeberg.org/Cordoba/surge) - Índices de hosts de servicios FOSS
 * ⭐ **[Disroot](https://disroot.org/en/services)**
+* [⁠tchncs](https://tchncs.de/)
+* [⁠Ou0.cc](https://ou0.cc/)
+* [adminForja](https://adminforge.de/#services)
+* [Framasoft](https://degooglisons-internet.org/)
+* [Private.coffee](https://private.coffee/services.html)
 * [Hoffnung für die Zukunft](https://hoffnungfuerdiezukunft.net/), [2](https://evilasswebsite.com/)
 * [⁠Radical Servers](https://help.riseup.net/en/security/resources/radical-servers)
 * [herramientas.caninas](https://canine.tools/services)
 * [4d2](https://4d2.org/)
 * [hinchar.gato](https://bloat.cat/)
-* [⁠tchncs](https://tchncs.de/)
 * [⁠NoLog](https://nolog.cz/en/)
 * [⁠systemli](https://www.systemli.org/en/service/)
 * [⁠woodpecker](https://woodpeckersnest.space/)
@@ -88,7 +92,6 @@
 * [⁠Privacy Redirect](https://privacyredirect.com/)
 * [⁠Nadeko](https://nadeko.net/)
 * [⁠Meowing](https://meowing.de/)
-* [adminForja](https://adminforge.de/#services) 
 
 ***
 
@@ -364,7 +367,7 @@
 * [⁠EntertainMe](https://www.entertainme.fun/) - Calendarios deportivos / Horarios
 * [Sofascore](https://www.sofascore.com/) o [⁠FlashScore](https://www.flashscore.com/) - Resultados deportivos, situación y horarios
 * [⁠Sports Reference](https://www.sports-reference.com/), [⁠Real Sports](https://www.realapp.com/) o [Opta Analyst](https://theanalyst.com/) - Estadísticas deportivas / Puntuaciones / Analítica
-* [⁠HideScore](https://hidescore.com/) - Resultados deportivos sin spoilers / Lo más destacado
+* [⁠HideScore](https://hidescore.com/) - Deportes destacados sin spoilers / Valoraciones / Horario
 * [⁠spotrac](https://www.spotrac.com/) - Base de datos financiera deportiva / Contratos
 * [The Number Wall](https://thenumberwall.com/) - Base de datos de números de Jersey
 * [⁠PROGRID](https://www.progrid.org/) - Calendario de la NFL / Cuadro de horarios
@@ -478,7 +481,7 @@
 * ⭐ **[OpenStreetMap](https://www.openstreetmap.org/)** o [MapComplete](https://mapcomplete.org/) / [Código fuente](https://source.mapcomplete.org/MapComplete/MapComplete/) - Abrir mapas de la comunidad
 * ⭐ **[StreetComplete](https://streetcomplete.app/)** - App OpenStreetMap Surveyor / Misiones / [GitHub](https://github.com/streetcomplete/streetcomplete)
 * ⭐ **Herramientas de OpenStreetMap** - [Recursos](https://github.com/osmlab/awesome-openstreetmap) / [Features](https://github.com/deevroman/better-osm-org) / [Advanced Search](https://nominatim.openstreetmap.org/ui/search.html) / [Advanced Editor](https://level0.osmz.ru/) / [AI Editor](https://rapideditor.org/) / [⁠Opening Hours Validation](https://opening-hours.pages.dev/) / [Overpass API GUI](https://overpass-turbo.eu/)
-* [Waze](https://www.waze.com/) - Conducir / Mapa centrado en la navegación / [Editor](https://www.waze.com/en-US/editor)
+* [Waze](https://www.waze.com/) / [Editor](https://www.waze.com/en-US/editor) o [⁠Kite Maps](https://github.com/MatteoFX1/kite-maps) - Conducir / Mapas centrados en la navegación
 * [GMaps WV](https://f-droid.org/packages/us.spotco.maps/) - Wrapper WebView de Google Maps restringido / [GitHub](https://github.com/woheller69/maps)
 * [CubeTrek](https://cubetrek.com/) - Administrador de seguimiento GPS
 * [⁠GPS Visualizer](https://www.gpsvisualizer.com/) - Crear mapas + perfiles a partir de datos de GPS
@@ -1451,15 +1454,12 @@
 * ⭐ **[⁠HeyTools](https://heytools.app/)** - Texto / PDF / Imagen / Código
 * ⭐ **[PineTools](https://pinetools.com/)** - Texto / Multimedios / Colores / Código
 * [⁠Jellykit](https://jellykit.site/) - Imagen / Texto / Código / PDF
-* [⁠Ou0.cc](https://ou0.cc/) - Texto / Redes sociales / Código / Multimedios
 * [GoOnlineTools](https://goonlinetools.com/) - Texto / Codificar-Decodificar / Código / Aleatorio / Imagen
 * [⁠99Tools](https://99tools.net/) - Texto / Codificar-Decodificar / Código / Aleatorio / Imagen
 * [⁠Edge Tools](https://edgetools.io/) - Imagen / Texto / PDF / Código
-* [Framasoft](https://degooglisons-internet.org/) - Texto / Colaboración
 * [10015.io](https://10015.io/) - Texto / Imagen / Código / Colores
 * [⁠ClipZeal](https://clipzeal.com/) - Vídeo / Audio / Imagen / GIF
 * [ToolBox](https://footrue.com/) - Imagen / Texto / Código / PDF
-* [Private.coffee](https://private.coffee/services.html) - Texto / Código
 * [RandomTools](https://randomtools.io/) - Redes sociales / Texto / Imagen / Código
 * [delphitools](https://delphi.tools/) - Redes sociales / Texto / Imagen
 * [OmniTools](https://omnitools.app/) - Redes sociales / Texto / Imagen / Código
