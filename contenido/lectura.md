@@ -903,7 +903,7 @@
 * [84000](https://84000.co/) - budismo
 * [Encyclopedia Of Buddhism](https://archive.org/details/EdwardA.IronsEncyclopediaOfBuddhismEncyclopediaOfWorldReligions/) - Enciclopedia budista
 * [Buddhism Dictionary](http://www.buddhism-dict.net/ddb/) - Diccionario budista
-* [Sutta Central](https://suttacentral.net/) - Esoterismo / budismo
+* [Sutta Central](https://suttacentral.net/) - Escrituras budistas
 * [Dhamma Talks](https://www.dhammatalks.org/) - Esoterismo / budismo
 * [Sri Granth](https://www.srigranth.org/) - Traducción del Gurú Granth Sahib
 * [SikhBookClub](https://sikhbookclub.com/) - Libro del sijismo / Registro

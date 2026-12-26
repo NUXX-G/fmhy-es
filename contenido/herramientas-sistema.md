@@ -48,12 +48,12 @@
 * ⭐ **[Windhawk](https://windhawk.net/)** / [Discord](https://discord.com/invite/windhawk-923944342991818753) / [GitHub](https://github.com/ramensoftware/windhawk), [MajorGeeks Windows Tweaks](https://www.majorgeeks.com/files/details/majorgeeks_registry_tweaks.html) o [Winaero](https://winaero.com/) / [2](https://winaerotweaker.com/) - Herramientas de ajuste del sistema / **[Aviso](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/general-tweak-critical.md)**
 * ⭐ **[StartAllBack](https://www.startallback.com/)** - Menú Inicio y barra de tareas modificados / ventanas 11 / [Fix](https://rentry.co/FMHYB64#startxback)
 * ⭐ **[Open Shell](https://open-shell.github.io/Open-Shell-Menu/)** / [GitHub](https://github.com/Open-Shell/Open-Shell-Menu) o [StartIsBack](https://startisback.com/) / [Fix](https://rentry.co/FMHYB64#startxback) - Menús de inicio clásicos
-* ⭐ **[EarTrumpet](https://eartrumpet.app/)** / [GitHub](https://github.com/File-New-Project/EarTrumpet), [Volumey](https://github.com/G-Stas/Volumey), [BetterTrumpet](https://bettertrumpet.com/) / [Subreddit](https://www.reddit.com/r/Bettertrumpet/) / [GitHub](https://github.com/xammen/BetterTrumpet) o [Volume2](https://github.com/irzyxa/Volume2) - Mezclador de volumen ajustado
+* ⭐ **[EarTrumpet](https://eartrumpet.app/)** / [GitHub](https://github.com/File-New-Project/EarTrumpet), [Volumey](https://github.com/G-Stas/Volumey), [BetterTrumpet](https://bettertrumpet.com/) / [Subreddit](https://www.reddit.com/r/Bettertrumpet/) / [GitHub](https://github.com/xammen/BetterTrumpet) o [Volume2](https://irzyxa.blogspot.com/) / [GitHub](https://github.com/irzyxa/Volume2) - Mezclador de volumen ajustado
 * ⭐ **[AltSnap](https://github.com/RamonUnch/AltSnap)** - Arrastre de Windows modificado
 * ⭐ **[Edge-Uninstall](https://gist.github.com/ave9858/c3451d9f452389ac7607c99d45edecc6)** - Script de eliminación de Microsoft Edge
 * [BatUtil](https://github.com/abbodi1406/BatUtil) / [2](https://gitlab.com/stdout12/batutil) / [3](https://codeberg.org/stdout12/BatUtil) o [TechNet-Gallery](https://github.com/MScholtes/TechNet-Gallery) - Guiones del sistema
 * [Wintoys](https://apps.microsoft.com/store/detail/wintoys/9P8LTPGCBZXD) - Ajustes de la app del sistema
-* [Wox](https://github.com/Wox-launcher/Wox), [Vicinae](https://www.vicinae.com/) / [GitHub](https://github.com/vicinaehq/vicinae), [Listary](https://www.listary.com/), [Raycast](https://www.raycast.com/) / [FMHY Search](https://www.raycast.com/akshit_mehta/fmhy-search), [Flow Launcher](https://www.flowlauncher.com/) / [FMHY Search](https://github.com/iamshamit/fmhy-search-flow-launcher), [Asyar](https://asyar.org/) / [GitHub](https://github.com/Xoshbin/asyar), [Ueli](https://ueli.app/) / [GitHub](https://github.com/oliverschwendener/ueli) - Pulsación de tecla / Lanzadores de apps
+* [Wox](https://woxlauncher.com/) / [GitHub](https://github.com/Wox-launcher/Wox), [Vicinae](https://www.vicinae.com/) / [GitHub](https://github.com/vicinaehq/vicinae), [Listary](https://www.listary.com/), [Raycast](https://www.raycast.com/) / [FMHY Search](https://www.raycast.com/akshit_mehta/fmhy-search), [Flow Launcher](https://www.flowlauncher.com/) / [FMHY Search](https://github.com/iamshamit/fmhy-search-flow-launcher), [Asyar](https://asyar.org/) / [GitHub](https://github.com/Xoshbin/asyar), [Ueli](https://ueli.app/) / [GitHub](https://github.com/oliverschwendener/ueli) - Pulsación de tecla / Lanzadores de apps
 * [Kando](https://kando.menu/) - Lanzador de apps / Menú de tarta / [Discord](https://discord.gg/hZwbVSDkhy) / [GitHub](https://github.com/kando-menu/kando)
 * [Cerebro App](https://cerebroapp.com/) - Navegación del sistema modificada / [GitHub](https://github.com/cerebroapp/cerebro)
 * [⁠Windows Dynamic Island](https://gitlab.com/alwaysmesmerizingyou/Windows-Dynamic-Island/) - Widget de isla dinámica para Windows
@@ -62,10 +62,10 @@
 * [Spencer](https://www.the-sz.com/products/spencer/) - Menú de inicio clásico
 * [yasb](https://yasb.dev/) - Barra de tareas modificada / [GitHub](https://github.com/amnweb/yasb)
 * [Taskbar Tweaker](https://ramensoftware.com/7-taskbar-tweaker) - Funciones avanzadas de la barra de tareas / Gana 10 / [GitHub](https://github.com/m417z/7-Taskbar-Tweaker)
-* [⁠AppGroup](https://github.com/iandiv/AppGroup) - Crear grupos de apps de la barra de tareas / Carpetas
+* [⁠AppGroup](https://appgroup.vercel.app/) - Crear grupos de apps de la barra de tareas / Carpetas / [GitHub](https://github.com/iandiv/AppGroup)
 * [RBTray](https://github.com/benbuck/rbtray) - Minimiza cualquier app a la bandeja
 * [Taskbar Hide](https://www.eusing.com/hidewindows/bosskey.htm) - Ocultar fácilmente / Mostrar barra de tareas
-* [QuickLook](https://github.com/QL-Win/QuickLook) - Vista rápida de macOS para Windows / [Scan Note](https://github.com/QL-Win/QuickLook/issues/1576#issuecomment-2816980688)
+* [QuickLook](https://ql-win.github.io/QuickLook/) - Vista rápida de macOS para Windows / [Scan Note](https://github.com/QL-Win/QuickLook/issues/1576#issuecomment-2816980688) / [GitHub](https://github.com/QL-Win/QuickLook)
 * [MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) - Redirigir Microsoft Edge
 * [TopNotify](https://github.com/SamsidParty/TopNotify) - Mover notificaciones de Windows
 
@@ -167,7 +167,7 @@
 * ⭐ **[GlazeWM](https://github.com/glzr-io/glazewm)** - Administrador de ventanas en mosaico
 * ⭐ **[Komorebi](https://lgug2z.github.io/komorebi/)** - Administrador de ventanas en mosaico / [GitHub](https://github.com/LGUG2Z/komorebi)
 * [⁠Seelen UI](https://github.com/eythaann/Seelen-UI) - Administrador de ventanas en mosaico / [Discord](https://discord.gg/ABfASx5ZAJ)
-* [Whim](https://github.com/dalyIsaac/Whim/) - Administrador de ventanas dinámicas conectable
+* [Whim](https://dalyisaac.github.io/Whim/ ) - Administrador de ventanas dinámicas conectable / [GitHub](https://github.com/dalyIsaac/Whim/)
 * [DWM](https://github.com/prabirshrestha/dwm-win32) - Puerto de X11 dwm a Windows
 
 ***
@@ -186,7 +186,7 @@
 * [⁠App Sandbox](https://github.com/jamesstringer90/appsandbox) - Máquinas virtuales aceleradas por GPU / Windows, macOS / [Discord](https://discord.gg/gzKH2C3yzD)
 * [OSBoxes](https://www.osboxes.org/) - Máquina virtual preinstalada
 * [JSLinux](https://bellard.org/jslinux/) - Máquinas virtuales Linux en línea
-* [QuickEmu](https://github.com/quickemu-project/quickemu) - Creador de máquinas virtuales
+* [QuickEmu](https://quickemu.wimpys.world/) - Creador de máquinas virtuales / [GitHub](https://github.com/quickemu-project/quickemu)
 * [WSL](https://learn.microsoft.com/en-us/windows/wsl/) - Ejecute Linux en Windows / [Recursos](https://github.com/sirredbeard/Awesome-WSL) / [Wayland / X Server](https://github.com/microsoft/wslg) / [GitHub](https://github.com/microsoft/WSL)
 * [⁠Dockur](https://github.com/dockur) - Ejecutar Windows / macOS en contenedores Docker
 * [Virtual x86](https://copy.sh/v86/) - Emuladores de SO compatibles con x86

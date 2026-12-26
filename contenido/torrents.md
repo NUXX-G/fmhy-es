@@ -24,6 +24,7 @@
 * Herramientas 1337x: [Telegram Bot](https://t.me/search_content_bot) / [IMDb Ratings](https://github.com/kotylo/1337imdb) / [Steam Store Hover](https://greasyfork.org/scripts/533774) / [Display Magnets](https://greasyfork.org/en/scripts/373230) / [Timestamp Fix](https://greasyfork.org/en/scripts/421635)
 * [RARBG Dump](https://rarbgdump.com/) - Vídeo / Audio / Juegos / Libros / Proyecto de continuación
 * [LimeTorrents](https://www.limetorrents.fun/) - Vídeo / Audio / Libros
+* [⁠TRK](https://trk.st/) - Vídeo / Audio / Libros
 * [rutor.info](https://rutor.is/), [2](https://rutor.info/) - Vídeo / Audio / Libros / ROMs / Revistas / Utiliza [Traductor](herramientas-texto.md#-traductores)
 * [UZTracker](https://uztracker.me), [2](https://uztracker.ru/) - Vídeo / Audio / Libros / Utiliza [Traductor](herramientas-texto.md#-traductores)
 * [NNM-Club](https://nnmclub.to/) - Vídeo / Audio

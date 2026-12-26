@@ -28,13 +28,13 @@
 * ⭐ **[Tencent AI Studio](https://aistudio.tencent.ai/)** - hy4 / Registro
 * [⁠Z.ai](https://chat.z.ai/) - Flash GLM 5.3 / Agente / Diapositivas / Registro / [Discord](https://discord.gg/QR7SARHRxK) / [GitHub](https://github.com/zai-org)
 * [ChatGPT](https://chatgpt.com/) - GPT-5.6 Luna / [Ilimitado](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq#how-do-rate-limits-work-on-the-free-tier) / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [r/OpenAI](https://www.reddit.com/r/OpenAI/) / [r/ChatGPT](https://www.reddit.com/r/ChatGPT/) / [Discord](https://discord.com/invite/openai)
+* [Microsoft Copilot](https://copilot.microsoft.com) - AMI / Registro / [Límites](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas)
 * [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Kimi K3.2 / Diapositivas / Se requiere inicio de sesión de Google o número de teléfono / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)
 * [⁠LongCat](https://longcat.ai/chat/) - Gato largo 2.5 / Registro / Ilimitado / [X](https://x.com/Meituan_LongCat)
 * [⁠MiMo Studio](https://aistudio.xiaomimimo.com/) - MiMo-V2.6-Pro / MiMo-V2.6-Flash / Registro
 * [Claude](https://claude.ai/) - Soneto de Claudio 5.6 / Claude Haiku 5.5 / Requiere registro + A veces número de teléfono / [Añade funciones](https://github.com/Nagi-ovo/voyager) / [Recursos](https://awesomeclaude.ai/) / [Aprendizaje](https://github.com/ComposioHQ/awesome-claude-skills), [2](https://github.com/BehiSecc/awesome-claude-skills) / [Usage Tracker](https://github.com/lugia19/Claude-Usage-Extension) / [Subreddit](https://www.reddit.com/r/ClaudeAI/) / [Discord](https://discord.com/invite/6PPFFzqPDZ)
 * [MiniMax AI](https://agent.minimax.io/) - Flash MiniMax M3.1 / Agente / Registro / [GitHub](https://github.com/MiniMax-AI/)
 * [Grok](https://grok.com/) - Grok 4.5 / Agente / Basado en el tráfico / [Rate Display](https://greasyfork.org/en/scripts/558017), [2](https://chromewebstore.google.com/detail/grok-rate-limit-display/fcoijmefliggikpeofhojmkpoooocifk) / [Subreddit](https://www.reddit.com/r/grok/) / [Discord](https://discord.com/invite/kqCc86jM55)
-* [Microsoft Copilot](https://copilot.microsoft.com) - AMI / Registro / [Límites](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas)
 * [⁠StepFun](https://studio.stepfun.ai/) - Paso 5 / Registro
 * [⁠Inception](https://chat.inceptionlabs.ai/) - Mercurio 3 / Sin registro / Ilimitado
 * [Mistral](https://chat.mistral.ai) o [Mistral Studio](https://console.mistral.ai/home) - Ambiente Mistral / [Subreddit](https://www.reddit.com/r/MistralAI/) / [Discord](https://discord.gg/mistralai)
@@ -198,6 +198,7 @@
 * [Wan AI Image](https://create.wan.video/explore/image/generate?model=wan2.7-pro) - Wan 2.7 Pro / Pálido 2.6 / 10 créditos diarios (basado en crédito rápido, lento ilimitado) / Registro
 * [Recraft](https://www.recraft.ai/) - 30 diarios / Registro / [Discord](https://discord.gg/recraft)
 * [TheresAnAIForThat](https://theresanaiforthat.com/@taaft/image-to-image-generator/) o [⁠Vheer](https://vheer.com/app/image-to-image) / [X](https://x.com/VheerAI) / [Discord](https://discord.com/invite/33qfQRCp5j) - Edición / Ilimitado / Desarrollador Flux Kontext
+* [⁠ClawHud](https://img.clawhud.com/) - GPT-Imagen-2.6 / Nano-plátano-2.1 / 10 diarios / Borrar cookies para restablecer límites
 * [Arena](https://arena.ai/image/direct) - Múltiples generadores / Edición / 15 diarios / Registro / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
 * [⁠MAI Labs](https://labs.microsoft.ai/chat?model=mai-image-2-7) - MAI-Imagen-2.7 / MAI-Imagen-2.7 Flash / 10 diarios / Registro
 * [ModelScope Images](https://modelscope.ai/civision/image-generation) - Imagen Qwen 2.1/Imagen Z Turbo / Krea-2-Turbo / 200 créditos diarios / El costo del modelo varía / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelscope.md)

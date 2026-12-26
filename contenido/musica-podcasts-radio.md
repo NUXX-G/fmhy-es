@@ -20,6 +20,7 @@
 * ↪️ **[YouTube Música Móvil](android-ios.md#-música-de-youtube)**
 * ⭐ **[⁠Limusic](https://limusic.app/)** - Cliente de YouTube Music / Windows, macOS, Linux / [Discord](https://discord.gg/jWWydPV3FF) / [GitHub](https://github.com/SimoHypers/limusic)
 * ⭐ **[⁠Aeri](https://aerimusic.app/)** - Cliente de YouTube Music / Windows, macOS, Linux / [Discord](https://discord.gg/wj9ycNgHV6) / [GitHub](https://github.com/grapedjuice/ytm-rs)
+* [⁠Zenith](https://github.com/tonieninja/zenith-player) - Cliente de YouTube Music / Windows, macOS, Linux / [Discord](https://discord.gg/b5raDnbFQY)
 * [Sonora](https://sonorahq.org/) - Streaming / [Discord](https://discord.gg/a8N8Tx23rV) / [GitHub](https://github.com/nolight132/sonora)
 * [Pear Desktop](https://github.com/pear-devs/pear-desktop) - Cliente de YouTube Music / [Ad-Block Guide](https://github.com/pear-devs/pear-desktop/issues/4531)
 * [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Reproductor basado en complementos / Windows, macOS, Linux / [App web](https://beatboss-web.thevolecitor.qzz.io/) / [GitHub](https://github.com/TheVolecitor/BeatBoss) / [Discord](https://discord.gg/85jnfZGfV5)
@@ -27,7 +28,6 @@
 * [⁠Meiro](https://meiro.elianiva.com/) - Cliente de YouTube Music / [GitHub](https://github.com/elianiva/meiro)
 * [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Cliente de YouTube Music
 * [⁠Metrolist](https://metrolist.cc/) - Cliente de YouTube Music / Windows, macOS, Linux
-* [⁠Zenith](https://github.com/tonieninja/zenith-player) - Cliente de YouTube Music / Windows, macOS, Linux
 * [⁠ytm-player](https://github.com/peternaame-boop/ytm-player) - YouTube Música TUI
 * [pulse](https://473999.net/pulse), [Kenku FM](https://www.kenku.fm/) / [GitHub](https://github.com/owlbear-rodeo/kenku-fm) o [Beatsync](https://www.beatsync.gg/) / [GitHub](https://github.com/freeman-jiang/beatsync) - Escuchen juntos / Partes de escucha
 * [BetterSoundcloud](https://alirezakj.com/bsc/) - Cliente de nube de sonido / Sin anuncios / [GitHub](https://github.com/AlirezaKJ/BetterSoundCloud)
@@ -46,6 +46,7 @@
 * ⭐ **[Monochrome](https://monochrome.st/)** - Música en el navegador / Sin pérdidas / [Discord](https://monochrome.st/discord) / [GitHub](https://github.com/monochrome-music/monochrome)
 * [Spotify](https://open.spotify.com/) - Reproductor web / [Lyrics](https://github.com/mantou132/Spotify-Lyrics) / [Lyrics Script](https://greasyfork.org/en/scripts/377439)
 * [Deezer](https://www.deezer.com/) - Música en el navegador / Requiere registro / [Availability](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/deezer-availability.md)
+* [⁠Fantastic](https://music.1412520.xyz/) - Música en el navegador / ALAC / atmósfera
 * [⁠am-hook](https://music.ak1ra.de5.net/), [2](https://music.zhaarey.cn/) - Música en el navegador / música de manzana / ALAC / atmósfera / [Telegram](https://t.me/apple_music_alac) / [GitHub](https://github.com/itouakirai/am-hook)
 * [Audiomack](https://audiomack.com/) - Música en el navegador
 * [Pandora](https://www.pandora.com/) - Música en el navegador / Solo EE. UU.
@@ -228,6 +229,7 @@
 * [CanvasCycle](https://www.effectgames.com/demos/canvascycle/) - Escenas de 8 bits con sonidos ambientales
 * [Ambient Mixer](https://www.ambient-mixer.com/) - Paisajes sonoros creados por el usuario
 * [ChillOuts](http://www.chillouts.com/) - Ayuda para la meditación
+* [⁠Apollo Ambient](https://apollo.rokas.dev/) - Radio de control de misión ambiental
 * [You are Listening To](https://youarelistening.to/) / [2](https://www.nts.live/shows/youarelisteningto) - Sonidos ambientales de la ciudad y radio policial en directo
 * [SF 10-33](https://somafm.com/player24/station/sf1033) - Música ambiental y radio de emergencia en directo de San Francisco
 * [The Sleeping Forecast](https://www.bbc.co.uk/programmes/p0cjyk2w/) o [The Shipping Forecast](https://www.bbc.co.uk/programmes/b006qfvv/) - Transmisiones meteorológicas marítimas
@@ -1099,7 +1101,6 @@
 * ⭐ **[Vital](https://vital.audio/)** o [Helm](https://tytel.org/helm/) - Sintetizadores de tabla de ondas
 * ⭐ **[Dexed](https://asb2m10.github.io/dexed/)** - Emulación Yamaha DX7
 * [G-MEH](https://g-meh.com/) - Descarga / [Discord](https://discord.com/invite/g-meh)
-* [AudioWavePro](https://t.me/AudioWavePro) - Telegram / Recargas de AudioZ
 * [Decent Sampler](https://www.decentsamples.com/product/decent-sampler-plugin/) o [sforzando](https://www.plogue.com/products/sforzando.html) - Muestreadores VST / [Libraries](https://www.decentsamples.com/), [2](https://sfzinstruments.github.io/), [3](https://unreal-instruments.wixsite.com/unreal-instruments)
 * [Pianobook](https://www.pianobook.co.uk/) - Más de 1500 paquetes de muestra / Requiere registro
 * [VCV Rack 2](https://vcvrack.com/Rack) o [Cardinal](https://cardinal.kx.studio/) - Simuladores Eurorack

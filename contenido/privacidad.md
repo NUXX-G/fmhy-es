@@ -34,7 +34,7 @@
 
 ## ▷ Filtros de bloqueo de anuncios
 
-* **Nota** - Siempre verifique los filtros uBO adicionales en la configuración antes de probar listas de filtros de terceros. Es una buena idea verificar (y habilitar) listas de filtros adicionales presentes en su sistema Adblocking antes de probar filtros personalizados de terceros.
+* **Nota** - Siempre verifique los filtros uBO adicionales en la configuración antes de probar listas de filtros de terceros.
 
 ***
 
@@ -71,7 +71,7 @@
 
 * 🌐 **[DNS Providers](https://adguard-dns.io/kb/general/dns-providers/)** - Índice de proveedores de DNS
 * 🌐 **[Public DNS indexes](https://www.publicdns.xyz/)** / [2](https://acavalin.com/p/free_dns) / [3](https://publicdnsserver.com/) / [4](https://public-dns.info/)
-* ⭐ **[Cloudflare 1.1.1.1](https://developers.cloudflare.com/1.1.1.1/ip-addresses/)** / [DNS](https://www.cloudflare.com/products/dns/)
+* ⭐ **[Cloudflare 1.1.1.1](https://developers.cloudflare.com/1.1.1.1/setup/)** / [DNS](https://www.cloudflare.com/products/dns/)
 * ⭐ **[Quad9](https://quad9.net/)** - Protección DNS contra malware, phishing, spyware y botnets / [Setup Guide](https://docs.quad9.net/) / [GitHub](https://github.com/quad9dns)
 * [Artemis](https://dns.fuzzing.uk/) - Resolución de DNS de sitios de piratería / Servidores de EE. UU. / [GitHub](https://github.com/PUT-Request/Artemis/)
 * [AdGuard Public DNS](https://adguard-dns.io/en/public-dns.html) - Proveedor de DNS / [X](https://x.com/adguard) / [Subreddit](https://reddit.com/r/Adguard) / [Telegram](https://t.me/adguarden) / [GitHub](https://github.com/AdguardTeam/AdguardSDNSFilter)
@@ -521,6 +521,7 @@
 * [Reflect4](https://reflect4.me/), [CroxyProxy](https://www.croxyproxy.com/) o [Blockaway](https://www.blockaway.net/)
 * [ProxyPal](https://proxypal.net/) / [Telegram](https://t.me/PlainProxies)
 * [Proxyfox](https://pr0xyfox.dev/) - Utiliza `?go= parameter` con el número en la parte inferior
+* [Shifter](https://shifter.io/web-proxy)
 * [Proxyium](https://proxyium.com/)
 * [Startpage](https://www.startpage.com/) - Usar vista anónima / [Subreddit](https://www.reddit.com/r/StartpageSearch/)
 * [Google Translate](https://translate.google.com/) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/google-translate-note.md)

@@ -229,10 +229,13 @@
 ## ▷ Administradores/controladores de dispositivos
 
 * ⭐ **[scrcpy](https://github.com/Genymobile/scrcpy)** - Administrador de dispositivos / Controlador / [Móvil](https://github.com/zwc456baby/ScrcpyForAndroid) (no oficial) / [Subreddit](https://www.reddit.com/r/scrcpy)
-* ⭐ **[PlainApp](https://github.com/plainhub/plain-app)** - Administrador de dispositivos / Controlador
+* ⭐ **[PlainApp](https://plainapp.app/)** - Administrador de dispositivos / Controlador / [GitHub](https://github.com/plainhub/plain-app)
+* ⭐ **[Unified Remote](android-ios.md#-apk-modificados)** (search), [2](https://www.unifiedremote.com/) - Administrador de dispositivos / Controlador
 * [Aya](https://aya.liriliri.io/) - Administrador de dispositivos / Controlador
 * [ADB AppControl](https://adbappcontrol.com/en/) - Administrador de dispositivos / Controlador / [Setup Guide](https://rentry.co/adb101) / [Cheat Sheet](https://celenity.dev/posts/resources/adb/)
 * [WebADB](https://app.webadb.com/) - Administrador de dispositivos / Controlador
+* [⁠NectarLink](https://github.com/thtbee/nectarlink) - Administrador de dispositivos / Controlador
+* [KDE Connect](https://kdeconnect.kde.org/) - Administrador de dispositivos / Controlador
 * [Sefirah](https://github.com/shrimqy/Sefirah) - Administrador de dispositivos / Controlador
 * [⁠Linksy](https://linksy.diary.mg/) - Administrador de dispositivos / Controlador / Linux / [GitHub](https://github.com/LinkSy-mg/linksy-desktop)
 * [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - Administrador de dispositivos / Controlador
@@ -461,7 +464,6 @@
 ## ▷ Utilidades de Android
 
 * ⭐ **[MacroDroid](android-ios.md#-apk-modificados)** (search) / [Subreddit](https://www.reddit.com/r/macrodroid/), [Tasker](android-ios.md#-apk-modificados) (search) or [Automate](https://llamalab.com/automate/) / [Subreddit](https://www.reddit.com/r/AutomateUser/) - Automatización de Android
-* ⭐ **[Unified Remote](android-ios.md#-apk-modificados)** (search), [2](https://www.unifiedremote.com/) o [KDE Connect](https://kdeconnect.kde.org/) - Teléfono / Controladores de PC + Conectores
 * ⭐ **[Gadgetbridge](https://gadgetbridge.org/)** - Administrador de gadgets / [Supported Devices](https://gadgetbridge.org/gadgets/) / [Código fuente](https://codeberg.org/Freeyourgadget/Gadgetbridge)
 * [FMHY Android](https://omeg4-dev.github.io/fmhy-android/) - App FMHY para Android / [GitHub](https://github.com/omeg4-dev/fmhy-android)
 * [⁠Life Tool](https://play.google.com/store/apps/details?id=com.bryanf.tool), [Tooly](https://play.google.com/store/apps/details?id=com.yousx.thetoolsapp) o [fooView](https://play.google.com/store/apps/details?id=com.fooview.android.fooview) - Apps multiherramienta
@@ -1071,7 +1073,7 @@
 * [FilmPlus](android-ios.md#-apk-modificados) (buscar) - Películas/TV/Requiere BPlayer
 * [Syncler](https://syncler.net/) o [Syncler Beta](https://beta.syncler.net/) - Películas / Series / [Providers](https://www.reddit.com/r/providers4syncler/)
 * [Flixclusive](https://github.com/flixclusiveorg/Flixclusive) - Películas / Series / [Plugins](https://discord.com/invite/7yPSPveReu)
-* [Vega App](https://github.com/Zenda-Cross/vega-app) - Películas / Series
+* [Vega App](https://github.com/vega-org/vega-app) - Películas / Series / Anime / [Plugins](https://github.com/Zenda-Cross/vega-providers) / [Discord](https://discord.com/invite/cr42m6maWy)
 * [⁠Fly Stream](https://flystream.net/apps) - Películas / Series / Anime / [Discord](https://discord.gg/flystream)
 * [Nxsha](https://nxsha.app/) - Películas / Series
 * [Nexa App](https://nexa.mov/apps) - Películas / Series / Anime
@@ -1178,6 +1180,7 @@
 * [Santander](https://github.com/NSAntoine/Santander) o [Documentos](https://apps.apple.com/app/documents-file-manager-docs/id364901807) - Administradores de archivos
 * [⁠WQ Files](https://github.com/kolbicz/WQFiles) - Administrador de datos + Limpiador de caché / iOS 15-27
 * [fGet](https://apps.apple.com/app/fget-file-manager-browser/id1582654012) - Gestor de descargas
+* [Palladium](https://getpalladium.app/) / [GitHub](https://github.com/tfourj/Palladium), [YT-DLP](https://mcgaritydotme.notion.site/Using-yt-dlp-to-download-YouTube-content-on-an-iPad-16d0f4bcaf524d41a92a0d714d4bd100), [Wrath](https://github.com/DjangoCustard225/Wrath) o [⁠SW-DLT](https://github.com/net00-1/SW-DLT) - Vídeo / Descargadores de audio
 * [⁠Sushitrain](https://github.com/pixelspark/sushitrain) - Sincronización de archivos iOS + macOS / Sincronizar cosa
 * [Sia Storage](https://sia.storage) - Almacenamiento en la nube / 50GB / [GitHub](https://github.com/siafoundation)
 * [⁠Ente Locker](https://ente.com/locker) - Almacenamiento de archivos de documentos
@@ -1213,7 +1216,6 @@
 * [RoutineHub](https://routinehub.co/) - Atajos
 * [Color Widgets](https://apps.apple.com/app/id1531594277) o [WidgetSmith](https://apps.apple.com/app/id1523682319) - Widgets de iOS
 * [Wikipedia](https://apps.apple.com/app/wikipedia/id324715238) - App Wikipedia
-* [Palladium](https://getpalladium.app/) / [GitHub](https://github.com/tfourj/Palladium), [YT-DLP](https://mcgaritydotme.notion.site/Using-yt-dlp-to-download-YouTube-content-on-an-iPad-16d0f4bcaf524d41a92a0d714d4bd100) o [⁠SW-DLT](https://github.com/net00-1/SW-DLT) - Descargadores de vídeos
 * [Keynote](https://apps.apple.com/app/id361285480) o [Google Slides](https://apps.apple.com/us/app/google-slides/id879478102) (en línea): realizar presentaciones
 * [WiFi Map](https://apps.apple.com/app/wifi-map-esim-internet-finder/id548925969) - Mapas WiFi públicos
 * [⁠Particle](https://particle.news/) - App de agregación de noticias
@@ -1379,6 +1381,7 @@
 * [fnd](https://fnd.io/) - Búsqueda en la tienda de apps
 * [Accretion](https://getaccretion.app/) - Búsqueda de apps AltStore y SideStore
 * [TrollStore-IPAs](https://github.com/Neoncat-OG/TrollStore-IPAs) - Apps modificadas
+* [⁠MercuryRepo](https://mercuryrepo.dev/) - Apps modificadas 
 * [Moe's App Hub](https://rentry.co/FMHYB64#moes-app) - Apps modificadas
 * [CyPwn](https://ipa.cypwn.xyz/) - Apps modificadas / [AltStore](https://ipa.cypwn.xyz/cypwn.json) / [Telegram](https://telegram.me/cypwngroup) / [Discord](https://discord.com/invite/UvHZz3HfN9)
 * [PlatinMods](https://platinmods.com/) - Apps modificadas / Requiere registro
@@ -1576,4 +1579,5 @@
 * [⁠nemu](https://apps.apple.com/ro/app/nemu-manga-reader/id6808391831) - Lector de manga / [Extensiones](https://aidoku-community.github.io/sources/) / [GitHub](https://github.com/nemu-pm/nemu)
 * [ZETSU](https://apps.apple.com/app/id1510161371) - Lector de manga / [Discord](https://discord.com/invite/NzJtsSf7t3)
 * [⁠MangaPin](https://apps.apple.com/us/app/mangapin/id6466486279) - Lector de manga
+* [Tsuzuki](https://apps.apple.com/app/id6823711193) - Lector de novelas ligeras / [TestFlight](https://testflight.apple.com/join/UY1zBs2J) / [Plugins](https://www.lnreader.app/plugins)
 * [Libby](https://apps.apple.com/app/id1076402606) - Libros de la biblioteca digital / Ampliar el tiempo mediante el modo sin conexión o avión

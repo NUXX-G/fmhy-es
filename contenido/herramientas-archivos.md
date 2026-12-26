@@ -466,11 +466,12 @@
 
 ## ▷ Administradores de la nube
 
-* ⭐ **[Rclone](https://rclone.org/)** - Gestor de almacenamiento en la nube / [Guía](https://rentry.co/simple-rclone-usage) / [GUI](https://github.com/liriliri/rem) / [Colab](https://colab.research.google.com/github/szyha/RcloneLabArchive/blob/master/RcloneLab.ipynb) / [Transfer Tool](https://github.com/TheCaduceus/Multi-Cloud-Transfer-Tool) / [Telegram](https://t.me/rclonexbot) / [GitHub](https://github.com/rclone/rclone)
+* ⭐ **[Rclone](https://rclone.org/)** - Gestor de almacenamiento en la nube / [Guía](https://rentry.co/simple-rclone-usage) / [Colab](https://colab.research.google.com/github/szyha/RcloneLabArchive/blob/master/RcloneLab.ipynb) / [Transfer Tool](https://github.com/TheCaduceus/Multi-Cloud-Transfer-Tool) / [Telegram](https://t.me/rclonexbot) / [GitHub](https://github.com/rclone/rclone)
 * ⭐ **[gclone](https://github.com/dogbutcat/gclone)** - Gestor de almacenamiento en la nube
 * ⭐ **[Air Explorer](https://airexplorer.net/en/)** - Gestor de almacenamiento en la nube
 * ⭐ **[RaiDrive](https://www.raidrive.com/)** - Gestor de almacenamiento en la nube
 * ⭐ **[Cyberduck](https://cyberduck.io/)** - Servidor libre / Navegador de almacenamiento en la nube / [GitHub](https://github.com/iterate-ch/cyberduck)
+* [⁠Rclone UI](https://github.com/rclone/rclone-ui), [⁠RClone Manager](https://github.com/Zarestia-Dev/rclone-manager) o [rem](https://github.com/liriliri/rem) - GUI de clonación
 * [SpaceDrive](https://www.spacedrive.com/) - Gestor de almacenamiento en la nube / [GitHub](https://github.com/spacedriveapp/spacedrive)
 * [OpenList](https://doc.oplist.org/) - Gestor de almacenamiento en la nube / [GitHub](https://github.com/OpenListTeam/OpenList)
 * [MultCloud](https://www.multcloud.com/) - Gestor de almacenamiento en la nube

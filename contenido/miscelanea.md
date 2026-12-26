@@ -73,9 +73,9 @@
 
 * 🌐 **[⁠Delightful Libre Hosters](https://codeberg.org/jonatasbaldin/delightful-libre-hosters)** o [⁠Surge Indexes](https://cordoba.codeberg.page/surge/public-hosting.html) / [Código fuente](https://codeberg.org/Cordoba/surge) - Índices de hosts de servicios FOSS
 * ⭐ **[Disroot](https://disroot.org/en/services)**
+* ⭐ **[adminForja](https://adminforge.de/#services)**
 * [⁠tchncs](https://tchncs.de/)
 * [⁠Ou0.cc](https://ou0.cc/)
-* [adminForja](https://adminforge.de/#services)
 * [Framasoft](https://degooglisons-internet.org/)
 * [Private.coffee](https://private.coffee/services.html)
 * [Hoffnung für die Zukunft](https://hoffnungfuerdiezukunft.net/), [2](https://evilasswebsite.com/)
@@ -795,6 +795,7 @@
 * [You feel like shit.](https://philome.la/jace_harr/you-feel-like-shit-an-interactive-self-care-guide/play/index.html), [2](https://youfeellikeshit.com/) - Guía interactiva de autocuidado
 * [deskspace](https://npckc.itch.io/deskspace) - App de autocuidado
 * [Mindfulness Coach](https://mobile.va.gov/app/mindfulness-coach) - Atención plena / App de reducción del estrés
+* [⁠CCI Resources](https://cci.health.wa.gov.au/Resources/Overview) - Hojas de autoayuda y salud mental / Libros de trabajo
 * [Coping Skills Masterlist](https://docs.google.com/document/d/1KI1kzj6Bjx_O3ggYXfgEuTtOsLiCW0V-JeWpTyX5OOU/) - Habilidades de afrontamiento de la salud mental
 * [The FM Project](https://www.freemindfulness.org/download) - Ejercicios guiados de atención plena
 * [Waking Up](https://app.wakingup.com/scholarship) - Plataforma de atención plena de Sam Harris
@@ -1709,7 +1710,7 @@
 * [DJ3D](https://dj3d.io/) - Mira YouTube en el mundo virtual
 * [⁠Page Rage](https://page-rage.com/) - Destruye cualquier página web
 * [⁠weball](https://www.funwithcomputervision.com/weball/) - Pagina Web Katamari Damacy
-* [The ⁠Museum of All Things](https://may.as/moat/) / [GitHub](https://github.com/m4ym4y/museum-of-all-things) o [⁠The Endless Museum](https://theendlessmuseum.com/)- Museos virtuales de Wikipedia en 3D
+* [The ⁠Museum of All Things](https://may.as/moat/) / [GitHub](https://github.com/m4ym4y/museum-of-all-things), [⁠Wikilib](https://thewikilib.com/) o [⁠The Endless Museum](https://theendlessmuseum.com/) - Museos virtuales de Wikipedia en 3D / Bibliotecas
 * [VentScape](https://www.ventscape.life/rage) o [PostSecretVoicemail](https://www.postsecretvoicemail.com/) - Habla al vacío
 * [AfterTheBeep](https://afterthebeep.tel/) - Correo de voz público
 * [1000 Seconds](https://mattround.com/usvsth3m/1000-seconds/) - Prueba de paciencia

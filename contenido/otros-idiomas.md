@@ -730,6 +730,7 @@
 
 ## ▷ Streaming
 
+* ⭐ **[Screenscape](https://screenscape.me/)** - Películas / Series / Anime
 * ⭐ **[Kartoons](https://kartoons.to/home)** - Dibujos animados / [Discord](https://discord.com/invite/5fKH3TYVmE)
 * ⭐ **[PirateXPlay](https://piratexplay.cc/)** - Dibujos animados / Anime / [Espejos](https://piratexplay.com/)
 * ⭐ **[ToonStream](https://toonstream.vip/)** - Dibujos animados / Anime / 1080p / [Telegram](https://telegram.me/toonstream)
@@ -751,7 +752,6 @@
 * [myflixbd](https://myflixbd.to/) - Películas / Series / Anime
 * [PRMovies](https://prmovies.exchange/) - Películas / Series / Anime
 * [UniqueStream](https://uniquestream.net/) - Películas / Series / Anime / 720p / [Discord](https://discord.gg/f2AMMdgbAq)
-* [Screenscape](https://screenscape.me/) - Películas / Series / Anime
 * [Movi](https://www.movi.pk/) - Películas / Series / Doblado / 1080p
 * [1tamilyogi](https://1tamilyogi.ro/) - Películas / Series
 * [5movierulz](https://www.5movierulz.fitness/) - Películas / Series / Anime
@@ -768,7 +768,7 @@
 * [desitv](https://www.desitv.to/) - Series
 * [⁠All In One Live TV](https://allinonelivetv.pages.dev/) - TV en directo
 * [crickmail](https://crickmail.pages.dev/channel-13) - Cricket en directo
-* [Vega App](https://github.com/Zenda-Cross/vega-app) - Películas / Series / App de Android
+* [Vega App](https://github.com/vega-org/vega-app) - Películas / Series / Anime / App de Android / [Plugins](https://github.com/Zenda-Cross/vega-providers) / [Discord](https://discord.com/invite/cr42m6maWy)
 * [Indian IPTV App](https://github.com/kananinirav/Indian-IPTV-App) - App IPTV para Android
 * [GPTRTV](https://gptrtv.site/) - TV en directo / Android
 * [OnlineFMRadio](https://www.onlinefmradio.in/) - Radio
@@ -1137,6 +1137,7 @@
 * [Libreflix](https://libreflix.org) - televisión portuguesa / Documentales / 720p
 * [AnimeFire](https://animefire.one/) - Anime / Subtitulado / 1080p
 * [redecanais](https://redecanais.af/) - Películas / Series / Anime
+* [Pomfy](https://pomfy.my/), [2](https://pomfy.stream/) - Películas / Series / Anime
 * [goyabu](https://goyabu.io/) - Anime / Subtitulado
 * [NetMovies](https://www.netmovies.com.br) - Películas / Series / Requiere iniciar sesión
 * [Bombozila](https://bombozila.com) - Películas / Series / Requiere iniciar sesión
@@ -1442,6 +1443,7 @@
 * [MegaPeliculasRip](https://megapeliculasrip.me/) - Películas / Clásicos / Series / Animación / 1080p / Latino
 * [SeiresHD](https://seireshd.com/) - Películas / Series / Animación / 1080p / Latino
 * [Cine24h](https://cine24h.online/) - Películas / Series / Subtitulado / Doblado / 720p
+* [⁠Hackstore](https://hackstore.is/) - Películas / Series
 * [relampagomovies](https://relampagomovies.com/) - Películas / Series
 * [subtituladas.com](https://subtituladas.com/) - Películas / Subtitulado / 720p
 * [Bajalo Gratis](https://bajalogratis.com/) - Películas / Latino

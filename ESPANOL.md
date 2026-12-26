@@ -3,7 +3,7 @@
 # Contenido en español
 
 > Todas las webs con contenido en español que recoge FMHY, traducidas y ordenadas, más las que añades tú en `extras.json`.
-> Última actualización: **25 de diciembre de 2026 a las 23:25** (hora de España).
+> Última actualización: **26 de diciembre de 2026 a las 22:20** (hora de España).
 
 **Leyenda:** ⭐ recomendado por FMHY · **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos
 
@@ -96,6 +96,7 @@
 * [Fiuxy2](https://fiuxy2.co/) - Vídeo / Audio / Lectura / NSFW
 * [⁠Descargatepelis](https://descargatepelis.com/) - Películas / Series / [Telegram](https://t.me/descargatepelis_oficial)
 * [Cine24h](https://cine24h.online/) - Películas / Series / Subtitulado / Doblado / 720p
+* [⁠Hackstore](https://hackstore.is/) - Películas / Series
 * [relampagomovies](https://relampagomovies.com/) - Películas / Series
 * [subtituladas.com](https://subtituladas.com/) - Películas / Subtitulado / 720p
 * [Info Real](https://rentry.co/FMHYB64#info-real) - Cine argentino

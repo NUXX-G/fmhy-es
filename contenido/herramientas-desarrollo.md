@@ -1041,7 +1041,7 @@
 * [Sandstorm](https://sandstorm.org/) / [GitHub](https://github.com/sandstorm-io/sandstorm), [Cosmos](https://cosmos-cloud.io/) / [GitHub](https://github.com/azukaar/cosmos-server) o [Cloudron](https://www.cloudron.io/) - Anfitriones de apps web
 * [overscript](https://overscript.net/) - Alojamiento de tableros de imágenes / [GitHub](https://github.com/tanami/overscript)
 * [ProBoards](https://www.proboards.com/) - Alojamiento de foros y tableros de imágenes
-* [MyBB](https://www.mybb.com/) / [GitHub](https://github.com/mybb), [FreeFlarum](https://freeflarum.com/) o [phpBB](https://www.phpbb.com/) / [GitHub](https://github.com/phpbb) - Alojamiento del foro
+* [MyBB](https://www.mybb.com/) / [GitHub](https://github.com/mybb), [⁠Hyperuplink](https://hyperup.link/), [FreeFlarum](https://freeflarum.com/) o [phpBB](https://www.phpbb.com/) / [GitHub](https://github.com/phpbb) - Alojamiento del foro
 * [HumHub](https://www.humhub.com) / [GitHub](https://github.com/humhub), [Hubzilla](https://hubzilla.org/page/info/home) / [GitLab](https://framagit.org/hubzilla/core) o [scuttlebutt](https://scuttlebutt.nz/) - Red social autohospedada
 * [UNIT3D](https://github.com/HDInnovations/UNIT3D) - Alojamiento de seguimiento privado
 * [OpenPanel](https://openpanel.com/) / [GitHub](https://github.com/stefanpejcic/openpanel) o [Moonlight](https://moonlightpanel.xyz/) / [GitHub](https://github.com/Moonlight-Panel/Moonlight) - Paneles de alojamiento web

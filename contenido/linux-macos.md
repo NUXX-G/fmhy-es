@@ -361,6 +361,7 @@
 * [Lynis](https://github.com/CISOfy/lynis) - Herramienta de auditoría de seguridad de Linux
 * [OpenSnitch](https://github.com/evilsocket/opensnitch) - Cortafuegos de Linux
 * [Tracee](https://aquasecurity.github.io/tracee/latest) - Seguridad en tiempo de ejecución y análisis forense / [GitHub](https://github.com/aquasecurity/tracee)
+* [⁠VAUR](https://vaur.butterfly.so/) - Repositorio de usuarios de Arch verificado
 * [vnStat](https://github.com/vergoh/vnstat) - Monitores de red
 * [Howdy](https://github.com/boltgolt/howdy) o [⁠Gaze](https://gaze.gundulabs.com/) / [GitHub](https://github.com/GunduLabs/gaze) - Autenticación facial de Linux
 * [USBGuard](https://usbguard.github.io/) - Implementar políticas de autorización de dispositivos USB / [GitHub](https://github.com/USBGuard/usbguard)
@@ -880,7 +881,7 @@
 * [OpenMTP](https://openmtp.ganeshrvel.com/) - macOS / Transferencia de archivos de Android / [GitHub](https://github.com/ganeshrvel/openmtp)
 * [Progress](https://github.com/Xfennec/progress) - Mostrar el progreso de los datos copiados
 * [Bruji](https://www.bruji.com/) - Paquete de software de catalogación de medios
-* [⁠Rustyfiles](https://rustyfiles.com/) / [GitHub](https://github.com/gelenmedya/rustyfiles) o [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - Administradores de archivos
+* [⁠Rustyfiles](https://rustyfiles.com/) / [GitHub](https://github.com/gelenmedya/rustyfiles), [Strata Files](https://stratafiles.app/) / [GitHub](https://github.com/cristipufu/strata-files) o [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - Administradores de archivos / Exploradores
 * [macFUSE](https://macfuse.github.io/) - Integración de archivos Mac / [GitHub](https://github.com/macfuse/macfuse)
 * [JDownloader](https://jdownloader.org/) - Administrador de descarga de archivos / [Debloat](https://clarasguide.valeena.workers.dev/Guides/jdownloader2/) / [Dark Theme](https://redd.it/q3xrgj), [2](https://github.com/moktavizen/material-darker-jdownloader/) / [Dracula Theme](https://draculatheme.com/jdownloader2)
 * [Go Speed](https://gopeed.com/) - Administrador de descarga de archivos / [Extensión](https://github.com/GopeedLab/browser-extension) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [Discord](https://discord.gg/ZUJCAedDXp) / [GitHub](https://github.com/GopeedLab/gopeed)

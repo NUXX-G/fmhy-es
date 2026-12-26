@@ -874,6 +874,7 @@
 * ⭐ **[CachedView](https://cachedview.nl/)** o [Quick Cache](https://cybdetective.com/quickcacheandarhivesearch.html) - Resultados de caché agregados
 * [Archive.today](https://archive.is/) / [.li](https://archive.li/) / [.ph](https://archive.ph/) / [.vn](https://archive.vn/) / [.fo](https://archive.fo/) / [.md](https://archive.md/) - Archivar páginas web / Omisión del muro de pago
 * [Ghost Archive](https://ghostarchive.org/) - Archivar páginas web
+* [megalodon](https://megalodon.jp/) - Archivar páginas web
 * [WebArchive.io](https://www.webarchive.io/) - Archivar páginas web
 * [ArchiveTeam](https://wiki.archiveteam.org/index.php/Main_Page) - Proyecto de archivo / Wiki / Archivo completo del sitio
 * [Perma.cc](https://perma.cc/) - Crear enlaces permanentes
