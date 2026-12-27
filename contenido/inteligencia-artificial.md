@@ -359,6 +359,7 @@
 
 * ⭐ **[Hermes Agent](https://hermes-agent.nousresearch.com/)** - Agente de Propósito General / [Documentación](https://hermes-agent.nousresearch.com/docs) / [GitHub](https://github.com/NousResearch/hermes-agent) / [Discord](https://discord.gg/NousResearch)
 * [OpenClaw](https://openclaw.ai/) - Agente de Propósito General / [Documentación](https://docs.openclaw.ai/) / [GitHub](https://github.com/openclaw/openclaw) / [Discord](https://discord.com/invite/clawd)
+* [⁠Vouy](https://vo.uy/) - Agente de Propósito General
 * [Goose](https://goose-docs.ai/) - Agente de Propósito General / [GitHub](https://github.com/aaif-goose/goose)
 * [⁠Hark](https://hark.com/) - Agente personal 
 

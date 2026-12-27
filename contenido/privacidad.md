@@ -156,7 +156,7 @@
 * ↪️ **[Formateo de unidad/eliminación de archivos](herramientas-archivos.md#-formateo--eliminación)**
 * ↪️ **[Fotografía forense/metadatos](herramientas-imagen.md#-fotografía-forensemetadatos)**
 * ↪️ **[Sistemas operativos Android centrados en la privacidad](android-ios.md#-sistemas-operativos)**
-* ↪️ **[Notas autodestructivas](almacen.md)**
+* ↪️ **[Notas autodestructivas](almacen.md#mensajes-autodestructivos)**
 * ⭐ **[Whonix](https://www.whonix.org/)** / [Subreddit](https://www.reddit.com/r/Whonix) / [X](https://twitter.com/Whonix) / [Telegram](https://t.me/s/Whonix) / [GitHub](https://github.com/Whonix), **[Qubes](https://www.qubes-os.org/)** / [Subreddit](https://www.reddit.com/r/Qubes) / [X](https://twitter.com/QubesOS) / [GitHub](https://github.com/QubesOS) o **[Tails](https://tails.net/)** / [X](https://twitter.com/Tails_live) / [Telegram](https://t.me/torproject) / [GitHub](https://github.com/torproject) - Sistemas operativos centrados en la privacidad
 * [W10Privacy](https://www.w10privacy.de/english-home/) - Herramientas de privacidad y protección de datos
 * [Telemetry.md](https://gist.github.com/ave9858/a2153957afb053f7d0e7ffdd6c3dcb89) - Deshabilitar la telemetría de Windows 10/11

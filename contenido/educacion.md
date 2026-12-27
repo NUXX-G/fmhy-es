@@ -46,6 +46,7 @@
 * ⭐ **[Khan Academy](https://www.khanacademy.org/)** - Cursos
 * ⭐ **[Gresham College](https://www.gresham.ac.uk/)** - Clases / [YouTube](https://www.youtube.com/@GreshamCollege/videos)
 * ⭐ **[Class Central](https://www.classcentral.com/)** - Buscar cursos
+* [⁠Deskemy](https://github.com/NFRohan/Deskemy) - Reproductor de vídeo del curso / Gestor / Windows, Linux
 * [OpenLearn](https://www.open.edu/openlearn/) - Cursos
 * [Saylor Academy](https://learn.saylor.org/) - Cursos
 * [EbookFoundation Courses](https://github.com/EbookFoundation/free-programming-books#free-online-courses) - Cursos
@@ -431,7 +432,7 @@
 * [Geeky Medics](https://geekymedics.com/), [UC San Diego CG](https://sites.ucsd.edu/clinicalmedguide/) o [Easy Auscultation](https://www.easyauscultation.com/) - Guías clínicas
 * [LibreTexts Med](https://med.libretexts.org/Bookshelves) - Aprendizaje médico / Guías
 * [⁠NextGenU](https://nextgenu.org/) - Cursos de Ciencias de la Salud
-* [Get Body Smart](https://www.getbodysmart.com/), [Kenhub](https://www.kenhub.com/) o [University of Michigan Anatomy](https://sites.google.com/a/umich.edu/bluelink/curricula) - Guías de anatomía
+* [⁠The Open Anatomy Project](https://www.openanatomy.org/), [Get Body Smart](https://www.getbodysmart.com/), [Kenhub](https://www.kenhub.com/) o [University of Michigan Anatomy](https://sites.google.com/a/umich.edu/bluelink/curricula) - Guías de anatomía / Atlas
 * [AnatomyLearning](https://anatomylearning.com/), [⁠Clara Atlas](https://claraseg.com/), [VOKA](https://catalog.voka.io/en/) o [BioDigital](https://human.biodigital.com/index.html) - Modelos anatómicos humanos 3D
 * [NIH Print](https://3d.nih.gov/) - Ciencia Biomédica Modelos de 3D
 * [Sectional Anatomy](https://www.sectional-anatomy.org/) - Resonancia magnética educativa transversal / Tomografías computarizadas
@@ -682,6 +683,7 @@
 * [⁠Anthropeum](https://anthropeum.com/) - Juego de adivinanzas de artefactos históricos
 * [Time Portal](https://www.eggnog.ai/entertimeportal), [⁠WenWare](https://wen-ware.com/) o [TimeGuessr](https://timeguessr.com/) - Período de tiempo histórico GeoGuessr
 * [Forebears](https://forebears.io/) o [Behind the Name](https://www.behindthename.com/) - Nombre Etimologías
+* [⁠The Berlin Wall Reconstructed](https://mackgrenfell.com/berlin-wall) - Reconstrucción digital del Muro de Berlín
 
 ***
 
@@ -1862,7 +1864,7 @@
 * [Edu VPN](https://www.eduvpn.org/) - VPN de acceso al instituto
 * [BachelorStudies](https://bachelorstudies.com/) - Búsqueda de Licenciatura
 * [Niche](https://www.niche.com/), [TheUniGuide](https://www.theuniguide.co.uk/), [Alumnius](https://alumnius.net/) o [Top Universities](https://www.topuniversities.com/) - universidad / Comparaciones escolares
-* [RateMyDorm](https://ratemydorm.com) o [:)](https://docs.google.com/document/d/14Mn1CrA-CV5YZAkOZtrMKTmn2O4oL-2EhIXhzXZbO0A/edit#) - Reseñas de dormitorios universitarios
+* [:)](https://docs.google.com/document/d/14Mn1CrA-CV5YZAkOZtrMKTmn2O4oL-2EhIXhzXZbO0A/edit#) - Reseñas de dormitorios universitarios
 * [RateMyProfessor](https://www.ratemyprofessors.com/) - Calificaciones de profesores
 * [ExpertFile](https://expertfile.com/) o [ExpertiseFinder](https://expertisefinder.com/) - Industria / Búsqueda de expertos académicos
 * [⁠Scholarship Roar](https://scholarshiproar.com/) - Base de datos de becas

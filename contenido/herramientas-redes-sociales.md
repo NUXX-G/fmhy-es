@@ -320,7 +320,7 @@
 * [⁠AiSList](https://aisloplist.com/) - Ocultar creadores de contenido generado por IA de YouTube / [GitHub](https://github.com/Override92/AiSList)
 * [YT Data Tools](https://ytdt.digitalmethods.net/) - ⁠Herramientas de datos de YouTube
 * [Playboard](https://playboard.co) - Estadísticas del canal de YouTube
-* [vidIQ](https://vidiq.com/extension/) - Datos de audiencia de YouTube
+* [vidIQ](https://vidiq.com/extension/) - Datos de audiencia de YouTube / [Discord](https://discord.com/invite/vidiq)
 * [⁠Thumbs Up](https://thumbsup.tv/) - Vista previa de miniaturas de YouTube / Títulos
 * [yt2pod](https://github.com/frou/yt2pod) - Crear podcasts a partir de canales de YouTube
 * [SpeechChat](https://speechchat.com/) - Cliente de texto a voz
@@ -423,7 +423,7 @@
 * ⭐ **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** / [Commands](https://github.com/TheFrenchGhosty/TheFrenchGhostys-Ultimate-YouTube-DL-Scripts-Collection) / [Discord](https://discord.gg/H5MNcFW63r) o [YTDL-PATCHED](https://github.com/ytdl-patched/ytdl-patched) - CLI de YT-DL / TUI
 * ⭐ **[YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader)** - App de descarga de YouTube
 * [Stacher](https://stacher.io/), [Cube YouTube Downloader](https://github.com/database64128/youtube-dl-wpf) o [Open Video Downloader](https://github.com/jely2002/youtube-dl-gui) - GUI de YT-DL
-* [⁠YT1s](https://yt1s.com.co/) - Descargador YT-DL en línea
+* [⁠YT1s](https://yt1s.com.co/) o [AudioFetcher (MP4)](https://audiofetcher.com/) - Descargadores YT-DL en línea
 * [⁠Wayback YouTube](https://www.waybackyt.download/) - Descargar vídeos de YouTube eliminados a través de Wayback Machine
 * [Pinchflat](https://github.com/kieraneglin/pinchflat), [MeTube](https://github.com/alexta69/metube), [Downtify](https://github.com/henriquesebastiao/downtify) o [YoutubeDL-Material](https://github.com/Tzahi12345/YoutubeDL-Material) - YT-DLP autohospedado
 * [Tube All Images](https://imageyoutube.com/) - Descargar imágenes de YouTube

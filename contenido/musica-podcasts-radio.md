@@ -14,12 +14,13 @@
 
 ## ▷ Apps de streaming
 
+* 🌐 **[⁠Sidefind](https://sidefind-music.vercel.app/)** - Directorio de apps de música
 * 🌐 **[/music streaming/](https://rentry.co/musicstreaming)** o [Wiki Comparisons](https://wikipedia.org/wiki/Comparison_of_music_streaming_services) - Comparaciones de servicios de streaming
 * ↪️ **[Clientes de Spotify](musica-podcasts-radio.md#-herramientas-para-spotify)**
 * ↪️ **[Herramientas de música de YouTube](musica-podcasts-radio.md#-herramientas-de-música-de-youtube)**
 * ↪️ **[YouTube Música Móvil](android-ios.md#-música-de-youtube)**
 * ⭐ **[⁠Limusic](https://limusic.app/)** - Cliente de YouTube Music / Windows, macOS, Linux / [Discord](https://discord.gg/jWWydPV3FF) / [GitHub](https://github.com/SimoHypers/limusic)
-* ⭐ **[⁠Aeri](https://aerimusic.app/)** - Cliente de YouTube Music / Windows, macOS, Linux / [Discord](https://discord.gg/wj9ycNgHV6) / [GitHub](https://github.com/grapedjuice/ytm-rs)
+* ⭐ **[⁠Aeri](https://aerimusic.app/)** - Cliente de YouTube Music / Windows, macOS, Linux / [Discord](https://discord.gg/wj9ycNgHV6) / [GitHub](https://github.com/grapedjuice/aeri)
 * [⁠Zenith](https://github.com/tonieninja/zenith-player) - Cliente de YouTube Music / Windows, macOS, Linux / [Discord](https://discord.gg/b5raDnbFQY)
 * [Sonora](https://sonorahq.org/) - Streaming / [Discord](https://discord.gg/a8N8Tx23rV) / [GitHub](https://github.com/nolight132/sonora)
 * [Pear Desktop](https://github.com/pear-devs/pear-desktop) - Cliente de YouTube Music / [Ad-Block Guide](https://github.com/pear-devs/pear-desktop/issues/4531)
@@ -46,8 +47,8 @@
 * ⭐ **[Monochrome](https://monochrome.st/)** - Música en el navegador / Sin pérdidas / [Discord](https://monochrome.st/discord) / [GitHub](https://github.com/monochrome-music/monochrome)
 * [Spotify](https://open.spotify.com/) - Reproductor web / [Lyrics](https://github.com/mantou132/Spotify-Lyrics) / [Lyrics Script](https://greasyfork.org/en/scripts/377439)
 * [Deezer](https://www.deezer.com/) - Música en el navegador / Requiere registro / [Availability](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/deezer-availability.md)
-* [⁠Fantastic](https://music.1412520.xyz/) - Música en el navegador / ALAC / atmósfera
-* [⁠am-hook](https://music.ak1ra.de5.net/), [2](https://music.zhaarey.cn/) - Música en el navegador / música de manzana / ALAC / atmósfera / [Telegram](https://t.me/apple_music_alac) / [GitHub](https://github.com/itouakirai/am-hook)
+* [⁠Fantastic](https://music.1412520.xyz/) - Música en el navegador / ALAC / atmósfera / [GitHub](https://github.com/Fantastic-Music/Fantastic)
+* [⁠am-hook](https://music.ak1ra.de5.net/), [2](https://music.zhaarey.cn/) - Música en el navegador / ALAC / atmósfera / [Telegram](https://t.me/apple_music_alac) / [GitHub](https://github.com/itouakirai/am-hook)
 * [Audiomack](https://audiomack.com/) - Música en el navegador
 * [Pandora](https://www.pandora.com/) - Música en el navegador / Solo EE. UU.
 * [⁠pointify](https://pointify.qzz.io/) - Música en el navegador
@@ -429,16 +430,18 @@
 * [⁠Flac Downloader](https://www.flacdownloader.com/en/) - Multisitio / FLAC / MP3 a 320 kbps
 * [⁠loudl](https://loudl.top/) - Tidal / Campamento de banda / SoundCloud
 * [⁠Rip Anything From Anywhere](https://anything.rip/) - Multisitio / MP3 a 320 kbps
+* [⁠SaveDrop](https://savedrop.net/) - Multisitio / MP3 a 320 kbps
 * [vdwn.cloud](https://vdwn.cloud/), [2](https://vdriv.net), [3](https://mp4s.uk), [4](https://mp3s.uk) - Multisitio / MP3 a 320 kbps
 * [⁠CYBROX](https://cybrox.pro/) - Multisitio / MP3 a 320 kbps
 * [AMP3](https://amp3.cc/) - Multisitio / MP3 a 320 kbps
 * [⁠AudioFetcher](https://audiofetcher.com/) - Multisitio / obra / MP3 a 320 kbps / [Discord](https://discord.gg/DFZaejcJfg)
 * [Spotisaver](https://spotisaver.net/) - YouTube / MP3 a 320 kbps / Acepta enlaces de Spotify pero usa YouTube
 * [⁠Riplet](https://riplet.cc/) - YouTube / MP3 a 320 kbps
+* [squid.wtf](https://squid.wtf/) - KHInsider / jiosaavn / FLAC
 * [YTiz](https://ytiz.xyz/) - SoundCloud / Campamento de banda / AAC de 128kb
 * [⁠Lossless Music Download](https://flac.music.hi.cn/) - kuwo / MP3 / FLAC / Contraseña: `白拿好礼` / Utiliza [Traductor](herramientas-texto.md#-traductores)
 * [cobalt](https://cobalt.directory/), [2](https://cobalt.tools/) - SoundCloud / MP3 de 128kb / [X](https://x.com/justusecobalt) / [Discord](https://discord.com/invite/pQPt8HBUPu) / [GitHub](https://github.com/imputnet/cobalt)
-* [squid.wtf](https://squid.wtf/) - KHInsider / jiosaavn / FLAC
+* [⁠NetEaseDL](https://ncm.squid.wtf/) - NetEase / MP3
 * [Rhythmax JioSaavn Downloader](https://saavn.odskyler.com/) - jiosaavn / 320kb CAA / [Discord](https://discord.gg/PAKgD6Jhfm) / [GitHub](https://github.com/ODSkyler/saavn-dl)
 
 ***

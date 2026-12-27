@@ -17,7 +17,7 @@
 * [Really Good Emails](https://reallygoodemails.com/) - Diseños y plantillas móviles de correo electrónico de productos
 * [Screenshot Rocks](https://screenshot.rocks/) - Crear maquetas de capturas de pantalla de sitios web / [GitHub](https://github.com/daveearley/screenshot.rocks)
 
-[PostSpark](https://postspark.app/), [Mockup World](https://www.mockupworld.co/), [DeviceShots](https://deviceshots.com/), [MockMagic](https://www.mockmagic.com/), [zippypixels](https://zippypixels.com/), [Mockuphone](https://mockuphone.com/), [TheMockupClub](https://themockup.club/), [RiseShot](https://www.riseshot.com/), [Upmock](https://www.upmock.io/), [LS Graphics](https://www.ls.graphics/), [Picasso](https://getpicasso.com/), [maqueta](https://mrmockup.com/free-mockups/), [nido de maquetas](https://mockupnest.com/), [Jam Mockup](http://t.me/+Hp5DjFnpWXdhMTBi)
+[PostSpark](https://postspark.app/), [Mockup World](https://www.mockupworld.co/), [DeviceShots](https://deviceshots.com/), [MockMagic](https://www.mockmagic.com/), [zippypixels](https://zippypixels.com/), [Mockuphone](https://mockuphone.com/), [TheMockupClub](https://themockup.club/), [RiseShot](https://www.riseshot.com/), [LS Graphics](https://www.ls.graphics/), [Picasso](https://getpicasso.com/), [maqueta](https://mrmockup.com/free-mockups/), [nido de maquetas](https://mockupnest.com/), [Jam Mockup](http://t.me/+Hp5DjFnpWXdhMTBi)
 
 ***
 
@@ -177,11 +177,11 @@
 
 ### Herramientas de MyAnimeList
 
-[Profile Extension / Stats](https://anime.plus/) / [Scripts](https://myanimelist.net/forum/?topicid=1849731) / [Stats / Badges](https://www.mal-badges.com/) / [Search Helper](https://greasyfork.org/en/scripts/429784) / [Hide Seen](https://greasyfork.org/en/scripts/17961) / [Export](https://malscraper.azurewebsites.net/) / [Site Sync](https://malsync.moe/) / [MALSync Discord](https://discord.com/invite/cTH4yaw) / [API](https://jikan.moe/) / [Tier Lists](https://www.gomitier.tech/)
+[Profile Extension / Stats](https://anime.plus/) / [Scripts](https://myanimelist.net/forum/?topicid=1849731) / [Stats / Badges](https://www.mal-badges.com/) / [Search Helper](https://greasyfork.org/en/scripts/429784) / [Hide Seen](https://greasyfork.org/en/scripts/17961) / [Export](https://malscraper.azurewebsites.net/) / [Site Sync](https://malsync.moe/) / [MALSync Discord](https://discord.com/invite/cTH4yaw) / [API](https://jikan.moe/)
 
 ### Herramientas AniList
 
-[Multiple Tools](https://due.moe/tools) / [Extras](https://greasyfork.org/en/scripts/370473-automail) / [List Comparison / Migration](https://animelistdiff.zerolabs.fyi/) / [MPV Sync](https://github.com/hotsno/keroro) / [Tier Lists](https://www.gomitier.tech/)
+[Multiple Tools](https://due.moe/tools) / [Extras](https://greasyfork.org/en/scripts/370473-automail) / [List Comparison / Migration](https://animelistdiff.zerolabs.fyi/) / [MPV Sync](https://github.com/hotsno/keroro)
 
 ***
 
@@ -260,7 +260,7 @@
 
 * ⭐ **[PROXY List](https://github.com/TheSpeedX/PROXY-List)**
 
-[Free-Proxy-List](https://free-proxy-list.net/#list) / [Web Proxy](https://free-proxy-list.net/web-proxy.html#list), [OpenProxyList](https://openproxylist.com/), [ProxyScrape](https://www.proxyscrape.com/free-proxy-list), [ocultar.mi lista de proxy](https://hide.mn/en/proxy-list/), [espías.uno](https://spys.one/en/free-proxy-list/), [puerta de enlace cibernética](https://cyber-gateway.net/get-proxy/free-proxy), [geonodo](https://geonode.com/free-proxy-list/), [actualización de proxy gratuita](https://freeproxyupdate.com/), [proxydocker](https://www.proxydocker.com/en/proxylist/), [centro proxy](https://proxyhub.me/), [proxydb](https://proxydb.net/), [nombre.avanzado](https://advanced.name/freeproxy), [lista de monosanos](https://github.com/monosans/proxy-list), [proxy premium](https://premiumproxy.net/), [Proxynova](https://www.proxynova.com/proxy-server-list), [⁠GetFreeProxy](https://getfreeproxy.com/) / [GitHub](https://github.com/gfpcom/free-proxy-list)
+[Free-Proxy-List](https://free-proxy-list.net/#list) / [Web Proxy](https://free-proxy-list.net/web-proxy.html#list), [OpenProxyList](https://openproxylist.com/), [ProxyScrape](https://www.proxyscrape.com/free-proxy-list), [ocultar.mi lista de proxy](https://hide.mn/en/proxy-list/), [espías.uno](https://spys.one/en/free-proxy-list/), [puerta de enlace cibernética](https://cyber-gateway.net/get-proxy/free-proxy), [geonodo](https://geonode.com/free-proxy-list/), [actualización de proxy gratuita](https://freeproxyupdate.com/), [proxydocker](https://www.proxydocker.com/en/proxylist/), [centro proxy](https://proxyhub.me/), [proxydb](https://proxydb.net/), [nombre.avanzado](https://advanced.name/freeproxy), [lista de monosanos](https://github.com/monosans/proxy-list), [proxy premium](https://premiumproxy.net/), [⁠GetFreeProxy](https://getfreeproxy.com/) / [GitHub](https://github.com/gfpcom/free-proxy-list)
 
 ***
 
@@ -280,7 +280,6 @@
 * [monóculos](https://monocles.de/)
 * [buscarx.oloke](https://searx.oloke.xyz/)
 * [buscarxng.canino](https://searxng.canine.tools/)
-* [buscarlo](https://searloc.org/)
 * [Gruble](https://www.gruble.de/)
 
 ***
@@ -293,6 +292,7 @@
 
 ## Sitios de verificación de SMS
 
+[* ⭐ **[⁠eSIM Plus](https://esimplus.me/temporary-numbers)**
 * ⭐ **[obtener número temporal](https://gettempnumber.com/)**
 * ⭐ **[número-de-teléfono-de-nosotros](https://us-phone-number.com/)** o [mianfeijiema](https://mianfeijiema.com/)
 * ⭐ **[sms24](https://www.sms24.me/)**
@@ -300,7 +300,7 @@
 * ⭐ **[⁠SMSOnline](https://www.smsonline.cloud/)**
 * [⁠TextPlus](https://textplus.com/en/), [⁠TextMe](https://www.go-text.me/) o [⁠TextFree](https://textfree.com/) - Apps móviles de verificación por SMS
 
-[⁠Google Voice](https://workspace.google.com/products/voice/), [⁠eSIM Plus](https://esimplus.me/temporary-numbers), [TemporaryNumber](https://temporarynumber.com/), [TextNow](https://www.textnow.com/), [GetFreeSMSNUmber](https://getfreesmsnumber.com/), [Receive SMS Live](https://receive-smss.live/),  [Smser](https://smser.net/), [Receive SMS Online](https://www.receivesmsonline.net/), [número de teléfono temporal](https://temporary-phone-number.com/), [tren de cuentos](https://www.storytrain.info/), [Temp Number](https://temp-number.com/), [recibir-smss](https://receive-smss.com), [recibir-sms-gratis](https://receive-sms-free.cc/), [cuacrón](https://quackr.io/), [SMSNADOR](https://smsnator.online/), [anónimos](https://anonymsms.com/temporary-phone-number/), [recibemsonline](https://receivesmsonline.in/), [7sim](https://7sim.net/), [yunjiema](https://yunjiema.net/), [yunduanxin](https://yunduanxin.net/), [recibir-sms-gratis](https://www.free-sms-receive.com/), [recibir libertades](https://receivefreesms.co.uk/), [smspinverificar](https://smspinverify.com/), [recibirfreesms.net](https://receivefreesms.net/), [smspool](https://www.smspool.net/free-sms-verification), [recibe](https://www.receivesms.co/), [PVAPins](https://pvapins.com/free-numbers), [⁠OnlineSim](https://onlinesim.io/), [⁠ReceiveSMSFast](https://receivesmsfast.com/), [Receive-SMS](https://receive-sms.io/), [⁠Verify SMS](https://verifysmsfree.com/), [⁠TempSMSOnline](https://tempsmsonline.com/), [SMSReceiveFree](https://smsreceivefree.xyz/), [⁠Sanalonay](https://sanalonay.com/), [⁠Text Verification](https://text-verification.net/), [⁠Online Sim](https://online-sim.pro/), [⁠FreePhone](https://freephone.io/), [⁠FreeReceiveSMS](https://freereceivesms.top/), [ZUSMS](https://www.zusms.com/en), [PVAcodes](https://pvacodes.com/free-number), [Anosim](https://www.anosim.net/freenumbers), [⁠Receive SMS](https://receive-sms-number.com/), [⁠Online Sim](https://online-sim.org/), [⁠GetSMS](https://getsms.online/temporary-phone-numbers/), [⁠DogeSMS](https://www.dogesms.com/free-sms), [número indio](https://indiannumber.com/receive-sms/), [⁠SMSS](https://smss.net/), [⁠Cloakmobile](https://cloakmobile.com/), [⁠asms](https://asms.ai/free-phone-numbers), [⁠Instant SMS](https://instant-sms.com/), [⁠Global Free SMS](https://sms8.cc/en/), [⁠Dogrulat](https://dogrulat.com.tr/ucretsiz-sms-onay)
+[⁠Google Voice](https://workspace.google.com/products/voice/), [TemporaryNumber](https://temporarynumber.com/), [TextNow](https://www.textnow.com/), [GetFreeSMSNUmber](https://getfreesmsnumber.com/), [Receive SMS Live](https://receive-smss.live/),  [Smser](https://smser.net/), [Receive SMS Online](https://www.receivesmsonline.net/), [número de teléfono temporal](https://temporary-phone-number.com/), [tren de cuentos](https://www.storytrain.info/), [Temp Number](https://temp-number.com/), [recibir-smss](https://receive-smss.com), [recibir-sms-gratis](https://receive-sms-free.cc/), [cuacrón](https://quackr.io/), [SMSNADOR](https://smsnator.online/), [anónimos](https://anonymsms.com/temporary-phone-number/), [recibemsonline](https://receivesmsonline.in/), [7sim](https://7sim.net/), [yunjiema](https://yunjiema.net/), [yunduanxin](https://yunduanxin.net/), [recibir-sms-gratis](https://www.free-sms-receive.com/), [recibir libertades](https://receivefreesms.co.uk/), [smspinverificar](https://smspinverify.com/), [recibirfreesms.net](https://receivefreesms.net/), [smspool](https://www.smspool.net/free-sms-verification), [recibe](https://www.receivesms.co/), [PVAPins](https://pvapins.com/free-numbers), [⁠OnlineSim](https://onlinesim.io/), [⁠ReceiveSMSFast](https://receivesmsfast.com/), [Receive-SMS](https://receive-sms.io/), [⁠Verify SMS](https://verifysmsfree.com/), [⁠TempSMSOnline](https://tempsmsonline.com/), [SMSReceiveFree](https://smsreceivefree.xyz/), [⁠Sanalonay](https://sanalonay.com/), [⁠Text Verification](https://text-verification.net/), [⁠Online Sim](https://online-sim.pro/), [⁠FreePhone](https://freephone.io/), [⁠FreeReceiveSMS](https://freereceivesms.top/), [ZUSMS](https://www.zusms.com/en), [PVAcodes](https://pvacodes.com/free-number), [Anosim](https://www.anosim.net/freenumbers), [⁠Receive SMS](https://receive-sms-number.com/), [⁠Online Sim](https://online-sim.org/), [⁠GetSMS](https://getsms.online/temporary-phone-numbers/), [⁠DogeSMS](https://www.dogesms.com/free-sms), [número indio](https://indiannumber.com/receive-sms/), [⁠SMSS](https://smss.net/), [⁠Cloakmobile](https://cloakmobile.com/), [⁠asms](https://asms.ai/free-phone-numbers), [⁠Instant SMS](https://instant-sms.com/), [⁠Global Free SMS](https://sms8.cc/en/), [⁠Dogrulat](https://dogrulat.com.tr/ucretsiz-sms-onay), [⁠SMSPortal](https://smsportal.io/)
 
 ***
 

@@ -216,7 +216,6 @@
 * 🌐 **[Wotaku](https://wotaku.wiki/websites#novels)** - Índice de sitios de novelas ligeras / [Discord](https://discord.gg/vShRGx8ZBC)
 * 🌐 **[EverythingMoe](https://everythingmoe.com/section/novel)** - Índice de sitios de novelas ligeras / [Subreddit](https://www.reddit.com/r/everythingmoe/) / [Discord](https://discord.gg/GuueaDgKdS)
 * 🌐 **[The Index](https://theindex.moe/library/novels)** - Índice de sitios de novelas ligeras / [Discord](https://discord.gg/Snackbox) / [Wiki](https://thewiki.moe/)
-* ⭐ **[NovelCool](https://www.novelcool.com/)** - Lectura online
 * ⭐ **[WuxiaClick](https://wuxia.click/)** - Lectura online / [Discord](https://discord.gg/GjQjZvpTNF)
 * ⭐ **[NovelPhoenix](https://novelphoenix.com/)** - Lectura online
 * [LNORI](https://lnori.com/) - Lectura online / Descargas
@@ -379,6 +378,7 @@
 
 * ↪️ **[Recursos de novelas visuales](herramientas-videojuegos.md#-herramientas-de-novela-visual)**
 * ⭐ **[BatCave](https://batcave.biz/)** - Puede requerir VPN / [Telegram](https://t.me/+0Fcqxn4BK4Q1NzM1)
+* ⭐ **[Read Comics Online](https://readcomicsonline.ru/)**
 * ⭐ **[GetComics](https://getcomics.org/)** - Descargar Cómics / [Bulk Downloader](https://github.com/moistfella/comic-book-downloader) / [Discord](https://discord.com/invite/G7UwGPZDJ7)
 * ⭐ **[ComicBookPlus](https://comicbookplus.com/)** - Cómics de la Edad de Oro
 * ⭐ **[Explosm](https://explosm.net/rcg)** - Webcomics sobre cianuro y felicidad
@@ -816,6 +816,7 @@
 * [CourtListener](https://www.courtlistener.com/) / [Unlock Docs](https://free.law/recap/), [USA Courts](https://pacer.uscourts.gov/) o [Case.law](https://case.law/) - Documentos judiciales
 * [Oyez](https://www.oyez.org/) - Resúmenes de casos de la Corte Suprema / Transcripciones
 * [Parliament Archives](https://www.parliament.uk/business/publications/archives/) - Documentos parlamentarios del Reino Unido
+* [⁠EPA Archive Mirror](https://lil.law.harvard.edu/epa-archive-mirror/) - Archivo de documentos de la Agencia de Protección Ambiental
 * [PapalEncyclicals](https://www.papalencyclicals.net/) - Documentos de la Iglesia Católica
 * [Open Payments](https://openpaymentsdata.cms.gov/) - Informes de pago de empresas de dispositivos médicos
 * [Dataset Search](https://datasetsearch.research.google.com/) - Búsqueda de conjuntos de datos en Google

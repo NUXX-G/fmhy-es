@@ -122,8 +122,8 @@
 * [⁠Anything](https://github.com/prash-p/anything) - Motor de búsqueda de archivos
 * [⁠Lertaro](https://lertaro.github.io/) - Motor de búsqueda de archivos / [GitHub](https://github.com/Lertaro/Lertaro)
 * [WizFile](https://antibody-software.com/wizfile/) - Motor de búsqueda de archivos
-* [AstroGrep](https://sourceforge.net/projects/astrogrep/), [grepWin](https://github.com/stefankueng/grepWin) o [dnGrep](https://dngrep.github.io/) - Utilidades Grep de la GUI de Windows
-* [fselect](https://github.com/jhspetersson/fselect) - Motor de búsqueda tipo SQL
+* [AstroGrep](https://sourceforge.net/projects/astrogrep/), [grepWin](https://github.com/stefankueng/grepWin) o [dnGrep](https://dngrep.github.io/) / [GitHub](https://github.com/dnGrep/dnGrep) - Utilidades Grep de la GUI de Windows
+* [fselect](https://fselect.rocks/) - Motor de búsqueda tipo SQL / [GitHub](https://github.com/jhspetersson/fselect)
 * [fd](https://github.com/sharkdp/fd) - Alternativa "buscar" fácil de usar
 * [sist2](https://github.com/sist2app/sist2) - Herramienta de búsqueda incremental sencilla
 

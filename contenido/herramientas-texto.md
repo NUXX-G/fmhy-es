@@ -320,7 +320,8 @@
 * [ZippyJot](https://www.zippyjot.com/) - Partidas guardadas en la nube
 * [TinyList](https://tinylist.app/) - Partidas guardadas en la nube / [GitHub](https://github.com/baggachipz/tinylist)
 * [TextSlave](https://www.textslave.com/) - Partidas guardadas en la nube
-* [Self-Destructing Notes](almacen.md)
+* [Self-Destructing Notes](almacen.md#mensajes-autodestructivos)
+
 
 ***
 

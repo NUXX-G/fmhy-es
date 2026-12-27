@@ -390,7 +390,7 @@
 
 * 🌐 **[Android-based Operating System Comparison](https://eylenburg.github.io/android_comparison.htm)** o [Android ROM List](https://github.com/musabcel/android_rom_list)
 * 🌐 **[GSI List](https://github.com/TrebleDroid/treble_experimentations/wiki/Generic-System-Image-(GSI)-list)** - Índice de imágenes del sistema genérico
-* ⭐ **[GrapheneOS](https://grapheneos.org/)** - Android reforzado con seguridad y privacidad / Seleccione solo dispositivos Pixel + Motorola / [Bank App Compatibility](https://privsec.dev/posts/android/banking-applications-compatibility-with-grapheneos/) / [Matrix](https://matrix.to/#/%23community:grapheneos.org) / [Discord](https://discord.com/invite/grapheneos) / [Telegram](https://t.me/GrapheneOS) / [GitHub](https://github.com/GrapheneOS)
+* ⭐ **[GrapheneOS](https://grapheneos.org/)** - Android reforzado con seguridad y privacidad / Seleccionar solo dispositivos / [Bank App Compatibility](https://privsec.dev/posts/android/banking-applications-compatibility-with-grapheneos/) / [Matrix](https://matrix.to/#/%23community:grapheneos.org) / [Discord](https://discord.com/invite/grapheneos) / [Telegram](https://t.me/GrapheneOS) / [GitHub](https://github.com/GrapheneOS)
 * [AyraProject](https://t.me/AyraProject) - ROM personalizada / Ports
 * [⁠Custom ROM Hardware](https://customromhardware.miraheze.org/) - Compatibilidad de distribuciones de Android AOSP / Base de datos
 * [LineageOS](https://www.lineageos.org/) - SO centrado en la privacidad / [Discord](https://discord.gg/gD6DMtf) / [GitHub](https://github.com/lineageos)
@@ -620,7 +620,7 @@
 
 * ↪️ **[Transferencia móvil/escritorio](herramientas-archivos.md#-transferencia-de-archivos)**
 * ⭐ **[1DM](https://play.google.com/store/apps/details?id=idm.internet.download.manager)** / [Features](android-ios.md#-apk-modificados) (search), [Go Speed](https://gopeed.com/) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [GitHub](https://github.com/GopeedLab/gopeed), [AB Download Manager](https://abdownloadmanager.com/) / [Telegram](https://t.me/abdownloadmanager_discussion) / [GitHub](https://github.com/amir1376/ab-download-manager), [ADM](android-ios.md#-apk-modificados) (search), [⁠Maglev](https://github.com/Kaos599/Maglev) o [FDM](https://play.google.com/store/apps/details?id=org.freedownloadmanager.fdm) - Gestores de descargas
-* ⭐ **[SD Maid SE](https://github.com/d4rken-org/sdmaid-se)** - Gestor de archivos / limpiador / [Discord](https://discord.com/invite/8Fjy6PTfXu) / [Unlock Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/sd-maid.md)
+* ⭐ **[SD Maid SE](https://github.com/d4rken-org/sdmaid-se)** - Limpiador de archivos / [Discord](https://discord.com/invite/8Fjy6PTfXu) / [Unlock Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/sd-maid.md)
 * ⭐ **[MiXplorer](https://mixplorer.com/beta/)**, [2](https://mixplorer.com/), [3](https://xdaforums.com/t/app-2-2-mixplorer-v6-x-released-fully-featured-file-manager.1523691/) o [MT Manager](https://mt2.cn/) - Explorador de archivos raíz avanzado / Gestor / [Temas](https://play.google.com/store/apps/details?id=de.dertyp7214.mixplorerthemecreator)
 * ⭐ **[Material Files](https://github.com/zhanghai/MaterialFiles)** - Gestor de archivos
 * ⭐ **[Fossify File Manager](https://github.com/FossifyOrg/File-Manager)** - Gestor de archivos
@@ -1318,7 +1318,7 @@
 ***
 
 * ⭐ **[Sideloading Guide](https://rentry.co/sideloading-guide)** o [ios.cfw.guide](https://ios.cfw.guide/sideloading-apps/) - Guías de carga lateral
-* ⭐ **[TrollStore](https://github.com/opa334/TrollStore)** - Apps que no son de la tienda de apps / Semi-jailbreak / 14.0 - 16.6.1, 16.7 CR, 17.0 / [External Repos](https://github.com/TheResonanceTeam/TrollApps/) / [Decrypt](https://github.com/donato-fiore/TrollDecrypt) / [Guía](https://ios.cfw.guide/installing-trollstore/) / [App web](https://theresonanceteam.github.io/trollapps-web/)
+* ⭐ **[TrollStore](https://github.com/opa334/TrollStore)** / [Lite](https://havoc.app/package/trollstorelite) - Apps que no son de la tienda de apps / Semi-jailbreak / 14.0 - 16.6.1, 16.7 CR, 17.0 / [External Repos](https://github.com/TheResonanceTeam/TrollApps/), [2](https://theresonanceteam.github.io/trollapps-web/) / [Decrypt](https://github.com/donato-fiore/TrollDecrypt) / [Guía](https://ios.cfw.guide/installing-trollstore/)
 * ⭐ **[SideStore](https://sidestore.io/)** o [⁠SideInstaller](https://sideinstaller.net/)/[GitHub](https://github.com/FrizzleM/SideInstaller) (iOS 27): carga lateral de WiFi (actualización semanal)/iOS 14.0 y superiores/instalación con [⁠iloader](https://iloader.app/)/[Discord](https://discord.gg/sQ5Y8vbYJS)/[GitHub](https://github.com/nab138/iloader/)/[Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/limit-bypass-note.md)
 * ⭐ **[⁠NexSideloading](https://sideloading.net/guides/nexstore-free-cert/)** - Herramientas de descarga de iOS / [Web + Free Cert](https://sideloading.net/guides/web-free-cert/)
 * ⭐ **[LiveContainer](https://github.com/LiveContainer/LiveContainer)**, [2](https://github.com/LiveContainerMirror/LiveContainer/) - Lanzador de contenedores de apps iOS / [Discord](https://discord.gg/qNMUaC3JA6) / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/livecontainer.md)

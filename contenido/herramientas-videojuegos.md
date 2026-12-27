@@ -166,7 +166,7 @@
 * ⭐ **[Thunderstore](https://thunderstore.io/)** - Modificaciones de juego de Unity / Administrador de modificaciones / [Discord](https://discord.thunderstore.io/)
 * ⭐ **[GameBanana](https://gamebanana.com/)** - Mods de juegos / [Discord](https://discord.com/invite/h5xJv9M)
 * ⭐ **[ModdingLinked](https://moddinglinked.com/)** / [Discord](https://discord.com/invite/S99Ary5eba) o [⁠Step Modifications](https://stepmodifications.org/) - Guías de modificación de juegos de Bethesda
-* [Wand](https://wand.com/) - Mods / Gerente de Entrenador / [Features](https://rentry.co/FMHYB64#wemod), [2](videojuegos.md#-descargar-juegos) (búsqueda)
+* [Wand](https://wand.com/) - Mods / Gerente de Entrenador / [Features](https://rentry.co/FMHYB64#impulse), [2](videojuegos.md#-descargar-juegos) (búsqueda)
 * [ModOrganizer](https://github.com/ModOrganizer2/modorganizer) - Administrador de modificaciones
 * [Vortex](https://www.nexusmods.com/vortex) - Administrador de modificaciones
 * [Mod.io](https://www.mod.io/) - Compatibilidad con modificaciones de juegos multiplataforma / [Discord](https://discord.com/invite/modio)
@@ -964,6 +964,7 @@
 * [⁠YAVSRG (Interlude)](https://www.yavsrg.net/) - Motor de juego de ritmo / [Discord](https://discord.com/invite/tA22tWR)
 * [Sonolus](https://sonolus.com/) - Clones de juegos de ritmo / [GitHub](https://github.com/Sonolus)
 * [Bridge](https://github.com/Geomitron/Bridge) - Descargar gráficos para juegos de ritmo / [Discord](https://discord.gg/cqaUXGm)
+* [⁠Autochart](https://github.com/dvar0/autochart/) - Crear gráficos para YARG + Clone Hero
 * [ITGmania](https://www.itgmania.com/) - Clon DDR / [GitHub](https://github.com/itgmania/itgmania)
 * [beatoraja](https://mocha-repository.info/) - Reproductor BMS como alternativa a IIDX / [beatoraja English Guide](https://github.com/wcko87/beatoraja-english-guide/wiki)
 * [Unnamed SDVX clone](https://github.com/Drewol/unnamed-sdvx-clone) - Clon Voltex de sonido

@@ -23,6 +23,7 @@
 * [ZeroTaxJobs](https://zerotaxjobs.com/) - Empleos de Ingeniero de software
 * [⁠MiraiAnime](https://miraianime.net/) - Subtítulos de anime
 * [⁠Alfehrest](https://alfehrest.org/) - Historia islámica interactiva
+* [⁠Menasy](https://www.menasy.com/) - Diccionario de lengua de signos 
 
 ## ▷ Descargando / تحميل
 
@@ -33,6 +34,7 @@
 * [TukTukCinema](https://tuktukcinemas.com/) - Películas / Series / Anime
 * [TopCinema](https://topcinemaa.vip/) - Películas / Series / Anime
 * [Anime3rb](https://anime3rb.com/) - Anime / Subtitulado / 1080p
+* [KuroToon](https://t.me/Kuro_Toon) - Dibujos animados / [YouTube](https://youtube.com/@kurotoon)
 * [Ahdaf-Kooora](https://ahdaf-kooora.net/) - Repeticiones deportivas
 * [nghmat](https://songs.nghmat.com/) - Música / MP3
 * [⁠Sama3y - سماعي](https://www.sama3y.net/) - Música / clásico / Foro / Es necesario registrarse
@@ -470,14 +472,13 @@
 
 ## ▷ Streaming
 
-* ⭐ **[⁠FlixVison](https://flixvision.xyz/)** - Películas / Series / Anime
-* [yablom](https://pirvab.com/), [2](https://dadfoz.com/) - Películas / Series / Anime
+* [zagziv](https://zagziv.com/), [2](https://dadfoz.com/) - Películas / Series / Anime
 * [French Stream](https://fs27.lol/), [2](https://fsurl.top/) - Películas / Series / Anime / [Estado](https://fstream.info/)
-* [⁠Purstream](https://purstream.wiki/) - Películas / Series / Anime
+* [⁠Purstream](https://purstream.bot/) - Películas / Series / Anime / [Estado](https://purstream.wiki/)
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Extensiones](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md) / [Discord](https://discord.gg/MadMF7xb5q)
-* [frembed](https://frembed.uno/) - Películas / Series / Anime / Doblado
-* [Movix](https://movix.online/) - Películas / Series / Anime
-* [Miaw](https://miaw.tv/), [2](https://miaw.info/) - Películas / Series / Anime
+* [frembed](https://frembed.blog/) - Películas / Series / Anime / Doblado
+* [Movix](https://movix.ninja/) - Películas / Series / Anime
+* [Miaw](https://miaw.tv/), [2](https://miaw.info/) - Películas / Series / Anime / [Discord](https://discord.gg/miawtv)
 * [dulourd](https://www.dulourd.boo/) - Películas / Series / Geobloqueado
 * [⁠Bowd](https://bowdtv.com/) - Películas / Series / TV en directo
 * [Paradise lost.666](https://mfp666.blogspot.com/) - Películas francesas clásicas / Series / Música
@@ -731,7 +732,6 @@
 ## ▷ Streaming
 
 * ⭐ **[Screenscape](https://screenscape.me/)** - Películas / Series / Anime
-* ⭐ **[Kartoons](https://kartoons.to/home)** - Dibujos animados / [Discord](https://discord.com/invite/5fKH3TYVmE)
 * ⭐ **[PirateXPlay](https://piratexplay.cc/)** - Dibujos animados / Anime / [Espejos](https://piratexplay.com/)
 * ⭐ **[ToonStream](https://toonstream.vip/)** - Dibujos animados / Anime / 1080p / [Telegram](https://telegram.me/toonstream)
 * ⭐ **[MultiMovies](https://multimovies.help/)** - Películas / Series / .guru siempre redirige a principal / [Telegram](https://telegram.me/+8Is7Ezz56fNkZDZl)
@@ -766,6 +766,7 @@
 * [mxplayer](https://www.mxplayer.in/) - Películas
 * [Desi Serials](https://www.desi-serials.to/) - Series
 * [desitv](https://www.desitv.to/) - Series
+* [Kartoons](https://kartoons.to/home) - Dibujos animados / Requiere inicio de sesión en Discord / [Discord](https://discord.com/invite/5fKH3TYVmE)
 * [⁠All In One Live TV](https://allinonelivetv.pages.dev/) - TV en directo
 * [crickmail](https://crickmail.pages.dev/channel-13) - Cricket en directo
 * [Vega App](https://github.com/vega-org/vega-app) - Películas / Series / Anime / App de Android / [Plugins](https://github.com/Zenda-Cross/vega-providers) / [Discord](https://discord.com/invite/cr42m6maWy)
@@ -1488,6 +1489,7 @@
 
 * ⭐ **[PelisForte](https://pelisforte.se/)** - Películas / Series / [Telegram](https://t.me/+AoDIyo4alws1OGMx)
 * ⭐ **[Cinubo](https://cinubo.com/)** - Películas / Series / Anime / Requiere registro / [Estado](https://enlaces.ly/) / [Telegram](https://t.me/seriesly) / [Discord](https://discord.com/invite/pmDQYHxjnA)
+* ⭐ **[[Aether](https://aether.ist/)**, [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Estado](https://rentry.co/aetherdomains) / [Discord](https://discord.gg/MadMF7xb5q)
 * ⭐ **[AnimeAV1](https://animeav1.com/)** - Anime
 * ⭐ **[LaQuay TDT Channels](https://www.tdtchannels.com/)** - TV en directo / Radio en directo / IPTV / Castellano / [GitHub](https://github.com/LaQuay/TDTChannels)
 * [Zonaleros](https://www.zona-leros.com/peliculas-hd-online-lat) - Películas / Series / 1080p / Latino
@@ -1497,7 +1499,6 @@
 * [7Movies](https://7movies.ac/) - Películas / Series / Anime / Siguiente automático / [Discord](https://discord.gg/JxgRaYMVHF)
 * [LaMovie](https://lamovie.org/) - Películas / Series / Anime / [Telegram](https://t.me/centrodeactividades)
 * [hackstore2](https://hackstore2.com/) - Películas / Series
-* [Aether](https://aether.ist/), [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Estado](https://rentry.co/aetherdomains) / [Discord](https://discord.gg/MadMF7xb5q)
 * [Cinezo](https://www.cinezo.st/) - Películas / Series / Anime / Siguiente automático / Ver en grupo
 * [RaroVHS](https://www.rarovhs.com/) - Contenido raro en español
 * [PelisPedia](https://pelispedia.mov/) - Películas / Series / Latino

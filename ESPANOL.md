@@ -3,7 +3,7 @@
 # Contenido en español
 
 > Todas las webs con contenido en español que recoge FMHY, traducidas y ordenadas, más las que añades tú en `extras.json`.
-> Última actualización: **26 de diciembre de 2026 a las 22:20** (hora de España).
+> Última actualización: **27 de diciembre de 2026 a las 22:50** (hora de España).
 
 **Leyenda:** ⭐ recomendado por FMHY · **Castellano** = audio o contenido de España · **Latino** = español de Latinoamérica · **Subtitulado** = versión original con subtítulos
 
@@ -129,13 +129,13 @@
 
 * ⭐ **[PelisForte](https://pelisforte.se/)** - Películas / Series / [Telegram](https://t.me/+AoDIyo4alws1OGMx)
 * ⭐ **[Cinubo](https://cinubo.com/)** - Películas / Series / Anime / Requiere registro / [Estado](https://enlaces.ly/) / [Telegram](https://t.me/seriesly) / [Discord](https://discord.com/invite/pmDQYHxjnA)
+* ⭐ **[[Aether](https://aether.ist/)**, [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Estado](https://rentry.co/aetherdomains) / [Discord](https://discord.gg/MadMF7xb5q)
 * ⭐ **[AnimeAV1](https://animeav1.com/)** - Anime
 * [⁠VyseTV](https://vysetv.cc/) - Todas las plataformas / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)
 * [Tubepelis](https://www.tubepelis.com/) - Películas / Series
 * [7Movies](https://7movies.ac/) - Películas / Series / Anime / Siguiente automático / [Discord](https://discord.gg/JxgRaYMVHF)
 * [LaMovie](https://lamovie.org/) - Películas / Series / Anime / [Telegram](https://t.me/centrodeactividades)
 * [hackstore2](https://hackstore2.com/) - Películas / Series
-* [Aether](https://aether.ist/), [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Estado](https://rentry.co/aetherdomains) / [Discord](https://discord.gg/MadMF7xb5q)
 * [Cinezo](https://www.cinezo.st/) - Películas / Series / Anime / Siguiente automático / Ver en grupo
 * [RaroVHS](https://www.rarovhs.com/) - Contenido raro en español
 * [⁠CompucaliTV](https://compucalitv.lol/) - Películas / Series / [Telegram](https://t.me/compucalitv_peliculas)

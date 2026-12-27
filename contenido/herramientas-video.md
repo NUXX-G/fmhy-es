@@ -163,7 +163,7 @@
 * [Stream Elements](https://streamelements.com/) - Gerente de servicios de transmisión
 * [Restream](https://restream.io/) - Transmisiones multiplataforma
 * [TwitchChat](https://twitchat.fr/) - Administrador de transmisión en directo / [Discord](https://discord.com/invite/fmqD2xUYvP) / [GitHub](https://github.com/Durss/Twitchat)
-* [VDO Ninja](https://vdo.ninja/) - Herramienta de colaboración de transmisión en directo
+* [VDO Ninja](https://vdo.ninja/) - Herramienta de colaboración de transmisión en directo / [Discord](https://discord.com/invite/cKkj5nN8pH)
 * [LiveStreamDVR](https://github.com/MrBrax/LiveStreamDVR) o [⁠StreamRecorder](https://streamrecorder.io/) - Grabador de transmisión en directo
 * [NVIDIA Broadcast](https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/) - Transmitir audio / Mejorador de vídeo / Windows
 * [⁠Moblin](https://github.com/eerimoq/moblin) - App de transmisión en directo IRL / iOS
@@ -393,6 +393,7 @@
 * [AudioFetcher (MP4)](https://audiofetcher.com/) - Multisitio / Online / [Discord](https://discord.gg/DFZaejcJfg)
 * [VideoFK](https://www.videofk.com/) - Multisitio / Online
 * [⁠OFA Downloader](https://oneforalldownloader.com/) - Multisitio / Online
+* [⁠SaveDrop](https://savedrop.net/) - Multisitio / Online
 * [⁠YT-DLP Online](https://ytdlp.online/), [2](https://ytdlp.wiki/) - Multisitio / Online
 * [EinzzTools](https://einzzcookie.org/), [⁠tikvib](https://www.tikvib.com/), [myfaveTT](https://myfavett.com/), [TokSave](https://toksave.social/), [SSSTik](https://ssstik.io/), [⁠TikWM](https://tikwm.com/originalDownloader.html) o [tiktok-to-ytdlp](https://github.com/Dinoosauro/tiktok-to-ytdlp) - tiktok
 * [Threads Downloader](https://threadsdownloader.com/) - Hilos
@@ -507,7 +508,7 @@
 * 🌐 **[Creator Resources](https://www.newgrounds.com/wiki/creator-resources/)** - Índice de recursos de arte y animación
 * ⭐ **[Unreal Engine](https://www.unrealengine.com/)** / [Discord](https://discord.gg/9KPvQ4H), [MoonRay](https://openmoonray.org/), [cgsoftbox](https://t.me/cgsoftbox), [SketchUp](https://sketchup.trimble.com/en/plans-and-pricing/sketchup-free) / [Plugins](https://sucj.me/) o [Twinmotion](https://www.twinmotion.com/en-US) - Herramientas de creación 3D
 * ⭐ **Herramientas de Unreal Engine** - [Modding Guides](https://github.com/Dmgvol/UE_Modding) / [Megascans](https://quixel.com/megascans) / [Model Extractor](https://fmodel.app/) / [Model Viewer](https://www.gildor.org/en/projects/umodel) / [UPK Explorer](https://www.nexusmods.com/site/mods/587) / [Wiki](https://www.pcgamingwiki.com/wiki/UPK_Explorer)
-* [⁠Autograph](https://www.maxon.net/en/autograph), [OpenToonz](https://opentoonz.github.io/e/) / [GitHub](https://github.com/opentoonz/opentoonz), [Friction](https://friction.graphics/) / [GitHub](https://github.com/friction2d/friction), [Blender](https://www.blender.org/) / [Foros](https://blenderartists.org/) / [Código fuente](https://projects.blender.org/blender/blender), [Wick Editor](https://www.wickeditor.com/editor/), [Tixl](https://tixl.app/) / [Discord](https://discord.com/invite/tooll3-823853172619083816) / [GitHub](https://github.com/tixl3d/tixl), [Clipnote Studio](https://calcium-chan.itch.io/clipnote), [⁠Touch Designer](https://derivative.ca/) o [Pencil2D](https://www.pencil2d.org/) - Editores de gráficos en movimiento / Herramientas de animación
+* ⭐ **[Blender](https://www.blender.org/)** / [Foros](https://blenderartists.org/) / [Código fuente](https://projects.blender.org/blender/blender), [⁠Autograph](https://www.maxon.net/en/autograph), [OpenToonz](https://opentoonz.github.io/e/) / [GitHub](https://github.com/opentoonz/opentoonz), [Friction](https://friction.graphics/) / [GitHub](https://github.com/friction2d/friction), [Wick Editor](https://www.wickeditor.com/editor/), [Tixl](https://tixl.app/) / [Discord](https://discord.com/invite/tooll3-823853172619083816) / [GitHub](https://github.com/tixl3d/tixl), [Clipnote Studio](https://calcium-chan.itch.io/clipnote), [⁠Touch Designer](https://derivative.ca/) o [Pencil2D](https://www.pencil2d.org/) - Editores de gráficos en movimiento / Herramientas de animación
 * [Animaker](https://www.animaker.com/) - Creador de vídeos animados
 * [3DThis](https://3dthis.com/) - Herramientas de animación 3D
 * [⁠Su3yaki](https://kasuga.itch.io/su3yaki) - Crear animaciones de tocadiscos en 3D
