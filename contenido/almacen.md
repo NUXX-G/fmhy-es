@@ -227,7 +227,7 @@
 
 ## Imágenes PNG / Imágenes Prediseñadas
 
-[CleanPNG](https://www.cleanpng.com/), [PNGWing](https://www.pngwing.com/), [Pikist](https://www.pikist.com/), [pngmart](https://www.pngmart.com/), [pngtodo](https://www.pngall.com/), [pngjugar](https://www.pngplay.com/), [librepngimg](https://www.freepngimg.com/), [KindPNG](https://www.kindpng.com/), [FreePNGLogos](https://www.freepnglogos.com/), [PNGFind](https://www.pngfind.com), [PNGHut](https://pnghut.com/), [abrirclipart](https://openclipart.org), [transparentepng](https://www.transparentpng.com/), [pngbuscar](https://www.pngfind.com/), [⁠PNGitem](https://www.pngitem.com/)
+[CleanPNG](https://www.cleanpng.com/), [PNGWing](https://www.pngwing.com/), [Pikist](https://www.pikist.com/), [pngmart](https://www.pngmart.com/), [pngtodo](https://www.pngall.com/), [pngjugar](https://www.pngplay.com/), [librepngimg](https://www.freepngimg.com/), [KindPNG](https://www.kindpng.com/), [FreePNGLogos](https://www.freepnglogos.com/), [PNGFind](https://www.pngfind.com), [PNGHut](https://pnghut.com/), [abrirclipart](https://openclipart.org), [pngbuscar](https://www.pngfind.com/), [⁠PNGitem](https://www.pngitem.com/)
 
 ***
 

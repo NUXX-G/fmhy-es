@@ -98,7 +98,7 @@
 * [Yazi](https://yazi-rs.github.io/) / [GitHub](https://github.com/sxyazi/yazi) o [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - Administradores de archivos de terminales
 * [OneCommander](https://www.onecommander.com/) - Gestor de archivos
 * [FreeCommander](https://freecommander.com/) - Gestor de archivos
-* [⁠Rustyfiles](https://rustyfiles.com/) - Gestor de archivos / [GitHub](https://github.com/gelenmedya/rustyfiles)
+* [rustyfiles](https://rustyfiles.com/) - Gestor de archivos / [GitHub](https://github.com/gelenmedya/rustyfiles)
 * [Q-Dir](https://www.softwareok.com/?seite=Freeware/Q-Dir) - Gestor de archivos
 * [Explorer Tab Utility](https://github.com/w4po/ExplorerTabUtility) - Gestor de archivos
 * [⁠Arke](https://github.com/Koimsurai/Arke) - Gestor de archivos
@@ -136,7 +136,7 @@
 * [age](https://github.com/FiloSottile/age) o [⁠rage](https://github.com/str4d/rage) - Cifrado de archivos
 * [Picocrypt-NG](https://github.com/Picocrypt-NG/Picocrypt-NG) - Cifrado de archivos
 * [gocryptfs](https://github.com/bailey27/cppcryptfs) - Cifrado de archivos
-* [Kryptor](https://www.kryptor.co.uk/) - Cifrado de archivos
+* [Kryptor](https://www.kryptor.co.uk/) - Cifrado de archivos / [GitHub](https://github.com/samuel-lucas6/Kryptor)
 * [⁠VERNAM](https://vernam.app/) - Cifrado de archivos / Web / [GitHub](https://github.com/LifetimeLabsDev/VERNAM)
 * [⁠AES-256-GCM](https://d9.codeberg.page/aes-256-gcm-file-encryption.html) - Cifrador de archivos AES-256-GCM / Web / [GitHub](https://codeberg.org/d9/aes-256-gcm-file-encryption)
 

@@ -314,7 +314,6 @@
 * 🌐 **[⁠Valve Developer Community](https://developer.valvesoftware.com/)** - Comunidad de desarrolladores de válvulas / Recursos 
 * 🌐 **[Awesome Game Production](https://github.com/vhladiienko/awesome-game-production)** - Recursos de producción de juegos
 * ↪️ **[Aprenda el desarrollo de juegos](educacion.md#-desarrollo-de-juegos)**
-* [⁠GameDev Torch](https://gamedevtorch.com/) - Motor de búsqueda para desarrolladores de juegos multisitio
 * [HiddenPalace](https://hiddenpalace.org/) - Archivo de medios de desarrollo de juegos
 * [LemmaSoft](https://lemmasoft.renai.us/) - Desarrollo de juegos de novelas visuales / [Discord](https://discord.gg/6ckxWYm)
 * [⁠Interface In Game](https://interfaceingame.com/) - Inspiración para el diseño de la interfaz del juego
@@ -631,7 +630,6 @@
 
 # ► Lenguajes de programación
 
-* 🌐 **[⁠Awesome Explorer](https://awexplor.github.io/)** - Interfaz de lista impresionante para desarrolladores / [GitHub](https://github.com/AweXplor/awexplor.github.io)
 * 🌐 **[Awesome Cheatsheets](https://lecoupa.github.io/awesome-cheatsheets/)**, **[QuickRef.me](https://quickref.me/)**, [HowDoI](https://github.com/gleitz/howdoi), [OverApi](https://overapi.com/), [Reference](https://cheatsheets.zip/) / [GitHub](https://github.com/Fechin/reference) o [Cheat Sheets](https://www.cheat-sheets.org/) - Hojas de trucos de programación
 * 🌐 **[Codigo](https://codigolangs.com/)** - Repositorio de lenguajes de programación
 * 🌐 **[Awesome Go](https://awesome-go.com/)** o [Go Recipes](https://github.com/nikolaydubina/go-recipes) - Ir Recursos
@@ -921,7 +919,6 @@
 * [Bloo](https://bloouikit.com/) - Prototipo / Idea de sitios web de prueba
 * [WebDesignMuseum](https://www.webdesignmuseum.org/) - Diseños de sitios web a lo largo del tiempo
 * [PsdRepo](https://psdrepo.com/) - Plantillas, Mockups, Logotipos, Vídeos
-* [Daft Page](https://daftpage.com/) - Creador de páginas de destino
 * [SaaS Pages](https://saaspages.xyz/), [SaaS Landing Page](https://saaslandingpage.com/) o [lapa](https://www.lapa.ninja/) - Plantillas de páginas de destino / Ideas
 * [Zeplin](https://zeplin.io/) - Plantillas de diseño / Editor
 * [vite](https://vite.dev/) o [layoutit](https://layoutit.com/) - Herramientas de desarrollo front-end
@@ -1130,7 +1127,6 @@
 
 ***
 
-* ⭐ **[deSEC](https://desec.io/)** - DNS dinámico gratuito con DNSSEC
 * [DuckDNS](https://www.duckdns.org/), [ClouDNS](https://www.cloudns.net/), [FreeDNS](https://freedns.afraid.org/) / [Aviso](https://freedns.afraid.org/queue/explanation.php), [dynu](https://dynu.com/), [myaddr](https://myaddr.tools/), [nsupdate](https://www.nsupdate.info/) / [GitHub](https://github.com/nsupdate-info/nsupdate.info) - Proveedores de DNS dinámicos
 * [DigitalPlat](https://domain.digitalplat.org/) / [GitHub](https://github.com/DigitalPlatDev/FreeDomain), [is-a.dev](https://www.is-a.dev/), [JS.ORG](https://js.org/), [TheDev](https://upset.dev/), [GetFreeDomain](https://www.getfreedomain.name/) o [Free For Life](https://free.hrsn.dev/#/?id=domains) - Servicios de subdominio gratuitos
 
@@ -1236,7 +1232,7 @@
 
 * ⭐ **[Awesome Cryptography](https://github.com/sobolevn/awesome-cryptography)** - Recursos de criptografía
 * [mitmproxy](https://mitmproxy.org/) - Analizar y modificar el tráfico HTTPS / [OpenAPI Converter](https://github.com/alufers/mitmproxy2swagger) / [GitHub](https://github.com/mitmproxy/mitmproxy)
-* [HTTPToolkit](https://httptoolkit.com/) / [Pro](https://github.com/xenos1337/httptoolkit-patcher) - Interceptar, depurar y simular HTTP(S)
+* [HTTPToolkit](https://httptoolkit.com/) - Interceptar, depurar y simular HTTP(S)
 * [TLSRef](https://configurator.tlsref.org/) - Generador de configuración SSL / [GitHub](https://github.com/tlsref)
 * [SSLLabs](https://www.ssllabs.com/) - Pruebas SSL
 * [Hitch](https://www.varnish-software.com/community/hitch) - SSL / Proxy TLS / [GitHub](https://github.com/varnish/hitch)

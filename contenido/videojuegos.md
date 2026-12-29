@@ -1131,7 +1131,6 @@
 * [DanceMusic](https://dancemusic.wtf/) o [⁠EDMdle](https://edmdle.vercel.app/) - Juegos de adivinanzas de música electrónica
 * [⁠Musicle](https://musicle.fun/) - Juego de conexiones musicales diarias
 * [⁠CluesBySam](https://cluesbysam.com/) - Juego de adivinanzas de estilo Clue
-* [whatlang](https://whatlang.fun/) - Juego de adivinanzas del idioma / [GitHub](https://github.com/Inventoris/whatlang)
 * [Poeltl](https://poeltl.nbpa.com/) - Juego de adivinanzas de la NBA
 * [The Higher Lower Game](https://www.higherlowergame.com/) o [Google Feud](https://googlefeud.com/) - Adivina qué se busca más en Google
 * [English Sandwich](https://englishsandwich.github.io/) - Adivina de dónde son los platos

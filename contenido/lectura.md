@@ -885,6 +885,7 @@
 * [Bibliothek der Kirchenväter](https://bkv.unifr.ch/en/works?versionLanguage=eng) - Literatura cristiana antigua
 * [Early Christian Writings](https://www.earlychristianwritings.com/index.html) - Literatura cristiana antigua
 * [Quran.com](https://quran.com/) / [Android](https://github.com/quran/quran_android) / [iOS](https://github.com/quran/quran-ios), [Tanzil](https://tanzil.net/) o [AbcQuran](https://github.com/jomtek/AbcQuran) - Traducciones del Corán
+* [House of Quran](https://www.houseofquran.com/) - Traducciones de audio del Corán
 * [Sunnah.com](https://sunnah.com/) - Traducción de hadices
 * [Awesome Islam](https://github.com/AhmedKamal/awesome-Islam) - Proyectos relacionados con el Islam / Apps
 * [Sirah](https://www.sirah.xyz/) - Traducción de hadices basada en IA / Colecciones

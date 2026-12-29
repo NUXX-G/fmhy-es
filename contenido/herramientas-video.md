@@ -82,7 +82,7 @@
 ## ▷ Grabación de pantalla
 
 * ⭐ **[OBS Studio](https://obsproject.com/)** / Windows, macOS, Linux / [Discord](https://discord.com/invite/obsproject) / [GitHub](https://github.com/obsproject/obs-studio)
-* [Segra](https://segra.tv/) / [GitHub](https://github.com/Segergren/Segra), [⁠Rewind](https://biobuch.github.io/Rewind/) / [GitHub](https://github.com/BioBuch/Rewind), [SteelSeries Moments](https://steelseries.com/gg/moments), [⁠Ascent](https://www.ascent.gg/), [⁠Clippy](https://clippy.gg/), [Vice](https://splitshotz.github.io/Vice-Website/) / [GitHub](https://github.com/splitshotz/Vice) o [RePlays](https://github.com/lulzsun/RePlays) - Grabación de juegos / Recorte
+* [Segra](https://segra.tv/) / [GitHub](https://github.com/Segergren/Segra), [⁠Rewind](https://biobuch.github.io/Rewind/) / [GitHub](https://github.com/BioBuch/Rewind), [SteelSeries Moments](https://steelseries.com/gg/moments), [⁠Ascent](https://www.ascent.gg/), [⁠Rewarp](https://github.com/reqonn/Rewarp), [⁠Clippy](https://clippy.gg/), [Vice](https://splitshotz.github.io/Vice-Website/) / [GitHub](https://github.com/splitshotz/Vice) o [RePlays](https://github.com/lulzsun/RePlays) - Grabación de juegos / Recorte
 * [Shinobi](https://shinobi.video/) - Grabador de vídeo en red / Mac OS, Linux / [Discord](https://discord.com/invite/mdhmvuH) / [GitLab](https://gitlab.com/Shinobi-Systems/Shinobi)
 * [MythTV](https://www.mythtv.org/) - Grabador de vídeo digital (DVR) / Windows, macOS, Linux / [GitHub](https://github.com/MythTV/mythtv)
 * [FFmpeg](https://ffmpeg.org/) / Windows, macOS, Linux / [GitHub](https://github.com/FFmpeg/FFmpeg) / [Herramientas](herramientas-video.md#-herramientas-ffmpeg)
@@ -108,7 +108,7 @@
 * ⭐ **[MKVToolNix](https://mkvtoolnix.download/)** - Herramientas de edición MKV / Windows, macOS, Linux / [Código fuente](https://codeberg.org/mbunkus/mkvtoolnix)
 * ⭐ **[Basics to the Art of Remuxing](https://clarasguide.valeena.workers.dev/Guides/remuxing/)** - Aprenda a remezclar vídeos
 * [DDVT](https://forum.doom9.org/showthread.php?t=183479) - Desmultiplexación de RPU Dolby Vision / inyectando / Edición
-* [IFME](https://github.com/Anime4000/IFME) - Codificación de vídeo / Windows, Linux
+* [IFME](https://x265.github.io) - Codificación de vídeo / Windows, Linux / [GitHub](https://github.com/Anime4000/IFME)
 * [Av1an](https://github.com/rust-av/Av1an) - Codificación de vídeo / Windows, macOS, Linux
 * [FastFlix](https://fastflix.org/) - Conversión de vídeo / Windows, macOS, Linux / [GitHub](https://github.com/cdgriffith/FastFlix)
 * [Winnydows](https://winnydows.com/) - Software de conversión de vídeo / Windows, macOS, Linux / [Telegram](https://t.me/xvid4psp81)

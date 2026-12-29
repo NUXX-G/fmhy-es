@@ -437,7 +437,7 @@
 * 🌐 **[Soar](https://soaratlas.com/)**, [ArcGIS Living Atlas](https://livingatlas.arcgis.com/), [⁠WorldAtlas](https://www.worldatlas.com/) o [Cool Maps](https://coolmaps.esri.com/) - Atlas
 * 🌐 **[Maps and Geospatial Products](https://www.ncei.noaa.gov/maps-and-geospatial-products)** - Todos los mapas del NCEI
 * ⭐ **[nakarte](https://nakarte.me/)** - Agregador de mapas múltiples
-* ⭐ **[⁠Institute for the Study of War](https://understandingwar.org/)**, **[CrisisWatch](https://www.crisisgroup.org/crisiswatch)**, [ACLED](https://acleddata.com/conflict-data), [Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker), [LiveUAMap](https://liveuamap.com/), [⁠World-Monitor](https://world-monitor.com/), [⁠SitDeck](https://sitdeck.com/), [⁠Iran War Map](https://iranwarmap.com/), [⁠Conflictly](https://www.conflictly.app/) o [Israeli-Palestine Conflict](https://israelpalestine.liveuamap.com/) - Mapas de conflictos globales
+* ⭐ **[⁠Institute for the Study of War](https://understandingwar.org/)**, **[CrisisWatch](https://www.crisisgroup.org/crisiswatch)**, [ACLED](https://acleddata.com/conflict-data), [Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker), [LiveUAMap](https://liveuamap.com/), [⁠World-Monitor](https://world-monitor.com/), [⁠SitDeck](https://sitdeck.com/), [⁠Conflictly](https://www.conflictly.app/) o [Israeli-Palestine Conflict](https://israelpalestine.liveuamap.com/) - Mapas de conflictos globales
 * [Maps.com](https://www.maps.com/) - interesante / Mapas Educativos
 * [Terraink](https://terraink.app/) / [GitHub](https://github.com/yousifamanuel/terraink), [⁠CartoArt](https://carto-art.vercel.app/) o [Map to Poster](https://github.com/originalankur/maptoposter) - Mapa Póster / Generadores de arte
 * [FreeMapTools](https://www.freemaptools.com/) - Herramientas de mapas
@@ -1691,6 +1691,7 @@
 * [A.I. DUET](https://experiments.withgoogle.com/ai/ai-duet/view/) - Dúo de piano AI
 * [Pianos.pub](https://pianos.pub/) - encontrar pianos públicos
 * [Pianoverse](https://pianoverse.net/) o [MultiplayerPiano](https://multiplayerpiano.com/) - Piano multijugador
+* [⁠Cremona](https://georgi.github.io/violin) - Violín del navegador / [GitHub](https://github.com/georgi/violin)
 * [Viola the Bird](https://artsandculture.google.com/experiment/viola-the-bird/nAEJVwNkp-FnrQ?cp) - Violonchelo del navegador
 * [DJ Phonetic](https://djphonetic.brianfoo.com/) - Beatboxing de discurso histórico
 * [bongo.cat](https://bongo.cat/) - Conviértete en el gato Bongo

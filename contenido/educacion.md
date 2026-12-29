@@ -214,7 +214,6 @@
 * [WebGL Water](https://madebyevan.com/webgl-water/) - Simulación de agua
 * [LAMMPS](https://www.lammps.org/) - Código de dinámica molecular (MD)
 * [Avogadro](https://two.avogadro.cc/index.html), [2](https://sourceforge.net/projects/avogadro/) o [MolView](https://molview.org/) - Visores moleculares / Editores
-* [⁠Nuclear Reactor Simulator](https://dalton-nrs.manchester.ac.uk/) - ⁠Simulador de reactor nuclear
 
 ***
 
@@ -683,7 +682,7 @@
 * [⁠Anthropeum](https://anthropeum.com/) - Juego de adivinanzas de artefactos históricos
 * [Time Portal](https://www.eggnog.ai/entertimeportal), [⁠WenWare](https://wen-ware.com/) o [TimeGuessr](https://timeguessr.com/) - Período de tiempo histórico GeoGuessr
 * [Forebears](https://forebears.io/) o [Behind the Name](https://www.behindthename.com/) - Nombre Etimologías
-* [⁠The Berlin Wall Reconstructed](https://mackgrenfell.com/berlin-wall) - Reconstrucción digital del Muro de Berlín
+* [⁠The Berlin Wall Reconstructed](https://mackgrenfell.com/berlin-wall) - Reconstrucción digital del muro de Berlín
 
 ***
 
@@ -1398,7 +1397,6 @@
 * ⭐ **[SpreadTheSign](https://spreadthesign.com/)**, [⁠Sématos](https://www.sematos.eu/en/), [⁠Dictio](https://www.dictio.info/), [Sign Dictionary](https://signacademy.org/) o [SL Dictionary](https://www.sldictionary.org/) - Diccionarios multilingües
 * ⭐ **[ASL Dictionary](https://www.signasl.org/)**, [Anysign](https://www.anysign.app/en/dictionary), [WhatsThatSign](https://www.whatsthatsign.com/), [StrongASL](https://www.strongasl.com/), [LifePrint](https://lifeprint.com/), [ASLDict](https://www.masterstech-home.com/ASLDict.html), [ASLCore](https://aslcore.org/), [Sign Language 101](https://www.signlanguage101.com/asl/dictionary) o [HandSpeak](https://www.handspeak.com/) - Diccionarios de lengua de signos americana
 * ⭐ **[BSL Dictionary](https://www.signbsl.com/)**, [SignDeaf](https://www.signdeaf.com/), [BSL Signbank](https://bslsignbank.ucl.ac.uk/), [MobileSign](http://www.mobilesign.org/) o [Signd](https://signd.co.uk/) - Diccionarios de lengua de signos británica
-* [SignWiki](http://signwiki.org/) - Índice Wiki de lengua de signos / Varios idiomas
 * [Text to Sign](https://wecapable.com/tools/text-to-sign-language-converter/) - Convertir texto a ortografía manual en ASL o BSL
 * [Rochester ASL / LSF](https://projects.lib.rochester.edu/lsf-asl-app/) - ASL / LSF / Haz clic en Diccionario
 * [SignLex](https://signlex.framer.website/) - Diccionario de signos interactivo / Aprendizaje
@@ -1420,7 +1418,6 @@
 * [⁠Iltyem-iltyem](https://www.iltyemiltyem.com/) - Aprendizaje de la lengua de signos indígena australiana
 * [Learn NZSL](https://learn.nzsl.nz/) - Sitio de aprendizaje NZSL
 * [⁠Fundacion CNSE](https://fundacioncnse-dilse.org/) - Diccionario de lengua de signos española
-* [⁠Signbank Libras](https://signbank.libras.ufsc.br/) - Diccionario de lengua de signos brasileña
 * [Diccionario de LESCO](https://diccionario.handsonlesco.com/) o [⁠Diccionario LESCO](https://lesco.cenarec.go.cr/index.php/diccionariolesco) - Diccionarios de lengua de signos costarricense
 * [⁠Danfish Gold](https://isl.danfishgold.com/#en) - Diccionario de lengua de signos israelí
 * [⁠RealSASL](https://www.realsasl.com/) - Diccionario de lengua de signos sudafricana
@@ -1757,7 +1754,6 @@
 * [⁠20 Games Challenge](https://20_games_challenge.gitlab.io/) - Desafíos de desarrollo de juegos para principiantes
 * [CodeWisp](https://codewisp.ai/) - Aprendizaje interactivo para desarrolladores de juegos para principiantes
 * [⁠GameDev](https://gamedev.net/) - Aprendizaje para desarrolladores de juegos / Comunidad / [Discord](https://discord.gg/tgEGVNy)
-* [Amit’s Game Programming](http://www-cs-students.stanford.edu/~amitp/gameprog.html) - Guía de programación de juegos
 * [GameProgramBooks](https://rentry.co/FMHYB64#gameprogrambooks) - Libros de programación de juegos
 * [PICO-8](https://mboffin.itch.io/pico8-educational-toolset) - Conceptos básicos de desarrollo de juegos / [Versión web](https://www.pico-8-edu.com/)
 * [From Zero To Hero](https://therealpenaz91.itch.io/2dgd-f0th) - Libro de desarrollo de juegos 2D
@@ -1888,7 +1884,6 @@
 * [⁠StudyKit](https://studytoolkit.vercel.app/) - Herramientas de estudio en línea
 * [⁠Schoolhouse](https://schoolhouse.world/) - Tutoría en línea gratuita
 * [MammothMemory](https://mammothmemory.net/index.html) - Soluciones basadas en memoria visual
-* [Cheatography](https://cheatography.com/) - Hojas de trucos educativos
 * [GradesFixer](https://www.gradesfixer.com/) - Muestras de ensayos
 * [LearnedEasy](https://learnedeasy.com/) - Crear resúmenes / Cuestionarios de libros
 * [⁠LearnHarness](https://learnharness.ai/) - Agente de aprendizaje de IA / [GitHub](https://github.com/amosblomqvist/learnharness)

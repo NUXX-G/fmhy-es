@@ -445,7 +445,7 @@
 
 # ► Herramientas multijugador
 
-* ⭐ **[⁠Soda Arcade](https://soda-arcade.com/)** - Transmisión de juegos multijugador / Emparejamiento / Torneos / Requiere registro / Windows, Linux, Web / [Discord](https://discord.com/invite/DsR9NubWYk)
+* ⭐ **[⁠Soda Arcade](https://soda-arcade.com/)** - Transmisión de juegos multijugador / Emparejamiento / Torneos / Requiere registro / Windows, Linux, Android, Web / [Discord](https://discord.com/invite/DsR9NubWYk)
 * ⭐ **[Nucleus Co-op](https://github.com/SplitScreen-Me/splitscreenme-nucleus)** - Multijugador local para PC con pantalla dividida / [Subreddit](https://www.reddit.com/r/nucleuscoop/) / [Discord](https://discord.com/invite/distro-nucleusco-op-142649962839277568)
 * [⁠GameDate](https://www.gamedate.org/) / [Subreddit](https://www.reddit.com/r/GameDate/) o [Broop](https://broop.id/) - Programación de sesiones de juego / Buscadores de grupos
 * [⁠Nearcade](http://nearcade.cutefame.net/) - Juego remoto autohospedado / [Discord](https://discord.gg/Yz3NeEBdPQ) / [GitHub](https://github.com/TheRealFame/Nearcade)
@@ -573,7 +573,6 @@
 
 # ► Homebrew
 
-* 🌐 **[Darthsternie](https://darthsternie.net/)** - Archivo de firmware de la consola
 * 🌐 **[Emulators on Consoles](https://emulation.gametechwiki.com/index.php/Category:Emulators_on_consoles)** - Lista de emuladores para consolas
 * ⭐ **[Hacks.Guide](https://hacks.guide/)** / [2](https://wiki.hacks.guide/), **[CFW Guide](https://cfw.guide/)**, [ConsoleMods.org](https://consolemods.org/) / [Discord](https://discord.gg/x5vEnkR4C8), [Digiex](https://digiex.net/forums/), [Homebrew Guides](https://rentry.co/Guides), [⁠Modded Warfare](https://youtube.com/@moddedwarfare) o [Gamebrew](https://www.gamebrew.org/) - Guías de elaboración casera
 * ⭐ **[Nintendo Homebrew](https://discord.gg/C29hYvh)** - Discordia casera de Nintendo
@@ -979,6 +978,7 @@
 * [osu trainer](https://github.com/FunOrange/osu-trainer) - ¡Osu! Entrenador
 * [danser-go](https://github.com/Wieku/danser-go) - ¡Osu! Visualizador de baile
 * [SpinShare](https://spinsha.re/) - Gráficos personalizados Spin Rhythm XD
+* [⁠Anti Ghosting Demo](https://www.microsoft.com/applied-sciences/projects/anti-ghosting-demo) - Prueba de entrada de teclado simultánea 
 
 ***
 

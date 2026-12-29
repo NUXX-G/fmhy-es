@@ -579,7 +579,6 @@
 * [mangowm](https://mangowm.github.io/) - Compositor dinámico de mosaicos Wayland / [Discord](https://discord.gg/CPjbDxesh5) / [GitHub](https://github.com/mangowm/mango)
 * [BSPWM](https://github.com/baskerville/bspwm) - Administrador de ventanas de mosaico híbrido
 * [herbstluftwm](https://herbstluftwm.org) - Administrador de ventanas de mosaico manual / [GitHub](https://github.com/herbstluftwm/herbstluftwm)
-* [⁠Kiri](https://github.com/SeniorMatt/kiri) - Administrador de ventanas de mosaico desplazables
 * [river](https://github.com/riverwm/river/) - Compositor Wayland
 * [LabWC](https://github.com/labwc/labwc) - Compositor Wayland
 * [wayfire](https://github.com/WayfireWM/wayfire/) - Compositor Wayland
@@ -640,7 +639,7 @@
 * [Kexts](https://www.tonymacx86.com/resources/categories/kexts.11/) - Textos UEFI
 * [Adobe Downloader](https://github.com/X1a0He/Adobe-Downloader/blob/main/readme-en.md) - Descargador de productos de Adobe / [Telegram](https://t.me/X1a0He_bot)
 * [ss64 macOS](https://ss64.com/mac/) - Comandos de bash de macOS
-* [Left on Read](https://leftonread.me/) - Cliente iMessage
+* [Left on Read](https://leftonread.me/) - Cliente iMessage / [GitHub](https://github.com/Left-on-Read/leftonread)
 * [MacBing](https://goodsnooze.gumroad.com/l/macbing), [LlamaChat](https://www.llamachat.app/), [Oscilla](https://apps.apple.com/app/id6759628356), [Osaurus](https://osaurus.ai/) / [GitHub](https://github.com/osaurus-ai/osaurus), [⁠Atomic Chat](https://atomic.chat/) o [Mollama](https://apps.apple.com/app/mollama/id6736948278) - Chatbots de IA
 * [CodexBar](https://codexbar.app/) - Rastreador de límites de IA de la barra de menú / [GitHub](https://github.com/steipete/CodexBar)
 * [NetNewsWire](https://netnewswire.com/) o [ViennaRSS](https://www.vienna-rss.com/) - Lector RSS
@@ -881,7 +880,7 @@
 * [OpenMTP](https://openmtp.ganeshrvel.com/) - macOS / Transferencia de archivos de Android / [GitHub](https://github.com/ganeshrvel/openmtp)
 * [Progress](https://github.com/Xfennec/progress) - Mostrar el progreso de los datos copiados
 * [Bruji](https://www.bruji.com/) - Paquete de software de catalogación de medios
-* [⁠Rustyfiles](https://rustyfiles.com/) / [GitHub](https://github.com/gelenmedya/rustyfiles), [Strata Files](https://stratafiles.app/) / [GitHub](https://github.com/cristipufu/strata-files) o [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - Administradores de archivos / Exploradores
+* [rustyfiles](https://rustyfiles.com/) / [GitHub](https://github.com/gelenmedya/rustyfiles), [Strata Files](https://stratafiles.app/) / [GitHub](https://github.com/cristipufu/strata-files) o [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - Administradores de archivos / Exploradores
 * [macFUSE](https://macfuse.github.io/) - Integración de archivos Mac / [GitHub](https://github.com/macfuse/macfuse)
 * [JDownloader](https://jdownloader.org/) - Administrador de descarga de archivos / [Debloat](https://clarasguide.valeena.workers.dev/Guides/jdownloader2/) / [Dark Theme](https://redd.it/q3xrgj), [2](https://github.com/moktavizen/material-darker-jdownloader/) / [Dracula Theme](https://draculatheme.com/jdownloader2)
 * [Go Speed](https://gopeed.com/) - Administrador de descarga de archivos / [Extensión](https://github.com/GopeedLab/browser-extension) / [Plugins](https://github.com/search?q=topic%3Agopeed-extension&type=repositories) / [Discord](https://discord.gg/ZUJCAedDXp) / [GitHub](https://github.com/GopeedLab/gopeed)

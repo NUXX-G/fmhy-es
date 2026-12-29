@@ -472,7 +472,7 @@
 
 ## ▷ Streaming
 
-* [zagziv](https://zagziv.com/), [2](https://dadfoz.com/) - Películas / Series / Anime
+* [baktov](https://baktov.com/), [2](https://dadfoz.com/) - Películas / Series / Anime
 * [French Stream](https://fs27.lol/), [2](https://fsurl.top/) - Películas / Series / Anime / [Estado](https://fstream.info/)
 * [⁠Purstream](https://purstream.bot/) - Películas / Series / Anime / [Estado](https://purstream.wiki/)
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Extensiones](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md) / [Discord](https://discord.gg/MadMF7xb5q)
@@ -1110,7 +1110,6 @@
 * [Legendas.net](https://legendas.net) o [Legenda Oficial](https://legendei.net/) - Subtítulos
 * [Educa Mais Brasil](https://www.educamaisbrasil.com.br/enem/guia-enem) - Material de estudio ENEM
 * [Flutterando](https://github.com/Flutterando/roadmap) - Guías de aleteo
-* [⁠Signbank Libras](https://signbank.libras.ufsc.br/) - Diccionario de lengua de signos brasileña
 * [Escola Kids](https://escolakids.uol.com.br) - Niños aprendiendo
 * [Atari2600](https://www.atari2600.com.br) - Emulador de navegador
 * [Racha Cuca](https://rachacuca.com.br) - Puzles / Curiosidades
