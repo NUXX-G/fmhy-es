@@ -21,7 +21,7 @@
 * [JustFreeBooks](https://www.justfreebooks.info/), [Reading CSE](https://cse.google.com/cse?cx=006516753008110874046:s9ddesylrm8) / [2](https://cse.google.com/cse?cx=006516753008110874046:rc855wetniu) / [3](https://cse.google.com/cse?cx=e9657e69c76480cb8) / [4](https://cse.google.com/cse?cx=c46414ccb6a943e39) o [Recherche](https://recherche-ebook.fr/en/) - Búsqueda de libros en varios sitios
 * [Internet Archive](https://archive.org/details/texts) - Libros / Audiolibros / Revistas / Periódicos / [Herramientas](almacen.md#herramientas-de-archivo-de-internet)
 * [Open Library](https://openlibrary.org/) - Libros / [GitHub](https://github.com/internetarchive/openlibrary)
-* [WeLib](https://welib.gl/) - Espejo de archivo de Anna / [Unofficial](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/welib-note.md)
+* [WeLib](https://welib.gl/) - Espejo de archivo de Anna / [Limit Bypass / Read Mode](https://github.com/jimed-rand/welib-bypass) / [Unofficial](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/welib-note.md)
 * [BookSee](https://en.booksee.org/) - Búsqueda de libros / Descarga
 * [BDeBooks](https://bdebooks.com/en/ebooks/) - Libros / Descarga
 * [⁠eBookoz](https://ebookoz.net/) - Libros / Descarga / Foro

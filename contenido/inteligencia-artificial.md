@@ -267,7 +267,7 @@
 * [MusicGen](https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN.md) / Sin registro / [Límites](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/hugging-face-warning.md)
 * [SOUNDRAW](https://soundraw.io/) / Sin registro
 * [⁠YuE2-3B](https://huggingface.co/m-a-p/YuE2-3B) / Sin registro
-* [⁠ACE-Step 1.5](https://huggingface.co/spaces/ACE-Step/Ace-Step-v1.5) / Sin registro / [GitHub](https://github.com/ace-step/ACE-Step-1.5)
+* [⁠ACE-Step 1.5](https://huggingface.co/spaces/ACE-Step/Ace-Step-v1.5) - Ace Música V1 / Sin registro / [GitHub](https://github.com/ace-step/ACE-Step-1.5)
 * [Mubert](https://mubert.com/)
 * [⁠Amuse](https://github.com/saddam213/AmuseAI) - ACE-Paso 1.5 / [X](https://x.com/Amuse_AI)
 * [AIVA](https://aiva.ai/) / [Discord](https://discord.com/invite/ypDnFXN)
@@ -393,6 +393,7 @@
 * ⭐ **[Hugging Face](https://huggingface.co/)** - Centro de modelos, conjuntos de datos y espacios de IA de código abierto
 * [⁠Pirate Face](https://pirateface.co/) o [⁠llama.garden](https://llama.garden/) - Torrentes de peso del modelo
 * [⁠The Hugging Bay](https://huggingbay.xyz/) - Catálogo de modelos de IA de código abierto e índice de torrents
+* [⁠OpenFace](https://openface.co/) - Catálogo de modelos de IA de código abierto e índice de torrents
 * [ModelScope](https://modelscope.cn/) - Repositorio de modelos de IA de código abierto
 
 ***

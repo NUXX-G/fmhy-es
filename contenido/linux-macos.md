@@ -308,7 +308,8 @@
 * [⁠GamingOnLinux](https://www.gamingonlinux.com/) - Noticias de juegos de Linux
 * [appnetica](https://appnetica.com/?platform=linux) - Juegos para Linux
 * [LinUwUx](https://github.com/brcly/linuwux-runtime) - Biblioteca LD_PRELOAD para hipervisor (sin) Denuvo Bypass
-* [CreamLinux](https://github.com/anticitizn/creamlinux) - Desbloqueadores de DLC de Steam / [Installer](https://github.com/Novattz/creamlinux-installer)
+* [⁠Assella](https://assella.pages.dev/) - Juego Steam + Desbloqueador DLC / [GitHub](https://github.com/niwia/ASSella)
+* [CreamLinux](https://github.com/anticitizn/creamlinux) - Desbloqueador de DLC de Steam / [Installer](https://github.com/Novattz/creamlinux-installer)
 * [winesapOS](https://github.com/winesapOS/winesapOS) - Jugar juegos en dispositivos de almacenamiento
 * [⁠Conty](https://github.com/kron4ek/conty) - Contenedor de juegos de un solo archivo para cualquier distribución
 * [wine-wayland](https://github.com/varmd/wine-wayland) - Reproducir DX9/DX11 / Juegos Vulcanos

@@ -292,7 +292,7 @@
 
 ## Sitios de verificación de SMS
 
-[* ⭐ **[⁠eSIM Plus](https://esimplus.me/temporary-numbers)**
+* ⭐ **[⁠eSIM Plus](https://esimplus.me/temporary-numbers)**
 * ⭐ **[obtener número temporal](https://gettempnumber.com/)**
 * ⭐ **[número-de-teléfono-de-nosotros](https://us-phone-number.com/)** o [mianfeijiema](https://mianfeijiema.com/)
 * ⭐ **[sms24](https://www.sms24.me/)**

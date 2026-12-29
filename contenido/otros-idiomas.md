@@ -19,6 +19,7 @@
 * 🌐 **[⁠Faharys](https://t.me/faharys)** - Índice de canales de Telegram
 * [Aosus](https://discourse.aosus.org/) - Software libre, privacidad y comunidad Linux / [Matrix](https://matrix.to/#/#aosus:aosus.org) / [Telegram](https://t.me/aosus) / [Discord](https://discord.gg/YJUzEhU955)
 * [AdslGate](https://www.adslgate.com/) - Foro tecnológico
+* [⁠Masrawy Sat](https://masrawysat.com/) - Satélite / Series / Foro / Es necesario registrarse
 * [⁠Elfehrest](https://elfehrest.com/) - Agregador de blogs
 * [ZeroTaxJobs](https://zerotaxjobs.com/) - Empleos de Ingeniero de software
 * [⁠MiraiAnime](https://miraianime.net/) - Subtítulos de anime
@@ -477,7 +478,7 @@
 * [⁠Purstream](https://purstream.bot/) - Películas / Series / Anime / [Estado](https://purstream.wiki/)
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Extensiones](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md) / [Discord](https://discord.gg/MadMF7xb5q)
 * [frembed](https://frembed.blog/) - Películas / Series / Anime / Doblado
-* [Movix](https://movix.ninja/) - Películas / Series / Anime
+* [Movix](https://movix.taxi/), [2](https://movix.online/) - Películas / Series / Anime
 * [Miaw](https://miaw.tv/), [2](https://miaw.info/) - Películas / Series / Anime / [Discord](https://discord.gg/miawtv)
 * [dulourd](https://www.dulourd.boo/) - Películas / Series / Geobloqueado
 * [⁠Bowd](https://bowdtv.com/) - Películas / Series / TV en directo

@@ -370,6 +370,7 @@
 * [Walrus](https://joinwalrus.tv/), [Sync-Tube](https://sync-tube.de/), [YouTube Party](https://youtubeparty.netlify.app/) o [Hergetto](https://hergetto.live/) - Fiestas de visualización de YouTube
 * [TwitchTheater](https://twitchtheater.tv/), [VidGrid](https://vidgrid.tk.gg/), [YouTube Multiplier](https://www.youtubemultiplier.com/) o [ViewSync](https://viewsync.net/) - Mira varios vídeos de YouTube
 * [⁠Pigeonduck](https://www.pigeonduck.com/) - Frontend de YouTube / [Discord](https://discord.gg/6zd5n37XQA)
+* [⁠TubeHaus](https://tube.haus/) - Frontend de YouTube
 * [TypeType](https://watch.typetype.video/), [2](https://typetype.video/) - Frontend de YouTube / [GitHub](https://github.com/TypeType-Video/TypeType)
 * [⁠FocusTube](https://focustube.mathy.li/) - Frontend de YouTube / [GitHub](https://github.com/helbetmathias/focustube)
 * [Piped](https://piped.private.coffee/) - Frontend de YouTube / Requiere registro / [GitHub](https://github.com/TeamPiped/Piped)

@@ -79,7 +79,7 @@
 * [Chocolatey](https://chocolatey.org/) - Administrador de paquetes / [GUI](https://github.com/chocolatey/ChocolateyGUI) / [GitHub](https://github.com/chocolatey/choco)
 * [Topgrade](https://github.com/topgrade-rs/topgrade) - Actualizador de paquetes CLI
 * [sfsu](https://github.com/winpax/sfsu/) o [hok](https://github.com/chawyehsu/hok) - Utilidades de primicia rápida
-* [Zero Install](https://0install.net/) - Administrador de paquetes multiplataforma descentralizado
+* [Zero Install](https://0install.net/) - Administrador de paquetes multiplataforma descentralizado / [GitHub](https://github.com/0install/0install)
 * [portableapps](https://portableapps.com/download) - Administrador de paquetes para apps portátiles
 * [Baulk](https://github.com/baulk/baulk) - Administrador de paquetes minimalista
 * [NirLauncher](https://launcher.nirsoft.net/) - Administrador de paquetes portátil para NirSoft Utilities

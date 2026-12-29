@@ -1201,7 +1201,7 @@
 * [Drafts](https://getdrafts.com/), [Strflow](https://strflow.app/), [⁠NotesPlus](https://www.notesplus.com/), [FreeNotes](https://apps.apple.com/app/id6464237904), [Google Keep](https://apps.apple.com/us/app/google-keep-notes-and-lists/id1029207872) o [Bear](https://bear.app/) - Toma de notas / Editores de texto
 * [Google Sheets](https://apps.apple.com/us/app/google-sheets/id842849113) - Editor de documentos / Lector
 * [Noteful](https://apps.apple.com/app/id1587904334) o [Highlights](https://highlightsapp.net/) - Toma de notas en PDF
-* [iSH Shell](https://ish.app/) / [GitHub](https://github.com/ish-app/ish), [⁠rootshell](https://www.rootshell.com/) / [GitHub](https://github.com/kitknox/rootshell) o [a-Shell](https://holzschu.github.io/a-Shell_iOS/) - Emuladores de terminales
+* [iSH Shell](https://ish.app/) / [GitHub](https://github.com/ish-app/ish), [⁠rootshell](https://www.rootshell.com/) / [GitHub](https://github.com/kitknox/rootshell) o [a-Shell](https://holzschu.github.io/a-Shell_iOS/) / [GitHub](https://github.com/holzschu/a-Shell) - Emuladores de terminales
 * [Local Time Generator](https://www.icloud.com/shortcuts/6bd103c2be0148c1b9c30abb7a72bc94) - Generar marcas de tiempo de discordia / Atajo
 * [UTM](https://getutm.app/) - Máquinas virtuales
 * [⁠Circadian](https://github.com/Pasithea0/circadian-extension) - Ajuste automático del color de la pantalla / Temperatura
