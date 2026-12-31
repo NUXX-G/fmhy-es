@@ -28,7 +28,7 @@
 * ⭐ **[r/InternetIsBeautiful](https://reddit.com/r/InternetIsBeautiful)** - Útil / Webs divertidas
 * ⭐ **[FMHY Search](https://fmhy.net/posts/search)** - Buscar en la Wiki
 * [FMHY Android](https://omeg4-dev.github.io/fmhy-android/) - App FMHY para Android / [GitHub](https://github.com/omeg4-dev/fmhy-android)
-* [Wispy Docs](https://wispydocs.pages.dev/) - Lista de guías de Wispy
+* [Wispy Docs](https://wispy.pages.dev/) - Lista de guías de Wispy
 * [Track Awesome List](https://www.trackawesomelist.com/) - Actualizaciones diarias de listas impresionantes
 * [⁠ForumDirectory](https://www.forumdirectory.com/) - Directorio del foro
 * [theindex.fyi](https://theindex.fyi/), [ooh.directory](https://ooh.directory/), [IndieBlogs](https://indieblog.page/), or [⁠Kagi Small Web](https://kagi.com/smallweb/) - Encuentra aleatorio pequeño / Sitios independientes

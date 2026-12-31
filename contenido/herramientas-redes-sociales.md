@@ -93,7 +93,7 @@
 
 * 🌐 **[Client Themes](https://betterdiscord.app/themes)** o [Discord Themes](https://github.com/topics/discord-theme) - Índice de temas del cliente
 * ⭐ **[Discohook](https://discohook.app/)**, [Embed Creator](https://embed.dan.onl/) o [Embed Generator](https://message.style/) - Generadores integrados
-* ⭐ **[CustomRP](https://www.customrp.xyz/)** / [GitHub](https://github.com/maximmax42/Discord-CustomRP) o [geetRPCS](https://geetrpcs.vercel.app/) / [GitHub](https://github.com/makcrtve/geetRPCS) - Presencia rica personalizable
+* ⭐ **[CustomRP](https://www.customrp.xyz/)** / [GitHub](https://github.com/maximmax42/Discord-CustomRP) o [geetRPCS](https://geetrpcs.cv/) / [GitHub](https://github.com/makcrtve/geetRPCS) - Presencia rica personalizable
 * [BD Editor](https://bdeditor.dev/) - Editor de temas del cliente
 * [Overlayed](https://overlayed.dev/) / [GitHub](https://github.com/overlayeddev/overlayed) o [⁠Orbolay](https://github.com/SpikeHD/Orbolay) - Superposiciones de discordia alternativas
 * [Coloured-Text-Generator](https://rebane2001.com/discord-colored-text-generator/) - Generador de texto ANSI de Discord
@@ -166,7 +166,7 @@
 * ⭐ **[Reddit Stream](https://reddit-stream.com/)** - Visor de hilos en directo
 * ⭐ **[Reddit Enhancement Suite](https://redditenhancementsuite.com/)** / [GitHub](https://github.com/honestbleeps/Reddit-Enhancement-Suite), [Reddit++](https://greasyfork.org/en/scripts/490046), [Reddit Fix](https://greasyfork.org/en/scripts/404497-reddit-fix), [Reddit Extension](https://lindseysim.com/p/reddit-extension), [RedditEnhancer](https://github.com/joelacus/RedditEnhancer) o [RedditMod2](https://greasyfork.org/en/scripts/29724-redditmod2) - Extensiones de mejora de Reddit / Scripts
 * ⭐ **[Redlib](https://github.com/redlib-org/redlib-instances/blob/main/instances.md)** / [2](https://github.com/libreddit/libreddit-instances/blob/master/instances.md) - Interfaces de Reddit / Visores
-* ⭐ **[Old Reddit Redirect](https://github.com/tom-james-watson/old-reddit-redirect)** o [Teamdoko Old Reddit](https://teamdoko.com/products/old-reddit-for-safari) - Redirigir nuevo Reddit al antiguo
+* ⭐ **[Old Reddit Redirect](https://github.com/tom-james-watson/old-reddit-redirect)** o [Teamdoko Old Reddit](https://teamdoko.com/products/old-reddit-for-safari) - Redirigir nuevo Reddit al antiguo / Iniciar sesión requerido
 * ⭐ **[Newsit](https://newsit.benwinding.com/)** - Widget de comentarios de la página web / [GitHub](https://github.com/benwinding/newsit)
 * [Redditp](https://redditp.com/) o [Reddit Viewer](https://reddit-viewer.com/) - Visores de estilo Reddit TikTok
 * [Beleave](https://beleave.virock.org/) o [SubCleaner](https://www.subcleaner.com/) - Limpiadores de subreddit / Gestores

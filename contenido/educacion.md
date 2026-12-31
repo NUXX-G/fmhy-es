@@ -621,6 +621,7 @@
 * [⁠OscarLiang.com](https://oscarliang.com/) - Tutoriales de drones FPV / Reseñas / [X](https://x.com/OscarLiang1)
 * [RCPlanes Online](https://rcplanes.online/) - Aerodinámica del avión RC / Guías
 * [⁠My Balsa & Glass Workshop](https://balsaandglass.com/Balsa_Builds.html) - Construcciones de modelos RC
+* [DJI Goggles Mods](https://oscarliang.com/dji-goggles-mods/) - ⁠Todos los mods analógicos para gafas DJI
 * [OpenDroneMap](https://www.opendronemap.org/) / [GitHub](https://github.com/OpenDroneMap/) o [WebODM](https://webodm.org/) - Software de mapeo con drones
 * [Open Drone Logbook](https://opendronelog.com/) - Registro de drones FOSS / [X](https://x.com/ArpanDesign) / [Discord](https://discord.gg/YKgKTmSm7B) / [GitHub](https://github.com/arpanghosh8453/drone-logbook)
 * [Stolen Drone](https://stolendrone.info/) - Información sobre drones robados
@@ -1694,7 +1695,7 @@
 ## ▷ interfaz de usuario/experiencia de usuario
 
 * [design.tips](https://www.designer.tips/) o [Utopia](https://utopia.fyi/) - Consejos de diseño
-* [HackDesign](https://hackdesign.org/) o [Sky Design](https://github.com/josephgoksu/sky-design) - interfaz de usuario / Cursos de diseño web
+* [HackDesign](https://hackdesign.org/) - interfaz de usuario / Cursos de diseño web
 * [Can't Unsee](https://cantunsee.space/) - Prueba de diseño de interfaz de usuario
 * [UXTools](https://uxtools.co/) o [UXMovement](https://uxmovement.com/) - Aprende diseño UX
 * [SitePoint](https://www.sitepoint.com/) - Cursos y libros de diseño UX

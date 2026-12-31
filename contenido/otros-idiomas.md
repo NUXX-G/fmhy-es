@@ -807,7 +807,6 @@
 
 ## ▷ Streaming / Menyiarkán
 
-* ⭐ **[OtakuDesu](https://otakudesu.cloud/)** - Anime / Subtitulado / 720p
 * [idlixku](https://idlix.net/) - Películas / Series
 * [klikxxi](https://klikxxi.shop/), [2](https://www.klikxxi.com/) - Películas / Series
 * [Samehadaku](https://samehadaku.care/) - Anime / Subtitulado / 1080p / [Telegram](https://t.me/samehadaku_care)
@@ -1489,7 +1488,7 @@
 
 * ⭐ **[PelisForte](https://pelisforte.se/)** - Películas / Series / [Telegram](https://t.me/+AoDIyo4alws1OGMx)
 * ⭐ **[Cinubo](https://cinubo.com/)** - Películas / Series / Anime / Requiere registro / [Estado](https://enlaces.ly/) / [Telegram](https://t.me/seriesly) / [Discord](https://discord.com/invite/pmDQYHxjnA)
-* ⭐ **[[Aether](https://aether.ist/)**, [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Estado](https://rentry.co/aetherdomains) / [Discord](https://discord.gg/MadMF7xb5q)
+* ⭐ **[Aether](https://aether.ist/)**, [2](https://aether.cx/) - Películas / Series / Anime / Siguiente automático / [Estado](https://rentry.co/aetherdomains) / [Discord](https://discord.gg/MadMF7xb5q)
 * ⭐ **[AnimeAV1](https://animeav1.com/)** - Anime
 * ⭐ **[LaQuay TDT Channels](https://www.tdtchannels.com/)** - TV en directo / Radio en directo / IPTV / Castellano / [GitHub](https://github.com/LaQuay/TDTChannels)
 * [Zonaleros](https://www.zona-leros.com/peliculas-hd-online-lat) - Películas / Series / 1080p / Latino
@@ -1675,7 +1674,7 @@
 * [Turkish123](https://turkish123.wtf/) o [Yoturkish](https://yoturkish.to/) - TV turca con subtítulos en inglés
 * [WebDramaTurkey](https://webdramaturkey2.com/) - Dramas asiáticos
 * [AsyaAnimeleri](https://asyaanimeleri.top/) - Anime
-* [⁠Animpow](https://animpow.com/) - Anime / Requiere registro
+* [⁠Animpow](https://animpow.com/) - Anime
 * [cizgimax](https://cizgimax.online/) - Dibujos animados
 * [belgeselx](https://belgeselx.com/) - Documentales
 * [Canlı TV](https://www.canlitv.me/) - TV en directo / Requiere VPN

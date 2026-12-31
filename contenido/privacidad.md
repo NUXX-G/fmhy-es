@@ -103,7 +103,7 @@
 
 # ► Antivirus
 
-* **Nota** - Es mejor mantener activada la protección en tiempo real de Windows Defender. Puede seleccionar "Permitir en el dispositivo" para detecciones de software pirateado, como parches, o excluir mediante "Archivo" en "Exclusiones" para falsos positivos cuando sea necesario + [More Info](https://wispydocs.pages.dev/windows/#antivirus).
+* **Nota** - Es mejor mantener activada la protección en tiempo real de Windows Defender. Puede seleccionar "Permitir en el dispositivo" para detecciones de software pirateado, como parches, o excluir mediante "Archivo" en "Exclusiones" para falsos positivos cuando sea necesario + [More Info](https://wispy.pages.dev/windows/#antivirus).
 
 ***
 
@@ -333,7 +333,7 @@
 * 🌐 **[⁠OpenPGP Email Encryption](https://www.openpgp.org/software/)** - Índice de clientes de correo electrónico cifrado (OpenPGP)
 * ↪️ **[Sitios de correo temporal](herramientas-internet.md#-correo-temporal)** - Crear correos electrónicos temporales o desechables
 * ↪️ **[Alias de correo electrónico](herramientas-internet.md#-alias-de-correo-electrónico)** - Crear correos electrónicos anónimos permanentes
-* ⭐ **[Proton Mail](https://proton.me/mail)** - 1 GB gratis / Correo electrónico cifrado / Eliminado después de 1 año de inactividad / [.onion](https://protonmailrmez3lotccipshtkleegetolb73fuirgj7r4o4vfu7ozyd.onion/) / [Subreddit](https://www.reddit.com/r/ProtonMail/) / [More Storage](https://proton.me/support/more-free-storage-existing-users) / [Discord](https://discord.com/invite/proton) / [GitHub](https://github.com/ProtonMail)
+* ⭐ **[Proton Mail](https://proton.me/mail)** - 1 GB gratis / Correo electrónico cifrado / Eliminado después de 2 años de inactividad / [.onion](https://protonmailrmez3lotccipshtkleegetolb73fuirgj7r4o4vfu7ozyd.onion/) / [Subreddit](https://www.reddit.com/r/ProtonMail/) / [More Storage](https://proton.me/support/more-free-storage-existing-users) / [Discord](https://discord.com/invite/proton) / [GitHub](https://github.com/ProtonMail)
 * ⭐ **[Tuta](https://tuta.com/)** - 1 GB gratis / Correo electrónico cifrado / Eliminado después de 6 meses inactivo / [Subreddit](https://www.reddit.com/r/tutanota/) / [GitHub](https://github.com/tutao/tutanota)
 * [Disroot](https://disroot.org/en/services/email) - 1 GB gratis / Correo electrónico cifrado
 * [Mailvelope](https://mailvelope.com/) - Proporcionar cifrado PGP a los correos electrónicos / [GitHub](https://github.com/mailvelope/mailvelope)
@@ -390,7 +390,7 @@
 
 # ► VPN
 
-* **Nota** - Generalmente es mejor usar una VPN paga, especialmente si tienes en mente la privacidad o la velocidad. Las VPN gratuitas son sobre todo útiles para cosas como desbloquear sitios web. Recuerde [enlazar](https://wispydocs.pages.dev/torrenting/) su VPN a su cliente para evitar cartas de ISP.
+* **Nota** - Generalmente es mejor usar una VPN paga, especialmente si tienes en mente la privacidad o la velocidad. Las VPN gratuitas son sobre todo útiles para cosas como desbloquear sitios web. Recuerde [enlazar](https://wispy.pages.dev/torrent-client/) su VPN a su cliente para evitar cartas de ISP.
 
 ***
 
@@ -437,7 +437,7 @@
 ## ▷ Herramientas VPN
 
 * ↪️ **[Configuraciones de VPN gratuitas](almacen.md#configuraciones-de-vpn-gratuitas)**
-* ⭐ **[VPN Binding Guide](https://wispydocs.pages.dev/torrenting/)** - Vincule VPN al cliente Torrent para evitar cartas del ISP
+* ⭐ **[VPN Binding Guide](https://wispy.pages.dev/torrent-client/)** - Vincule VPN al cliente Torrent para evitar cartas del ISP
 * [WireSock Secure Connect](https://wiresock.net/wiresock-secure-connect), [Amnezia](https://amnezia.org/self-hosted), [2](https://storage.googleapis.com/amnezia/amnezia.org) / [Subreddit](https://www.reddit.com/r/AmneziaVPN/) / [Discord](https://discord.com/invite/JfrKFScw6N) / [Telegram](https://t.me/amnezia_vpn_en) / [GitHub](https://github.com/amnezia-vpn) o [TunnlTo](https://tunnl.to/) - Clientes de túnel dividido
 * [WG Tunnel](https://wgtunnel.com/) - Cliente WireGuard y AmneziaWG / [Android](https://github.com/wgtunnel/android) / [Escritorio](https://github.com/wgtunnel/desktop) / [Telegram](https://t.me/wgtunnel) / [GitHub](https://github.com/wgtunnel)
 * [VPN Hotspot](https://github.com/Mygod/VPNHotspot) - Compartir conexión VPN a través de Hotspot / Android rooteado
@@ -459,8 +459,8 @@
 
 ## ▷ Servidores proxy
 
-* ⭐ **[3X-UI](https://docs.sanaei.dev/)** - Panel de proxy / [Telegram](https://t.me/XrayUI) / [GitHub](https://github.com/MHSanaei/3x-ui) / **[Guía](https://wispydocs.pages.dev/network-censorship-circumvention/)**
-* ⭐ **[Project X](https://github.com/XTLS/Xray-core)** - Núcleo de proxy de rayos X / [Telegram](https://t.me/projectXray), [2](https://t.me/projectVless)
+* ⭐ **[3X-UI](https://docs.sanaei.dev/)** - Panel de proxy / [Telegram](https://t.me/XrayUI) / [GitHub](https://github.com/MHSanaei/3x-ui) / **[Guía](https://wispy.pages.dev/network-censorship-circumvention/)**
+* ⭐ **[Project X](https://xtls.github.io/en/)** - Núcleo de proxy de rayos X / [GitHub](https://github.com/XTLS/Xray-core)
 * [NaïveProxy](https://github.com/klzgrad/naiveproxy) - Proxy basado en cromo
 * [Hysteria](https://v2.hysteria.network/) - Protocolo de proxy centrado en la velocidad / [Telegram](https://t.me/hysteria_github) / [GitHub](https://github.com/apernet/hysteria)
 * [Shadowsocks](https://shadowsocks.org/) - Protocolo de proxy simple / [GitHub](https://github.com/shadowsocks)

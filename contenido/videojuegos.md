@@ -389,11 +389,11 @@
 * ⭐ **[hShop](https://hshop.erista.me/)** - ROMs / 3DS / [Discord](https://discord.gg/dYKm279)
 * ⭐ **[WiiUDownloader](https://github.com/Xpl0itU/WiiUDownloader)**, [WiiUSBHelper](https://github.com/FailedShack/USBHelperInstaller/releases) o [JNUSTool](https://gbatemp.net/threads/jnustool-nusgrabber-and-cdecrypt-combined.413179/) - ROMs / wii-u
 * ⭐ **[NesFiles](https://www.nesfiles.com/)** o [FC Gallery](https://fcpic.nesbbs.com/index_en.html) - ROMs / NES / Famicom
+* ⭐ **[Tensearch](https://tensear.ch/)** - ROMs / Switch / [Discord](https://discord.gg/9xKzzdabKC) / [GitHub](https://github.com/huulme/tensearch-web)
 * ⭐ **[Sakura Shop](https://sakurashop.st/)** - ROMs / Switch
 * [Homebrew Hub](https://hh.gbdev.io/) - ROM caseras / NES / chico del juego
 * [64DD.org](https://64dd.org/) - ROMs / 64DD
 * [NSWGame](https://nswgf.com/) - ROMs / DS / 3DS / Switch / wii / wiiu / Evita los juegos de PC
-* [Tensearch](https://tensear.ch/) - ROMs / Switch
 * [ROMSLAB](https://romslab.com/) - ROMs / Cambiar 2 / Switch / [Telegram](https://t.me/GameCentrala) / [Discord](https://discord.com/invite/MmTjxwYvG9)
 * [NXBrew](https://nxbrew.net/) - ROMs / Cambiar 2 / Switch
 * [NSWPURE](https://nswpure.com/) - ROMs / Switch
@@ -1127,7 +1127,7 @@
 * [Catfishing](https://catfishing.net/) - Juego de adivinanzas de artículo wiki
 * [⁠Distrodle](https://distro.fedesito.me/) - Juego de adivinanzas de distribución de Linux
 * [More or Less](https://moreorless.io/) - Más o menos adivinando
-* [Muzify](https://muzify.com/) (Sign-Up), [Musicle](https://musicle.app/), [Songdle](https://statt-land-song.ch/songdle), [⁠Whatsamusic](https://whatsamook.games/mu) / [Discord](https://discord.gg/NM7x5R6), [Bandle](https://bandle.app/), [Spotle](https://spotle.io/) o [Lofidle](https://lofidle.com/) - Música / Juegos de adivinar canciones
+* [Muzify](https://muzify.com/), [Musicle](https://musicle.app/), [Songdle](https://statt-land-song.ch/songdle), [⁠Whatsamusic](https://whatsamook.games/mu) / [Discord](https://discord.gg/NM7x5R6), [Bandle](https://bandle.app/), [Spotle](https://spotle.io/) o [Lofidle](https://lofidle.com/) - Música / Juegos de adivinar canciones
 * [DanceMusic](https://dancemusic.wtf/) o [⁠EDMdle](https://edmdle.vercel.app/) - Juegos de adivinanzas de música electrónica
 * [⁠Musicle](https://musicle.fun/) - Juego de conexiones musicales diarias
 * [⁠CluesBySam](https://cluesbysam.com/) - Juego de adivinanzas de estilo Clue

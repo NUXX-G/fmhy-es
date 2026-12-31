@@ -26,6 +26,7 @@
 * [Pear Desktop](https://github.com/pear-devs/pear-desktop) - Cliente de YouTube Music / [Ad-Block Guide](https://github.com/pear-devs/pear-desktop/issues/4531)
 * [BeatBoss](https://beatboss.thevolecitor.qzz.io/) - Reproductor basado en complementos / Windows, macOS, Linux / [App web](https://beatboss-web.thevolecitor.qzz.io/) / [GitHub](https://github.com/TheVolecitor/BeatBoss) / [Discord](https://discord.gg/85jnfZGfV5)
 * [yewtube](https://github.com/mps-youtube/yewtube) - Cliente de YouTube Music
+* [melo](https://melo.audio/) - Cliente de YouTube Music / Windows, Linux / [Discord](https://discord.gg/T2jHMX6AcG)
 * [⁠Meiro](https://meiro.elianiva.com/) - Cliente de YouTube Music / [GitHub](https://github.com/elianiva/meiro)
 * [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Cliente de YouTube Music
 * [⁠Metrolist](https://metrolist.cc/) - Cliente de YouTube Music / Windows, macOS, Linux
@@ -454,7 +455,7 @@
 * ⭐ **[Exact Audio Copy](https://www.exactaudiocopy.de/)** / [Guía](https://docs.google.com/document/d/1b1JJsuZj2TdiXs--XDvuKdhFUdKCdB_1qrmOMGkyveg) o [Whipper](https://github.com/whipper-team/whipper) - CD / Extractor de audio de DVD
 * ⭐ **[Firehawk52](https://rentry.co/FMHYB64#firehawk)** - Deezer / Qobuz / Tidal / Requiere registro / [Telegram](https://t.me/firehawk52official) / [Discord](https://discord.gg/uqfQbzHj6K)
 * [OnTheSpot](https://github.com/justin025/onthespot) - música de manzana / Campamento de banda / Deezer / Qobuz / Spotify / Tidal / [Discord](https://discord.com/invite/hz4mAwSujH)
-* [⁠Antra](https://github.com/anandprtp/Antra) - Qobuz / Tidal / Música Amazonas / búsqueda de alma / Convierte desde múltiples sitios / [Telegram](https://t.me/antraaverse) / [Discord](https://discord.gg/J4yMnnMjqt)
+ [Antra](https://antraverse.app/) - Multisitio / FLAC / Windows, Mac, Linux / [GitHub](https://github.com/antraverse/Antra) / [Telegram](https://t.me/antraaverse) / [Discord](https://discord.gg/gAJ3QymUta)
 * [Votify](https://github.com/GladistonXD/votify-fix) - Spotify / 128 kbps gratis / 256kb premium / AAC / Requiere claves WVD / [Discord](https://discord.gg/aBjMEZ9tnq)
 * [⁠Flacora](https://github.com/spotbye/Flacora) - Deezer / Qobuz / Tidal / Música Amazonas / FLAC
 * [streamrip](https://github.com/nathom/streamrip) - Deezer / Tidal / Qobuz / 128 kbps gratis / FLAC / Utiliza Firehawk52 / [Colab](https://github.com/privateersclub/rip)
@@ -607,7 +608,7 @@
 
 # ► Torrents de audio
 
-* **Nota** - Recuerde obtener un [VPN](privacidad.md#-vpn) antes de descargar torrents y un [vincúlelo a su cliente](https://wispydocs.pages.dev/torrenting/) si lo permite.
+* **Nota** - Recuerde obtener un [VPN](privacidad.md#-vpn) antes de descargar torrents y un [vincúlelo a su cliente](https://wispy.pages.dev//torrenting/) si lo permite.
 
 ***
 

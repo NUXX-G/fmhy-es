@@ -92,7 +92,7 @@
 * ↪️ **[Suites de oficina](herramientas-texto.md#-suites-de-oficina)**
 * ⭐ **[Bottles](https://usebottles.com/)** - Administrar contenedores de vino / [Discord](https://discord.com/invite/wF4JAdYrTR) / [GitHub](https://github.com/bottlesdevs/Bottles)
 * ⭐ **[WineHQ](https://appdb.winehq.org/)** - Base de datos de compatibilidad de vinos
-* ⭐ **[Q4Wine](https://sourceforge.net/projects/q4wine/)** - GUI de vino
+* ⭐ **[Q4Wine](https://sourceforge.net/projects/q4wine/)** - GUI de vino / [GitHub](https://github.com/brezerk/q4wine)
 * ⭐ **[AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher)**, [GearLever](https://github.com/mijorus/gearlever) o [⁠AppManager](https://github.com/kem-a/AppManager) - Integre AppImages a los lanzadores de apps
 * ⭐ **[winetricks](https://github.com/Winetricks/winetricks)** - Correcciones de vino
 * ⭐ **[Vicinae](https://www.vicinae.com/)** / [GitHub](https://github.com/vicinaehq/vicinae), **[rofi](https://davatorium.github.io/rofi/)** / [Emoji Selector](https://github.com/Mange/rofi-emoji), [Fuzzel](https://codeberg.org/dnkl/fuzzel), [Ulauncher](https://ulauncher.io/) o [wofi](https://hg.sr.ht/~scoopta/wofi) - Lanzadores de apps / Lanzadores de pulsaciones de teclas
@@ -659,7 +659,7 @@
 * [ColorSlurp](https://colorslurp.com/) o [Material-Colors-native](https://github.com/BafS/Material-Colors-native) - Selector de color
 * [Use Contrast](https://usecontrast.com/) - Comprobar relaciones de contraste de color
 * [Sim Daltonism](https://michelf.ca/projects/sim-daltonism/) - Simulador de daltonismo
-* [AnimeBox](https://www.animebox.es/) - Cliente Booru
+* [AnimeBox](https://www.animebox.es/) - Cliente Booru / [Discord](https://discord.com/invite/kYgGJhF)
 * [Hachidori](https://malupdaterosx.moe/hachidori/) - Actualizar MAL automáticamente / anilista / Listas de kitsu
 * [Magit!](https://magit.vc/) - IU basada en texto de Git
 * [Does It Arm?](https://doesitarm.com/) - Tabla de compatibilidad de la app Apple Silicon

@@ -50,7 +50,7 @@
 
 ## ▷ Lanzadores de juegos
 
-* **Nota** - Muchos de estos lanzadores también te permiten descargar juegos o torrents directamente dentro de ellos. Si haces torrents, recuerda usar un [VPN](privacidad.md#-vpn) y [enlazar](https://wispydocs.pages.dev/torrenting/) en tu [cliente](torrents.md#-clientes-de-torrents) si lo permite.
+* **Nota** - Muchos de estos lanzadores también te permiten descargar juegos o torrents directamente dentro de ellos. Si haces torrents, recuerda usar un [VPN](privacidad.md#-vpn) y [enlazar](https://wispy.pages.dev/torrent-client/) en tu [cliente](torrents.md#-clientes-de-torrents) si lo permite.
 
 ***
 

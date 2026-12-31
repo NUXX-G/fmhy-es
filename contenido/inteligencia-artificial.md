@@ -53,6 +53,7 @@
 * [⁠Lumo](https://lumo.proton.me/) - GLM 5.3 Flash (20 diarios) / Apertus 1.5 70B / Registro / [Reasoning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/better-reasoning.md)
 * [⁠ISH](https://ish.chat/) - DeepSeek V4 Flash 0731 / Flash GLM 5.3 / 50.000 tokens diarios / [Subreddit](https://www.reddit.com/r/Ishchat/) / [Discord](https://discord.gg/cwDTVKyKJz)
 * [Arena](https://arena.ai/text/direct) / [Web Seach](https://arena.ai/search/direct) - Varios modelos / Agente / Registro / [Límites](https://help.arena.ai/articles/5476762589-credit-sytem) / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
+* [Chatwave](https://chat.thewave.cv/) - GPT-6.3 Astra/Claude Opus 5.5 / Géminis 4 Neón / [Discord](https://discord.gg/eC69xNTDSV)
 * [Perplexity](https://www.perplexity.ai/) - Varios modelos / [Mejoras](https://www.cplx.app/) / [Discord](https://discord.com/invite/perplexity-ai)
 * [⁠Ecosia AI](https://www.ecosia.org/ai-chat) - Mistral Pequeño 4 / Mistral Pequeño 3.2 / Ilimitado
 * [AI Assistant](https://aiassistantbot.pages.dev/) - GLM 4.7 / gpt-oss-120b / Sin registro
@@ -359,7 +360,7 @@
 
 * ⭐ **[Hermes Agent](https://hermes-agent.nousresearch.com/)** - Agente de Propósito General / [Documentación](https://hermes-agent.nousresearch.com/docs) / [GitHub](https://github.com/NousResearch/hermes-agent) / [Discord](https://discord.gg/NousResearch)
 * [OpenClaw](https://openclaw.ai/) - Agente de Propósito General / [Documentación](https://docs.openclaw.ai/) / [GitHub](https://github.com/openclaw/openclaw) / [Discord](https://discord.com/invite/clawd)
-* [⁠Vouy](https://vo.uy/) - Agente de Propósito General
+* [⁠Vouy](https://vo.uy/) - Agente de Propósito General / [GitHub](https://github.com/mohameodo/vouy)
 * [Goose](https://goose-docs.ai/) - Agente de Propósito General / [GitHub](https://github.com/aaif-goose/goose)
 * [⁠Hark](https://hark.com/) - Agente personal 
 

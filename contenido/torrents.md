@@ -80,7 +80,7 @@
 
 # ► Clientes de torrents
 
-* **Aviso** - Recuerde [enlazar](https://wispydocs.pages.dev/torrenting/) su [VPN](privacidad.md#-vpn) a su cliente para evitar cartas del ISP.
+* **Aviso** - Recuerde [enlazar](https://wispy.pages.dev/torrent-client/) su [VPN](privacidad.md#-vpn) a su cliente para evitar cartas del ISP.
 
 ***
 
@@ -165,7 +165,7 @@
 * ⭐ **[PreDB.net](https://predb.net/)**, **[Pre Database](https://predataba.se)**, [Xrel](https://www.xrel.to), [NG Pre](https://ngp.re/), [Archiv.pw](https://archiv.pw/), [srrDB](https://www.srrdb.com) o [M2V](https://m2v.ru) - Información de lanzamiento de escena
 * ⭐ **[T2M](https://nutbread.github.io/t2m/)** / [2](https://github.com/nutbread/t2m), [FossTorrents T2M](https://fosstorrents.com/t2m/) o [Torrent Kitty](https://www.torrentkitty.tv/) / [2](https://www.torrentkitty.net/) / [3](https://www.torrentkitty.lol/) - Convertidores de torrent a imán
 * ⭐ **[Magnet2Torrent](https://magnet2torrent.com/)** - Convertidor de imán a torrent
-* [Port Forwarding Guide](https://wispydocs.pages.dev/torrenting/#port-forwarding)
+* [Port Forwarding Guide](https://wispy.pages.dev/torrent-client/#port-forwarding)
 * [PeerBanHelper](https://github.com/PBH-BTN/PeerBanHelper/blob/master/README.EN.md) - Bloquear sanguijuelas no deseadas / Compañeros
 * [btcache](https://btcache.me/), [iTorrents](https://itorrents.net/) o [Torrage](https://torrage.info/) - Caché de almacenamiento de torrents
 * [InfoTorrent](https://infotorrent.tnl.one/) - Comprobar el estado del archivo Torrent

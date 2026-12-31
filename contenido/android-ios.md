@@ -152,7 +152,7 @@
 * 🌐 **[Morphe Patch Index](https://morphe-patches.software/)** / [2](https://awesome-morphe.vercel.app/) - Índices de parches de Morphe / [Peticiones](https://morphe-patches.software/requests)
 * 🌐 **[Patch Bundle Registry](https://patch-bundles.jmancentral.com/)** - Índice de parches / [GitHub](https://github.com/Jman-Github/Patch-Bundle-Registry)
 * 🌐 **[Reseam Patch Index](https://reseam.app/patches/)** - Índice de parches de costura
-* ⭐ **[Morphe / Piko Obtainium Guide](https://wispydocs.pages.dev/morphe-piko-obtainium/)** - APK actualizables prediseñados
+* ⭐ **[Morphe / Piko Obtainium Guide](https://wispy.pages.dev/morphe-piko-obtainium/)** - APK actualizables prediseñados
 * ⭐ **[Morphe](https://morphe.software/)** - Parcheador de apps de Android / [X](https://x.com/MorpheApp) / [APK Fetcher](https://github.com/rushiranpise/helper-for-morphe) / [Escritorio](https://github.com/MorpheApp/morphe-desktop) / [Recursos](https://xdaforums.com/t/app-guides-unofficial-morphe-megathread.4774994/) / [Subreddit](https://reddit.com/r/MorpheApp) / [GitHub](https://github.com/MorpheApp/morphe-manager)
 * ⭐ **[⁠Reseam](https://reseam.app/)** - Parcheador y modificador de apps / [X](https://x.com/reseamapp) / [Subreddit](https://www.reddit.com/r/reseamapp/) / [Telegram](https://t.me/reseamapp) / [Discord](https://discord.com/invite/R6R6FF6K6x) / [Código fuente](https://git.reseam.app/reseam/) / [GitHub](https://github.com/orgs/Reseam/)
 * ⭐ **[Lucky Patcher](android-ios.md#-apk-modificados)** (búsqueda): emular compras dentro de la app / [Guía](https://flixbox.github.io/lp-compat/docs/intro) / [Compatibilidad](https://flixbox.github.io/lp-compat/) / [Subreddit](https://www.reddit.com/r/luckypatcher/) / [Discord](https://discord.com/invite/RS5ddYf7mw)
@@ -830,7 +830,7 @@
 
 # ► Torrents en Android
 
-* **Nota** - Recuerda obtener un [VPN](privacidad.md#-vpn) antes de descargar torrent y un [vincúlelo a su cliente](https://wispydocs.pages.dev/torrenting/) si lo permite.
+* **Nota** - Recuerda obtener un [VPN](privacidad.md#-vpn) antes de descargar torrent y un [vincúlelo a su cliente](https://wispy.pages.dev/torrenting/) si lo permite.
 
 ***
 
@@ -976,7 +976,7 @@
 
 ***
 
-* ⭐ **[Morphe](https://morphe.software/)** - Parcheador de YouTube sin publicidad / [X](https://x.com/MorpheApp) / [Easy Install / Updates](https://wispydocs.pages.dev/morphe-piko-obtainium/) / [Subreddit](https://reddit.com/r/MorpheApp) / [GitHub](https://github.com/MorpheApp/morphe-manager)
+* ⭐ **[Morphe](https://morphe.software/)** - Parcheador de YouTube sin publicidad / [X](https://x.com/MorpheApp) / [Easy Install / Updates](https://wispy.pages.dev/morphe-piko-obtainium/) / [Subreddit](https://reddit.com/r/MorpheApp) / [GitHub](https://github.com/MorpheApp/morphe-manager)
 * ⭐ **[Metrolist](https://metrolist.cc/)** - Reproductor de YouTube Music / [Subreddit](https://www.reddit.com/r/metrolist/) / [Telegram](https://t.me/metrolistapp) / [Discord](https://discord.com/invite/zrdbeRG2Mt) / [GitHub](https://github.com/MetrolistGroup/Metrolist)
 * ⭐ **[⁠Flow](https://flow-tube.org/)** - Reproductor de YouTube Music / Motor de recomendación / Algoritmo local / [GitHub](https://github.com/Flow-Tube/Flow)
 * [⁠Limusic](https://limusic.app/#android) - Reproductor de YouTube Music / [Discord](https://discord.gg/jWWydPV3FF) / [GitHub](https://github.com/SimoHypers/limusic-android)
@@ -1143,7 +1143,7 @@
 
 ## ▷ Apps de YouTube para Android
 
-* ⭐ **[Morphe](https://morphe.software/)** - Parcheador de YouTube sin publicidad / [Recursos](https://xdaforums.com/t/app-guides-unofficial-morphe-megathread.4774994/) / [Easy Install / Updates](https://wispydocs.pages.dev/morphe-piko-obtainium/) / [X](https://x.com/MorpheApp) / [Subreddit](https://reddit.com/r/MorpheApp) / [Patch Index](https://morphe-patches.software/), [2](https://redd.it/1ta0bek), [3](https://awesome-morphe.vercel.app/) / [GitHub](https://github.com/MorpheApp/morphe-manager)
+* ⭐ **[Morphe](https://morphe.software/)** - Parcheador de YouTube sin publicidad / [Recursos](https://xdaforums.com/t/app-guides-unofficial-morphe-megathread.4774994/) / [Easy Install / Updates](https://wispy.pages.dev/morphe-piko-obtainium/) / [X](https://x.com/MorpheApp) / [Subreddit](https://reddit.com/r/MorpheApp) / [Patch Index](https://morphe-patches.software/), [2](https://redd.it/1ta0bek), [3](https://awesome-morphe.vercel.app/) / [GitHub](https://github.com/MorpheApp/morphe-manager)
 * ⭐ **[Grayjay](https://grayjay.app/)** - YouTube, Twitch, Rumble, etc. / [Guía](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)
 * ⭐ **[LibreTube](https://libretube.dev/)** - YouTube sin anuncios / Bloque de patrocinadores / VolverYTNo me gusta / [Backup Convert/Merge](https://kraxen72.github.io/npconv/) / [GitHub](https://github.com/libre-tube/LibreTube)
 * ⭐ **[⁠Flow](https://flow-tube.org/)** - YouTube sin anuncios / Algoritmo local / [GitHub](https://github.com/Flow-Tube/Flow)
@@ -1251,6 +1251,10 @@
 ***
 
 ## ▷ Liberación de iOS
+
+* **Nota** - Ten en cuenta que es posible que algunas apps bancarias o ciertos juegos no funcionen en un dispositivo con jailbreak.
+
+***
 
 * 🌐 **[IPA Apps](https://ipa-apps.me/)**, **[Jailbreaks.app](https://jailbreaks.app/)** o **[Jailbreak Chart](https://docs.google.com/spreadsheets/d/15-GeIjfsSDThS_Ic-r4E-tTlIx1yuxQDugkFUtTrxbs/edit?gid=293261150#gid=293261150)** - Índices de herramientas de jailbreak
 * 🌐 **[Types of Jailbreak](https://ios.cfw.guide/types-of-jailbreak/)** - Lista de tipos de jailbreak
