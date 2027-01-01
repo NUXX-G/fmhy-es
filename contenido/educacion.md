@@ -669,6 +669,7 @@
 * [Mission US](https://www.mission-us.org/) - Juegos de aprendizaje de historia americana
 * [On This Day](https://www.onthisday.com/) - Qué sucedió en días específicos
 * [Royal Constellations](https://royalconstellations.visualcinnamon.com/) - Visualización Ancestral de la Familia Real
+* [Great Family Trees](https://greatfamilytrees.com/) - Árboles genealógicos de la realeza, dinastías históricas y figuras mitológicas
 * [⁠WildWinds](https://www.wildwinds.com/) - Numismática antigua / Base de datos de monedas
 * [The Food Timeline](https://www.foodtimeline.org/) - Cronología de la historia de los alimentos
 * [Historical Recipes](https://l-lists.com/en/lists/55cbww.html) o [Tasting History](https://www.tastinghistory.com/) - Recetas Históricas
@@ -922,6 +923,7 @@
 * [QRZ](https://www.qrz.com/db/) - Base de datos de distintivos de llamada de radioaficionados / [Foros](https://forums.qrz.com/)
 * [Perry Morse](https://www.perry.qa/morse), [Morse Typing Trainer](https://morse.withgoogle.com/learn/) o [ICWO](https://lcwo.net/) - Aprender / Practica el código Morse
 * [Lock Picking 101](https://www.lockpicking101.com/) - Foro de apertura de cerraduras
+* [⁠AntiPolygraph](https://antipolygraph.org/) - Aprenda a evitar fallar erróneamente en el polígrafo
 * [LibraryOfJuggling](https://libraryofjuggling.com/) - Base de datos de técnicas de malabarismo
 * [diyhpluswiki](https://diyhpl.us/wiki/) - Biohacking de bricolaje
 * [⁠Online Coin Club](https://onlinecoin.club/) - Base de datos de coleccionistas de monedas / Info

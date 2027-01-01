@@ -20,7 +20,7 @@
 * 🌐 **[Wotaku](https://wotaku.wiki/games)** / [Discord](https://discord.gg/vShRGx8ZBC) o **[EverythingMoe](https://everythingmoe.com/section/game)** / [Discord](https://discord.gg/GuueaDgKdS) - Índices de juegos otaku
 * ↪️ **[Clientes de descarga de juegos](herramientas-videojuegos.md#-lanzadores-de-juegos)** - Lanzadores con descarga y torrents integrados
 * ⭐ **[CS.RIN.RU](https://cs.rin.ru/forum)** - Descarga / Registro / Contraseña: `cs.rin.ru / csrin.org` / [.onion](http://csrinrutkb3tshptdctl5lyei4et35itl22qvk5ktdcat6aeavy6nhid.onion/forum)
-* ⭐ **Herramientas CS.RIN** - [Estado](https://csrinstaff.writeas.com/) / [Mejoras](https://github.com/SubZeroPL/cs-rin-ru-enhanced-mod) / [Steam Buttons](https://github.com/Altansar69/CS.RIN.RU-Enhanced-external) / [Cover Hover + Grid View](https://greasyfork.org/scripts/560361) / [Steam Hover](https://greasyfork.org/scripts/580613) / [Search Guide](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/csrin-search.md)
+* ⭐ **Herramientas CS.RIN** - [Estado](https://stats.uptimerobot.com/QCEXR5FemB) / [Mejoras](https://github.com/SubZeroPL/cs-rin-ru-enhanced-mod) / [Steam Buttons](https://github.com/Altansar69/CS.RIN.RU-Enhanced-external) / [Cover Hover + Grid View](https://greasyfork.org/scripts/560361) / [Steam Hover](https://greasyfork.org/scripts/580613) / [Search Guide](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/csrin-search.md)
 * ⭐ **[AnkerGames](https://ankergames.net/)** - Descarga / Torrent (registro, 7 meses) / Preinstalado / [Lanzador](https://ankergames.net/launcher) / [Fluxer](https://chat.ankergames.net/invite/03pHdqbK) / [Subreddit](https://www.reddit.com/r/Anker_Games_/) / [Discord](https://discord.gg/XcXf7kzZD)
 * ⭐ **[SteamRIP](https://steamrip.com/)** - Descarga / Preinstalado / Contraseña: `steamrip.com` / [Subreddit](https://www.reddit.com/r/SteamRip/) / [Discord](https://discord.gg/NBVFJsmy9y)
 * ⭐ **[AstralGames](https://astralgames.net/)** - Descarga / Preinstalado / Logros / [Subreddit](https://www.reddit.com/r/AstralGames/) / [Fluxer](https://fluxer.gg/quNAEuZ5) / [Discord](https://discord.com/invite/tCK2F5R7Bx)
@@ -389,7 +389,7 @@
 * ⭐ **[hShop](https://hshop.erista.me/)** - ROMs / 3DS / [Discord](https://discord.gg/dYKm279)
 * ⭐ **[WiiUDownloader](https://github.com/Xpl0itU/WiiUDownloader)**, [WiiUSBHelper](https://github.com/FailedShack/USBHelperInstaller/releases) o [JNUSTool](https://gbatemp.net/threads/jnustool-nusgrabber-and-cdecrypt-combined.413179/) - ROMs / wii-u
 * ⭐ **[NesFiles](https://www.nesfiles.com/)** o [FC Gallery](https://fcpic.nesbbs.com/index_en.html) - ROMs / NES / Famicom
-* ⭐ **[Tensearch](https://tensear.ch/)** - ROMs / Switch / [Discord](https://discord.gg/9xKzzdabKC) / [GitHub](https://github.com/huulme/tensearch-web)
+* ⭐ **[tensearch](https://tensear.ch/)** - ROMs / Switch / [Discord](https://discord.gg/9xKzzdabKC) / [GitHub](https://github.com/huulme/tensearch-web)
 * ⭐ **[Sakura Shop](https://sakurashop.st/)** - ROMs / Switch
 * [Homebrew Hub](https://hh.gbdev.io/) - ROM caseras / NES / chico del juego
 * [64DD.org](https://64dd.org/) - ROMs / 64DD

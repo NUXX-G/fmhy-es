@@ -103,7 +103,7 @@
 * [Autokey](https://autokey.github.io/index.html) - Utilidad de automatización de Linux / [GitHub](https://github.com/autokey/autokey)
 * [ProtonTricks](https://github.com/Matoking/protontricks) - Ejecute comandos de Winetricks para Steam Play / Juegos de protones
 * [Touchégg](https://github.com/JoseExposito/touchegg) - Reconocedor de gestos multitáctil
-* [⁠Neutron](https://neutronproject.org/) - Motor de compatibilidad de Adobe
+* [⁠Neutron](https://neutronproject.org/) - Ejecute Adobe y otras apps populares de Windows en Linux / [CLI](https://github.com/Nico-LaFoucate/Neutron) / [GUI](https://github.com/Nico-LaFoucate/Collider)
 * [Ghostwriter](https://ghostwriter.kde.org/) o [Remarkable](https://remarkableapp.github.io/) - Editor de rebajas
 * [taskbook](https://github.com/klaudiosinani/taskbook) o [nb](https://xwmx.github.io/nb) / [GitHub](https://github.com/xwmx/nb) - Apps de notas
 * [Featherpad](https://github.com/tsujan/FeatherPad) o [gedit](https://gedit-text-editor.org/) - Editores de texto

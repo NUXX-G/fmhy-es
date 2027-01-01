@@ -28,7 +28,7 @@
 * [Disblock Origin](https://codeberg.org/AllPurposeMat/Disblock-Origin) o [Discord Adblock](https://codeberg.org/ridge/Discord-AdBlock) - Ocultar Discord Nitro / Impulsar anuncios
 * [Popup Blocker (strict)](https://github.com/schomery/popup-blocker) o [PopupBlocker](https://github.com/AdguardTeam/PopupBlocker) (userscript) - Bloqueadores de ventanas emergentes / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/popup-blockers.md)
 * [BehindTheOverlay](https://github.com/NicolaeNMV/BehindTheOverlay) - Ocultar superposiciones de sitios web
-* [YouT-ube](https://www.yout-ube.com/) o [MUI Tube](https://muitube.com/) - Omitir el retraso forzado del reproductor uBO de YouTube
+* [YT Interruptions Fix](https://addons.mozilla.org/en-US/firefox/addon/youtube-interruptions-fix/), [YouT-ube](https://www.yout-ube.com/) o [MUI Tube](https://muitube.com/) - Evita las interrupciones de YouTube / Retraso
 
 ***
 
@@ -40,7 +40,7 @@
 
 * 🌐 **[FilterLists](https://filterlists.com/)** - Filtrar / Directorio de lista de hosts
 * ⭐ **[LegitimateURLShortener](https://raw.githubusercontent.com/DandelionSprout/adfilt/refs/heads/master/LegitimateURLShortener.txt)** - Reglas de limpieza de parámetros de consulta / Usar con la protección de seguimiento de URL de AdGuard
-* ⭐ **[HaGeZi Blocklists](https://github.com/hagezi/dns-blocklists)**, [2](https://gitlab.com/hagezi/mirror) / [Host Format](https://github.com/hagezi/dns-blocklists-legacy) - Lista de bloqueo de dominios de múltiples fuentes / Utiliza la edición completa para servidores DNS / Mini edición para bloqueadores de anuncios del navegador / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/hagezi.md)
+* ⭐ **[HaGeZi Blocklists](https://github.com/hagezi/dns-blocklists)**, [2](https://gitlab.com/hagezi/mirror), [3](https://hagezi-mirror.dnsbunker.org/) / [Host Format](https://github.com/hagezi/dns-blocklists-legacy) - Lista de bloqueo de dominios de múltiples fuentes / Utiliza la edición completa para servidores DNS / Mini edición para bloqueadores de anuncios del navegador / [Nota](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/hagezi.md)
 * ⭐ **[OISD](https://oisd.nl/)** - Lista de bloqueo de dominios de múltiples fuentes / [GitHub](https://github.com/sjhgvr/oisd)
 * [FMHY Filterlist](https://github.com/fmhy/FMHYFilterlist) - Filtro de sitios inseguros
 * [AI uBlock Blacklist](https://github.com/alvi-se/ai-ublock-blacklist) - Bloquea sitios generados por IA
@@ -396,7 +396,7 @@
 
 * 🌐 **[Techlore Chart](https://vpn.techlore.tech/)** - Cuadros comparativos de VPN
 * 🌐 **[VPN Relationships](https://kumu.io/Windscribe/vpn-relationships)**, [2](https://windscribe.com/vpnmap) - Mapa de relaciones VPN
-* ⭐ **[Cloudflare One](https://one.one.one.one/)** o [Oblivion](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/alt-warp-clients.md) - Gratis / Ilimitado / [Wireguard](https://rentry.co/foss-warp) (interruptor de apagado) / [Discord](https://discord.com/invite/cloudflaredev)
+* ⭐ **[Cloudflare One](https://one.one.one.one/)** - Gratis / Ilimitado / [Wireguard](https://rentry.co/foss-warp) (interruptor de apagado) / [Discord](https://discord.com/invite/cloudflaredev) / [Oblivion](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/alt-warp-clients.md)
 * ⭐ **[Proton VPN](https://protonvpn.com)** - Gratis y de pago / Ilimitado / Sin torrents con el plan gratuito / [Móvil](android-ios.md) (búsqueda) / [Wireguard](https://protonvpn.com/support/wireguard-configurations) / [Subreddit](https://www.reddit.com/r/ProtonVPN/) / [Telegram](https://t.me/proton_privacy) / [Discord](https://discord.com/invite/proton) / [GitHub](https://github.com/ProtonVPN/)
 * ⭐ **[Windscribe](https://windscribe.com)** - Gratis y de pago / 10 GB mensuales / Sin torrents con el plan gratuito / [Subreddit](https://www.reddit.com/r/Windscribe/) / [GitHub](https://github.com/windscribe)
 * ⭐ **[AirVPN](https://airvpn.org/)** - De pago / [.onion](https://airvpn3epnw2fnsbx5x2ppzjs6vxtdarldas7wjyqvhscj7x43fxylqd.onion/) / [GitHub](https://github.com/AirVPN) / [GitLab](https://gitlab.com/AirVPN)

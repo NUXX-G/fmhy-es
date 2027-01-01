@@ -471,7 +471,7 @@
 * [Inverse AI](https://play.google.com/store/apps/details?id=com.inverseai.video_converter) - Convertidor de vídeo / Compresor
 * [⁠Compressor](https://github.com/JoshAtticus/Compressor) - Compresor de vídeo
 * [auto-auto-rotate](https://gitlab.com/juanitobananas/auto-auto-rotate) - Configuración de rotación por app
-* [Shelter](https://gitea.angry.im/PeterCxy/Shelter) / [2](https://github.com/PeterCxy/Shelter), [Island](https://github.com/oasisfeng/island) o [Insular](https://secure-system.gitlab.io/Insular/) / [GitLab](https://gitlab.com/secure-system/Insular) - aislar / Clonar apps a través de perfiles de trabajo
+* [Shelter](https://github.com/PeterCxy/Shelter), [Island](https://github.com/oasisfeng/island) o [Insular](https://secure-system.gitlab.io/Insular/) / [GitLab](https://gitlab.com/secure-system/Insular) - aislar / Clonar apps a través de perfiles de trabajo
 * [⁠SU_IMD](https://github.com/soul-99/SU_IMD) o [Geto](https://github.com/JackEblan/Geto) - Configuración de apps personalizadas + administradores de servicios / Requiere Shizuku
 * [ClassicPowerMenu](https://github.com/KieronQuinn/ClassicPowerMenu) - Reemplazo del menú de energía de Android / raíz
 * [LSPatch](https://github.com/JingMatrix/LSPatch) - Marco Xposed no raíz / [Modules](https://modules.lsposed.org/)
@@ -791,7 +791,7 @@
 * [Ubuntu on Android](https://docs.udroid.org/) - Emulador de Ubuntu / [GitHub](https://github.com/RandomCoderOrg/ubuntu-on-android)
 * [r/EmulationOnAndroid](https://www.reddit.com/r/emulationonandroid) - Subreddit de emulación de juegos de Android
 * [GameHub Lite](https://github.com/Producdevity/gamehub-lite) - Emulador de juegos / Lanzador
-* [⁠DroidDeck](https://droid-deck.dev/) - SteamOS + Modo Imagen Grande para Android / [Discord](https://discord.gg/JRGAvawjsm) / [GitHub](https://github.com/Droid-Deck/DroidDeck)
+* [⁠DroidDeck](https://droid-deck.dev/) - SteamOS + Modo Imagen Grande para Android / [Discord](https://discord.gg/JRGAvawjsm) / [GitHub](https://gitlab.com/droiddeck/DroidDeck)
 * [Source Engine 4 Android](https://discord.gg/source-engine-4-android-672055862608658432) - Puertos del motor de origen
 * [AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers) - Controladores Adreno para emuladores de Android
 
@@ -1337,6 +1337,7 @@
 * [SignTools](https://github.com/SignTools/SignTools) - Firmante de apps autohospedado
 * [Cyan](https://github.com/asdfzxcvbn/pyzule-rw) - Modificar IPA / Inyectar ajustes
 * [⁠Appsync Unified](https://github.com/akemin-dayo/AppSync) - Biblioteca dinámica unificada de AppSync para iOS 5+ 
+* [Omega](https://github.com/jailbreakdotparty/Omega) - Borra las bases de datos de validez de certificados y revocación de apps / iOS 26.x y anteriores
 
 ***
 

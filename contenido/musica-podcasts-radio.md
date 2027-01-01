@@ -209,6 +209,7 @@
 * ⭐ **[myNoise](https://mynoise.net/)** - Mezclador de sonidos ambientales personalizable
 * ⭐ **[Moodist](https://moodist.mvze.net/)** - Mezclador de sonidos ambientales personalizable / [GitHub](https://github.com/remvze/moodist)
 * ⭐ **[Rainy Mood](https://www.rainymood.com/)** - Sonido de lluvia
+* [mfp.eternal](https://musicforprogramming.net/eternal/) - Música ambiental generativa
 * [Rainbow Hunt](https://rainbowhunt.com/) - Sonido de lluvia
 * [Pluvior](https://pluvior.com/) - Sonido de lluvia
 * [Rainyscope](https://rainyscope.com/) - Sonido de lluvia

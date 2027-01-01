@@ -62,7 +62,6 @@
 * [wipe.photos](https://wipe.photos/) o [HAMA](https://www.hama.app/) - Eliminadores de objetos / Web
 * [⁠BG0](https://bg0.dev/) - Quitar fondos / Web / [GitHub](https://github.com/opencoredev/bg0)
 * [Pixelcut](https://www.pixelcut.ai/background-remover) - Quitar fondos / Web
-* [⁠BRIA RMBG 3.0](https://huggingface.co/spaces/briaai/BRIA-RMBG-3.0) - Quitar fondos / Web
 * [Adobe Express Background Remover](https://www.adobe.com/express/feature/image/remove-background) - Quitar fondos / Web
 * [Cutout](https://scadavide55.github.io/cutout/) - Quitar fondos / Web / [GitHub](https://github.com/scadavide55/cutout)
 * [⁠BrainDeadBackgroundRemover](https://github.com/BizaNator/BrainDeadBackgroundRemover) - Quitar fondos / Windows
@@ -844,7 +843,6 @@
 * [ThumbSnap](https://thumbsnap.com/) - 48MB / Para siempre
 * [⁠AnonPic](https://anonpic.net/) - 32MB / Para siempre
 * [⁠ImageUpload](https://imageupload.app/) - 32MB / Para siempre
-* [Kepkuldes](https://kepkuldes.com/) - 40MB / Para siempre
 * [Lutim](https://lutim.ggc-project.de/) - Para siempre
 * [⁠Img Fish](https://img.fish/) - 95MB / Para siempre
 * [imgbox](https://imgbox.com/) - 10MB / Para siempre
@@ -853,6 +851,7 @@
 * [imagebam](https://www.imagebam.com/) - 20MB / Para siempre
 * [imagevenue](https://www.imagevenue.com/) - 20MB / Para siempre
 * [FastPic](https://fastpic.org/) - 25MB / Para siempre
+* [Kepkuldes](https://kepkuldes.com/) - 40MB / 1 semana
 * [PicoShare](https://codefloe.com/mtlynch/picoshare) - Autoalojado
 
 ***
@@ -940,6 +939,6 @@
 * [StegOnline](https://georgeom.net/StegOnline/upload), [OpenStego](https://www.openstego.com/), [OpenPuff](https://embeddedsw.net/OpenPuff_Steganography_Home.html), [stegano](https://bztsrc.gitlab.io/stegano/), [hide-text](https://all-tools.github.io/hide-text-in-image/) o [stegpy](https://github.com/izcoser/stegpy) - Herramientas de esteganografía de imágenes
 * [Aperisolve](https://aperisolve.fr/) / [2](https://www.aperisolve.com/) o [stegextract](https://github.com/evyatarmeged/stegextract) - Herramienta de análisis de esteganografía
 * [Redacted](https://redacted.app/) - Desenfocar, pixelar o oscurecer partes de imágenes
-* [Image Scrubber](https://everestpipkin.github.io/image-scrubber/) - Imágenes borrosas / Limpiar metadatos
+* [Image Scrubber](https://everestpipkin.github.io/image-scrubber/) o [Blur](https://blur.tool.arambartholl.com/) - Caras borrosas / Limpiar metadatos
 * [Schizoware](https://sourceforge.net/projects/schizoware/) - Nombre de la imagen / Aleatorizador de hash
 * [Base64 Image](https://www.base64-image.de/) - codificar / Decodificar imágenes

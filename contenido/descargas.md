@@ -249,6 +249,7 @@
 * [AdiIRC](https://adiirc.com/), [KVIrc](https://github.com/kvirc/KVIrc), or [Halloy](https://github.com/squidowl/halloy) - Clientes IRC / Windows, macOS, Linux
 * [Konversation](https://konversation.kde.org/) - Cliente IRC / Windows, Linux / [GitHub](https://github.com/KDE/konversation)
 * [Convos](https://convos.chat/) / [GitHub](https://github.com/convos-chat/convos/) o [TheLounge](https://thelounge.chat/) / [GitHub](https://github.com/thelounge) - Cliente IRC autohospedado / Web
+* [⁠Lurker](https://lurker.chat/) - Cliente IRC autohospedado
 * [Libera](https://libera.chat/), [tilde](https://tilde.chat/), [AnonOps](https://anonops.com/) o [Rizon](https://rizon.net/) - Redes IRC
 * [⁠UnrealIRCd](https://www.unrealircd.org/) - Servidor IRC
 

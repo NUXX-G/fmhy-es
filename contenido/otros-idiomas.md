@@ -1767,7 +1767,6 @@
 
 ## ▷ Gratis con anuncios / Miễn phí với quảng cáo
 
-* [THVL](https://www.thvli.vn/) - TV en directo / Películas / Series / Música / Doblado / 1080p
 * [TV360](https://tv360.vn/) - TV en directo / Películas / Series / Subtitulado / Doblado / 1080p
 * [VieON](https://vieon.vn/) - TV en directo / Películas / Series / Anime / Subtitulado / Doblado / 720p
 * [Danet](https://danet.vn/) - TV en directo / Películas / Series / Anime / Subtitulado / 720p

@@ -709,7 +709,7 @@
 * [OpenGameInstaller](https://ogi.nat3z.com/) - Game Manager con DDL, Torrent y Real Debrid / [Complementos](https://ogi.nat3z.com/community/) / [GitHub](https://github.com/Nat3z/OpenGameInstaller)
 * [Steam Deck Tools](https://steam-deck-tools.ayufan.dev) - Superposición de ventilador, control de energía y controlador de vapor
 * [EmuDeck](https://www.emudeck.com/) - Configuración del emulador Steam Deck / [Compatibilidad](https://docs.google.com/spreadsheets/d/1fRqvAh_wW8Ho_8i966CCSBgPJ2R_SuDFIvvKsQCv05w/) / [Discord](https://discord.com/invite/b9F7GpXtFP)
-* [⁠DroidDeck](https://droid-deck.dev/) - SteamOS + Modo Imagen Grande para Android / [Discord](https://discord.gg/JRGAvawjsm) / [GitHub](https://github.com/Droid-Deck/DroidDeck)
+* [⁠DroidDeck](https://droid-deck.dev/) - SteamOS + Modo Imagen Grande para Android / [Discord](https://discord.gg/JRGAvawjsm) / [GitHub](https://gitlab.com/droiddeck/DroidDeck)
 * [GameImage](https://github.com/ruanformigoni/gameimage) - Configuración del juego Steam Deck
 * [Bazzite](https://bazzite.gg/) - Sistema operativo alternativo Steam Deck
 * [Steam-Deck.Force](https://github.com/scawp/Steam-Deck.Force-SteamOS-On-Boot) - Forzar el arranque de SteamOS

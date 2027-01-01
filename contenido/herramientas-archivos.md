@@ -101,7 +101,7 @@
 * [rustyfiles](https://rustyfiles.com/) - Gestor de archivos / [GitHub](https://github.com/gelenmedya/rustyfiles)
 * [Q-Dir](https://www.softwareok.com/?seite=Freeware/Q-Dir) - Gestor de archivos
 * [Explorer Tab Utility](https://github.com/w4po/ExplorerTabUtility) - Gestor de archivos
-* [⁠Arke](https://github.com/Koimsurai/Arke) - Gestor de archivos
+* [⁠Arke](https://arke.page/) - Gestor de archivos / [GitHub](https://github.com/Koimsurai/Arke)
 * [Files](https://files.community/) - Administrador de archivos personalizable / Utiliza el instalador clásico / [Discord](https://discord.gg/files) / [GitHub](https://github.com/files-community/Files)
 * [Explorer++](https://explorerplusplus.com/) - Administrador de archivos ligero de Windows / [GitHub](https://github.com/derceg/explorerplusplus)
 * [Far Manager](https://www.farmanager.com/) - Archivo / Administrador de archivos / [GitHub](https://github.com/FarGroup/FarManager)
@@ -419,7 +419,7 @@
 * [pasted.sh](https://pasted.sh/) - 1GB / Para siempre / [GitHub](https://github.com/amnexya/pasted)
 * [DropMB](https://dropmb.com/) - 512 MB / 5 años
 * [⁠2share](https://2share.su/) - 500MB / Para siempre
-* [⁠Lufi](https://upload.disroot.org/), [2](https://upload.adminforge.de/) - 2GB / 90 días
+* [⁠Lufi](https://upload.adminforge.de/) - 2GB / 90 días
 * [FileGo](https://filego.app/) - 2GB / 30 días
 * [FilesPayouts](https://filespayouts.com/) - 10GB / Para siempre / Requiere registro
 * [Clicknupload](https://clicknupload.click) - 10GB / 8 dias / Requiere registro

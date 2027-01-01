@@ -481,6 +481,7 @@
 * [blur](https://github.com/f0e/blur) o [Smoothie](https://github.com/couleur-tweak-tips/smoothie-rs) - Agregar desenfoque de movimiento a vídeos / [Tutorial](https://youtu.be/16-KU4r3BcA)
 * [ProPainter](https://github.com/sczhou/ProPainter) - Vídeo en pintura
 * [CorridorKey](https://github.com/nikopueringer/CorridorKey2.0) - Herramienta de extracción de pantalla verde AI / desmezclar / Altos requisitos de VRAM / [DaVinci Plugin](https://github.com/alexandremendoncaalvaro/CorridorKey-Runtime) / [GUI](https://github.com/edenaion/EZ-CorridorKey/) / [Discord](https://discord.gg/zvwUrdWXJm)
+* [Blur](https://blur.tool.arambartholl.com/) - Caras borrosas en vídeos
 
 ***
 
